@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "bookNote": "Jonah 1 examines Arise, Go to Nineveh as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jonah-arise-go-to-nineveh",
+      "kind": "category",
+      "narrativeOrder": 274
+    },
+    {
+      "bookNote": "Jonah 2–3 examines Salvation Is of the LORD as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jonah-salvation-is-of-the-lord",
+      "kind": "category",
+      "narrativeOrder": 275
+    },
+    {
+      "bookNote": "Jonah 4 examines Doest Thou Well to Be Angry as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jonah-doest-thou-well-to-be-angry",
+      "kind": "category",
+      "narrativeOrder": 276
+    }
+  ],
+  "id": "jonah",
+  "introduction": "Jonah tells of a prophet who flees toward Tarshish rather than preach to Nineveh, is cast into the sea and swallowed by a great fish, prays from within it, and then carries a five-word warning to the great city, whose people repent — to his own anger, answered only by a gourd, a worm, and a closing question left open. These three studies follow the book's own movements; they do not claim three independently dated historical events. The book names Jonah son of Amittai, the prophet of 2 Kings 14:25, while proposals for its authorship, date, and genre, the originality of the chapter 2 psalm, and the historical corroboration of Nineveh's repentance are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Jonah"
+}

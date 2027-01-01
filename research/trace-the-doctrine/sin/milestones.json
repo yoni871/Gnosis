@@ -1,0 +1,1047 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-3-1-7",
+      "gen-6-5-12",
+      "gen-4-8-16",
+      "ezek-18-1-20",
+      "ps-51-1-9-13-17"
+    ],
+    "citation": "1 Enoch (watchers material), Jubilees, and Qumran Community Rule (1QS III-IV, two-spirits teaching), cited by locus only; traditions that receive these writings described from their own sources where extant. No English wording displayed; modern translations are copyrighted or unpinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 100,
+      "note": "Packet date label: c. 200 BC-AD 100 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-sin-evil-traditions-c200bc-ad100",
+    "notes": "BACKGROUND/DISSENT only per scope 2 and 6.2 node 1; Apocrypha/pseudepigrapha never passage records. Shared-node candidate: Angels (watchers element). AuthorIds []: corporate/diffuse, accreted texts. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Background/dissent only; receiving traditions described from own sources; Shared-node dedupe candidate: Angels; Accreted/composite texts flagged; no single author date asserted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-3-1-7, gen-6-5-12, gen-4-8-16, ezek-18-1-20, ps-51-1-9-13-17.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fall narrative paired with Jubilees retelling and watchers accounts of evil's entry; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:1–7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: corruption and violence element paired with watchers material; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 6:5–12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-6-5-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Cain element paired with Second Temple retellings; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 4:8–16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-4-8-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: responsibility element paired with two-spirits determinism questions; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Ezekiel 18:1–20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ezek-18-1-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession element paired with Qumran purity and repentance discipline; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 51:1–9, 13–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9-13-17"
+      }
+    ],
+    "primaryText": {
+      "citation": "1 Enoch, Jubilees, and 1QS III-IV cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "1 Enoch, Jubilees, and 1QS III-IV cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: English translations of these writings are modern and copyrighted or unpinned in this batch; paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: Second Temple accounts from own sources where extant, without displaying any translation wording.",
+      "text": "[Paraphrase in own words, not a quotation] In these writings evil enters and spreads through rebellious heavenly beings, through human transgression retold under covenant discipline, and, at Qumran, through a divinely appointed conflict of two spirits working in human hearts until judgment."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Second Temple Jewish writings, described from their own surviving sources where extant, traced evil and sin through more than one account. Enochic watchers material assigned corrupting agency to rebellious heavenly beings; Jubilees retold the early Genesis narratives with heightened attention to transgression, demons, and covenant faithfulness; the Qumran Community Rule set humanity under two spirits, of truth and of injustice, within divine appointment. These are background/dissent material only, not passage records: they show the interpretive world around the fall and spread texts without settling serpent agency, human responsibility, or transmission, and Jewish and receiving traditions are stated in their own terms.",
+    "timelineSet": "councils",
+    "title": "Second Temple Sin and Evil Traditions (c. 200 BC-AD 100) - Watchers, Jubilees, Qumran Two Spirits",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-sin-evil-traditions-c200bc-ad100-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-2-15-17",
+      "gen-3-1-7",
+      "rom-7-7-25",
+      "1-john-3-4-10"
+    ],
+    "citation": "Gnostic writings surviving in Nag Hammadi and other codices, Manichaean writings in fragmentary transmission, and reports by opponents such as Irenaeus and Augustine, cited by locus only. No wording displayed; hostile and fragmentary transmission flagged.",
+    "date": {
+      "certainty": "range",
+      "earliest": 140,
+      "latest": 400,
+      "note": "Packet date label: c. 140-400 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "gnostic-manichaean-dualism-c140-400",
+    "notes": "Hostile/fragmentary transmission mandatory; Gnostic is a modern umbrella label, dated D. Shared-node dedupe candidate: Angels. AuthorIds []: diffuse movements. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Hostile/fragmentary transmission; dissent stated only as far as witnesses allow; Shared-node dedupe candidate: Angels; D label dated: Gnostic as umbrella term never projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-2-15-17, gen-3-1-7, rom-7-7-25, 1-john-3-4-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: command and death-warning element paired with dualist accounts of embodiment; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 2:15–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-15-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: serpent and desire element paired with rival-power readings; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:1–7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: flesh and indwelling-sin element paired with substance accounts of evil; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 7:7–25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-7-7-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lawlessness and practice element paired with dualist ethics; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 3:4–10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-john-3-4-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Nag Hammadi and Manichaean fragments and opponent reports named in the milestone citation; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Nag Hammadi and Manichaean fragments and opponent reports named in the milestone citation; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: hostile/fragmentary transmission and modern copyrighted translations; summary-only avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: fragmentary and partly hostile transmission; a single excerpt would display one side's voice only.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Several second- to fourth-century movements, stated as far as their own surviving writings and opponents' reports allow, located evil not chiefly in human disobedience but in a flawed or hostile cosmic order: matter, embodiment, or a rival power of darkness explained sin and suffering, and salvation was release or awakening from that condition. Manichaean teaching ordered history as conflict between light and darkness. Catholic and orthodox respondents answered in their own terms that creation is good, evil is privation and disobedience, and the body is not sin's substance. Sources are fragmentary and partly hostile; the record pairs the positions and does not referee agency, embodiment, or the fall.",
+    "timelineSet": "councils",
+    "title": "Gnostic and Manichaean Dualism (c. 140-400) - Evil as Substance and Cosmic Power",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-gnostic-manichaean-dualism-c140-400-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1john-1-5-10",
+      "ps-51-1-9-13-17",
+      "matt-23-23-24",
+      "jas-2-1-13",
+      "exod-32-1-14"
+    ],
+    "citation": "Donatist and Catholic North African sources as preserved in Optatus, Against the Donatists, Augustine, On Baptism against the Donatists, and conciliar and imperial records (Arles 314; Carthage conference 411), cited by locus only. No wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 311,
+      "latest": 411,
+      "note": "Packet date label: 311-411 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "donatist-purity-controversy-311-411",
+    "notes": "Paired dissent own-source terms; Donatist voice partly through opponents, flagged. Shared-node dedupe candidate: Ecclesiology, dedupe default. AuthorIds []: corporate parties. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-source terms; Donatist transmission partly hostile, flagged; Shared-node dedupe candidate: Ecclesiology Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1john-1-5-10, ps-51-1-9-13-17, matt-23-23-24, jas-2-1-13, exod-32-1-14.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession and cleansing element paired with purity and restoration claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 1:5–10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1john-1-5-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession element (verse 12 restored-joy element is in the separate frozen Ps 51:10-12 record, not this range) paired with lapsed-clergy questions; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 51:1–9, 13–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9-13-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neglected justice and mercy element paired with hypocrisy charges; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 23:23–24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-23-23-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: partiality named as sin paired with party boundaries; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: James 2:1–13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-2-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: calf, stiff-necked people, and intercession element paired with corporate guilt; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Exodus 32:1–14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-32-1-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Optatus and Augustine against the Donatists and the 411 conference records cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Optatus and Augustine against the Donatists and the 411 conference records cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase in own words avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: both parties in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] One party held that sacraments administered by clergy who had surrendered the Scriptures were void and must be repeated to keep the church pure; the other held that baptism is Christ's, not the minister's, and that the earthly church remains mixed until judgment."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) After persecution, North African Christians divided over clergy accused of handing over the Scriptures and over baptisms and ordinations performed by them. Donatist churches, in their own surviving terms, held that a church tolerating such sin was compromised and that sacraments from traditores must be repeated, guarding the church's purity. Catholic respondents, in their own terms, held that baptism's validity rests on Christ rather than the minister's holiness and that the church on earth remains mixed until judgment. Imperial coercion and the 411 conference sided with the Catholic party; Donatist communities persisted. The record pairs own-source terms and does not referee discipline, rebaptism, or church purity.",
+    "timelineSet": "councils",
+    "title": "Donatist Purity Controversy (311-411) - Sin in the Church and Rebaptism",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-donatist-purity-controversy-311-411-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-51-1-9-13-17",
+      "gen-3-14-19",
+      "sin-rom-3-9-18"
+    ],
+    "citation": "Pelagius, Commentary on Romans and fragments preserved by opponents; Caelestius as reported; Augustine, On the Spirit and the Letter (412), On Nature and Grace (415), and On Original Sin (418), cited by locus only. Public-domain translation candidates exist, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 411,
+      "latest": 430,
+      "note": "Packet date label: 411-430 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "pelagian-controversy-ability-original-sin-411-430",
+    "notes": "Paired dissent own-terms; Pelagian transmission partly hostile, flagged. Shared-node dedupe candidate: Salvation, God, Imago Dei, Law-covenants, dedupe default. AuthorIds []: stub/reuse candidates pelagius, augustine; none asserted. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent: Pelagian position as far as fragments/reports allow, no referee; Shared-node dedupe candidate: Salvation, God, Imago Dei, Law-covenants; Rom 5:12 rendering dependence flagged, never settled by assertion Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-51-1-9-13-17, gen-3-14-19, sin-rom-3-9-18.",
+    "passageIds": [
+      "rom-5-12-14",
+      "rom-7-7-25"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Pelagius, Commentary on Romans, on Rom 5:12; Augustine, On Original Sin II.34",
+        "note": "Explicit/distinctive treatment: Pelagius, Commentary on Romans, treats Rom 5:12 on Adam, death, and imitation, and Augustine's anti-Pelagian works treat the same verse on transmission; reference only, rendering dependence flagged [packet reference: Romans 5:12–14; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-12-14"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augustine, On the Spirit and the Letter ch. 6",
+        "note": "Explicit citation of Rom 7:7 and 7:11 in Augustine, On the Spirit and the Letter ch. 6, law-exposing-sin element inside the frozen range; reference only [packet reference: Romans 7:7–25; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-7-7-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: conceived-in-sin confession element paired with inherited-guilt claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 51:1–9, 13–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9-13-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: curse and dust element paired with death-by-nature claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:14–19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-14-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all-under-sin element paired with ability claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 3:9–18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sin-rom-3-9-18"
+      }
+    ],
+    "primaryText": {
+      "citation": "Pelagius fragments and Augustine anti-Pelagian works cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Pelagius fragments and Augustine anti-Pelagian works cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase in own words avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: both positions in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] One side held that Adam harmed descendants by example and that instructed free will can obey; the other held that guilt and disordered desire are transmitted to all and that grace must precede and enable every good act, as infant baptism was said to show."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Pelagius and his associates, in the terms surviving fragments and reports allow, taught that Adam's sin harmed his descendants by example rather than by transmitted guilt, that created free will instructed by law and Christ's example can choose obedience, and that infants are born without inherited sin. Augustine answered in his own terms that Adam's fall transmitted guilt and disordered desire to all, that the will is bound without grace, and that infant baptism remits inherited sin. Eastern churches' ancestral-sin teaching, in its own terms, is a related but distinct account and is not collapsed into either Western party. Councils and imperial action sided with Augustine; the record pairs the positions and does not referee transmission or ability.",
+    "timelineSet": "councils",
+    "title": "Pelagian Controversy (411-430) - Ability, Original Sin, and Infant Baptism",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-pelagian-controversy-ability-original-sin-411-430-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-3-14-19",
+      "ps-51-1-9-13-17",
+      "1john-1-5-10",
+      "rom-6-15-23"
+    ],
+    "citation": "Council of Carthage, 1 May 418, eight (or nine) canons against Pelagian teaching, cited by locus only. Hefele is a public-domain translation candidate; version-exact discipline applies and none was pinned for display.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 418,
+      "latest": null,
+      "note": "Packet date label: 418 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "council-of-carthage-original-sin-418",
+    "notes": "Anathemas reported, never adopted. Shared-node dedupe candidate: Salvation. AuthorIds []: conciliar act. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Anathemas reported, never adopted; Shared-node dedupe candidate: Salvation; Hefele PD candidate named; version-exact discipline, none displayed Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-3-14-19, ps-51-1-9-13-17, 1john-1-5-10, rom-6-15-23.",
+    "passageIds": [
+      "rom-5-12-14"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Council of Carthage (418), canon 2",
+        "note": "Explicit citation of Rom 5:12 in canon 2, infant-baptism and inherited-sin element inside the frozen range; reference only [packet reference: Romans 5:12–14; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-12-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: curse and dust element paired with canon 1 on Adam's mortality; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:14–19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-14-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession element paired with inherited-sin rationale; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 51:1–9, 13–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9-13-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confess-and-be-cleansed element paired with canons 6-8 on saints confessing sin; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 1:5–10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1john-1-5-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: slavery and wages element paired with grace-helping-not-to-sin claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 6:15–23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-6-15-23"
+      }
+    ],
+    "primaryText": {
+      "citation": "Carthage (418) eight (or nine) canons cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Carthage (418) eight (or nine) canons cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase in own words avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: conciliar canons in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] The canons rejected teaching that Adam died by nature rather than by sin, that infants carry no inherited sin for baptism to remit, and that grace only pardons the past or informs the mind; grace was confessed as also enabling obedience."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The North African bishops at Carthage in 418 anathematized, in their own conciliar terms, the claims that Adam was created mortal by nature, that newborns need no baptism or are baptized without inherited sin to remit, and that grace only forgives past sins or only gives knowledge of duty. Grace, the canons held, also helps believers not to sin and gives love for what is commanded, and the saints' confession of sin is truthful, not humility only. The canons became a Western reference point for original sin; Pelagian dissent is paired at the preceding node and Eastern ancestral-sin terms are not collapsed into this decree. Anathemas are reported, never adopted, and the record does not referee the doctrine.",
+    "timelineSet": "councils",
+    "title": "Council of Carthage (418) - Original-Sin Canons",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-carthage-original-sin-418-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-3-1-7",
+      "ps-14-1-3"
+    ],
+    "citation": "Second Council of Orange (529), canons 1-25 and concluding statement, cited by locus only. Public-domain translation candidates exist, none pinned for display.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 529,
+      "latest": null,
+      "note": "Packet date label: 529 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-council-of-orange-529",
+    "notes": "Paired dissent as canons present it; semi-Pelagian is opponents' label, flagged. Shared-node dedupe candidate: Salvation, Imago Dei. AuthorIds []: conciliar act. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Opponents' labels flagged, never adopted; Shared-node dedupe candidate: Salvation, Imago Dei Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-3-1-7, ps-14-1-3.",
+    "passageIds": [
+      "ezek-18-1-20",
+      "rom-6-15-23",
+      "rom-5-12-14"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Second Council of Orange, canon 1",
+        "note": "Explicit citation of Ezek 18:20 in canon 1, whole-person-changed element inside the frozen range; reference only [packet reference: Ezekiel 18:1–20; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "ezek-18-1-20"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Second Council of Orange, canon 1",
+        "note": "Explicit citation of Rom 6:16 in canon 1, slavery-to-whom-one-obeys element inside the frozen range; reference only [packet reference: Romans 6:15–23; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-6-15-23"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Second Council of Orange, canon 2",
+        "note": "Explicit citation of Rom 5:12 in canon 2, sin-and-death-through-one-man element inside the frozen range; reference only [packet reference: Romans 5:12–14; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-12-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fall element paired with weakened-will claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:1–7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: none-doing-good element paired with preceding-grace claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 14:1–3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-14-1-3"
+      }
+    ],
+    "primaryText": {
+      "citation": "Orange II canons 1-25 cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Orange II canons 1-25 cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase in own words avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: conciliar canons in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] The canons confessed that Adam's offence worsened the whole person and weakened every descendant's will, that sin itself and not bodily death alone passed to all, and that even the beginning of faith and desire for cleansing are gifts of preceding grace."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Bishops at Orange in 529, settling the long aftermath of the Pelagian controversy in Gaul, confessed in their own conciliar terms that Adam's transgression changed the whole person, body and soul, for the worse, that sin as well as bodily death passed to descendants, and that free will was weakened and corrupted in all born after the first transgression. Beginning faith, desiring cleansing, and every good movement were ascribed to preceding grace, while the council also rejected predestination to evil in its concluding statement. Positions it opposed are stated as the canons present them, with Cassian's paired dissent in the fathers lane; the record does not referee grace, will, or predestination.",
+    "timelineSet": "councils",
+    "title": "Second Council of Orange (529) - Grace and the Weakened Will",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-second-council-of-orange-529-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1-john-3-4-10",
+      "ps-32-1-5",
+      "matt-5-27-30"
+    ],
+    "citation": "Peter Lombard, Sentences IV (penance distinctions); Aquinas, Summa Theologiae I-II qq.81-89 (original sin, mortal and venial sin); Fourth Lateran Council (1215), canon 21 on annual confession, cited by locus only. Public-domain candidates exist, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1100,
+      "latest": 1517,
+      "note": "Packet date label: 1100s-1517 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "medieval-penance-mortal-venial-1100s-1517",
+    "notes": "D labels dated: mortal/venial, original/actual, purgatory, satisfaction. Living Catholic tradition described in own confessional terms; Eastern dissent own terms. AuthorIds []: corporate/diffuse; aquinas reuse candidate, none asserted. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Living traditions in own-confession terms; Eastern medicinal account paired, no referee; D labels dated: mortal/venial and purgatory never projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1-john-3-4-10, ps-32-1-5, matt-5-27-30.",
+    "passageIds": [
+      "rom-5-12-14"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Aquinas, Summa Theologiae I-II q.81 a.1, sed contra",
+        "note": "Explicit citation of Rom 5:12 in Aquinas, Summa I-II q.81 a.1, sed contra, transmission of original sin from Adam element, inside the frozen range; reference only [packet reference: Romans 5:12–14; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-12-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lawlessness element paired with mortal/venial classification; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 3:4–10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-john-3-4-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession element paired with sacramental penance ordering; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 32:1–5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-32-1-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lust-in-heart element paired with consent and mortal-sin analysis; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 5:27–30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-27-30"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lombard Sentences IV, Aquinas I-II qq.81-89, and Lateran IV canon 21 cited by locus only. No edition pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Lombard Sentences IV, Aquinas I-II qq.81-89, and Lateran IV canon 21 cited by locus only. No edition pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase in own words avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: medieval formulations in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] Scholastic teaching distinguished inherited original sin from personal actual sins and mortal sin that destroys charity from venial disorder that does not, and ordered repentance through contrition, confession, absolution, and satisfaction, with remaining punishment addressed after death."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Medieval Western theology, in its own scholastic and confessional terms, systematized sin's classification and remedy. Aquinas distinguished original sin transmitted by generation from actual sins, and mortal sin, which turns from the final end and destroys charity, from venial sin, a disorder that does not. Penance was ordered as contrition, confession to a priest, absolution, and satisfaction, with purgatory addressing remaining temporal punishment; Lateran IV required annual confession. Eastern churches' medicinal and therapeutic accounts of sin and repentance, in their own terms, differ from this juridical ordering, and later Reformation dissent is paired at following nodes. The labels are dated formulations, never projected back, and the record does not referee them.",
+    "timelineSet": "councils",
+    "title": "Medieval Penance and Mortal/Venial Formulations (1100s-1517)",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-medieval-penance-mortal-venial-1100s-1517-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-3-1-7",
+      "jas-1-13-15",
+      "sin-jer-17-9-10"
+    ],
+    "citation": "Augsburg Confession II (1530); Formula of Concord I (1577); Westminster Confession VI (1646), cited by locus only. Triglotta (1921) and CCEL/restored-1646 text discipline applies; no wording displayed in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1530,
+      "latest": 1646,
+      "note": "Packet date label: 1530-1646 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-original-sin-1530-1646",
+    "notes": "Paired dissent own-confession terms (Trent, Remonstrants). Shared-node dedupe candidate: Salvation, God. AuthorIds []: corporate confessions. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-confession terms; no referee; Shared-node dedupe candidate: Salvation, God; D labels dated: total depravity, federal headship, concupiscence as system Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-3-1-7, jas-1-13-15, sin-jer-17-9-10.",
+    "passageIds": [
+      "rom-5-15-19",
+      "ps-51-1-9-13-17"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession VI.3",
+        "note": "Explicit proof-text citation of Rom 5:12, 15, 17, 19 at Westminster Confession VI.3, imputed-guilt and corrupted-nature element; 15, 17, 19 inside the frozen range; reference only [packet reference: Romans 5:15–19; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-15-19"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession VI.3",
+        "note": "Explicit proof-text citation of Ps 51:5 at Westminster Confession VI.3, inherited-corruption element; verse 5 is inside the frozen Ps 51:1-9, 13-17 range; reference only [packet reference: Psalm 51:1–9, 13–17; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "ps-51-1-9-13-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fall element confessed at Augsburg II and Westminster VI.1; scope element for this composite node; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:1–7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: desire-conceiving element paired with concupiscence confessions; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: James 1:13–15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-1-13-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: deceitful-heart element paired with total-corruption claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Jeremiah 17:9–10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sin-jer-17-9-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg II, Formula of Concord I, and Westminster VI cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Augsburg II, Formula of Concord I, and Westminster VI cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: Triglotta and restored-1646 wording was not pinned and proofread in this batch; paraphrase avoids unattributed online English and later revisions.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: confessional positions in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] These confessions taught that Adam's descendants are born in sin, without right fear or trust and with disordered desire; Lutheran formulation denied that this corruption is human substance itself, and Westminster confessed imputed guilt with corrupted nature conveyed to posterity."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Lutheran and Reformed confessions, each in its own confessional terms, taught that all born in the natural way inherit sin from Adam: Augsburg II confessed birth without fear or trust in God and with concupiscence, truly sin and condemning apart from rebirth; the Formula of Concord insisted the corruption is total in spiritual matters yet an accident of nature, not human substance itself, against Flacius; Westminster VI confessed Adam's guilt imputed and corrupted nature conveyed to posterity, with actual transgressions proceeding from it. Catholic dissent is paired at the Trent node and Remonstrant dissent at its own node. Labels such as total depravity and federal headship are dated formulations, never projected back, and the record does not referee them.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions on Original Sin (1530-1646) - Augsburg, Formula, Westminster",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-original-sin-1530-1646-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-2-15-17",
+      "ps-51-1-9-13-17",
+      "1john-1-5-10"
+    ],
+    "citation": "Council of Trent, Decree on Original Sin, Session V (17 June 1546), and Decree on Justification, Session VI (13 January 1547), cited by locus only. Public-domain English candidates exist; version-exact discipline applies and none was pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1546,
+      "latest": 1547,
+      "note": "Packet date label: 1546-1547 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "council-of-trent-original-sin-justification-1546-1547",
+    "notes": "Paired dissent own-confession terms; anathemas reported, never adopted. Shared-node dedupe candidate: Salvation. AuthorIds []: conciliar act. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-confession terms; anathemas reported, never adopted; Shared-node dedupe candidate: Salvation; Version-exact discipline; displayMode fallback paraphrase Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-2-15-17, ps-51-1-9-13-17, 1john-1-5-10.",
+    "passageIds": [
+      "rom-5-12-14",
+      "rom-7-7-25"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Trent, Session V, Decree on Original Sin, canon 2",
+        "note": "Explicit citation of Rom 5:12 in Session V, Decree on Original Sin canon 2, propagation element inside the frozen range; reference only [packet reference: Romans 5:12–14; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-12-14"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Trent, Session V, Decree on Original Sin, 5",
+        "note": "Explicit element: Session V, Decree on Original Sin 5, treats remaining concupiscence as what the apostle sometimes calls sin (Rom 7:8 element), inside the frozen range; reference only [packet reference: Romans 7:7–25; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-7-7-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: death-threatened element paired with canon 1 on Adam's loss; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 2:15–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-15-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession element paired with baptismal-remission claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 51:1–9, 13–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9-13-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession and cleansing element paired with justification ordering; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 1:5–10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1john-1-5-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Trent Sessions V-VI cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Trent Sessions V-VI cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase in own words avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: conciliar decree in own words; displayMode fallback, no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] Trent decreed that Adam's sin passes to posterity by propagation as truly sin in each person and is wholly remitted in baptism, while disordered inclination remaining afterward is fuel for struggle and not, without consent, sin in the proper sense."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Trent, in Roman Catholic confessional terms, decreed that Adam lost holiness and justice for himself and his posterity, that original sin is transmitted by propagation, not imitation, and is truly sin in each person, and that baptism remits its guilt entirely. Concupiscence remaining in the baptized, the decree held, is an inclination to sin left for struggle and is not sin in the true and proper sense in those who do not consent. Session VI ordered justification and the justified person's remaining weakness. Lutheran and Reformed dissent, which confesses remaining concupiscence as truly sin, is paired at the preceding node in its own terms. Anathemas are reported, never adopted, and the record does not referee the dispute.",
+    "timelineSet": "councils",
+    "title": "Council of Trent, Sessions V-VI (1546-1547) - Original Sin and Justification",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-trent-original-sin-justification-1546-1547-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "rom-7-7-25",
+      "ezek-18-21-32",
+      "rom-3-23",
+      "gen-3-14-19"
+    ],
+    "citation": "Five Articles of the Remonstrants (1610), especially articles 3-4; Canons of Dort (1619), Third and Fourth Heads, as paired dissent; later Arminian and Wesleyan literature in own terms, cited by locus only. No wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1610,
+      "latest": 2026,
+      "note": "Packet date label: 1610- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "remonstrant-arminian-formulations-1610",
+    "notes": "Paired with Reformation-confessions node, no referee; living Arminian and Reformed traditions in own-confession terms. Shared-node dedupe candidate: Salvation, God. AuthorIds []: corporate/diffuse. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-confession terms; no referee; Shared-node dedupe candidate: Salvation, God; Open-ended latest year is as-of-writing, not an end date Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rom-7-7-25, ezek-18-21-32, rom-3-23, gen-3-14-19.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wretched-cry element paired with inability and resistibility claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 7:7–25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-7-7-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: turn-and-live appeal element paired with conditional-election claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Ezekiel 18:21–32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ezek-18-21-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all-sinned element paired with universal-grace claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 3:23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-3-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: curse element paired with fallen-state articles; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:14–19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-14-19"
+      }
+    ],
+    "primaryText": {
+      "citation": "Remonstrant Articles 3-4 and Canons of Dort III-IV cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Remonstrant Articles 3-4 and Canons of Dort III-IV cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase in own words avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: both confessional positions in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] The Remonstrant articles confessed complete fallen inability apart from regenerating grace, yet held that grace can be resisted and election is conditional; Dort answered that regenerating grace effectually renews those God elects."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Remonstrants, in their own confessional terms, affirmed that fallen humanity can neither think, will, nor do truly good apart from regenerating grace, while holding that grace in its operation is resistible and that election is conditional on foreseen faith. Later Arminian formulations developed prevenient grace enabling response without coercion. The Synod of Dort answered in its own Reformed terms that grace effectually regenerates the elect and that fallen inability is total apart from it. The two are paired without referee, as scope requires; labels such as Arminianism and total depravity as party terms are dated formulations, never projected back onto the passages.",
+    "timelineSet": "councils",
+    "title": "Remonstrant and Arminian Formulations (1610- ) - Ability and Resistible Grace",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-remonstrant-arminian-formulations-1610-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "rom-7-7-25",
+      "ps-51-1-9-13-17",
+      "matt-5-27-30",
+      "1-john-3-4-10"
+    ],
+    "citation": "Cornelius Jansen, Augustinus (1640, posthumous); Innocent X, Cum occasione (1653), five propositions; Clement XI, Unigenitus (1713) on Quesnel; Port-Royal literature, cited by locus only. No wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1640,
+      "latest": 1713,
+      "note": "Packet date label: 1640-1713 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "jansenist-controversy-1640-1713",
+    "notes": "Paired dissent own-source terms; Jansenist is partly opponents' label, flagged; right/fact distinction noted. AuthorIds []: diffuse movement. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-source terms; condemnations reported, never adopted; Opponents' label flagged Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rom-7-7-25, ps-51-1-9-13-17, matt-5-27-30, 1-john-3-4-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: indwelling-sin element paired with concupiscence and efficacious-grace claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 7:7–25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-7-7-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession element paired with penance and communion discipline; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 51:1–9, 13–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9-13-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lust-in-heart element paired with moral-rigor claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 5:27–30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-27-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lawlessness element paired with grace-and-liberty propositions; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 3:4–10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-john-3-4-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augustinus, Cum occasione (1653), and Unigenitus (1713) cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Augustinus, Cum occasione (1653), and Unigenitus (1713) cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase in own words avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: both sides in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] Jansen's defenders held that fallen desire binds the will so that efficacious grace is never finally resisted; Roman condemnations rejected propositions drawn from his work as denying liberty under grace, while defenders disputed the propositions' fairness to Jansen."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Jansen's Augustinus and its Port-Royal defenders, in their own terms, claimed to restore Augustine against what they saw as lax moral theology: fallen concupiscence so binds the will that interior grace, when given, is efficacious and never finally resisted, and some commandments are impossible to the just without further grace. Roman authorities condemned five propositions drawn from the work in 1653 and Quesnel's propositions in 1713, in their own confessional terms defending human liberty under grace and frequent communion discipline; defenders disputed whether the condemned propositions fairly represented Jansen. The record pairs own-source terms, reports condemnations without adopting them, and does not referee grace, liberty, or concupiscence.",
+    "timelineSet": "councils",
+    "title": "Jansenist Controversy (1640-1713) - Grace, Concupiscence, and Port-Royal",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-jansenist-controversy-1640-1713-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1john-1-5-10",
+      "rom-6-1-14",
+      "ps-51-10-12",
+      "sin-ezek-36-26-27"
+    ],
+    "citation": "John Wesley, Sermon 40, Christian Perfection (1741), and A Plain Account of Christian Perfection (1766), Jackson Works wording discipline; later Holiness movement confessions in own terms, cited by locus only. Public-domain Wesley candidates exist, none pinned; modern literature summary-only in flags.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1740,
+      "latest": 2026,
+      "note": "Packet date label: 1740s- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "wesleyan-holiness-entire-sanctification-1740s",
+    "notes": "Paired dissent own-confession terms; living Wesleyan/Holiness traditions from own confessions. Shared-node dedupe candidate: Salvation. AuthorIds []: wesley reuse candidate, none asserted. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-confession terms; no referee; Shared-node dedupe candidate: Salvation; D labels dated: entire sanctification, sinless perfection; Open-ended latest year is as-of-writing, not an end date Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1john-1-5-10, rom-6-1-14, ps-51-10-12, sin-ezek-36-26-27.",
+    "passageIds": [
+      "1-john-3-4-10"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Wesley, Sermon 40, Christian Perfection, II.5 and II.18",
+        "note": "Distinctive treatment: Wesley, Sermon 40, Christian Perfection II.5 and II.18, treats 1 John 3:7-10 as the settling locus for Christians not committing sin, inside the frozen range; reference only, practice element flagged [packet reference: 1 John 3:4–10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "1-john-3-4-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confess-and-be-cleansed element paired with remaining-sin dissent; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 1:5–10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1john-1-5-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sin-not-reigning element paired with entire-sanctification claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 6:1–14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-6-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: clean-heart element paired with heart-cleansing claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalms 51:10–12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-10-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: new-heart and Spirit element paired with second-work claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Ezekiel 36:26–27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sin-ezek-36-26-27"
+      }
+    ],
+    "primaryText": {
+      "citation": "Wesley Sermon 40 and Plain Account cited by locus only, Jackson Works discipline. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Wesley Sermon 40 and Plain Account cited by locus only, Jackson Works discipline. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: Jackson Works wording was not pinned and proofread in this batch and modern Holiness literature is copyrighted; paraphrase avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: Wesleyan and dissenting positions in own words; modern Holiness literature not excerpted.",
+      "text": "[Paraphrase in own words, not a quotation] Wesley taught that perfect love can cleanse the heart from inbred sin in this life without removing ignorance, mistake, or temptation, defining sin properly as voluntary transgression; respondents held that remaining sin persists until death."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Wesley, in his own Methodist terms, taught original sin and prevenient grace together with Christian perfection: entire sanctification as perfect love cleansing the heart from inbred sin in this life, while denying freedom from ignorance, mistake, infirmity, and temptation, and defining sin properly as voluntary transgression of known law. Later Holiness churches confessed a second work of grace in their own confessional terms. Reformed, Lutheran, and Catholic respondents, in their own terms, held that concupiscence and remaining sin persist until death and that perfection claims redefine sin. The positions are paired without referee; entire sanctification and sinless perfection are dated programme labels, never projected back.",
+    "timelineSet": "councils",
+    "title": "Wesleyan and Holiness Entire-Sanctification Formulations (1740s- )",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-wesleyan-holiness-entire-sanctification-1740s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-2-15-17",
+      "gen-3-14-19",
+      "rom-5-12-14",
+      "1-cor-15-21-22"
+    ],
+    "citation": "Charles Darwin, On the Origin of Species (1859) and The Descent of Man (1871); subsequent evolutionary, theological, and young-earth and old-earth creationist literature, each described from its own literature, cited by locus only. No modern wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1859,
+      "latest": 2026,
+      "note": "Packet date label: 1859- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "darwin-human-origins-original-sin-1859",
+    "notes": "Summary-only; every side from own literature, never adjudicated. Shared-node dedupe candidate: Imago Dei, Eschatology. AuthorIds []: diffuse literature. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Darwin 1859/1871 public domain but no excerpt pinned; modern literature summary-only, own-literature terms on every side; Shared-node dedupe candidate: Imago Dei, Eschatology; Historicity and origins never adjudicated in this node Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-2-15-17, gen-3-14-19, rom-5-12-14, 1-cor-15-21-22.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: command and death-warning element paired with death-before-fall questions; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 2:15–17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-15-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: curse, pain, toil, and dust element paired with origins accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:14–19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-14-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sin-and-death-through-one-man element paired with population-origins responses; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 5:12–14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-5-12-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: death-through-man element paired with Adam-Christ responses; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 15:21–22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-21-22"
+      }
+    ],
+    "primaryText": {
+      "citation": "Darwin (1859, 1871) and later literature named in the milestone summary; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Darwin (1859, 1871) and later literature named in the milestone summary; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: Darwin 1859/1871 are public domain by publication date, but no excerpt was pinned and proofread in this batch, and the later scientific and theological literature is modern, copyrighted, and diffuse; summary-only in own-literature terms avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern scientific and theological literature in own-literature terms; nothing adjudicated.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) From 1859, evolutionary accounts of human origins, described from their own scientific literature, posed dated questions for formulations of the fall: death and predation long before humans, population rather than single-pair origins, and evolved dispositions toward selfishness and cooperation. Theological responses, each in its own terms, ranged from rejecting common descent to defend a historical fall and transmitted guilt, through federal or representative and archetypal readings, to accounts relocating original sin in evolved tendencies or social transmission. Catholic, Orthodox, evangelical, and mainline positions differ among themselves and are stated from their own confessions and literature. The node never adjudicates origins, fall historicity, or death-before-fall, and no position is used as referee over a passage.",
+    "timelineSet": "councils",
+    "title": "Darwin, Human Origins, and Original Sin (1859- )",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-darwin-human-origins-original-sin-1859-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-10-1-4",
+      "amos-2-6-8",
+      "jas-1-13-15",
+      "sin-rom-1-18-32",
+      "matt-23-23-24"
+    ],
+    "citation": "Twentieth- and twenty-first-century liberation, social-ethics, psychological, addiction-medicine, and contested-classification literature, each described from its own literature and confessions, cited by locus only. No modern wording displayed; split ruling flagged.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 2026,
+      "note": "Packet date label: 1900s- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-structural-sin-psychology-contested-1900s",
+    "notes": "Summary-only; split ruling flagged (structural vs psychology vs contested classifications as separate nodes if approved). Living traditions own confessions; clinical terms from own literature. AuthorIds []: diffuse. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Modern copyright literature summary-only, own-literature and own-confession terms; Split ruling flagged: structural sin vs psychology vs contested classifications; Clinical categories never used as referee over passages Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-10-1-4, amos-2-6-8, jas-1-13-15, sin-rom-1-18-32, matt-23-23-24.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: unjust-decrees element paired with structural-sin formulations; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 10:1–4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-10-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: poor-trampled element paired with social-sin claims; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Amos 2:6–8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "amos-2-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: desire sequence element paired with addiction and culpability accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: James 1:13–15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-1-13-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: exchange and given-up element paired with contested classifications; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 1:18–32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "sin-rom-1-18-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neglected justice, mercy, and faith element paired with institutional critiques; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 23:23–24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-23-23-24"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature named in the milestone summary; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature named in the milestone summary; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: the literature is modern, copyrighted, and diffuse across liberation, social-ethics, psychological, addiction-medicine, and confessional sources; summary-only in own-literature and own-confession terms avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern literature in own-literature and own-confession terms; nothing adjudicated.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Modern formulations, each in its own literature's terms, extended sin language beyond individual acts: structural and social sin named arrangements that produce injustice and implicate participants; liberation theologies read oppression as sin's social form; psychology and addiction medicine described compulsion, trauma, and mental illness in clinical terms bearing on culpability; and churches contested moral classifications, each side arguing from its own confession and reading of Scripture. Respondents in their own terms defended personal responsibility, warned against dissolving guilt into systems or diagnoses, or contested the classifications. Clinical and social-scientific accounts are timeline material only, never a referee over a passage, and the node adjudicates none of these disputes.",
+    "timelineSet": "councils",
+    "title": "Modern Structural Sin, Psychology, and Contested Classifications (1900s- )",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-structural-sin-psychology-contested-1900s-001"
+    ]
+  }
+]

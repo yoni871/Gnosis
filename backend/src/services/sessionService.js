@@ -1,8 +1,11 @@
 const crypto = require('node:crypto');
 const jwt = require('jsonwebtoken');
 const pool = require('../db/db');
+const passwordHash = require('../utils/passwordHash');
+const { setUserContext } = require('../db/userContext');
 const { audit } = require('../utils/auditLog');
 const { computeKeyHash, getRateLimitSecret, POLICIES } = require('../utils/rateLimit');
+const { isAdminEmail } = require('../utils/adminAuth');
 const ACCESS_SECONDS = 15 * 60;
 const SESSION_MS = 7 * 24 * 60 * 60 * 1000;
 const COOKIE = 'gnosisRefresh';
@@ -25,24 +28,55 @@ async function transaction(work) {
         throw error;
     } finally { client.release(); }
 }
-async function createSession(userId, verifiedPasswordHash) {
+async function createSessionInTransaction(client, userId, verifiedPasswordHash, mfaVerified = false) {
     const session = { id: crypto.randomUUID(), user_id: userId };
     const token = accessToken(session);
     const refresh = fresh();
-    const created = await transaction(async client => {
-        // Reset locks this same user row before changing the password and
-        // revoking sessions. Recheck the credential that login verified after
-        // acquiring the lock; never issue from a stale password snapshot.
-        const result = await client.query(
-            'SELECT password_hash FROM users WHERE id = $1 FOR UPDATE', [userId]);
-        if (typeof verifiedPasswordHash !== 'string'
-            || result.rows[0]?.password_hash !== verifiedPasswordHash) return false;
-        await client.query('INSERT INTO auth_sessions(id, user_id, expires_at) VALUES ($1, $2, $3)',
-            [session.id, userId, new Date(Date.now() + SESSION_MS)]);
-        await client.query('INSERT INTO auth_refresh_tokens(token_hash, session_id) VALUES ($1, $2)', [hash(refresh), session.id]);
-        return true;
-    });
-    return created ? { token, refresh } : null;
+    // Reset locks this same user row before changing the password and
+    // revoking sessions. Recheck the credential that login verified after
+    // acquiring the lock; never issue from a stale password snapshot.
+    const result = await client.query(
+        'SELECT password_hash, email FROM users WHERE id = $1 FOR UPDATE', [userId]);
+    if (typeof verifiedPasswordHash !== 'string'
+        || result.rows[0]?.password_hash !== verifiedPasswordHash) return null;
+    // RLS: set the context before the user_mfa read below. This function
+    // is also called from verifyMfaChallenge inside that transaction,
+    // where the context is already set to the same value — setting it
+    // twice on the same client is harmless.
+    await setUserContext(client, userId);
+    const mfa = await client.query('SELECT enrolled, mfa_generation FROM user_mfa WHERE user_id = $1', [userId]);
+    if (!mfaVerified && (mfa.rows[0]?.enrolled || isAdminEmail(result.rows[0].email))) return null;
+    if (mfaVerified && (!mfa.rows[0]?.enrolled || !mfa.rows[0].mfa_generation)) return null;
+    await client.query('INSERT INTO auth_sessions(id, user_id, expires_at, mfa_verified, mfa_generation) VALUES ($1, $2, $3, $4, $5)',
+        [session.id, userId, new Date(Date.now() + SESSION_MS), mfaVerified, mfaVerified ? mfa.rows[0].mfa_generation : null]);
+    await client.query('INSERT INTO auth_refresh_tokens(token_hash, session_id) VALUES ($1, $2)', [hash(refresh), session.id]);
+    return { token, refresh };
+}
+async function createSession(userId, verifiedPasswordHash) {
+    const created = await transaction(async client =>
+        createSessionInTransaction(client, userId, verifiedPasswordHash));
+    return created;
+}
+async function createPasskeySessionInTransaction(client, userId) {
+    // A verified assertion with user verification is the fresh credential.
+    // Lock the account before reading its current MFA generation so a
+    // concurrent reset or MFA change cannot issue a stale session.
+    const session = { id: crypto.randomUUID(), user_id: userId };
+    const token = accessToken(session);
+    const refresh = fresh();
+    const result = await client.query('SELECT email, email_verified_at FROM users WHERE id = $1 FOR UPDATE', [userId]);
+    const account = result.rows[0];
+    if (!account?.email_verified_at) return null;
+    // RLS: set the context before the user_mfa read below.
+    await setUserContext(client, userId);
+    const mfa = await client.query('SELECT enrolled, mfa_generation FROM user_mfa WHERE user_id = $1', [userId]);
+    const enrolled = mfa.rows[0]?.enrolled === true;
+    if (isAdminEmail(account.email) && !enrolled) return null;
+    if (enrolled && !mfa.rows[0].mfa_generation) return null;
+    await client.query('INSERT INTO auth_sessions(id, user_id, expires_at, mfa_verified, mfa_generation) VALUES ($1, $2, $3, $4, $5)',
+        [session.id, userId, new Date(Date.now() + SESSION_MS), enrolled, enrolled ? mfa.rows[0].mfa_generation : null]);
+    await client.query('INSERT INTO auth_refresh_tokens(token_hash, session_id) VALUES ($1, $2)', [hash(refresh), session.id]);
+    return { token, refresh };
 }
 async function rotateSession(refresh) {
     if (!valid(refresh)) return null;
@@ -52,6 +86,14 @@ async function rotateSession(refresh) {
             JOIN auth_refresh_tokens t ON t.session_id = s.id WHERE t.token_hash = $1 FOR UPDATE OF s`, [hash(refresh)]);
         const session = result.rows[0];
         if (!session || session.revoked_at || new Date(session.expires_at) <= new Date()) return null;
+        // RLS: the user is known only after the session lookup above;
+        // set the context before the LEFT JOIN user_mfa read below.
+        await setUserContext(client, session.user_id);
+        const account = await client.query(`SELECT u.email, m.enrolled, m.mfa_generation FROM users u
+            LEFT JOIN user_mfa m ON m.user_id = u.id WHERE u.id = $1`, [session.user_id]);
+        if (!account.rows[0] || (isAdminEmail(account.rows[0].email)
+            && (!account.rows[0].enrolled || !session.mfa_verified || !session.mfa_generation
+                || session.mfa_generation !== account.rows[0].mfa_generation))) return null;
         const current = await client.query('SELECT used_at FROM auth_refresh_tokens WHERE token_hash = $1', [hash(refresh)]);
         if (!current.rows[0] || current.rows[0].used_at) {
             await client.query('UPDATE auth_sessions SET revoked_at = now() WHERE id = $1', [session.id]);
@@ -113,6 +155,21 @@ async function revokeAccess(header) {
         || !/^[a-f0-9-]{36}$/.test(claims.sid)) return;
     await pool.query('UPDATE auth_sessions SET revoked_at = now() WHERE id = $1 AND user_id = $2', [claims.sid, claims.userId]);
 }
+// Operator containment (Phase 7): revoke every live session of the
+// target account and return how many were revoked. Live means not
+// already revoked and not past absolute expiry — expired sessions are
+// already dead for both access and refresh, so counting them would
+// overstate the containment. Idempotent: a repeat call returns 0.
+// Authorization, confirmation, rate limiting, and audit live in
+// routes/operatorContainmentRoutes.js; this is only the write, using
+// the same revoked_at update the app role already performs for
+// logout-all (no migration or grant change).
+async function revokeAllUserSessions(userId) {
+    const result = await pool.query(`UPDATE auth_sessions SET revoked_at = now()
+        WHERE user_id = $1 AND revoked_at IS NULL AND expires_at > now()
+        RETURNING id`, [userId]);
+    return result.rows.length;
+}
 function readCookie(req) {
     const cookies = (req.headers.cookie || '').split(';').map(part => part.trim());
     const matches = cookies.filter(part => part.startsWith(`${COOKIE}=`));
@@ -125,6 +182,64 @@ function setCookie(res, refresh, expiresAt = new Date(Date.now() + SESSION_MS)) 
 function clearCookie(res) {
     res.clearCookie(COOKIE, { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'strict', path: '/api/auth' });
 }
+// Session/device management (T2.5): the session rows carry no device
+// metadata (no user agent, no IP is recorded), so the list identifies a
+// session only by when it was created and when it expires. Never return
+// token material: refresh-token hashes live in auth_refresh_tokens and
+// are never selected here. Revoked sessions older than 30 days are
+// excluded so the list does not accumulate indefinitely; a recently
+// revoked session stays visible so the user can see what they revoked.
+async function listSessions(userId) {
+    const result = await pool.query(`SELECT id, created_at, expires_at, revoked_at FROM auth_sessions
+        WHERE user_id = $1 AND (revoked_at IS NULL OR revoked_at > now() - interval '30 days')
+        ORDER BY created_at DESC`, [userId]);
+    return result.rows;
+}
+// Revoke one session, owned by this user only. Returns true when a live
+// session was revoked; false when the id does not exist, is already
+// revoked, or belongs to another user — all three share the same
+// outcome, so the caller answers 404 without leaking which case hit.
+async function revokeSession(userId, sessionId) {
+    const result = await pool.query(`UPDATE auth_sessions SET revoked_at = now()
+        WHERE id = $1 AND user_id = $2 AND revoked_at IS NULL RETURNING id`, [sessionId, userId]);
+    return result.rows.length > 0;
+}
+// Authenticated password change. Mirrors the reset flow's guarantees
+// without logging the user out of the device they changed from: the
+// password hash is updated and every OTHER session is revoked, so a
+// stolen session on another device dies with the old password while
+// the current session keeps working.
+//
+// Lock order matches createSession: verify the current password and
+// hash the new one before any lock, then recheck the stored hash after
+// locking the user row, so a concurrent reset (or another change) that
+// lands first makes this one fail instead of resurrecting a stale hash.
+// Returns 'ok' or 'invalid' (wrong current password, or the stored hash
+// changed between verification and locking); database/password-hash
+// failures throw and become controlled 500s in the route.
+//
+// Argon2id (PR #96): the current password verifies against either an
+// Argon2id hash or a legacy bcrypt hash (passwordHash.verifyPassword),
+// so a migrated account's correct password verifies; the new password
+// is always hashed with Argon2id (passwordHash.hashPassword). The change
+// itself migrates a bcrypt account to Argon2id — no separate migration
+// step is needed, since the stored hash is replaced in the transaction.
+async function changePassword(userId, currentPassword, newPassword, currentSessionId) {
+    const row = await pool.query('SELECT password_hash FROM users WHERE id = $1', [userId]);
+    const stored = row.rows[0]?.password_hash;
+    if (typeof stored !== 'string') return 'invalid';
+    if (!await passwordHash.verifyPassword(currentPassword, stored)) return 'invalid';
+    const hashed = await passwordHash.hashPassword(newPassword);
+    return transaction(async client => {
+        const locked = await client.query(
+            'SELECT password_hash FROM users WHERE id = $1 FOR UPDATE', [userId]);
+        if (locked.rows[0]?.password_hash !== stored) return 'invalid';
+        await client.query('UPDATE users SET password_hash = $1 WHERE id = $2', [hashed, userId]);
+        await client.query(`UPDATE auth_sessions SET revoked_at = now()
+            WHERE user_id = $1 AND id <> $2 AND revoked_at IS NULL`, [userId, currentSessionId]);
+        return 'ok';
+    });
+}
 // Custom header requires a preflight; exact Origin checking also blocks sibling origins.
 function browserSessionRequest(req, res, next) {
     const origin = req.headers.origin;
@@ -133,5 +248,6 @@ function browserSessionRequest(req, res, next) {
     }
     next();
 }
-module.exports = { ACCESS_SECONDS, SESSION_MS, createSession, rotateSession, revokeRefresh,
-    revokeAccess, readCookie, setCookie, clearCookie, browserSessionRequest, hash };
+module.exports = { ACCESS_SECONDS, SESSION_MS, createSession, createSessionInTransaction, createPasskeySessionInTransaction, rotateSession, revokeRefresh,
+    revokeAccess, readCookie, setCookie, clearCookie, browserSessionRequest, hash,
+    listSessions, revokeSession, revokeAllUserSessions, changePassword };

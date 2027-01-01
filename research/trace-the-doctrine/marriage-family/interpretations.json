@@ -1,0 +1,1776 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-rome",
+    "citation": null,
+    "explanation": "(C) Writing to a Corinthian church divided over its presbyters, Clement sets household conduct inside a wider call to concord: rulers esteemed, the aged honoured, the young trained in the fear of God, wives directed to what is good and showing purity, meekness, and impartial love, and children made partakers of Christian training in humility and pure affection. Paired counter-readings: household-order readers take the sequence as an early pattern of ordered stations, while others note it is a brief concord exhortation, addressed chiefly to men about wives and children, with no marriage definition, no divorce or singleness treatment, and no system of roles; he is not reduced to a household-code label.",
+    "historicalContext": "c. AD 96",
+    "id": "marriage-family-fathers-clement-of-rome",
+    "notes": "Author id reused from audit-src; work stub needed. Quote is a public-domain ANF fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Clement of Rome, First Epistle to the Corinthians, trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): titus-2-3-5, eph-6-1-4, 1pet-3-1-7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Clement of Rome, First Epistle to the Corinthians, trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "1 Clement, ch. 21",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "let us direct our wives to that which is good",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Wives, children, aged, and young addressed within concord exhortation (F3/F5/F6). (D) Later household-order systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "titus-2-3-5",
+        "eph-6-1-4",
+        "1pet-3-1-7"
+      ],
+      "dateLabel": "c. AD 96",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "wives and household conduct thematic",
+          "evidenceLocator": "1 Clement, ch. 21",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "titus-2-3-5",
+          "reference": "Titus 2:3-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "children trained thematic",
+          "evidenceLocator": "1 Clement, ch. 21",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eph-6-1-4",
+          "reference": "Ephesians 6:1-4"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "wives' conduct thematic",
+          "evidenceLocator": "1 Clement, ch. 21",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1pet-3-1-7",
+          "reference": "1 Peter 3:1-7"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-clement-of-rome-001"
+    ],
+    "workId": "clement-of-rome-first-epistle-to-the-corinthians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Tertullian urges his wife, should he die first, not to remarry, and in Book II warns against marriage with an unbeliever, yet closes with a warm picture of two believers as brethren and fellow servants, two in one flesh, praying, fasting, giving, and worshipping together without secrecy or fear. Paired counter-readings: rigorist readers press his monogamy and remarriage arguments toward a near-prohibition of second marriage, while others press the closing picture and his defence of marriage against Marcionite and encratite contempt; his later Montanist turn is flagged, and he is not reduced to either rigorism or a sacramental system.",
+    "historicalContext": "c. AD 200-212",
+    "id": "marriage-family-fathers-tertullian",
+    "notes": "Author id reused from audit-src; work stub needed. Quote is a public-domain ANF fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 2 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Tertullian, To His Wife, trans. Sydney Thelwall, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1cor-7-39-40, matt-19-7-12, heb-13-4.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, To His Wife, trans. Sydney Thelwall, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "To His Wife, Book II, ch. 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Whence are we to find (words) enough fully to tell the happiness of that marriage which the Church cements, and the oblation confirms, and the benediction signs and seals",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Monogamy, remarriage restraint, mixed marriage, and shared believing household (F2/F3/F7/F8). (D) Later indissolubility and sacramental systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1cor-7-39-40",
+        "matt-19-7-12",
+        "heb-13-4"
+      ],
+      "dateLabel": "c. AD 200-212",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "gen-2-24-25",
+        "1cor-7-10-16"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "two in one flesh distinctively treated",
+          "evidenceLocator": "To His Wife, Book II, ch. 8",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-2-24-25",
+          "reference": "Genesis 2:24-25"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "unbelieving-spouse marriage distinctively treated",
+          "evidenceLocator": "To His Wife, Book II, chs. 1-8",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1cor-7-10-16",
+          "reference": "1 Corinthians 7:10-16"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "widow remarriage restraint thematic",
+          "evidenceLocator": "To His Wife, Book II, ch. 8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1cor-7-39-40",
+          "reference": "1 Corinthians 7:39-40"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "permanence and eunuch element thematic",
+          "evidenceLocator": "To His Wife, Book II, ch. 8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-19-7-12",
+          "reference": "Matthew 19:7-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "marriage honoured thematic",
+          "evidenceLocator": "To His Wife, Book II, ch. 8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-13-4",
+          "reference": "Hebrews 13:4"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-to-his-wife"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "two in one flesh distinctively treated",
+    "historicalContext": "c. AD 200-212",
+    "id": "tertullian-gen-2-24-25",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-tertullian); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gen-2-24-25",
+    "quotation": {
+      "edition": "Tertullian, To His Wife, trans. Sydney Thelwall, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "To His Wife, Book II, ch. 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Whence are we to find (words) enough fully to tell the happiness of that marriage which the Church cements, and the oblation confirms, and the benediction signs and seals",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Monogamy, remarriage restraint, mixed marriage, and shared believing household (F2/F3/F7/F8). (D) Later indissolubility and sacramental systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-gen-2-24-25-001"
+    ],
+    "workId": "tertullian-to-his-wife"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "unbelieving-spouse marriage distinctively treated",
+    "historicalContext": "c. AD 200-212",
+    "id": "tertullian-1cor-7-10-16",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-tertullian); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1cor-7-10-16",
+    "quotation": {
+      "edition": "Tertullian, To His Wife, trans. Sydney Thelwall, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "To His Wife, Book II, ch. 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Whence are we to find (words) enough fully to tell the happiness of that marriage which the Church cements, and the oblation confirms, and the benediction signs and seals",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Monogamy, remarriage restraint, mixed marriage, and shared believing household (F2/F3/F7/F8). (D) Later indissolubility and sacramental systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-1cor-7-10-16-001"
+    ],
+    "workId": "tertullian-to-his-wife"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": null,
+    "explanation": "(C) Against encratite rejection of marriage and begetting, and against libertine misuse, Clement defends a chaste, moderate married household ordered to procreation and the rearing of children, while honouring continence for those given it and insisting the law trains believers to self-control in marriage rather than abolishing it. Paired counter-readings: procreation-centred readers press his definition toward a single-end account, while others press his moderation, mutual help, education of children, and praise of continence beside marriage; his allegorical and philosophical borrowings are flagged, and he is not reduced to a pronatalist or ascetic system.",
+    "historicalContext": "c. AD 198-203",
+    "id": "marriage-family-fathers-clement-of-alexandria",
+    "notes": "Author stub needed (not in audit-src); work stub needed. Quote is a public-domain ANF fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 5 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Clement of Alexandria, The Stromata, or Miscellanies, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): marriage-family-exod-20-12, eph-5-21-24, marriage-family-ps-127-3-5.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Clement of Alexandria, The Stromata, or Miscellanies, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Stromata, Book II, ch. 23",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Marriage is the first conjunction of man and woman for the procreation of legitimate children",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Married household, procreation, moderation, and continence beside marriage (F1/F2/F5/F8). (D) Later pronatalist, celibacy, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "marriage-family-exod-20-12",
+        "eph-5-21-24",
+        "marriage-family-ps-127-3-5"
+      ],
+      "dateLabel": "c. AD 198-203",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "marriage-family-gen-1-26-28",
+        "gen-2-18-20",
+        "matt-19-7-12",
+        "1cor-7-6-9",
+        "isa-56-3-5"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "fruitfulness command cited",
+          "evidenceLocator": "Stromata, Book II, ch. 23",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "marriage-family-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "helper element cited",
+          "evidenceLocator": "Stromata, Book II, ch. 23",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-2-18-20",
+          "reference": "Genesis 2:18-20"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "divorce question distinctively treated",
+          "evidenceLocator": "Stromata, Book III, ch. 6",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-19-7-12",
+          "reference": "Matthew 19:7-12"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "marry-or-burn element distinctively treated",
+          "evidenceLocator": "Stromata, Book III, ch. 15",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1cor-7-6-9",
+          "reference": "1 Corinthians 7:6-9"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "eunuch promise cited",
+          "evidenceLocator": "Stromata, Book III, ch. 15",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-56-3-5",
+          "reference": "Isaiah 56:3-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "honour of parents thematic",
+          "evidenceLocator": "Stromata, Book II, ch. 23",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-exod-20-12",
+          "reference": "Exodus 20:12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "household order thematic",
+          "evidenceLocator": "Stromata, Book II, ch. 23",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eph-5-21-24",
+          "reference": "Ephesians 5:21-24"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "children as gift thematic",
+          "evidenceLocator": "Stromata, Book II, ch. 23",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-ps-127-3-5",
+          "reference": "Psalms 127:3-5"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-clement-of-alexandria-001"
+    ],
+    "workId": "clement-of-alexandria-the-stromata"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": null,
+    "explanation": "fruitfulness command cited",
+    "historicalContext": "c. AD 198-203",
+    "id": "clement-of-alexandria-gen-1-26-28",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-clement-of-alexandria); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "marriage-family-gen-1-26-28",
+    "quotation": {
+      "edition": "Clement of Alexandria, The Stromata, or Miscellanies, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Stromata, Book II, ch. 23",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Marriage is the first conjunction of man and woman for the procreation of legitimate children",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Married household, procreation, moderation, and continence beside marriage (F1/F2/F5/F8). (D) Later pronatalist, celibacy, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-clement-of-alexandria-gen-1-26-28-001"
+    ],
+    "workId": "clement-of-alexandria-the-stromata"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": null,
+    "explanation": "helper element cited",
+    "historicalContext": "c. AD 198-203",
+    "id": "clement-of-alexandria-gen-2-18-20",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-clement-of-alexandria); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gen-2-18-20",
+    "quotation": {
+      "edition": "Clement of Alexandria, The Stromata, or Miscellanies, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Stromata, Book II, ch. 23",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Marriage is the first conjunction of man and woman for the procreation of legitimate children",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Married household, procreation, moderation, and continence beside marriage (F1/F2/F5/F8). (D) Later pronatalist, celibacy, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-clement-of-alexandria-gen-2-18-20-001"
+    ],
+    "workId": "clement-of-alexandria-the-stromata"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": null,
+    "explanation": "divorce question distinctively treated",
+    "historicalContext": "c. AD 198-203",
+    "id": "clement-of-alexandria-matt-19-7-12",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-clement-of-alexandria); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "matt-19-7-12",
+    "quotation": {
+      "edition": "Clement of Alexandria, The Stromata, or Miscellanies, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Stromata, Book II, ch. 23",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Marriage is the first conjunction of man and woman for the procreation of legitimate children",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Married household, procreation, moderation, and continence beside marriage (F1/F2/F5/F8). (D) Later pronatalist, celibacy, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-clement-of-alexandria-matt-19-7-12-001"
+    ],
+    "workId": "clement-of-alexandria-the-stromata"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": null,
+    "explanation": "marry-or-burn element distinctively treated",
+    "historicalContext": "c. AD 198-203",
+    "id": "clement-of-alexandria-1cor-7-6-9",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-clement-of-alexandria); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1cor-7-6-9",
+    "quotation": {
+      "edition": "Clement of Alexandria, The Stromata, or Miscellanies, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Stromata, Book II, ch. 23",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Marriage is the first conjunction of man and woman for the procreation of legitimate children",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Married household, procreation, moderation, and continence beside marriage (F1/F2/F5/F8). (D) Later pronatalist, celibacy, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-clement-of-alexandria-1cor-7-6-9-001"
+    ],
+    "workId": "clement-of-alexandria-the-stromata"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": null,
+    "explanation": "eunuch promise cited",
+    "historicalContext": "c. AD 198-203",
+    "id": "clement-of-alexandria-isa-56-3-5",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-clement-of-alexandria); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "isa-56-3-5",
+    "quotation": {
+      "edition": "Clement of Alexandria, The Stromata, or Miscellanies, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Stromata, Book II, ch. 23",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Marriage is the first conjunction of man and woman for the procreation of legitimate children",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Married household, procreation, moderation, and continence beside marriage (F1/F2/F5/F8). (D) Later pronatalist, celibacy, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-clement-of-alexandria-isa-56-3-5-001"
+    ],
+    "workId": "clement-of-alexandria-the-stromata"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-chrysostom",
+    "citation": null,
+    "explanation": "(C) Preaching on Ephesians 5, Chrysostom assigns the husband the place of head, with authority and forethought, and the wife the place of body and submission, yet binds the husband to love, nourish, cherish, and govern without harshness after Christ's self-giving, so that a harmonious house orders children, servants, neighbours, and friends. Paired counter-readings: order-centred readers press head and submission language toward a fixed hierarchy, while mutuality readers press his insistence on the husband's sacrificial love, the closeness of the one-flesh bond, and his warnings against tyranny; his other marriage homilies and ascetic counsel stand beside this one, and he is not reduced to one household system.",
+    "historicalContext": "c. AD 400",
+    "id": "marriage-family-fathers-john-chrysostom",
+    "notes": "Author stub needed (not in audit-src); work stub needed. Quote is a public-domain NPNF fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 2 asserted, 3 candidate-do-not-display; only frozen ids retained. Genesis 1:26-28 demoted at verification: Homily 20 cites the male-and-female saying as Christ's words (Matthew 19:4 quoting Genesis 1:27), a mediated link, not a direct Genesis citation. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): John Chrysostom, Homilies on Ephesians, trans. Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1889; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): marriage-family-gen-1-26-28, gen-2-24-25, 1cor-11-7-12, prov-31-10-31.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Chrysostom, Homilies on Ephesians, trans. Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1889; public domain)",
+      "language": "English",
+      "location": "Homily 20 on Ephesians (on Ephesians 5:22-24)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For there is nothing which so welds our life together as the love of man and wife",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Head/body order with husbandly love after Christ, household harmony (F3/F9). (D) Complementarian and egalitarian systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "marriage-family-gen-1-26-28",
+        "gen-2-24-25",
+        "1cor-11-7-12",
+        "prov-31-10-31"
+      ],
+      "dateLabel": "c. AD 400",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "eph-5-21-24",
+        "marriage-family-eph-5-25-32"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "wives and husbands, head and church distinctively treated",
+          "evidenceLocator": "Homily 20 on Ephesians",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "eph-5-21-24",
+          "reference": "Ephesians 5:21-24"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "husbands' love distinctively treated",
+          "evidenceLocator": "Homily 20 on Ephesians, on vv. 25-29",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "marriage-family-eph-5-25-32",
+          "reference": "Ephesians 5:25-32"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "male and female created cited",
+          "evidenceLocator": "Scope element — no pinned locus claimed",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "one flesh thematic",
+          "evidenceLocator": "Homily 20 on Ephesians (on Ephesians 5:22-24)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-24-25",
+          "reference": "Genesis 2:24-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image and glory element thematic",
+          "evidenceLocator": "Homily 20 on Ephesians (on Ephesians 5:22-24)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1cor-11-7-12",
+          "reference": "1 Corinthians 11:7-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "excellent wife thematic",
+          "evidenceLocator": "Homily 20 on Ephesians (on Ephesians 5:22-24)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-31-10-31",
+          "reference": "Proverbs 31:10-31"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-john-chrysostom-001"
+    ],
+    "workId": "john-chrysostom-homilies-on-ephesians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-chrysostom",
+    "citation": null,
+    "explanation": "wives and husbands, head and church distinctively treated",
+    "historicalContext": "c. AD 400",
+    "id": "john-chrysostom-eph-5-21-24",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-john-chrysostom); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "eph-5-21-24",
+    "quotation": {
+      "edition": "John Chrysostom, Homilies on Ephesians, trans. Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1889; public domain)",
+      "language": "English",
+      "location": "Homily 20 on Ephesians (on Ephesians 5:22-24)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For there is nothing which so welds our life together as the love of man and wife",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Head/body order with husbandly love after Christ, household harmony (F3/F9). (D) Complementarian and egalitarian systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-chrysostom-eph-5-21-24-001"
+    ],
+    "workId": "john-chrysostom-homilies-on-ephesians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-chrysostom",
+    "citation": null,
+    "explanation": "husbands' love distinctively treated",
+    "historicalContext": "c. AD 400",
+    "id": "john-chrysostom-eph-5-25-32",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-john-chrysostom); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "marriage-family-eph-5-25-32",
+    "quotation": {
+      "edition": "John Chrysostom, Homilies on Ephesians, trans. Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1889; public domain)",
+      "language": "English",
+      "location": "Homily 20 on Ephesians (on Ephesians 5:22-24)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For there is nothing which so welds our life together as the love of man and wife",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Head/body order with husbandly love after Christ, household harmony (F3/F9). (D) Complementarian and egalitarian systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-chrysostom-eph-5-25-32-001"
+    ],
+    "workId": "john-chrysostom-homilies-on-ephesians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jerome",
+    "citation": null,
+    "explanation": "(C) Answering Jovinian's levelling of virgin and wife, Jerome exalts virginity and continence above marriage in reward, reads 1 Corinthians 7 in that sense, and treats second marriage as inferior to first, while insisting in his preface that he does not detract from marriage with Marcion, Manichaeus, or Tatian and that marriage is honourable. Paired counter-readings: Jovinian's and later marriage-affirming readers charge that the ranking brings marriage into disesteem, a charge Jerome's friends pressed and he answered in Letter 48, while ascetic readers press the preference; he is not reduced to a marriage-condemning or virginity system label.",
+    "historicalContext": "AD 393",
+    "id": "marriage-family-fathers-jerome",
+    "notes": "Author stub needed (not in audit-src); work stub needed. Quote is a public-domain NPNF fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 4 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Jerome, Against Jovinianus, trans. W. H. Fremantle, in Nicene and Post-Nicene Fathers, Second Series, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-19-7-12, 1cor-7-25-35, isa-56-3-5.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jerome, Against Jovinianus, trans. W. H. Fremantle, in Nicene and Post-Nicene Fathers, Second Series, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain)",
+      "language": "English",
+      "location": "Against Jovinianus, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "while we honour marriage we prefer virginity which is the offspring of marriage",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Virginity preferred, marriage honoured, second marriage ranked (F7/F8). (D) Clerical-celibacy and monastic programmes as universal systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-19-7-12",
+        "1cor-7-25-35",
+        "isa-56-3-5"
+      ],
+      "dateLabel": "AD 393",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "marriage-family-gen-1-26-28",
+        "heb-13-4",
+        "1cor-7-6-9",
+        "1cor-7-39-40"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "fruitfulness command cited",
+          "evidenceLocator": "Against Jovinianus, Book I, ch. 3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "marriage-family-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "marriage honoured cited",
+          "evidenceLocator": "Against Jovinianus, Book I, ch. 3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "heb-13-4",
+          "reference": "Hebrews 13:4"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "unmarried, widows, and burning distinctively treated",
+          "evidenceLocator": "Against Jovinianus, Book I, ch. 9",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1cor-7-6-9",
+          "reference": "1 Corinthians 7:6-9"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "widow freedom and happier abiding distinctively treated",
+          "evidenceLocator": "Against Jovinianus, Book I, ch. 14",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1cor-7-39-40",
+          "reference": "1 Corinthians 7:39-40"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "eunuchs for the kingdom thematic",
+          "evidenceLocator": "Against Jovinianus, Book I, ch. 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-19-7-12",
+          "reference": "Matthew 19:7-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "virgins and unmarried devotion thematic",
+          "evidenceLocator": "Against Jovinianus, Book I, ch. 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1cor-7-25-35",
+          "reference": "1 Corinthians 7:25-35"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "eunuch promise thematic",
+          "evidenceLocator": "Against Jovinianus, Book I, ch. 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-56-3-5",
+          "reference": "Isaiah 56:3-5"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-jerome-001"
+    ],
+    "workId": "jerome-against-jovinianus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jerome",
+    "citation": null,
+    "explanation": "fruitfulness command cited",
+    "historicalContext": "AD 393",
+    "id": "jerome-gen-1-26-28",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-jerome); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "marriage-family-gen-1-26-28",
+    "quotation": {
+      "edition": "Jerome, Against Jovinianus, trans. W. H. Fremantle, in Nicene and Post-Nicene Fathers, Second Series, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain)",
+      "language": "English",
+      "location": "Against Jovinianus, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "while we honour marriage we prefer virginity which is the offspring of marriage",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Virginity preferred, marriage honoured, second marriage ranked (F7/F8). (D) Clerical-celibacy and monastic programmes as universal systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-jerome-gen-1-26-28-001"
+    ],
+    "workId": "jerome-against-jovinianus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jerome",
+    "citation": null,
+    "explanation": "marriage honoured cited",
+    "historicalContext": "AD 393",
+    "id": "jerome-heb-13-4",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-jerome); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "heb-13-4",
+    "quotation": {
+      "edition": "Jerome, Against Jovinianus, trans. W. H. Fremantle, in Nicene and Post-Nicene Fathers, Second Series, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain)",
+      "language": "English",
+      "location": "Against Jovinianus, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "while we honour marriage we prefer virginity which is the offspring of marriage",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Virginity preferred, marriage honoured, second marriage ranked (F7/F8). (D) Clerical-celibacy and monastic programmes as universal systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-jerome-heb-13-4-001"
+    ],
+    "workId": "jerome-against-jovinianus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jerome",
+    "citation": null,
+    "explanation": "unmarried, widows, and burning distinctively treated",
+    "historicalContext": "AD 393",
+    "id": "jerome-1cor-7-6-9",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-jerome); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1cor-7-6-9",
+    "quotation": {
+      "edition": "Jerome, Against Jovinianus, trans. W. H. Fremantle, in Nicene and Post-Nicene Fathers, Second Series, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain)",
+      "language": "English",
+      "location": "Against Jovinianus, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "while we honour marriage we prefer virginity which is the offspring of marriage",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Virginity preferred, marriage honoured, second marriage ranked (F7/F8). (D) Clerical-celibacy and monastic programmes as universal systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-jerome-1cor-7-6-9-001"
+    ],
+    "workId": "jerome-against-jovinianus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jerome",
+    "citation": null,
+    "explanation": "widow freedom and happier abiding distinctively treated",
+    "historicalContext": "AD 393",
+    "id": "jerome-1cor-7-39-40",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-jerome); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1cor-7-39-40",
+    "quotation": {
+      "edition": "Jerome, Against Jovinianus, trans. W. H. Fremantle, in Nicene and Post-Nicene Fathers, Second Series, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain)",
+      "language": "English",
+      "location": "Against Jovinianus, Book I, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "while we honour marriage we prefer virginity which is the offspring of marriage",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Virginity preferred, marriage honoured, second marriage ranked (F7/F8). (D) Clerical-celibacy and monastic programmes as universal systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-jerome-1cor-7-39-40-001"
+    ],
+    "workId": "jerome-against-jovinianus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Written before his praise of virginity so marriage would not be disparaged, Augustine names offspring, fidelity, and sacrament as the goods for which marriage is good: children welcomed and religiously brought up, chastity kept between spouses in mutual belonging, and a bond not loosed save by death, while concupiscence is an evil tolerated and ordered in marriage, not its essence, and continence remains, for him, better and holier. Paired counter-readings: sacramental and indissolubility readers press the sacrament good toward later systems, while others press his ranking of continence, his treatment of unfruitful marriage, and the Pelagian-controversy setting; he is not reduced to a three-goods system alone.",
+    "historicalContext": "c. AD 401",
+    "id": "marriage-family-fathers-augustine",
+    "notes": "Author id reused from audit-src; work stub needed. Quote is a public-domain NPNF fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 3 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, On the Good of Marriage, trans. C. L. Cornish, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): marriage-family-gen-1-26-28, marriage-family-eph-5-25-32, matt-19-7-12.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, On the Good of Marriage, trans. C. L. Cornish, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Good of Marriage, section 32",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "All these are goods, on account of which marriage is a good; offspring, faith, sacrament",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Goods of marriage, bond, fidelity, offspring, concupiscence distinguished (F2/F4/F5/F7/F8). (D) Later sacramental and indissolubility systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "marriage-family-gen-1-26-28",
+        "marriage-family-eph-5-25-32",
+        "matt-19-7-12"
+      ],
+      "dateLabel": "c. AD 401",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "1cor-7-3-5",
+        "1cor-7-10-16",
+        "1tim-5-3-16"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "mutual belonging cited",
+          "evidenceLocator": "On the Good of Marriage, section 32",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1cor-7-3-5",
+          "reference": "1 Corinthians 7:3-5"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "not departing distinctively treated",
+          "evidenceLocator": "On the Good of Marriage, section 32",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1cor-7-10-16",
+          "reference": "1 Corinthians 7:10-16"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "younger women marrying cited",
+          "evidenceLocator": "On the Good of Marriage, section 32",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1tim-5-3-16",
+          "reference": "1 Timothy 5:3-16"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fruitfulness thematic",
+          "evidenceLocator": "On the Good of Marriage, section 32",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Christ and church element thematic",
+          "evidenceLocator": "On the Good of Marriage, section 32",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-eph-5-25-32",
+          "reference": "Ephesians 5:25-32"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "permanence and exception thematic",
+          "evidenceLocator": "On the Good of Marriage, section 32",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-19-7-12",
+          "reference": "Matthew 19:7-12"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-augustine-001"
+    ],
+    "workId": "augustine-on-the-good-of-marriage"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "mutual belonging cited",
+    "historicalContext": "c. AD 401",
+    "id": "augustine-1cor-7-3-5",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1cor-7-3-5",
+    "quotation": {
+      "edition": "Augustine, On the Good of Marriage, trans. C. L. Cornish, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Good of Marriage, section 32",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "All these are goods, on account of which marriage is a good; offspring, faith, sacrament",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Goods of marriage, bond, fidelity, offspring, concupiscence distinguished (F2/F4/F5/F7/F8). (D) Later sacramental and indissolubility systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-1cor-7-3-5-001"
+    ],
+    "workId": "augustine-on-the-good-of-marriage"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "not departing distinctively treated",
+    "historicalContext": "c. AD 401",
+    "id": "augustine-1cor-7-10-16",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1cor-7-10-16",
+    "quotation": {
+      "edition": "Augustine, On the Good of Marriage, trans. C. L. Cornish, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Good of Marriage, section 32",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "All these are goods, on account of which marriage is a good; offspring, faith, sacrament",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Goods of marriage, bond, fidelity, offspring, concupiscence distinguished (F2/F4/F5/F7/F8). (D) Later sacramental and indissolubility systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-1cor-7-10-16-001"
+    ],
+    "workId": "augustine-on-the-good-of-marriage"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "younger women marrying cited",
+    "historicalContext": "c. AD 401",
+    "id": "augustine-1tim-5-3-16",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1tim-5-3-16",
+    "quotation": {
+      "edition": "Augustine, On the Good of Marriage, trans. C. L. Cornish, in Nicene and Post-Nicene Fathers, First Series, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Good of Marriage, section 32",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "All these are goods, on account of which marriage is a good; offspring, faith, sacrament",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Goods of marriage, bond, fidelity, offspring, concupiscence distinguished (F2/F4/F5/F7/F8). (D) Later sacramental and indissolubility systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-1tim-5-3-16-001"
+    ],
+    "workId": "augustine-on-the-good-of-marriage"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "(C) Aquinas treats matrimony both as directed to an office of nature, to which natural reason inclines for offspring and the good of the community, and as a sacrament, ordering its goods and ends, holding the marriage act lawful and potentially meritorious when done from charity, and continence for contemplation a reason marriage binds no individual by precept. Paired counter-readings: sacramental readers press inseparability and the sacrament good first, while natural-law and companionate readers press offspring, fidelity, friendship, and consent elements; the Supplement is a posthumous compilation from his Sentences commentary and is flagged as such, and he is not reduced to one ends-system.",
+    "historicalContext": "c. AD 1252-1256 (Supplement compiled posthumously)",
+    "id": "marriage-family-fathers-thomas-aquinas",
+    "notes": "Author id reused from audit-src; work stub needed for the Supplement. Quote is a public-domain Dominican-translation fragment at the named locus; Supplement compilation flagged. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 3 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Thomas Aquinas, Summa Theologiae, Supplement, questions 41-49, trans. Fathers of the English Dominican Province (London: Burns Oates and Washbourne, 1911-1925; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): marriage-family-gen-1-26-28, gen-2-24-25, marriage-family-eph-5-25-32.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement, questions 41-49, trans. Fathers of the English Dominican Province (London: Burns Oates and Washbourne, 1911-1925; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement, q. 41, a. 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "in this way matrimony is natural, because natural reason inclines thereto in two ways",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Matrimony as natural institution and sacrament, ends and goods ordered (F1/F2/F5/F8). (D) Later sacramental, natural-law, and companionate systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "marriage-family-gen-1-26-28",
+        "gen-2-24-25",
+        "marriage-family-eph-5-25-32"
+      ],
+      "dateLabel": "c. AD 1252-1256 (Supplement compiled posthumously)",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "matt-19-4-6",
+        "1cor-7-3-5",
+        "1tim-5-3-16"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "God joining cited",
+          "evidenceLocator": "Summa Theologiae, Supplement, q. 41, a. 2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-19-4-6",
+          "reference": "Matthew 19:4-6"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "rendering the debt cited",
+          "evidenceLocator": "Summa Theologiae, Supplement, q. 41, aa. 3-4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1cor-7-3-5",
+          "reference": "1 Corinthians 7:3-5"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "younger marrying and bearing children cited",
+          "evidenceLocator": "Summa Theologiae, Supplement, q. 41, a. 3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1tim-5-3-16",
+          "reference": "1 Timothy 5:3-16"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fruitfulness thematic",
+          "evidenceLocator": "Summa Theologiae, Supplement, q. 41, a. 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "one flesh thematic",
+          "evidenceLocator": "Summa Theologiae, Supplement, q. 41, a. 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-24-25",
+          "reference": "Genesis 2:24-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Christ and church element thematic",
+          "evidenceLocator": "Summa Theologiae, Supplement, q. 41, a. 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-eph-5-25-32",
+          "reference": "Ephesians 5:25-32"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae-supplement"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "God joining cited",
+    "historicalContext": "c. AD 1252-1256 (Supplement compiled posthumously)",
+    "id": "thomas-aquinas-matt-19-4-6",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "matt-19-4-6",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement, questions 41-49, trans. Fathers of the English Dominican Province (London: Burns Oates and Washbourne, 1911-1925; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement, q. 41, a. 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "in this way matrimony is natural, because natural reason inclines thereto in two ways",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Matrimony as natural institution and sacrament, ends and goods ordered (F1/F2/F5/F8). (D) Later sacramental, natural-law, and companionate systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-matt-19-4-6-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae-supplement"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "rendering the debt cited",
+    "historicalContext": "c. AD 1252-1256 (Supplement compiled posthumously)",
+    "id": "thomas-aquinas-1cor-7-3-5",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1cor-7-3-5",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement, questions 41-49, trans. Fathers of the English Dominican Province (London: Burns Oates and Washbourne, 1911-1925; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement, q. 41, a. 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "in this way matrimony is natural, because natural reason inclines thereto in two ways",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Matrimony as natural institution and sacrament, ends and goods ordered (F1/F2/F5/F8). (D) Later sacramental, natural-law, and companionate systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-1cor-7-3-5-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae-supplement"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "younger marrying and bearing children cited",
+    "historicalContext": "c. AD 1252-1256 (Supplement compiled posthumously)",
+    "id": "thomas-aquinas-1tim-5-3-16",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1tim-5-3-16",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement, questions 41-49, trans. Fathers of the English Dominican Province (London: Burns Oates and Washbourne, 1911-1925; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement, q. 41, a. 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "in this way matrimony is natural, because natural reason inclines thereto in two ways",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Matrimony as natural institution and sacrament, ends and goods ordered (F1/F2/F5/F8). (D) Later sacramental, natural-law, and companionate systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-1tim-5-3-16-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae-supplement"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(C) In the catechism Luther teaches the adultery commandment positively, as a chaste and decent life in words and deeds with each spouse loving and honouring the other, inside a household book meant to be taught by the head of the family; elsewhere he denies marriage is a sacrament, defends clergy marriage, and treats the married estate as a God-given station of ordinary faithfulness against both monastic exaltation and contempt for the body. Paired counter-readings: sacramental readers dispute removing marriage from the sacraments, ascetic readers dispute his estate teaching, and household-order readers and mutuality readers each press different catechism and Table of Duties elements; he is not reduced to a contractual or patriarchal system label.",
+    "historicalContext": "AD 1529",
+    "id": "marriage-family-fathers-martin-luther",
+    "notes": "Author id reused from audit-src; work stub needed. Quote is the public-domain Triglot explanation at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, Small Catechism (1529), Ten Commandments, Sixth Commandment explanation, trans. in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): marriage-family-eph-5-25-32, eph-6-1-4, 1pet-3-1-7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, Small Catechism (1529), Ten Commandments, Sixth Commandment explanation, trans. in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain)",
+      "language": "English",
+      "location": "Small Catechism, section on the Sixth Commandment (Ten Commandments explanation)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We should fear and love God that we may lead a chaste and decent life in words and deeds, and each love and honor his spouse.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Adultery commandment taught as spousal love and honour, household estate (F3/F4/F6). (D) Later contractual, sacramental, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "marriage-family-eph-5-25-32",
+        "eph-6-1-4",
+        "1pet-3-1-7"
+      ],
+      "dateLabel": "AD 1529",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "exod-20-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "adultery commandment distinctively treated",
+          "evidenceLocator": "Small Catechism, Sixth Commandment",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-14",
+          "reference": "Exodus 20:14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "husbands' love thematic",
+          "evidenceLocator": "Small Catechism, Sixth Commandment explanation",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-eph-5-25-32",
+          "reference": "Ephesians 5:25-32"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "children and fathers thematic",
+          "evidenceLocator": "Small Catechism, Sixth Commandment explanation",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eph-6-1-4",
+          "reference": "Ephesians 6:1-4"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "honour of wife thematic",
+          "evidenceLocator": "Small Catechism, Sixth Commandment explanation",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1pet-3-1-7",
+          "reference": "1 Peter 3:1-7"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-small-catechism"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "adultery commandment distinctively treated",
+    "historicalContext": "AD 1529",
+    "id": "martin-luther-exod-20-14",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-martin-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-14",
+    "quotation": {
+      "edition": "Martin Luther, Small Catechism (1529), Ten Commandments, Sixth Commandment explanation, trans. in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain)",
+      "language": "English",
+      "location": "Small Catechism, section on the Sixth Commandment (Ten Commandments explanation)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We should fear and love God that we may lead a chaste and decent life in words and deeds, and each love and honor his spouse.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Adultery commandment taught as spousal love and honour, household estate (F3/F4/F6). (D) Later contractual, sacramental, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-exod-20-14-001"
+    ],
+    "workId": "martin-luther-small-catechism"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(C) Calvin holds marriage a good and holy ordinance and institution of God, yet denies it is a sacrament, since no outward ceremony appointed by God to confirm a promise is shown in it, and he attacks the laws and jurisdiction he saw appended to that claim, including degrees of kindred, parental-consent rules, and barring a husband who repudiated an adulteress from marrying again; elsewhere his commentaries and Genevan practice treat covenant, household order, and divorce grounds. Paired counter-readings: sacramental readers answer that Augustine already called the bond a sacrament, while stricter indissolubility and freer remarriage readers each press his divorce remarks differently; he is not reduced to a contractual or covenant system label.",
+    "historicalContext": "AD 1559",
+    "id": "marriage-family-fathers-john-calvin",
+    "notes": "Author id reused from audit-src; work stub needed. Quote is a public-domain Beveridge fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845-1846; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): lev-18-6-18, matt-19-7-12, gen-2-24-25.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845-1846; public domain)",
+      "language": "English",
+      "location": "Institutes, Book IV, ch. 19, section 34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It is a good and holy ordinance of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Marriage as God's ordinance, not a sacrament; kindred, consent, and remarriage laws disputed (F2/F7). (D) Later covenant, contractual, and sacramental systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "lev-18-6-18",
+        "matt-19-7-12",
+        "gen-2-24-25"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [
+        "marriage-family-eph-5-25-32"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Christ and church sign distinctively treated",
+          "evidenceLocator": "Institutes, Book IV, ch. 19, sections 34-35",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "marriage-family-eph-5-25-32",
+          "reference": "Ephesians 5:25-32"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "degrees of kindred thematic",
+          "evidenceLocator": "Institutes, Book IV, ch. 19, section 34",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "lev-18-6-18",
+          "reference": "Leviticus 18:6-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "divorce and remarriage thematic",
+          "evidenceLocator": "Institutes, Book IV, ch. 19, section 34",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-19-7-12",
+          "reference": "Matthew 19:7-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "one flesh thematic",
+          "evidenceLocator": "Institutes, Book IV, ch. 19, section 34",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-24-25",
+          "reference": "Genesis 2:24-25"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "Christ and church sign distinctively treated",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-eph-5-25-32",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry marriage-family-fathers-john-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "marriage-family-eph-5-25-32",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845-1846; public domain)",
+      "language": "English",
+      "location": "Institutes, Book IV, ch. 19, section 34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It is a good and holy ordinance of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Marriage as God's ordinance, not a sacrament; kindred, consent, and remarriage laws disputed (F2/F7). (D) Later covenant, contractual, and sacramental systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-eph-5-25-32-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(C) Writing past eighty, after a failed marriage, Wesley proposes rather than asserts: marriage is honourable, yet a believer thinking of altering condition should ask whether the eye is single, or whether a creature is being sought to supply distance from God, since happiness was once known in God without being beholden to any creature. Paired counter-readings: his earlier Thoughts on marriage and a single life pressed the single life for undistracted perfection more strongly and later softened, married readers press his own concession and household discipline, and celibate readers press the 1785 warning; he is not reduced to a celibacy or marriage system label.",
+    "historicalContext": "AD 1785",
+    "id": "marriage-family-fathers-john-wesley",
+    "notes": "Author stub needed (not in audit-src); work stub needed. Quote-null: no sentence pinned verbatim at the named locus at verification; honesty over padding. Quote-null reason stated below; summary carries the reading. Passage links: 0 asserted, 4 candidate-do-not-display; only frozen ids retained. Hebrews 13:4 demoted at verification: explicit in Thoughts on a Single Life (1784) section 1, not pinned in A Thought upon Marriage (1785). Quote demoted to null at verification: the section 1 fragment was not sustained verbatim at the named locus in the public-domain Works text; summary carries the reading. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): John Wesley, A Thought upon Marriage (Lisburn, 11 June 1785), in The Works of John Wesley, vol. 11 (London: Wesleyan Conference Office, 1872; public domain) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): heb-13-4, 1cor-7-25-35, 1cor-7-6-9, matt-19-7-12.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Marriage honourable, singleness and single eye weighed, household discipline (F3/F8). (D) Later holiness, celibacy, and household systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "heb-13-4",
+        "1cor-7-25-35",
+        "1cor-7-6-9",
+        "matt-19-7-12"
+      ],
+      "dateLabel": "AD 1785",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "marriage honourable distinctively treated",
+          "evidenceLocator": "Scope element — no pinned locus claimed",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-13-4",
+          "reference": "Hebrews 13:4"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "unmarried devotion thematic",
+          "evidenceLocator": "A Thought upon Marriage, section 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1cor-7-25-35",
+          "reference": "1 Corinthians 7:25-35"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "gift and burning element thematic",
+          "evidenceLocator": "A Thought upon Marriage, section 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1cor-7-6-9",
+          "reference": "1 Corinthians 7:6-9"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "eunuchs for the kingdom thematic",
+          "evidenceLocator": "A Thought upon Marriage, section 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-19-7-12",
+          "reference": "Matthew 19:7-12"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-a-thought-upon-marriage"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "phoebe-palmer",
+    "citation": null,
+    "explanation": "(C) In her own voice, Palmer joins entire consecration to the government of a little family: children ruled by love rather than fear, young hearts cherished in love and confidence, the house dedicated to God, each household member presented individually before God, and parental government connected with promise, in a life that also buried children and opened her home to the Tuesday Meeting for the Promotion of Holiness. Paired counter-readings: readers who restricted women's teaching press household submission texts against her public ministry, while holiness and egalitarian readers press her own-voice teaching and altar theology; her third-person self-narration elsewhere is flagged, and she is not reduced to a domesticity or holiness system label.",
+    "historicalContext": "c. AD 1848",
+    "id": "marriage-family-fathers-phoebe-palmer",
+    "notes": "Author stub needed (not in audit-src); work stub needed. Quote is a public-domain fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 0 asserted, 4 candidate-do-not-display; only frozen ids retained. Ephesians 6:1-4 demoted at verification: Letter XVIII quotes the Colossians 3:21 form of the admonition, which is outside the frozen inventory; no Ephesians 6:4 citation is pinned. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Phoebe Palmer, Faith and Its Effects; or, Fragments from My Portfolio (New York: Joseph Longking, 1848; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): eph-6-1-4, prov-31-10-31, marriage-family-deut-6-4-9, marriage-family-ps-127-3-5.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Phoebe Palmer, Faith and Its Effects; or, Fragments from My Portfolio (New York: Joseph Longking, 1848; public domain)",
+      "language": "English",
+      "location": "Faith and Its Effects, Letter XVIII, to Mr. K.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It is certainly far more desirable to rule by love than by fear, if such a thing may be",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Own-voice household holiness, children ruled by love, house dedicated (F3/F5/F6). (D) Later domesticity, holiness, and gender-role systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "eph-6-1-4",
+        "prov-31-10-31",
+        "marriage-family-deut-6-4-9",
+        "marriage-family-ps-127-3-5"
+      ],
+      "dateLabel": "c. AD 1848",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fathers not provoking cited",
+          "evidenceLocator": "Scope element — no pinned locus claimed",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eph-6-1-4",
+          "reference": "Ephesians 6:1-4"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "household management thematic",
+          "evidenceLocator": "Faith and Its Effects, Letter XVIII, to Mr. K.",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-31-10-31",
+          "reference": "Proverbs 31:10-31"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "teaching children thematic",
+          "evidenceLocator": "Faith and Its Effects, Letter XVIII, to Mr. K.",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-deut-6-4-9",
+          "reference": "Deuteronomy 6:4-9"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "children as gift thematic",
+          "evidenceLocator": "Faith and Its Effects, Letter XVIII, to Mr. K.",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-ps-127-3-5",
+          "reference": "Psalms 127:3-5"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-phoebe-palmer-001"
+    ],
+    "workId": "phoebe-palmer-faith-and-its-effects"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(C) Barth treats man and woman in ordered co-humanity and marriage as a covenant encounter and life-partnership, a free, exclusive, and enduring fellowship entered in responsibility before God, set within his doctrine of creation and command rather than as a natural institution read off biology or a sacramental mechanism. Paired counter-readings: egalitarian readers press his mutuality and encounter language against his ordered differentiation, complementarian readers press the ordering against the mutuality, and Catholic sacramental readers dispute the non-sacramental framing; he is not reduced to any of those systems.",
+    "historicalContext": "AD 1951",
+    "id": "marriage-family-fathers-karl-barth",
+    "notes": "Author stub needed (not in audit-src); work stub needed. Summary-only: quote null by packet rule, no public-domain wording pinned. Quote-null reason stated above; summary carries the reading. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics, vol. III, part 4 (1951) — summary-only in this packet; no public-domain English edition pinned, quote-null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): marriage-family-gen-1-26-28, gen-2-24-25, marriage-family-eph-5-25-32.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Man and woman, marriage as covenant encounter (F1/F2/F3). (D) Complementarian, egalitarian, and sacramental systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "marriage-family-gen-1-26-28",
+        "gen-2-24-25",
+        "marriage-family-eph-5-25-32"
+      ],
+      "dateLabel": "AD 1951",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "male and female created thematic",
+          "evidenceLocator": "Church Dogmatics III/4, man and woman and marriage sections — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "leaving, cleaving, one flesh thematic",
+          "evidenceLocator": "Church Dogmatics III/4, man and woman and marriage sections — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-24-25",
+          "reference": "Genesis 2:24-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Christ and church element thematic",
+          "evidenceLocator": "Church Dogmatics III/4, man and woman and marriage sections — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-eph-5-25-32",
+          "reference": "Ephesians 5:25-32"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-karl-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics-iii-4"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-paul-ii",
+    "citation": null,
+    "explanation": "(C) John Paul II presents marriage and family as a communion of persons, the body and sexual difference bearing a spousal meaning, marriage sacramental and indissoluble in Catholic teaching, open to children, and the family a domestic church with tasks of forming persons, serving life, and sharing in society and the church's mission. Paired counter-readings: Catholic readers receive this in the church's own sacramental terms, while Protestant, Orthodox, egalitarian, and pastoral-accommodation readers dispute indissolubility, contraception, and role conclusions in different ways; he is not reduced to a pronatalist or sacramental system label.",
+    "historicalContext": "AD 1981",
+    "id": "marriage-family-fathers-john-paul-ii",
+    "notes": "Author stub needed (not in audit-src); work stub needed. Summary-only: quote null by packet rule, no public-domain wording pinned. Quote-null reason stated above; summary carries the reading. Passage links: 0 asserted, 4 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): John Paul II, Familiaris Consortio (1981), with the Theology of the Body audiences (1979-1984) beside it — summary-only in this packet; no public-domain English edition pinned, quote-null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): marriage-family-gen-1-26-28, gen-2-24-25, matt-19-4-6, marriage-family-eph-5-25-32.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Communion of persons, sacramentality, family as domestic church (F1/F2/F3/F5/F9). (D) Later sacramental, pronatalist, and gender-role systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "marriage-family-gen-1-26-28",
+        "gen-2-24-25",
+        "matt-19-4-6",
+        "marriage-family-eph-5-25-32"
+      ],
+      "dateLabel": "AD 1981",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "male and female created thematic",
+          "evidenceLocator": "Familiaris Consortio, marriage and family sections — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "one flesh thematic",
+          "evidenceLocator": "Familiaris Consortio, marriage and family sections — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-24-25",
+          "reference": "Genesis 2:24-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Creator joining thematic",
+          "evidenceLocator": "Familiaris Consortio, marriage and family sections — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-19-4-6",
+          "reference": "Matthew 19:4-6"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Christ and church element thematic",
+          "evidenceLocator": "Familiaris Consortio, marriage and family sections — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "marriage-family-eph-5-25-32",
+          "reference": "Ephesians 5:25-32"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-john-paul-ii-001"
+    ],
+    "workId": "john-paul-ii-familiaris-consortio"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "elisabeth-elliot",
+    "citation": null,
+    "explanation": "(C) Writing to her daughter from her own widowhood and remarriage, Elliot teaches womanhood and marriage as a created, ordered gift, with husbandly headship and wifely submission received as glad obedience to God's design rather than cultural accident, and singleness and suffering borne as assigned portions. Paired counter-readings: complementarian readers receive her as an own-voice witness to that ordering, while egalitarian readers dispute the reading of creation and household texts and press mutual submission, mutual belonging, and heirs-together elements; she is not reduced to a complementarian system label, and the paired dissent is recorded, not refereed.",
+    "historicalContext": "AD 1976",
+    "id": "marriage-family-fathers-elisabeth-elliot",
+    "notes": "Author stub needed (not in audit-src); work stub needed. Summary-only: quote null by packet rule, no public-domain wording pinned. Quote-null reason stated above; summary carries the reading. Passage links: 0 asserted, 4 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of marriage and family; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Elisabeth Elliot, Let Me Be a Woman (1976) — summary-only in this packet; no public-domain edition, quote-null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-2-18-20, eph-5-21-24, titus-2-3-5, 1pet-3-1-7.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Own-voice ordered household teaching, widowhood and singleness beside marriage (F3/F8). (D) Complementarian and egalitarian systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-2-18-20",
+        "eph-5-21-24",
+        "titus-2-3-5",
+        "1pet-3-1-7"
+      ],
+      "dateLabel": "AD 1976",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "helper element thematic",
+          "evidenceLocator": "Let Me Be a Woman, marriage and womanhood chapters — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-18-20",
+          "reference": "Genesis 2:18-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "submission and head element thematic",
+          "evidenceLocator": "Let Me Be a Woman, marriage and womanhood chapters — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eph-5-21-24",
+          "reference": "Ephesians 5:21-24"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "older and younger women thematic",
+          "evidenceLocator": "Let Me Be a Woman, marriage and womanhood chapters — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "titus-2-3-5",
+          "reference": "Titus 2:3-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "wives and husbands, heirs together thematic",
+          "evidenceLocator": "Let Me Be a Woman, marriage and womanhood chapters — summary-only, quote null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1pet-3-1-7",
+          "reference": "1 Peter 3:1-7"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-marriage-family-fathers-elisabeth-elliot-001"
+    ],
+    "workId": "elisabeth-elliot-let-me-be-a-woman"
+  }
+]

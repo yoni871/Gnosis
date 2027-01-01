@@ -1,0 +1,268 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The city sits solitary though once full of people, has become as a widow, and she who was great among the nations and princess among the provinces has become tributary.",
+      "evidence": "Stored KJV 1:1 read in full; Barnes notes paraphrase tributary in sense of personal labour and Henry exposition paraphrases depopulation, widowhood, and subjection. Stored wording quoted only.",
+      "id": "clm-lamentations-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "She weeps sore in the night with tears on her cheeks, none among her lovers comforts her, and all her friends have dealt treacherously and become enemies; Judah has gone into captivity, dwells among the heathen, finds no rest, and her persecutors overtook her between the straits.",
+      "evidence": "Stored text read in full; Barnes paraphrases lovers and friends as allied states and human helpers, and exile to escape affliction and servitude.",
+      "id": "clm-lamentations-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The ways of Zion mourn because none come to the solemn feasts, her gates are desolate, priests sigh and virgins are afflicted; adversaries are chief and enemies prosper because the LORD has afflicted her for the multitude of her transgressions and her children have gone into captivity; all beauty has departed from the daughter of Zion and her princes are like harts that find no pasture.",
+      "evidence": "Stored text read in full; Henry exposition paraphrases ruined feasts, sighing priests, and afflicted virgins.",
+      "id": "clm-lamentations-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jerusalem remembers her pleasant things of old when her people fell into the hand of the enemy and none helped her, adversaries mocking at her sabbaths; she has grievously sinned and is removed, honoured ones despise her having seen her nakedness; her filthiness is in her skirts, she came down wonderfully and had no comforter, and a first-person cry asks the LORD to behold affliction because the enemy has magnified himself.",
+      "evidence": "Stored text read in full, including first-person intrusion at 1:9; Barnes paraphrases homelessness as wanderings and grievous sin as persistent wickedness, paraphrase only.",
+      "id": "clm-lamentations-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The adversary has spread out his hand on all her pleasant things and the heathen have entered her sanctuary, whom God commanded should not enter his congregation; all her people sigh seeking bread and have given pleasant things for meat to relieve the soul, with a first-person plea to see and consider because the speaker has become vile.",
+      "evidence": "Stored text read in full; Barnes paraphrases pleasant things chiefly as sacred vessels and bread-seeking after siege exhaustion, paraphrase only.",
+      "id": "clm-lamentations-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Passers-by are asked to behold and see if there is any sorrow like the speaker sorrow, wherewith the LORD has afflicted her in the day of his fierce anger; from above he has sent fire into her bones, spread a net for her feet, turned her back, and made her desolate and faint all the day.",
+      "evidence": "Stored text read in full; Barnes paraphrases 1:12-22 as Jerusalem lamenting and the net image as a hunted animal recoiling, paraphrase only.",
+      "id": "clm-lamentations-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The yoke of her transgressions is bound by his hand, wreathed and come up on her neck, her strength made to fall and she delivered into hands from which she cannot rise; the LORD has trodden under foot her mighty men, called an assembly to crush her young men, and trodden the virgin daughter of Judah as in a winepress.",
+      "evidence": "Stored text read in full; Barnes and Henry paraphrase yoke, assembly or solemn feast, and winepress images, paraphrase only.",
+      "id": "clm-lamentations-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "For these things the speaker weeps, eye running down with water, because the comforter who should relieve her soul is far and her children are desolate; Zion spreads forth her hands and none comforts her, the LORD has commanded adversaries round about Jacob, and Jerusalem is as a menstruous woman among them.",
+      "evidence": "Stored text read in full, including third-person Zion verse at 1:17 inside first-person lament; Barnes paraphrases spread hands as prayer in vain, paraphrase only.",
+      "id": "clm-lamentations-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The speaker confesses that the LORD is righteous and she has rebelled against his commandment, calls all people to behold her sorrow as virgins and young men go into captivity, and says she called for her lovers but they deceived her while priests and elders gave up the ghost in the city seeking meat to relieve their souls.",
+      "evidence": "Stored text read in full; Henry paraphrases confession of righteousness and rebellion, paraphrase only.",
+      "id": "clm-lamentations-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "In distress with troubled bowels and turned heart she confesses grievous rebellion, sword bereaving abroad and death at home; enemies hear her sighing with none to comfort and are glad God has done it; she asks God to bring the day he has called so they shall be like her (1:21), and that their wickedness come before God and he do to them as he has done to her for her transgressions, her sighs many and heart faint.",
+      "evidence": "Stored text read in full; Henry paraphrases appeal to mercy for herself and justice against enemies, paraphrase only.",
+      "id": "clm-lamentations-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship is debated. The stored text is anonymous, with no superscription naming Jeremiah or any author, and the Greek version is reported to add an introductory line presenting Jeremiah weeping and lamenting over desolate Jerusalem after captivity. Traditional reading: Barnes paraphrases ancient tradition and internal evidence pointing to Jeremiah, and Henry concise introduction treats Jeremiah authorship as evident. Reported modern reading: Wikipedia paraphrases prevailing scholarly consensus since mid-nineteenth-century doubt that Jeremiah did not write the book and the author or authors remain anonymous, scholars divided over single or multiple authorship, with 2 Chronicles 35:25 recording a Jeremiah lament for Josiah though Josiah is not referenced in Lamentations. No side is settled here.",
+      "evidence": "Stored text absence parsed; Wikipedia composition and manuscripts sections, Barnes introduction, and Henry concise introduction all read at stated scope and paraphrased both sides. Greek superscription wording not quoted.",
+      "id": "clm-lamentations-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating relative to Jerusalem fall in 586 BCE is debated. Barnes paraphrases composition certainly immediately after capture and probably in the month between capture and destruction, and Henry concise introduction paraphrases writing after destruction by the Chaldeans. Wikipedia paraphrases most scholars placing composition shortly after the fall, language fitting an exilic date of 586-520 BCE, compilation between 586 BCE and the end of the sixth century BCE, poems not necessarily by eyewitnesses, chapter sequence non-chronological, and exact time, place, and reason unknown. Category date remains unknown.",
+      "evidence": "Barnes introduction, Henry concise introduction, and Wikipedia summary and composition sections paraphrased at exact scope; no single date asserted.",
+      "id": "clm-lamentations-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the Hebrew form reported by sources read, chapter 1 is an alphabetic acrostic of 22 verses corresponding to the 22 letters of the Hebrew alphabet; in the Masoretic Text chapter 1 uses standard alphabetical order, while chapters 2, 3, and 4 place pe before ayin, and a Dead Sea Scrolls version is reported to use pe-ayin order even in chapter 1. The acrostic is invisible in stored KJV wording and is claimed only as sourced paraphrase.",
+      "evidence": "Wikipedia structure and acrostic-ordering sections and Barnes and Henry structure notes paraphrased; stored KJV supplies 22 verses only, not Hebrew initials.",
+      "id": "clm-lamentations-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Acrostic function is debated: Wikipedia paraphrases some holding its purpose or function unknown, and a frequent reading that complete alphabetical order expresses completeness from first to last letter. Neither function is presented as settled intent.",
+      "evidence": "Wikipedia acrostic section paraphrased both sides at exact scope.",
+      "id": "clm-lamentations-01-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Speaker division is debated in sources read. Barnes paraphrases two equal parts, 1:1-11 describing misery and 1:12-22 Jerusalem lamenting; Henry paraphrases three movements, complaint to God at 1:1-11, complaint to friends at 1:12-17, and appeal at 1:18-22, with the prophet speaking in the name of the lamenting church. Stored text itself has first-person cries at 1:9 and 1:11 and a third-person Zion verse at 1:17, so no clean narrator-to-Zion seam is settled.",
+      "evidence": "Stored text read in full; Barnes introduction and Henry chapter exposition paraphrased both divisions.",
+      "id": "clm-lamentations-01-015"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Stored wording asks, \"Is it nothing to you, all ye that pass by? behold, and see if there be any sorrow like unto my sorrow, which is done unto me, wherewith the LORD hath afflicted me in the day of his fierce anger.\" How the opening address is best rendered and understood is unknown from sources read: Barnes paraphrases later Christological association and Henry paraphrases appeal to spectators, but no argued rendering debate was read at stated scope, so this is not presented as a sourced debate.",
+      "evidence": "Stored KJV quoted only; Barnes introduction and Henry exposition paraphrased for reception and appeal. Licensed wording nowhere.",
+      "id": "clm-lamentations-01-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Confession and protest stand together without harmonisation: the speaker confesses rebellion and divine righteousness at 1:18 and 1:20, yet protests incomparable sorrow at 1:12, names God as afflicter through fire, net, yoke, and winepress, and ends asking God to do to enemies as he has done to her at 1:22. God does not speak in the chapter as stored.",
+      "evidence": "Stored text read in full; Wikipedia themes section paraphrases bleak tone, divine silence, acknowledged sin, and accountability held together, paraphrase only.",
+      "id": "clm-lamentations-01-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The poem probably combines funeral-dirge and communal-lament elements, with city-lament motifs of a deserted and destroyed city mourned before God, as summarised in sources read; genre parallels do not settle authorship, date, or occasion.",
+      "evidence": "Wikipedia summary and themes sections paraphrased at exact scope; summary not upgraded beyond probable.",
+      "id": "clm-lamentations-01-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Liturgical reception is established as attributed practice: Barnes paraphrases recitation in Jewish synagogues on the ninth of Ab and Church of England reading of portions of Lamentations 1, 2, and 4 with the whole of chapter 3 on Monday, Tuesday, and Wednesday in Holy Week; Wikipedia paraphrases annual Jewish recitation on Tisha B'Av, the Ninth of Av, mourning both Temple destructions, and Christian Holy Week readings including Tenebrae and Church of England Monday and Tuesday Holy Week and Good Friday evening use. Differing lectionary details are retained as attributed per source, not merged; inception dates for these practices are not in sources read and are not supplied.",
+      "evidence": "Barnes introduction and Wikipedia liturgy section paraphrased; reception fact established, lectionary detail source-specific.",
+      "id": "clm-lamentations-01-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reception of 1:12 is established as attributed reception (inception dates for the Handel and Holy Week uses are not in sources read and are not supplied): Wikipedia paraphrases King James Version wording of Lamentations 1:12 being cited as text in Handel Messiah, and Barnes paraphrases Holy Week choice partly because the prophet words set before readers one who bore chastisement for human sin. Reception does not settle the verse original speaker or meaning.",
+      "evidence": "Wikipedia music section and Barnes introduction paraphrased; reception fact established, meaning carried as unknown in the crux claim above.",
+      "id": "clm-lamentations-01-020"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 21,
+      "id": "conn-lamentations-01-001",
+      "note": "Targets Isaiah 1:21 (\"How is the faithful city become an harlot! it was full of judgment; righteousness lodged in it; but now murderers.\"). Faithful city become harlot beside widowed princess become tributary Lamentations 1:1. Limits: city-personification parallel; occasions and dependence not settled.",
+      "startChapter": 1,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 1,
+      "id": "conn-lamentations-01-002",
+      "note": "Targets Jeremiah 9:1, Jeremiah 13:17 (\"Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people!\"; \"But if ye will not hear it, my soul shall weep in secret places for your pride; and mine eye shall weep sore, and run down with tears, because the LORD's flock is carried away captive.\"). Fountain of tears and eye running down beside weeping sore and eye running down with water Lamentations 1:2, 1:16. Limits: weeping image parallel; shared authorship not settled.",
+      "startChapter": 9,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 17,
+      "id": "conn-lamentations-01-003",
+      "note": "Targets Jeremiah 9:1, Jeremiah 13:17 (\"Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people!\"; \"But if ye will not hear it, my soul shall weep in secret places for your pride; and mine eye shall weep sore, and run down with tears, because the LORD's flock is carried away captive.\"). Fountain of tears and eye running down beside weeping sore and eye running down with water Lamentations 1:2, 1:16. Limits: weeping image parallel; shared authorship not settled.",
+      "startChapter": 13,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 137,
+      "endVerse": 1,
+      "id": "conn-lamentations-01-004",
+      "note": "Targets Psalms 137:1 (\"By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.\"). Weeping in remembrance of Zion beside Jerusalem remembering pleasant things and weeping in the night Lamentations 1:2, 1:7. Limits: exile-remembrance parallel; settings are not merged.",
+      "startChapter": 137,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 15,
+      "id": "conn-lamentations-01-005",
+      "note": "Targets Deuteronomy 28:15 (\"But it shall come to pass, if thou wilt not hearken unto the voice of the LORD thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:\"). Curses overtaking beside persecutors overtaking her and affliction for transgressions Lamentations 1:3, 1:5. Limits: covenant-curse image parallel; direct dependence not settled.",
+      "startChapter": 28,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 37,
+      "id": "conn-lamentations-01-006",
+      "note": "Targets Ezekiel 16:37 (\"Behold, therefore I will gather all thy lovers, with whom thou hast taken pleasure, and all them that thou hast loved, with all them that thou hast hated; I will even gather them round about against thee, and will discover thy nakedness unto them, that they may see all thy nakedness.\"). Lovers gathered and nakedness discovered beside treacherous lovers and seen nakedness Lamentations 1:2, 1:8. Limits: personified-city parallel; allegories and occasions differ.",
+      "startChapter": 16,
+      "startVerse": 37,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 37,
+      "id": "conn-lamentations-01-007",
+      "note": "Targets Matthew 23:37 (\"O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!\"). Jerusalem and her children beside desolate children and none to comfort Lamentations 1:16-17. Limits: later Jerusalem address and reception parallel, not Lamentations settled meaning.",
+      "startChapter": 23,
+      "startVerse": 37,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Chronicles",
+      "bookId": "2-chronicles",
+      "confidence": "probable",
+      "endChapter": 35,
+      "endVerse": 25,
+      "id": "conn-lamentations-01-008",
+      "note": "Targets 2 Chronicles 35:25 (\"And Jeremiah lamented for Josiah: and all the singing men and the singing women spake of Josiah in their lamentations to this day, and made them an ordinance in Israel: and, behold, they are written in the lamentations.\"). Jeremiah lament tradition beside later Jeremiah attribution of Lamentations. Limits: target concerns Josiah, who is not named in Lamentations 1; attribution remains debated and is not settled by this parallel.",
+      "startChapter": 35,
+      "startVerse": 25,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Lamentations 1:1–1:22",
+    "note": "The stored chapter names no author, king, or date; authorship, the Jeremiah attribution, and dating are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "lamentations",
+  "fullRange": {
+    "book": "Lamentations",
+    "bookId": "lamentations",
+    "endChapter": 1,
+    "endVerse": 22,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-lamentations-the-widowed-city",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Lamentations",
+    "bookId": "lamentations",
+    "endChapter": 1,
+    "endVerse": 22,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-21",
+    "notes": "Category LM01 (narrativeOrder 234) built from dossier 01_the-widowed-city.md. 20 claims (14 established / 1 probable / 4 debated / 1 unknown), 8 connection objects from 7 §11 rows under exact-target splitting, coverage Lamentations 1:1–1:22 (22 verses). primaryScripture and fullRange coincide at Lamentations 1:1–1:22. Sources[] 5, appendix-cited only, in first-citation order. Stored range text cited as the registered Mechon Mamre Lamentations entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; authorship, Jeremiah attribution, dating, acrostic function, and speaker division preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-lamentations-masoretic-text",
+    "source-wikipedia-book-of-lamentations",
+    "source-henry-commentary-lamentations",
+    "source-barnes-notes-lamentations",
+    "source-henry-concise-commentary-lamentations"
+  ],
+  "status": "published",
+  "title": "The Widowed City",
+  "topics": []
+}

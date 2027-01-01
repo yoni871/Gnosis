@@ -1,0 +1,248 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Date and authorship are unknown for this discourse. The book presents the Preacher as son of David and king in Jerusalem (1:1, outside this range), and rabbinic tradition identifies him with Solomon; other readers argue from language, Persian loanwords, and Aramaisms for a much later composition, with Persian-period and Hellenistic-period proposals both reported. Neither side is settled here and no date is assigned to chapters 7–8.",
+      "evidence": "Stored KJV text for the range, read in full; the range itself names no king, place, reign, or event. Authorship/date positions paraphrased from Wikipedia, read in full (traditional identification and later-dating arguments), including an excerpt-level source not read in full (Jewish Encyclopedia, Needs-checking), so no dependent claim rises above debated; both arguments are recorded and capped as debated [D].",
+      "id": "clm-ecclesiastes-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "A good name and the day of death are set above precious ointment and the day of birth, and the house of mourning above the house of feasting: \"A good name is better than precious ointment; and the day of death than the day of one's birth.\" \"It is better to go to the house of mourning, than to go to the house of feasting: for that is the end of all men; and the living will lay it to his heart.\"",
+      "evidence": "Stored KJV text, read in full. Better-than sayings in their own terms; the reason given is that death is the end of all and the living lay it to heart. Not a general claim that death is always to be sought.",
+      "id": "clm-ecclesiastes-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Sorrow, the house of mourning, and the rebuke of the wise are preferred to laughter, mirth, and the song of fools: \"Sorrow is better than laughter: for by the sadness of the countenance the heart is made better.\" \"The heart of the wise is in the house of mourning; but the heart of fools is in the house of mirth.\" \"It is better to hear the rebuke of the wise, than for a man to hear the song of fools.\" \"For as the crackling of thorns under a pot, so is the laughter of the fool: this also is vanity.\"",
+      "evidence": "Stored KJV text, read in full. The thorn-crackling image ends in vanity (7:6). Enjoyment is not abolished by these sayings; compare 8:15 in the same range.",
+      "id": "clm-ecclesiastes-04-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Oppression and a gift corrupt the wise; the end and patience are better than beginning and pride; hasty anger and nostalgia for former days are warned against: \"Surely oppression maketh a wise man mad; and a gift destroyeth the heart.\" \"Better is the end of a thing than the beginning thereof: and the patient in spirit is better than the proud in spirit.\" \"Be not hasty in thy spirit to be angry: for anger resteth in the bosom of fools.\" \"Say not thou, What is the cause that the former days were better than these? for thou dost not enquire wisely concerning this.\" The \"gift\" of 7:7 is the stored wording; whether it means a bribe in context is a rendering question, and the claim is capped at the weakest load-bearing limb.",
+      "evidence": "Stored KJV text, read in full. The bribe-in-context rendering question is paraphrased from Barnes on Ecclesiastes 7, read in full, not quoted from a licensed translation; the stored wording is quoted as written.",
+      "id": "clm-ecclesiastes-04-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom with an inheritance is good and profitable, and wisdom, like money, is a defence, but wisdom excels because it gives life to its possessors: \"Wisdom is good with an inheritance: and by it there is profit to them that see the sun.\" \"For wisdom is a defence, and money is a defence: but the excellency of knowledge is, that wisdom giveth life to them that have it.\"",
+      "evidence": "Stored KJV text, read in full. A real but limited commendation: the following verses immediately bound what wisdom can straighten or secure.",
+      "id": "clm-ecclesiastes-04-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "God's crooked work cannot be straightened by man, and prosperity and adversity are set over against each other so that man finds nothing after him: \"Consider the work of God: for who can make that straight, which he hath made crooked?\" \"In the day of prosperity be joyful, but in the day of adversity consider: God also hath set the one over against the other, to the end that man should find nothing after him.\"",
+      "evidence": "Stored KJV text, read in full. Joy in prosperity and consideration in adversity are both enjoined; neither day is explained away.",
+      "id": "clm-ecclesiastes-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The Preacher has seen a just man perish in his righteousness and a wicked man prolong his life in his wickedness: \"All things have I seen in the days of my vanity: there is a just man that perisheth in his righteousness, and there is a wicked man that prolongeth his life in his wickedness.\"",
+      "evidence": "Stored KJV text, read in full. An observed anomaly, stated as seen in the days of my vanity; it is the premise for 7:16–18 and returns at 8:14. No mechanism or timetable is given.",
+      "id": "clm-ecclesiastes-04-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Excess in righteousness and wisdom, and excess in wickedness and folly, are both warned against, with fear of God as the way through: \"Be not righteous over much; neither make thyself over wise: why shouldest thou destroy thyself ?\" \"Be not over much wicked, neither be thou foolish: why shouldest thou die before thy time?\" \"It is good that thou shouldest take hold of this; yea, also from this withdraw not thine hand: for he that feareth God shall come forth of them all.\" Readings differ: a moderation reading (the paired warnings' face sense) takes the pair as counsel against extremes, while another reading, argued by Barnes, denies that a middle course between sin and virtue is meant and takes the warning as against setting one's judgment above God's crooked work (7:13–15). Both sides are recorded; neither is settled here.",
+      "evidence": "Stored KJV text, read in full; wording certain, interpretation debated [D]. The anti-overreach reading is paraphrased from Barnes on Ecclesiastes 7, read in full; the moderation reading is the paired warnings' face sense, recorded as the alternative Barnes argues against. Capped at debated.",
+      "id": "clm-ecclesiastes-04-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom strengthens the wise more than ten mighty men, yet there is no just man on earth who does good and sins not: \"Wisdom strengtheneth the wise more than ten mighty men which are in the city.\" \"For there is not a just man upon earth, that doeth good, and sinneth not.\"",
+      "evidence": "Stored KJV text, read in full. Strength and universal sinfulness stand together; 7:20 bounds any reading of 7:16 as a call to attainable perfection.",
+      "id": "clm-ecclesiastes-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Do not take heed to all words spoken, lest you hear your servant curse you, since your own heart knows you have likewise cursed others: \"Also take no heed unto all words that are spoken; lest thou hear thy servant curse thee:\" \"For oftentimes also thine own heart knoweth that thou thyself likewise hast cursed others.\"",
+      "evidence": "Stored KJV text, read in full. Practical counsel about overheard speech, grounded in self-knowledge, not a rule that servants' words never matter.",
+      "id": "clm-ecclesiastes-04-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The Preacher tested all this by wisdom, resolved to be wise, and found wisdom far off and exceeding deep, then applied his heart to search out wisdom and the reason of things and the wickedness of folly: \"All this have I proved by wisdom: I said, I will be wise; but it was far from me.\" \"That which is far off, and exceeding deep, who can find it out?\" \"I applied mine heart to know, and to search, and to seek out wisdom, and the reason of things, and to know the wickedness of folly, even of foolishness and madness:\" The account sought is not claimed as found in full; that limitation caps the claim.",
+      "evidence": "Stored KJV text, read in full. The search language (know, search, seek out, account in 7:27) frames 7:26–29, as the 7:25–29 article read in full presents it (paraphrased); the account sought is not claimed as found in full.",
+      "id": "clm-ecclesiastes-04-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The woman passage: \"And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.\" \"Behold, this have I found, saith the preacher, counting one by one, to find out the account:\" \"Which yet my soul seeketh, but I find not: one man among a thousand have I found; but a woman among all those have I not found.\" Its reference is debated. Readings reported in a source read in full include: women in general, with the passage judged misogynistic in reception; women in general read through Genesis and fractured marriage; a particular kind of woman, likened to the strange or outside woman of Proverbs; a specific woman; and a metaphorical or archetypal figure. That source argues for the particular-kind reading, with links to Proverbs and to Solomon's foreign wives; other readers reject that narrowing. No side is settled here, and no modern rendering of these verses is quoted.",
+      "evidence": "Stored KJV text, read in full; wording certain, reference and reception debated [D]. The five readings and the particular-kind argument are paraphrased from the 7:25–29 article read in full; the Solomon's-wives comparison is paraphrased from Barnes on Ecclesiastes 7, read in full; multiple-approaches evidence also rests on an excerpt-level source not read in full (Schwab, Needs-checking), so no dependent claim rises above debated. All non-KJV renderings and scholarly positions are paraphrased only. The passage must not be presented as a settled doctrine about women, nor softened away.",
+      "id": "clm-ecclesiastes-04-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The one thing found is that God made man upright, but they have sought out many inventions: \"Lo, this only have I found, that God hath made man upright; but they have sought out many inventions.\" \"Inventions\" is the stored wording — schemes or devices are paraphrase-level alternatives — and a Genesis background is a reading, not stated in the verse; that limitation caps the claim.",
+      "evidence": "Stored KJV text, read in full. The schemes/devices alternatives and the Genesis-background reading are paraphrased from Barnes on Ecclesiastes 7, read in full; neither is stated in the verse.",
+      "id": "clm-ecclesiastes-04-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Wisdom makes the face shine, and the king's commandment is to be kept in regard of the oath of God: \"Who is as the wise man? and who knoweth the interpretation of a thing? a man's wisdom maketh his face to shine, and the boldness of his face shall be changed.\" \"I counsel thee to keep the king's commandment, and that in regard of the oath of God.\" Whether the counsel is prudential survival before an unaccountable king, loyal obedience, or both, and what oath is meant, are debated; older commentary ties the oath to allegiance at a king's accession, which the verse itself does not specify.",
+      "evidence": "Stored KJV text, read in full; wording certain, application debated [D]. No king is named in the range and none is supplied.",
+      "id": "clm-ecclesiastes-04-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Do not hastily leave the king's sight or stand in an evil thing, for the king does what pleases him and his word is power, yet the wise heart discerns time and judgment: \"Be not hasty to go out of his sight: stand not in an evil thing; for he doeth whatsoever pleaseth him.\" \"Where the word of a king is, there is power: and who may say unto him, What doest thou?\" \"Whoso keepeth the commandment shall feel no evil thing: and a wise man's heart discerneth both time and judgment.\"",
+      "evidence": "Stored KJV text, read in full. Royal power and a coming time and judgment stand together; keeping the commandment is not stated as approval of every royal act.",
+      "id": "clm-ecclesiastes-04-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Every purpose has time and judgment, man does not know what shall be, and no one has power over the spirit, in the day of death, or by wickedness to escape: \"Because to every purpose there is time and judgment, therefore the misery of man is great upon him.\" \"For he knoweth not that which shall be: for who can tell him when it shall be?\" \"There is no man that hath power over the spirit to retain the spirit; neither hath he power in the day of death: and there is no discharge in that war; neither shall wickedness deliver those that are given to it.\"",
+      "evidence": "Stored KJV text, read in full. Limits apply to king and subject alike; wickedness does not deliver those given to it, even where a wicked life is prolonged (7:15; 8:12).",
+      "id": "clm-ecclesiastes-04-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] One man rules over another to his own hurt, and the wicked are seen buried, having come and gone from the place of the holy, and forgotten in the city where they had so done: \"All this have I seen, and applied my heart unto every work that is done under the sun: there is a time wherein one man ruleth over another to his own hurt.\" \"And so I saw the wicked buried, who had come and gone from the place of the holy, and they were forgotten in the city where they had so done: this is also vanity.\" Whose hurt, what the place of the holy is, and the exact sense of the burial-and-forgetting clause are debated in Barnes on Ecclesiastes 8, paraphrased here; the stored wording is quoted as written.",
+      "evidence": "Stored KJV text, read in full; wording certain, reference debated [D]. The debated points in the claim — whose hurt is meant (8:9), what the place of the holy is (8:10), and the exact sense of the burial-and-forgetting clause (8:10) — are paraphrased from Barnes on Ecclesiastes 8 (ECNN-S04-05), read in full, with no Barnes position on them adopted here and the stored wording quoted as written. No ruler, city, or event is named.",
+      "id": "clm-ecclesiastes-04-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Delayed justice: \"Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.\" \"Though a sinner do evil an hundred times, and his days be prolonged, yet surely I know that it shall be well with them that fear God, which fear before him:\" \"But it shall not be well with the wicked, neither shall he prolong his days, which are as a shadow; because he feareth not before God.\" \"There is a vanity which is done upon the earth; that there be just men, unto whom it happeneth according to the work of the wicked; again, there be wicked men, to whom it happeneth according to the work of the righteous: I said that this also is vanity.\" Sentence delayed emboldens evil; the Preacher affirms it shall be well with those who fear God and not well with the wicked; and in the same breath calls it vanity that just and wicked receive each other's deserts. Readings differ on how the affirmation and the vanity verdict fit — a final-judgment resolution beyond present sight, a confession held alongside unresolved observation, or a tension left standing. Both the affirmation and the anomaly are in the text; the resolution is debated and capped.",
+      "evidence": "Stored KJV text, read in full; wording certain, resolution debated [D]. Commentary positions paraphrased, including an excerpt-level source not read in full, so no dependent claim rises above debated.",
+      "id": "clm-ecclesiastes-04-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Mirth is commended — eating, drinking, and being merry in labour God gives — and sleepless inquiry still cannot find out God's work under the sun, even for the wise who think to know it: \"Then I commended mirth, because a man hath no better thing under the sun, than to eat, and to drink, and to be merry: for that shall abide with him of his labour the days of his life, which God giveth him under the sun.\" \"When I applied mine heart to know wisdom, and to see the business that is done upon the earth: (for also there is that neither day nor night seeth sleep with his eyes:)\" \"Then I beheld all the work of God, that a man cannot find out the work that is done under the sun: because though a man labour to seek it out, yet he shall not find it; yea farther; though a wise man think to know it, yet shall he not be able to find it.\"",
+      "evidence": "Stored KJV text, read in full. Enjoyment and unknowing close the category together; neither cancels the other, and 8:15 is not presented as escape from the justice problem of 8:11–14.",
+      "id": "clm-ecclesiastes-04-019"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 1,
+      "id": "conn-ecclesiastes-04-001",
+      "note": "Targets Proverbs 22:1 (\"A GOOD name is rather to be chosen than great riches, and loving favour rather than silver and gold.\"). A good name chosen above riches, beside the good name better than precious ointment at Ecclesiastes 7:1. Limits: Ecclesiastes pairs the name with the day of death and mourning; Proverbs pairs it with loving favour. Shared valuation, not a quotation, and no dependence direction is settled.",
+      "startChapter": 22,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 5,
+      "id": "conn-ecclesiastes-04-002",
+      "note": "Targets Proverbs 5:3–5 (\"For the lips of a strange woman drop as an honeycomb, and her mouth is smoother than oil:\"; \"But her end is bitter as wormwood, sharp as a two-edged sword.\"; \"Her feet go down to death; her steps take hold on hell.\"). Bitter end and feet going down to death for the strange woman, beside the woman more bitter than death at Ecclesiastes 7:26. Limits: the link supports one debated reading of 7:26–28 (a particular kind of woman) and does not settle it; other readings take the passage generally or metaphorically.",
+      "startChapter": 5,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 4,
+      "id": "conn-ecclesiastes-04-003",
+      "note": "Targets 1 Kings 11:3–4 (\"And he had seven hundred wives, princesses, and three hundred concubines: and his wives turned away his heart.\"; \"For it came to pass, when Solomon was old, that his wives turned away his heart after other gods: and his heart was not perfect with the LORD his God, as was the heart of David his father.\"). Solomon's wives turning away his heart, beside the snares-and-nets woman and the one-in-a-thousand search at Ecclesiastes 7:26–28. Limits: Ecclesiastes names neither Solomon nor his wives in this range; authorship and date are debated, so this is a thematic echo argued in commentary, not an identification.",
+      "startChapter": 11,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 73,
+      "endVerse": 13,
+      "id": "conn-ecclesiastes-04-004",
+      "note": "Targets Psalms 73:12–13 (\"Behold, these are the ungodly, who prosper in the world; they increase in riches.\"; \"Verily I have cleansed my heart in vain, and washed my hands in innocency.\"). The ungodly prospering and the cleansed heart seemingly in vain, beside the just perishing and the wicked prolonged at Ecclesiastes 7:15 and the reversed deserts at 8:14. Limits: the psalm moves to a sanctuary resolution in its own context; Ecclesiastes 8:12–14 holds affirmation and vanity together without that narrated turn. Neither text is used to flatten the other.",
+      "startChapter": 73,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 24,
+      "id": "conn-ecclesiastes-04-005",
+      "note": "Targets Ecclesiastes 2:24 (\"There is nothing better for a man, than that he should eat and drink, and that he should make his soul enjoy good in his labour. This also I saw, that it was from the hand of God.\"). Nothing better than eating, drinking, and enjoying good in labour from God's hand, beside the commended mirth of Ecclesiastes 8:15. Limits: same book, earlier movement; 8:15 follows the delayed-justice passage, so its enjoyment is commended after, not instead of, that problem.",
+      "startChapter": 2,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 11,
+      "id": "conn-ecclesiastes-04-006",
+      "note": "Targets Ecclesiastes 3:11 (\"He hath made every thing beautiful in his time: also he hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end.\"). No man can find out God's work from beginning to end, beside the far-off, exceeding-deep search at 7:23–24 and the cannot-find-out close at 8:16–17. Limits: 3:11 adds the world set in the heart; chapters 7–8 test the limit through wisdom, the king, and justice. The refrain is the book's, the applications differ.",
+      "startChapter": 3,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 10,
+      "id": "conn-ecclesiastes-04-007",
+      "note": "Targets Romans 3:10 (\"As it is written, There is none righteous, no, not one:\"). None righteous, beside there is not a just man upon earth that doeth good and sinneth not at Ecclesiastes 7:20. Limits: Romans states the line as written and argues from it in its own context; Ecclesiastes states it inside counsel on excess, wisdom, and fear of God. Thematic kinship only, no quotation claim.",
+      "startChapter": 3,
+      "startVerse": 10,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated wisdom discourse (Ecclesiastes 7:1–8:17)",
+    "note": "No verse in this range names a person, king, place, or date; authorship and dating are debated [D]. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "ecclesiastes",
+  "fullRange": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 8,
+    "endVerse": 17,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "id": "category-ecclesiastes-a-good-name-and-wisdoms-limits",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 8,
+    "endVerse": 17,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category EC04 (narrativeOrder 201) built from dossier 04_a-good-name-and-wisdoms-limits.md post-Step-5/registry gate. 19 claims ({'debated': 6, 'established': 10, 'probable': 3}), 7 connection objects from 7 §11 rows (exact-target), coverage Ecclesiastes 7:1–8:17. Sources[] 3 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-ecclesiastes",
+    "source-dbts-woman-snare-ecclesiastes-7",
+    "source-mechon-mamre-ecclesiastes-masoretic-text"
+  ],
+  "status": "published",
+  "title": "A Good Name and Wisdom's Limits",
+  "topics": []
+}

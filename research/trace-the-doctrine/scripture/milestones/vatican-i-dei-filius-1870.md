@@ -1,0 +1,7 @@
+# Vatican I, Dei Filius (1870) - Revelation and Inspiration
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Dei Filius taught that God can be known with certainty from created things by natural reason, and that it pleased him to reveal himself and the eternal decrees of his will by a supernatural way, this revelation contained in the written books and the unwritten traditions received by the apostles and transmitted in the Catholic Church; that the books of the Old and New Testaments, entire with all their parts as listed by Trent and contained in the old Latin Vulgate, are to be received as sacred and canonical because, written under the inspiration of the Holy Spirit, they have God as their author; and that interpretation must not depart from the sense held by the church or the unanimous consent of the fathers. Its canons anathematized denial of supernatural revelation, of God as author of the canonical books, or of their inspiration. Dissent in its own terms: Protestant confessions rejected tradition as a coordinate rule and the wider canon; Orthodox churches rejected the council's authority while affirming tradition and a wider canon in their own formulations. Boundary: revelation/inspiration element here; primacy/infallibility element is Ecclesiology's Vatican I node - shared-node candidate.
+
+Citation: Vatican I, Dei Filius (1870), chapter 2 and canons, cited by document/chapter only. No English quoted; summary-only per scope 6.2 item 10, no version-exact public-domain translation pinned in this batch.

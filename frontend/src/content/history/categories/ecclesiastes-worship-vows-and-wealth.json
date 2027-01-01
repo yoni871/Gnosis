@@ -1,0 +1,244 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The category head carries a versification offset: English 5:1 (\"Keep thy foot when thou goest to the house of God\") is Hebrew 4:17, English 5:2–20 is Hebrew 5:1–19, and numbering realigns at 6:1.",
+      "evidence": "NET Ecclesiastes 5 notes, first note, read in full and paraphrased (licensed notes, paraphrase-only), resting on the NET Ecclesiastes 5 notes with the stored text. Stored KJV confirms English ch. 4 ends at 4:16 and ch. 5 has 20 verses. Citation fact only; it settles nothing about authorship or date.",
+      "id": "clm-ecclesiastes-03-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and date are debated and the date is `unknown`. Rabbinic tradition ascribes the book to Solomon in old age; the superscription and royal persona present a son of David, king in Jerusalem (1:1, 1:12, outside this range), while Persian loanwords and Aramaisms are reported in the source read as argued to point no earlier than c. 450 BCE, with a reported latest possible date of 180 BCE and reported Persian-versus-Hellenistic placement disputed.",
+      "evidence": "Wikipedia *Ecclesiastes*, read in full, paraphrased; both sides recorded, neither adopted. Barnes and Henry assume Solomon in commentary voice; that assumption is reported, not adopted. No verse in 5:1–6:12 names Solomon, a king by name, a reign, or a date.",
+      "id": "clm-ecclesiastes-03-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Worship is approached by hearing rather than by the sacrifice of fools, and speech before God is to be few-worded: \"Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil.\" \"Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few.\" \"For a dream cometh through the multitude of business; and a fool's voice is known by multitude of words.\"",
+      "evidence": "Stored KJV read in full. Whether \"hear\" carries the further sense \"obey\" is a reported alternative [D] (NET notes, paraphrased; Barnes likewise, paraphrased) and is not settled by this claim. The house of God is not located or dated by the text.",
+      "id": "clm-ecclesiastes-03-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "A vow to God must be paid without deferral, not vowing is better than vowing and not paying, and the excuse of error before the angel is refused; the section closes, \"but fear thou God\": \"When thou vowest a vow unto God, defer not to pay it; for he hath no pleasure in fools: pay that which thou hast vowed.\" \"Better is it that thou shouldest not vow, than that thou shouldest vow and not pay.\" \"Suffer not thy mouth to cause thy flesh to sin; neither say thou before the angel, that it was an error: wherefore should God be angry at thy voice, and destroy the work of thine hands?\" \"For in the multitude of dreams and many words there are also divers vanities: but fear thou God.\"",
+      "evidence": "Stored KJV read in full. Who \"the angel\" is — a heavenly messenger, or a temple official who recorded vows — is debated [D] in the notes read (Barnes; NET, paraphrased) and is not settled here. The text does not forbid vows; it binds the vower.",
+      "id": "clm-ecclesiastes-03-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Oppression of the poor and perverted judgment in a province are not to be marvelled at, and the king himself is served by the field — but who the higher ones are and how the field saying cuts are debated: \"If thou seest the oppression of the poor, and violent perverting of judgment and justice in a province, marvel not at the matter: for he that is higher than the highest regardeth; and there be higher than they.\" \"Moreover the profit of the earth is for all: the king himself is served by the field.\"",
+      "evidence": "Stored KJV read in full. Readings reported in sources read: a hierarchy of officials watching officials with God above all (Barnes, paraphrased); corrupt officials exploiting downward, with the field saying read as royal dependence, agricultural advantage, or exploitation (NET notes, paraphrased). The verse neither excuses oppression nor names a province, official, or king.",
+      "id": "clm-ecclesiastes-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Love of silver is not satisfied by silver, increased goods increase those who eat them, and the labouring man's sleep is sweet where the rich man's abundance will not suffer him to sleep: \"He that loveth silver shall not be satisfied with silver; nor he that loveth abundance with increase: this is also vanity.\" \"When goods increase, they are increased that eat them: and what good is there to the owners thereof, saving the beholding of them with their eyes?\" \"The sleep of a labouring man is sweet, whether he eat little or much: but the abundance of the rich will not suffer him to sleep.\"",
+      "evidence": "Stored KJV read in full. Observations in the Preacher's voice, not economic laws or promises about every rich or labouring person. Whether \"silver\" functions as money here is a reported alternative [D] in the notes read (NET, paraphrased); the stored word is quoted.",
+      "id": "clm-ecclesiastes-03-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Riches kept to their owners' hurt perish, leaving a begotten son with nothing in his hand; the owner returns naked as he came, labours for the wind, and eats in darkness with sorrow, wrath, and sickness: \"There is a sore evil which I have seen under the sun, namely, riches kept for the owners thereof to their hurt.\" \"But those riches perish by evil travail: and he begetteth a son, and there is nothing in his hand.\" \"As he came forth of his mother's womb, naked shall he return to go as he came, and shall take nothing of his labour, which he may carry away in his hand.\" \"And this also is a sore evil, that in all points as he came, so shall he go: and what profit hath he that hath laboured for the wind?\" \"All his days also he eateth in darkness, and he hath much sorrow and wrath with his sickness.\"",
+      "evidence": "Stored KJV read in full. A seen case (\"which I have seen\"), not a universal rule that every son is left with nothing; the word \"inheritance\" does not occur in this range. Whether the perishing is misfortune or a bad venture is a reported alternative [D] (NET, paraphrased), not settled here.",
+      "id": "clm-ecclesiastes-03-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Enjoyment of eating, drinking, and rejoicing in labour is commended as a man's portion and, where God gives both riches and power to eat of them, as \"the gift of God\" — whether the commendation is gift-theology, resignation within vanity, or both is debated: \"Behold that which I have seen: it is good and comely for one to eat and to drink, and to enjoy the good of all his labour that he taketh under the sun all the days of his life, which God giveth him: for it is his portion.\" \"Every man also to whom God hath given riches and wealth, and hath given him power to eat thereof, and to take his portion, and to rejoice in his labour; this is the gift of God.\" \"For he shall not much remember the days of his life; because God answereth him in the joy of his heart.\"",
+      "evidence": "Stored KJV read in full; the gift wording is the text's own. Wikipedia (read in full, paraphrased) summarises enjoyment as gifts from God's hand within perceived meaninglessness, and Barnes (read in full, paraphrased) reads thankful enjoyment of one's portion as God's gift; the resignation reading rests on the surrounding vanity verdicts. Neither function is settled here, and the passage is not a guarantee of riches or of the power to enjoy them.",
+      "id": "clm-ecclesiastes-03-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A man given riches, wealth, and honour, wanting nothing he desires, may yet not be given power to eat of it while a stranger eats it — \"this is vanity, and it is an evil disease\" — and who the stranger is and by what mechanism enjoyment is withheld are debated: \"There is an evil which I have seen under the sun, and it is common among men:\" \"A man to whom God hath given riches, wealth, and honour, so that he wanteth nothing for his soul of all that he desireth, yet God giveth him not power to eat thereof, but a stranger eateth it: this is vanity, and it is an evil disease.\"",
+      "evidence": "Stored KJV read in full. Henry (read in full, paraphrased) reads the withholding both as the man's own covetous temper and as God's withholding, with the stranger as retainers or hangers-on who get the estate left to them; other mechanisms (heir, invader, defrauder) appear only in search excerpts not read in full and are not adopted. A stranger eating what the owner cannot is the text's picture; no heir, law, or event is named.",
+      "id": "clm-ecclesiastes-03-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A man with a hundred children and many years whose soul is not filled with good and who has no burial is pronounced worse off than an untimely birth, which comes in vanity, departs in darkness, has not seen the sun, and has more rest; even two thousand years without seeing good ends at the same place: \"If a man beget an hundred children, and live many years, so that the days of his years be many, and his soul be not filled with good, and also that he have no burial; I say, that an untimely birth is better than he.\" \"For he cometh in with vanity, and departeth in darkness, and his name shall be covered with darkness.\" \"Moreover he hath not seen the sun, nor known any thing: this hath more rest than the other.\" \"Yea, though he live a thousand years twice told, yet hath he seen no good: do not all go to one place?\"",
+      "evidence": "Stored KJV read in full. Henry (read in full, paraphrased) reads the preference as negative-versus-positive misery within a comparison against the joyless rich man. The comparison's scope is debated: it is a better-than verdict inside this argument, not a settled doctrine of the stillborn's status, of burial, or of what \"one place\" is. Numbers (hundred, thousand twice told) are the saying's own, not census or lifespan claims.",
+      "id": "clm-ecclesiastes-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Labour is for the mouth yet appetite is not filled, the wise have no stated advantage over the fool in this respect, and sight of the eyes is better than wandering of desire: \"All the labour of man is for his mouth, and yet the appetite is not filled.\" \"For what hath the wise more than the fool? what hath the poor, that knoweth to walk before the living?\" \"Better is the sight of the eyes than the wandering of the desire: this is also vanity and vexation of spirit.\"",
+      "evidence": "Stored KJV read in full. Rhetorical questions and a better-than saying, reported as written; 6:8 does not settle wisdom's worth in general (the book argues it elsewhere), and the poor man's advantage, if any, is asked, not answered.",
+      "id": "clm-ecclesiastes-03-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] What has been is named already, man cannot contend with him that is mightier, many things increase vanity, and who knows what is good for man or what shall be after him is asked without answer: \"That which hath been is named already, and it is known that it is man: neither may he contend with him that is mightier than he.\" \"Seeing there be many things that increase vanity, what is man the better?\" \"For who knoweth what is good for man in this life, all the days of his vain life which he spendeth as a shadow? for who can tell a man what shall be after him under the sun?\"",
+      "evidence": "Stored KJV read in full. Henry (read in full, paraphrased) reads 6:10 as a fixed lot man cannot alter and the close as folly of self-made happiness; the precise sense of \"named already\" and of \"him that is mightier\" is debated and not settled here. The questions are the text's own and remain questions.",
+      "id": "clm-ecclesiastes-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "No person, king, province, city, or place is named in this range, and no date, reign, or historical occasion is given; \"the king\" (5:9), \"a province\" (5:8), \"the angel\" (5:6), \"a stranger\" (6:2), and \"an untimely birth\" (6:3) are unnamed figures in sayings and seen cases.",
+      "evidence": "Stored KJV read in full and parsed: God 12, vanity/vanities in 5:7, 5:10, 6:2, 6:4, 6:9, 6:11; \"inherit\" 0. The absence is established by the full read; what might fill it is not attested, and none is supplied.",
+      "id": "clm-ecclesiastes-03-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Vanity\" (and \"divers vanities\", 5:7) is the stored KJV rendering in this range, and what the underlying term means — vapour or breath, insubstantial, vain, futile, meaningless, or, in one reported scholarly reading, absurd — is debated.",
+      "evidence": "Stored KJV read in full (six vanity verses in range, parsed). Wikipedia (read in full, paraphrased) reports the vapour/breath sense, figurative extensions, and the absurd reading; licensed renderings are paraphrase-only and none is quoted. The stored word is quoted as written; no single English equivalent is settled here.",
+      "id": "clm-ecclesiastes-03-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 23,
+      "id": "conn-ecclesiastes-03-001",
+      "note": "Targets Deuteronomy 23:21–23 (\"When thou shalt vow a vow unto the LORD thy God, thou shalt not slack to pay it: for the LORD thy God will surely require it of thee; and it would be sin in thee.\"; \"But if thou shalt forbear to vow, it shall be no sin in thee.\"; \"That which is gone out of thy lips thou shalt keep and perform; even a freewill offering, according as thou hast vowed unto the LORD thy God, which thou hast promised with thy mouth.\"). The law's vow rule — vowing is voluntary, paying is not — beside Ecclesiastes 5:4–5. Limits: Deuteronomy legislates for Israel under the LORD's name; Ecclesiastes counsels the worshipper before God and adds the refused error-excuse and the fear-God close. Shared rule, different genre and scope.",
+      "startChapter": 23,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 22,
+      "id": "conn-ecclesiastes-03-002",
+      "note": "Targets 1 Samuel 15:22 (\"And Samuel said, Hath the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to hearken than the fat of rams.\"). Hearing/hearkening set above sacrifice, beside the readiness to hear above the sacrifice of fools in Ecclesiastes 5:1. Limits: Samuel addresses a named king after a named disobedience; Ecclesiastes addresses any worshipper going to God's house, and whether its \"hear\" means obey is itself debated. The kinship is thematic, not a quotation.",
+      "startChapter": 15,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 3,
+      "id": "conn-ecclesiastes-03-003",
+      "note": "Targets Ecclesiastes 4:1–3 (\"So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.\"; \"Wherefore I praised the dead which are already dead more than the living which are yet alive.\"; \"Yea, better is he than both they, which hath not yet been, who hath not seen the evil work that is done under the sun.\"). The same book's earlier oppression observation and better-not-to-have-been verdict, beside oppression in a province (5:8) and the untimely birth preferred to the joyless rich man (6:3–6), within the same book. Limits: 4:3 generalises over evil seen under the sun; 6:3–6 compares within the wealth argument. Neither passage is flattened into the other, and note the versification seam between them: English 5:1 is Hebrew 4:17.",
+      "startChapter": 4,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 24,
+      "id": "conn-ecclesiastes-03-004",
+      "note": "Targets Ecclesiastes 2:24, Ecclesiastes 2:26 (\"There is nothing better for a man, than that he should eat and drink, and that he should make his soul enjoy good in his labour. This also I saw, that it was from the hand of God.\"; \"For God giveth to a man that is good in his sight wisdom, and knowledge, and joy: but to the sinner he giveth travail, to gather and to heap up, that he may give to him that is good before God. This also is vanity and vexation of spirit.\"). The book's first enjoyment commendation, beside its fuller statement at 5:18–20 and its dark counterpart at 6:1–2, within the same book. Limits: 2:26 distributes joy and travail by the good/sinner contrast and still ends in vanity; 5:18–20 speaks of portion and gift without that distribution. Whether enjoyment is gift, resignation, or both stays debated in both places.",
+      "startChapter": 2,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 26,
+      "id": "conn-ecclesiastes-03-005",
+      "note": "Targets Ecclesiastes 2:24, Ecclesiastes 2:26 (\"There is nothing better for a man, than that he should eat and drink, and that he should make his soul enjoy good in his labour. This also I saw, that it was from the hand of God.\"; \"For God giveth to a man that is good in his sight wisdom, and knowledge, and joy: but to the sinner he giveth travail, to gather and to heap up, that he may give to him that is good before God. This also is vanity and vexation of spirit.\"). The book's first enjoyment commendation, beside its fuller statement at 5:18–20 and its dark counterpart at 6:1–2, within the same book. Limits: 2:26 distributes joy and travail by the good/sinner contrast and still ends in vanity; 5:18–20 speaks of portion and gift without that distribution. Whether enjoyment is gift, resignation, or both stays debated in both places.",
+      "startChapter": 2,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 9,
+      "id": "conn-ecclesiastes-03-006",
+      "note": "Targets Proverbs 30:7–9 (\"Two things have I required of thee; deny me them not before I die:\"; \"Remove far from me vanity and lies: give me neither poverty nor riches; feed me with food convenient for me:\"; \"Lest I be full, and deny thee, and say, Who is the LORD? or lest I be poor, and steal, and take the name of my God in vain.\"). Agur's prayer for neither poverty nor riches, beside the unsatisfied silver-lover, the sleepless rich, and the stranger-fed estate of Ecclesiastes 5:10–6:2. Limits: Proverbs 30 asks for a middle provision in prayer; Ecclesiastes observes what riches do and commends enjoying one's portion. Ecclesiastes does not repeat Agur's two-extremes rationale, and neither text is made the other's doctrine of wealth.",
+      "startChapter": 30,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 16,
+      "id": "conn-ecclesiastes-03-007",
+      "note": "Targets Job 3:16 (\"Or as an hidden untimely birth I had not been; as infants which never saw light.\"). The untimely birth that never saw light, beside the untimely birth that has not seen the sun and has more rest in Ecclesiastes 6:3–5. Limits: Job speaks in lament over his own birth and suffering; Ecclesiastes makes a comparative verdict about a joyless rich man. Shared image, different speakers and arguments; neither settles a doctrine of the stillborn.",
+      "startChapter": 3,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 15,
+      "id": "conn-ecclesiastes-03-008",
+      "note": "Targets Luke 12:15, Luke 12:20–21 (\"And he said unto them, Take heed, and beware of covetousness: for a man's life consisteth not in the abundance of the things which he possesseth.\"; \"But God said unto him, Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided?\"; \"So is he that layeth up treasure for himself, and is not rich toward God.\"). Life not consisting in abundance, and provided things passing to an unnamed other, beside riches kept to hurt, the son with nothing in his hand, and the stranger eating the estate in Ecclesiastes 5:13–14 and 6:2. Limits: Luke tells a parable with its own verdict about being rich toward God; Ecclesiastes observes under the sun and commends portion and gift. The later passage does not quote Ecclesiastes, and the kinship is thematic only.",
+      "startChapter": 12,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 21,
+      "id": "conn-ecclesiastes-03-009",
+      "note": "Targets Luke 12:15, Luke 12:20–21 (\"And he said unto them, Take heed, and beware of covetousness: for a man's life consisteth not in the abundance of the things which he possesseth.\"; \"But God said unto him, Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided?\"; \"So is he that layeth up treasure for himself, and is not rich toward God.\"). Life not consisting in abundance, and provided things passing to an unnamed other, beside riches kept to hurt, the son with nothing in his hand, and the stranger eating the estate in Ecclesiastes 5:13–14 and 6:2. Limits: Luke tells a parable with its own verdict about being rich toward God; Ecclesiastes observes under the sun and commends portion and gift. The later passage does not quote Ecclesiastes, and the kinship is thematic only.",
+      "startChapter": 12,
+      "startVerse": 20,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Ecclesiastes 5–6",
+    "note": "Authorship and date are debated (Solomonic tradition against later dating argued from language); the text in this range names no king, reign, province, or occasion. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "ecclesiastes",
+  "fullRange": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 6,
+    "endVerse": 12,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-ecclesiastes-worship-vows-and-wealth",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Ecclesiastes",
+    "bookId": "ecclesiastes",
+    "endChapter": 6,
+    "endVerse": 12,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category EC03 (narrativeOrder 200) built from dossier 03_worship-vows-and-wealth.md. 14 claims (7 established / 7 debated), 9 connection objects from 7 §11 rows under exact-target splitting, coverage Ecclesiastes 5:1–6:12 (32 verses, English numbering; English 5:1 = Hebrew 4:17). Sources[] 5, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Ecclesiastes entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; debated points preserved. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-ecclesiastes-masoretic-text",
+    "source-wikipedia-ecclesiastes",
+    "source-barnes-notes-ecclesiastes",
+    "source-henry-commentary-ecclesiastes",
+    "source-net-bible-notes-ecclesiastes"
+  ],
+  "status": "published",
+  "title": "Worship, Vows, and Wealth",
+  "topics": []
+}

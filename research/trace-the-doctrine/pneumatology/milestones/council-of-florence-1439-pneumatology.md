@@ -1,0 +1,7 @@
+# Florence (1439) — Procession Defined, Union Rejected
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Florence defined, in editorial paraphrase, that the Holy Spirit is eternally from the Father and the Son, receiving essence and subsistent being from the Father together with the Son and proceeding from both as from a single principle by a single spiration; it further defined that adding the filioque wording to the creed had been done licitly and reasonably to declare the truth, and explained the Greek 'through the Son' as making the Son, like the Father, a principle of the Spirit's subsistence. Why it matters: it is the fullest conciliar Latin formulation of the filioque, answering the two-principles charge with the one-principle/single-spiration formula. It did not reunite the churches: Eastern churches rejected the union, and the disagreement — doctrine and creed addition alike — is recorded, not harmonised. Dissent in its own terms: the Eastern position remained procession from the Father alone, with the Son's role stated as manifestation or sending in time, not eternal origin. Boundary: P5 element primary home here; Trinity council-of-florence-1439 is the shared-node candidate — flagged, not duplicated silently.
+
+Citation: Laetentur Caeli (6 July 1439), Denzinger-Schönmetzer 1300–1302, Latin ancient text. Display is PARAPHRASE per Trinity precedent: the standard English translation (Tanner, Decrees of the Ecumenical Councils, 1990) is copyrighted and is not quoted; no unattributed online English used.

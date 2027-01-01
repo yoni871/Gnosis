@@ -59,6 +59,28 @@ async function findRecentReuseAlerts(db, { since } = {}) {
     return findEvents(db, REUSE_ALERT_KIND, since);
 }
 
+// Aggregate reuse summary for the scheduled monitor (Phase 7 Req 3):
+// counts and the latest timestamp ONLY — no user ids, no token
+// material ever leaves the database. `since` defaults to the 24h
+// operator window; the cron route passes its 36h lookback.
+async function summarizeRecentReuse(db, { since } = {}) {
+    validateDb(db);
+    const result = await db.query(
+        `SELECT count(*)::int AS reuse_count,
+                count(DISTINCT user_id)::int AS affected_users,
+                max(created_at) AS latest_at
+         FROM security_events
+         WHERE kind = $1 AND created_at >= $2`,
+        [REUSE_ALERT_KIND, windowStart(since)]
+    );
+    const row = result.rows[0] || {};
+    return {
+        reuseCount: row.reuse_count || 0,
+        affectedUsers: row.affected_users || 0,
+        latestAt: row.latest_at ? new Date(row.latest_at).toISOString() : null,
+    };
+}
+
 // Every first-login-from-a-new-device in the window, newest first.
 // Same row shape. Listed for review; not an alert by itself.
 async function findRecentNewDeviceAlerts(db, { since } = {}) {
@@ -71,4 +93,5 @@ module.exports = {
     NEW_DEVICE_KIND,
     findRecentReuseAlerts,
     findRecentNewDeviceAlerts,
+    summarizeRecentReuse,
 };

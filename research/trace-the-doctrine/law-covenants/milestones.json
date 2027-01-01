@@ -1,0 +1,1062 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "law-covenants-deut-6-4-9",
+      "lev-23-1-8",
+      "gen-17-1-14",
+      "exod-31-12-18",
+      "lev-11-44-47"
+    ],
+    "citation": "Qumran Community Rule (1QS) and Damascus Document (CD), cited by locus only; Josephus and later rabbinic sources on Pharisees, Sadducees, and Essenes, with transmission and date flags. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 100,
+      "note": "Packet date label: c. 200 BC-AD 100 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-torah-covenant-sects-c200bc-ad100",
+    "notes": "BACKGROUND/DISSENT only per scope 2 and 6.2 node 1; Jewish traditions from own sources (Qumran writings; rabbinic sources dated as later witnesses). AuthorIds []: corporate/diffuse; no stub asserted. No shared-node dedupe named. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Jewish tradition described from own sources; later rabbinic witnesses dated, not read back as Second Temple transcripts; Background/dissent only; observance not settled by this node Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): law-covenants-deut-6-4-9, lev-23-1-8, gen-17-1-14, exod-31-12-18, lev-11-44-47.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element; 1QS/CD locus not pinned",
+        "note": "Scope element only: hearing/loving/teaching commandments element is thematic in the cited Qumran material; no column/section locus citing or distinctively treating Deut 6:4-9 was checked [packet reference: Deuteronomy 6:4-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-deut-6-4-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element; CD/calendrical locus not pinned",
+        "note": "Scope element only: festival-calendar disputes are thematic; no checked locus citing or distinctively treating Lev 23:1-8 was pinned (calendrical material also turns on verses outside the frozen range) [packet reference: Leviticus 23:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-23-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: circumcision as covenant sign in Second Temple identity debates; scope only [packet reference: Genesis 17:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-17-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Sabbath as covenant sign paired with Qumran Sabbath discipline; scope only [packet reference: Exodus 31:12-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-31-12-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: holiness and clean/unclean distinction paired with purity observance; scope only [packet reference: Leviticus 11:44-47; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-11-44-47"
+      }
+    ],
+    "primaryText": {
+      "citation": "1QS and CD cited by locus only; Josephus and rabbinic witnesses named in citation. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "1QS and CD cited by locus only; Josephus and rabbinic witnesses named in citation. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: Qumran and rabbinic English translations are modern and copyrighted or unpinned in this batch; paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: Second Temple Jewish covenant/observance positions from own sources where extant, without displaying any translation wording.",
+      "text": "[Paraphrase in own words, not a quotation] The Qumran writings present a community entering the covenant, accepting communal discipline, and ordering purity, calendar, Sabbath, and festival observance as faithfulness to Torah, while charging opponents with departure; other Jewish groups ordered written Torah and received interpretation differently, as their own later witnesses present them."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the Second Temple period Jewish groups ordered covenant faithfulness around Torah observance in differing ways, described here from their own surviving sources where extant. The Qumran community writings present entry into the covenant, communal discipline, purity, calendar, and Sabbath observance as marks of faithfulness, and charge opponents with departing from the law. Pharisaic tradition, as later rabbinic sources present it in their own terms, joined written Torah with received interpretation governing daily observance; Sadducean and Essene positions survive more unevenly and are stated only as far as the witnesses allow. This is background/dissent material only, not a passage record; it does not describe Judaism from Christian opponents' summaries and does not settle observance questions.",
+    "timelineSet": "councils",
+    "title": "Second Temple Torah and Covenant Sects (c. 200 BC-AD 100) - Qumran, Pharisees, Sadducees, Essenes",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-torah-covenant-sects-c200bc-ad100-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-17-1-14",
+      "acts-21-17-26",
+      "gal-5-1-15",
+      "law-covenants-eph-2-11-22"
+    ],
+    "citation": "Acts 15:1-29 cited by reference only, with its reception in later apostolic and church practice; Galatians 2 reception element cross-referenced in notes, not a frozen passage. No Bible wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 49,
+      "latest": 2026,
+      "note": "Packet date label: c. 49- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "jerusalem-council-reception-c49",
+    "notes": "Shared-node dedupe candidate: Ecclesiology Jerusalem node (one node, multiple displays, coordinator decision). Date c. 49 circa; latest 2026 is as-of-writing reception, not an end date. AuthorIds []: corporate act. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent: circumcision-required position stated from the same account, no referee; Shared-node dedupe candidate: Ecclesiology Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-17-1-14, acts-21-17-26, gal-5-1-15, law-covenants-eph-2-11-22.",
+    "passageIds": [
+      "acts-15-1-29"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Acts 15:1-29",
+        "note": "Explicit: the council account itself, its stated question, decision, and abstentions are the milestone's own text; reference only [packet reference: Acts 15:1-29; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "acts-15-1-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element; Acts 15:1-29 circumcision question",
+        "note": "Scope element only: Acts 15 raises circumcision of Gentile converts but does not cite or distinctively treat Gen 17:1-14 [packet reference: Genesis 17:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-17-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Jewish believers zealous for the law and Paul's purification, paired reception element; scope only [packet reference: Acts 21:17-26; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-21-17-26"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: freedom and circumcision element in later apostolic reception; scope only [packet reference: Galatians 5:1-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-5-1-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Gentiles brought near and covenants of promise element; scope only [packet reference: Ephesians 2:11-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-eph-2-11-22"
+      }
+    ],
+    "primaryText": {
+      "citation": "Acts 15:1-29 cited by reference only. No Bible edition pinned or displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Acts 15:1-29 cited by reference only. No Bible edition pinned or displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no licensed Bible wording is used and no stored-translation text was pinned and proofread in this batch; paraphrase in own words.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: the decision and its opposing position in own words, passage by reference only.",
+      "text": "[Paraphrase in own words, not a quotation] The Jerusalem decision received Gentile believers without imposing circumcision and the full law, while requesting abstentions for fellowship and holiness; the opposing counsel in the account required circumcision and keeping the law of Moses."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Jerusalem decision, as Acts 15 presents it, received Gentile believers without requiring circumcision and the full yoke of the law, while asking abstentions that guarded fellowship and holiness; the opposing position in the same account held that Gentile converts must be circumcised and keep the law of Moses. Later reception divided over how far the abstentions bind, whether Jewish believers' continuing observance (as Acts 21 presents it) is a model, a concession, or a distinct calling, and how the decision relates to Paul's freedom argument. Each position is stated in its holders' terms; the node does not referee Gentile obligation or Jewish observance.",
+    "timelineSet": "councils",
+    "title": "Jerusalem Council and Its Reception (c. 49- ) - Gentile Inclusion",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-jerusalem-council-reception-c49-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "law-covenants-matt-5-17-20",
+      "gal-3-19-29",
+      "rom-3-19-31",
+      "heb-8-1-13"
+    ],
+    "citation": "Marcion's teaching and edited canon as reported by Tertullian, Against Marcion, Irenaeus, Against Heresies, and other opponents; Marcion's own writings do not survive intact. Ante-Nicene Fathers translations are public-domain candidates, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 140,
+      "latest": 200,
+      "note": "Packet date label: c. 140-200 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "marcion-canon-law-controversy-c140-200",
+    "notes": "HOSTILE/FRAGMENTARY transmission flag mandatory. Shared-node dedupe candidate: Scripture Marcion node. AuthorIds []: stub/reuse candidates marcion, tertullian, irenaeus; none asserted. Candidates scope only. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Hostile/fragmentary transmission; dissent stated only as far as witnesses allow; Shared-node dedupe candidate: Scripture; No licensed Bible wording; passages by reference only Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): law-covenants-matt-5-17-20, gal-3-19-29, rom-3-19-31, heb-8-1-13.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: fulfil-not-abolish element paired with law/gospel severance; scope only [packet reference: Matthew 5:17-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-matt-5-17-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: law as guardian and promise element in Marcionite and anti-Marcionite reading; scope only [packet reference: Galatians 3:19-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-19-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: law upheld element paired with severance claim; scope only [packet reference: Romans 3:19-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-3-19-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: new covenant and better promises element; scope only [packet reference: Hebrews 8:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-8-1-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "Tertullian, Against Marcion, and Irenaeus, Against Heresies, as named in the milestone citation; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Tertullian, Against Marcion, and Irenaeus, Against Heresies, as named in the milestone citation; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: hostile/fragmentary transmission; a single excerpt would display the opponents' voice only and risk unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: Marcion's reported severance of law and gospel paired with Irenaeus's and Tertullian's confession of one God of law and gospel. No text displayed because transmission is hostile and fragmentary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Marcion, as far as hostile and fragmentary reports allow, severed the gospel from Israel's law and Scriptures, distinguishing the Creator and lawgiver from the Father of Jesus Christ and receiving a shortened canon. Irenaeus and Tertullian answered in their own terms that the same God gave the law and the gospel, that the covenants belong to one economy, and that Christ fulfils rather than annuls the earlier Scriptures. Because Marcion's voice survives chiefly through opponents, his position is stated only as far as those witnesses allow; the record pairs the positions and does not referee canon or law.",
+    "timelineSet": "councils",
+    "title": "Marcion and the Canon/Law Controversy (c. 140-200) - Law and Gospel Severance",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-marcion-canon-law-controversy-c140-200-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "deut-30-11-20",
+      "gal-5-1-15",
+      "law-covenants-mic-6-6-8"
+    ],
+    "citation": "Pelagius and Caelestius as reported and answered by Augustine, including On the Spirit and the Letter (412) and the Carthage proceedings (411-418); Pelagian writings survive in part through opponents. Public-domain translation candidates exist, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 411,
+      "latest": 430,
+      "note": "Packet date label: 411-430 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "pelagian-controversy-law-grace-411-430",
+    "notes": "Paired dissent own-terms; Pelagius partly hostile transmission flag. Shared-node dedupe candidate: Salvation/God/Imago Dei Pelagian node. AuthorIds []: stub/reuse candidates pelagius, augustine (existing registry id; do not stub augustine-of-hippo); none asserted. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent: Pelagian position stated as far as fragments/reports allow, no referee; Shared-node dedupe candidate: Salvation, God, Imago Dei Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): deut-30-11-20, gal-5-1-15, law-covenants-mic-6-6-8.",
+    "passageIds": [
+      "2-cor-3-4-18",
+      "rom-7-1-13"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augustine, On the Spirit and the Letter chs. 6-8, on 2 Cor 3:6",
+        "note": "Explicit: Augustine On the Spirit and the Letter is governed by 2 Cor 3:6 (chs. 6-8) and treats the letter/spirit element inside the frozen range; reference only [packet reference: 2 Corinthians 3:4-18; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "2-cor-3-4-18"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augustine, On the Spirit and the Letter ch. 6",
+        "note": "Explicit citation of Rom 7:7 and 7:11 in Augustine On the Spirit and the Letter ch. 6, law-exposing-sin element; reference only [packet reference: Romans 7:1-13; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-7-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: commandment near and life/death choice element paired with ability claims; scope only [packet reference: Deuteronomy 30:11-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-30-11-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: freedom and faith-working-through-love element; scope only [packet reference: Galatians 5:1-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-5-1-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: required justice, mercy, and humility element; scope only [packet reference: Micah 6:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-mic-6-6-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augustine, On the Spirit and the Letter (412), and Carthage proceedings cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Augustine, On the Spirit and the Letter (412), and Carthage proceedings cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: both positions in own words; no excerpt pinned.",
+      "text": "[Paraphrase in own words, not a quotation] Augustine argued that the law commands what the Spirit must give: instruction exposes sin, while grace bestows the love by which the command is kept; Pelagian teaching, as reported, located ability in created will instructed by law and example."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Pelagius and his associates, in the terms surviving fragments and reports allow, taught that God's law and instruction, with created free will and Christ's example, enable obedience, and resisted accounts that made grace an interior necessity for every good act. Augustine answered in his own terms that the law commands and exposes sin while the Spirit gives the love the law requires, so that grace precedes and enables obedience. Councils at Carthage and imperial and papal actions sided with Augustine's party; Pelagian positions continued in altered forms. The record pairs the positions in their holders' terms and does not referee ability, grace, or the law's use.",
+    "timelineSet": "councils",
+    "title": "Pelagian Controversy (411-430) - Law, Grace, and Ability",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-pelagian-controversy-law-grace-411-430-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "lev-19-9-18",
+      "lev-23-1-8",
+      "law-covenants-matt-5-17-20",
+      "rom-13-8-10"
+    ],
+    "citation": "Gratian, Decretum (c. 1140), and Thomas Aquinas, Summa Theologiae I-II q.90-108 on law, old law, and new law, cited by locus only. Public-domain Latin and older English candidates exist, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1100,
+      "latest": 1274,
+      "note": "Packet date label: c. 1140-1274 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "medieval-canon-scholastic-law-c1140-1274",
+    "notes": "Threefold-division and natural-law system labels are D, dated. RESIDUAL: medieval Jewish own-source treatment is absent from this timeline (no Maimonides/background node built); do not summarise it from opponents. AuthorIds []: stub/reuse candidates gratian, thomas-aquinas; none asserted. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; D labels dated: moral/ceremonial/judicial sorting and natural-law system never projected back; RESIDUAL: medieval Jewish own-source treatment absent from this timeline; not summarised from opponents Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): lev-19-9-18, lev-23-1-8, law-covenants-matt-5-17-20, rom-13-8-10. Packet sortYear 1140 (display sorts by earliest).",
+    "passageIds": [
+      "exod-20-1-17"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Aquinas, Summa I-II q.100 aa.3-5",
+        "note": "Explicit/distinctive treatment: Aquinas Summa I-II q.100 aa.3-5 treats the ten precepts of the Decalogue (reducibility, distinction, number); reference only [packet reference: Exodus 20:1-17; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-20-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: neighbour-love and justice precepts paired with moral-precept sorting; scope only [packet reference: Leviticus 19:9-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-19-9-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: feast and Sabbath precepts paired with ceremonial-precept sorting; scope only [packet reference: Leviticus 23:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-23-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: fulfil element paired with old/new law distinction; scope only [packet reference: Matthew 5:17-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-matt-5-17-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: love fulfilling the law element; scope only [packet reference: Romans 13:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-13-8-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Gratian, Decretum, and Aquinas, Summa I-II q.90-108, cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Gratian, Decretum, and Aquinas, Summa I-II q.90-108, cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: medieval system in own words, dated as formulation.",
+      "text": "[Paraphrase in own words, not a quotation] Aquinas ordered law by kinds and sorted the old law's precepts into moral, ceremonial, and judicial classes, while presenting the new law chiefly as grace given through Christ and the Spirit rather than a written code alone; Gratian harmonised church canons under divine, natural, and human law."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Medieval canonists and scholastics ordered law as a system in their own terms. Gratian's Decretum harmonised canons on divine, natural, and human law for the church's courts and discipline. Aquinas distinguished eternal, natural, human, and divine law, treated the old law's moral, ceremonial, and judicial precepts as a named sorting, and presented the new law chiefly as grace given through Christ and the Spirit, with written instruction secondary. Medieval Jewish interpretation of Torah commandments is not covered by any node in this timeline (Maimonides was excluded to a background lane that was not built), so no own-source Jewish medieval position is stated here; the sorting schemes are dated formulations, never projected back onto Sinai texts, and the record does not referee them.",
+    "timelineSet": "councils",
+    "title": "Medieval Canon Law and Scholastic Law (c. 1140-1274) - Gratian and Aquinas",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-medieval-canon-scholastic-law-c1140-1274-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "rom-3-19-31",
+      "gal-5-1-15",
+      "law-covenants-matt-5-17-20",
+      "rom-13-8-10"
+    ],
+    "citation": "Luther on law and gospel (1520s-1530s), Agricola and the antinomian disputes (1530s), and Formula of Concord, Article VI on the third use of the law (1577), cited by locus only. Triglotta (1921) is a public-domain candidate, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1520,
+      "latest": 1577,
+      "note": "Packet date label: 1520s-1577 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-law-gospel-antinomian-1520s-1577",
+    "notes": "Paired dissent own-confession terms; antinomian is an opponents' label, flagged. Shared-node dedupe candidate: Salvation Reformation node. AuthorIds []: stub/reuse candidates martin-luther, johannes-agricola; none asserted. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-confession terms; antinomian flagged as opponents' label; Shared-node dedupe candidate: Salvation Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rom-3-19-31, gal-5-1-15, law-covenants-matt-5-17-20, rom-13-8-10.",
+    "passageIds": [
+      "gal-3-19-29"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Luther, Commentary on Galatians on Gal 3:19-29; Formula of Concord Article VI",
+        "note": "Distinctive treatment: Luther Galatians lectures (1531, published 1535) treat Gal 3:19-29 verse by verse (law, guardian and promise element); Formula of Concord Article VI (1577) is the confessional settlement locus for the third-use dispute; reference only [packet reference: Galatians 3:19-29; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gal-3-19-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: righteousness apart from law and law upheld element; scope only [packet reference: Romans 3:19-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-3-19-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: freedom, circumcision, and faith working through love element; scope only [packet reference: Galatians 5:1-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-5-1-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: fulfil-not-abolish element paired with antinomian dispute; scope only [packet reference: Matthew 5:17-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-matt-5-17-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: love fulfilling the law element paired with guiding-use claim; scope only [packet reference: Romans 13:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-13-8-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Formula of Concord, Article VI (1577), cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Formula of Concord, Article VI (1577), cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: Triglotta (1921) wording was not pinned and proofread in this batch; paraphrase avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: confessional settlement and dissent in own words.",
+      "text": "[Paraphrase in own words, not a quotation] The Formula of Concord settled that the law accuses and restrains and also guides believers as a rule of life, without justifying them; Agricola's party resisted assigning the law that role for Christians and appealed instead to gospel freedom."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Reformation teachers distinguished law and gospel in their own confessional terms: the law accuses, restrains, and, in the Formula of Concord's settlement, also guides the regenerate as a rule of life. Agricola and those called antinomian by opponents resisted preaching the law to Christians or assigning it that guiding use, appealing to gospel freedom; their opponents answered that freedom from the law's curse is not freedom from God's commands. Reformed confessions ordered the law's uses and covenant unity differently again. Party labels are dated formulations; each side is stated in its own-confession terms and the record does not referee the uses of the law.",
+    "timelineSet": "councils",
+    "title": "Reformation Law/Gospel and Antinomian Controversies (1520s-1577)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-reformation-law-gospel-antinomian-1520s-1577-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gal-3-15-18",
+      "law-covenants-matt-5-17-20",
+      "rom-7-1-13"
+    ],
+    "citation": "Council of Trent, Decree on Justification, Session VI (13 January 1547), cited by locus only. Public-domain English candidates exist; version-exact discipline applies and none was pinned for display in this batch.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1547,
+      "latest": null,
+      "note": "Packet date label: 1547 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "council-of-trent-justification-law-1547",
+    "notes": "Paired dissent own-confession terms. Shared-node dedupe candidate: Salvation/God Trent node. AuthorIds []: corporate conciliar act. Display fallback paraphrase per scope. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-confession terms; anathemas reported, never adopted; Shared-node dedupe candidate: Salvation, God Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gal-3-15-18, law-covenants-matt-5-17-20, rom-7-1-13.",
+    "passageIds": [
+      "rom-3-19-31"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Trent, Session VI, Decree on Justification ch. 2 (Rom 3:25); chs. 10-11",
+        "note": "Explicit citation of Rom 3:25 in Trent Decree on Justification, Session VI, ch. 2, inside the frozen range; commandment-observance element is chs. 10-11 and canons 18-20; reference only [packet reference: Romans 3:19-31; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-3-19-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: covenant ratified and law later element paired with promise/law dispute; scope only [packet reference: Galatians 3:15-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-15-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: righteousness exceeding element paired with commandment-observance claim; scope only [packet reference: Matthew 5:17-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-matt-5-17-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: released from law yet law holy element; scope only [packet reference: Romans 7:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-7-1-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "Trent, Decree on Justification, Session VI (1547), cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Trent, Decree on Justification, Session VI (1547), cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no version-exact public-domain excerpt was pinned and proofread in this batch; paraphrase avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: both confessions in own words, anathemas not adopted.",
+      "text": "[Paraphrase in own words, not a quotation] Trent taught that justification forgives and inwardly renews by grace, begins with faith, and obliges the justified to keep God's commandments and grow in righteousness; Protestant confessions answered that faith alone justifies and the law does not merit righteousness before God."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Trent's decree, in the Catholic Church's own confessional terms, taught that justification includes forgiveness and interior renewal by grace, that faith is its beginning and root, and that the justified must observe God's commandments, with increase in righteousness through good works done in grace. Protestant confessions answered in their own terms that justification is by faith alone and that the law's commands, though binding as a rule, do not justify or merit increase before God. The decree's canons anathematised contrary positions as Trent stated them. The record pairs the confessions, does not adopt either side's anathemas as its own, and does not referee justification or the law's role.",
+    "timelineSet": "councils",
+    "title": "Council of Trent, Justification and Law Element (1547)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-trent-justification-law-1547-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-17-1-14",
+      "gal-3-19-29",
+      "heb-8-1-13"
+    ],
+    "citation": "Westminster Confession of Faith, chapter VII (Of God's Covenant with Man) and chapter XIX (Of the Law of God), 1646, cited by locus only. CCEL/restored-1646 text discipline applies; no wording displayed in this batch.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Packet date label: 1646 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-vii-xix-1646",
+    "notes": "CCEL/restored-1646 discipline; American revisions distinguished, none displayed. Shared-node dedupe candidate: God/Salvation Westminster node. AuthorIds []: corporate confession. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent at Savoy/1689 node; no referee; Shared-node dedupe candidate: God, Salvation; D labels dated: covenant of works/grace and threefold division never projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-17-1-14, gal-3-19-29, heb-8-1-13.",
+    "passageIds": [
+      "exod-20-1-17",
+      "law-covenants-jer-31-31-34"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element; WCF VII.5",
+        "note": "Scope element only: WCF VII.5 names circumcision among old-administration ordinances but its proof texts do not cite Gen 17:1-14 and the chapter does not distinctively treat that passage [packet reference: Genesis 17:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-17-1-14"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession XIX.2",
+        "note": "Distinctive treatment: WCF XIX.2 treats the law delivered at Sinai in ten commandments on two tables (four/six division); its proof texts cite parallel Decalogue loci, so basis is distinctive Ten-Words treatment, not an Exod 20 proof-text citation; reference only [packet reference: Exodus 20:1-17; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-20-1-17"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession VII.6; XIX.7",
+        "note": "Explicit proof-text citation of Jer 31:33-34 at WCF VII.6 (and Jer 31:33 at XIX.7), new-covenant/law-within element; reference only [packet reference: Jeremiah 31:31-34; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "law-covenants-jer-31-31-34"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: guardian and promise element paired with administration scheme; scope only [packet reference: Galatians 3:19-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-19-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: mediator and better promises element; scope only [packet reference: Hebrews 8:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-8-1-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession VII and XIX (1646), cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Westminster Confession VII and XIX (1646), cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: restored-1646 wording was not pinned and proofread in this batch; paraphrase avoids unattributed online English and later American revisions.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: confessional scheme in own words, dated as formulation.",
+      "text": "[Paraphrase in own words, not a quotation] Westminster ordered God's dealings by a covenant of works and one covenant of grace under differing administrations, and sorted Sinai law into moral, ceremonial, and judicial kinds, holding only the moral law perpetually binding as a rule and denying that believers stand under the law as a covenant of works."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Westminster Confession, in its own Reformed confessional terms, ordered God's dealings by a covenant of works with Adam and a covenant of grace administered differently under law and gospel, one covenant of grace in substance. Its law chapter sorted the law given at Sinai into moral, ceremonial, and judicial kinds, held the moral law binding on all, and treated ceremonial and judicial provisions as expired or general-equity only, while denying that believers are under the law as a covenant of works. Dissenting covenant formulations are paired at the next node; the scheme labels are dated formulations, never projected back onto the passages, and the record does not referee them.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession VII/XIX (1646) - Covenant and Law",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-confession-vii-xix-1646-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "law-covenants-jer-31-31-34",
+      "heb-8-1-13",
+      "gen-17-1-14",
+      "exod-20-1-17",
+      "law-covenants-luke-22-14-20"
+    ],
+    "citation": "Savoy Declaration (1658) and Second London Baptist Confession (1689), covenant and law chapters, cited by locus only. Original-spelling discipline applies; no wording displayed in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1658,
+      "latest": 1689,
+      "note": "Packet date label: 1658/1689 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "savoy-1689-baptist-covenant-1658-1689",
+    "notes": "Paired with Westminster node, no referee; original-spelling discipline, none displayed. Shared-node dedupe candidate: Ecclesiology/Salvation confessional node. AuthorIds []: corporate confessions. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent own-confession terms with Westminster node; no referee; Shared-node dedupe candidate: Ecclesiology, Salvation Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): law-covenants-jer-31-31-34, heb-8-1-13, gen-17-1-14, exod-20-1-17, law-covenants-luke-22-14-20.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element; Savoy VII.1-5; 2LBCF VII.1-3",
+        "note": "Scope element only: neither Savoy ch. 7 nor 2LBCF ch. 7 cites Jer 31:31-34 in text or proof texts; later Baptist argument from Jeremiah is reception, not a confessional citation [packet reference: Jeremiah 31:31-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-jer-31-31-34"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element; Savoy VII.1-5; 2LBCF VII.1-3",
+        "note": "Scope element only: neither Savoy ch. 7 nor 2LBCF ch. 7 cites Heb 8:1-13 in text or proof texts (2LBCF VII.3 proofs are Gen 3:15, Heb 1:1 and related loci outside the frozen range) [packet reference: Hebrews 8:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-8-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: circumcision sign element paired with sign/subject dissent; scope only [packet reference: Genesis 17:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-17-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Ten Words element paired with law-as-rule formulation; scope only [packet reference: Exodus 20:1-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: cup and new covenant in blood element; scope only [packet reference: Luke 22:14-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-luke-22-14-20"
+      }
+    ],
+    "primaryText": {
+      "citation": "Savoy Declaration (1658) and Second London Baptist Confession (1689), cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Savoy Declaration (1658) and Second London Baptist Confession (1689), cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: original-spelling wording was not pinned and proofread in this batch; paraphrase avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: Savoy reception and the distinct 1689 farther-steps formulation in own words.",
+      "text": "[Paraphrase in own words, not a quotation] Savoy largely received Westminster one-covenant, two-administrations ordering; the 1689 Baptist confession confessed the covenant of grace revealed by farther steps to its full New Testament discovery, founded in the eternal Father-Son transaction, and restricted covenant sign and church membership to professed believers, against paedobaptist formulations."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Savoy Declaration (VII.1-5) largely received Westminster covenant and law ordering in Congregationalist terms, including one covenant of grace differently administered under law and gospel. The 1689 Baptist confession (composed 1677, published 1689) confessed a covenant of grace in its own terms but dropped the one-covenant-under-two-administrations paragraphs: its ch. 7 says the covenant was revealed by farther steps until its full discovery in the New Testament and founded in the eternal transaction between Father and Son, and its baptism/church chapters restrict the sign and membership to professed believers, rejecting infant baptism. Presbyterian, Congregationalist, and Baptist formulations are paired in their own-confession terms, including their differing readings of circumcision, baptism, and covenant membership; the record does not referee subjects, signs, or polity.",
+    "timelineSet": "councils",
+    "title": "Savoy and 1689 Baptist Covenant Formulations (1658/1689)",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-savoy-1689-baptist-covenant-1658-1689-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-20-1-17",
+      "exod-31-12-18",
+      "lev-23-1-8",
+      "matt-12-1-14",
+      "mark-7-1-23"
+    ],
+    "citation": "Seventh-day Adventist (Sabbath adopted by Millerite Adventists from 1844; name adopted 1860, organised 1863), feast-keeping, and Messianic Jewish literature (modern movement emerging in the 1960s-1970s) from the 1800s to the present, described from each tradition own sources; no modern wording displayed. SortYear 1844 marks the Millerite-era Sabbath emergence within the scope range.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1800,
+      "latest": 2026,
+      "note": "Packet date label: 1800s- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "sabbath-feast-torah-observance-1800s",
+    "notes": "Split ruling flagged if Sabbath and Messianic nodes need separation (scope 6.2 node 13). Jewish and Messianic Jewish positions from own sources. AuthorIds []: diffuse living traditions. Candidates scope only. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Modern copyright literature summary-only, own-confession terms; Jewish and Messianic Jewish positions from own sources, never opponents' summaries; Split ruling flagged: Sabbath vs Messianic nodes Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-20-1-17, exod-31-12-18, lev-23-1-8, matt-12-1-14, mark-7-1-23. Packet sortYear 1844 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Sabbath command within Ten Words paired with seventh-day confession; scope only [packet reference: Exodus 20:1-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Sabbath as covenant sign element; scope only [packet reference: Exodus 31:12-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-31-12-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: appointed feasts element paired with feast-keeping confession; scope only [packet reference: Leviticus 23:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-23-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Sabbath mercy and lordship element paired with liberty answer; scope only [packet reference: Matthew 12:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-12-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: tradition, defilement, and foods element; scope only [packet reference: Mark 7:1-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mark-7-1-23"
+      }
+    ],
+    "primaryText": {
+      "citation": "Living traditions' own literature as named in the milestone summary; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Living traditions' own literature as named in the milestone summary; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern confessional literature is copyrighted and diffuse; summary-only in own-confession terms.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: Seventh-day, feast-keeping, and Messianic Jewish observance paired with Sunday/liberty confessions and Jewish own-source observance. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) From the 1800s onward, Seventh-day traditions confessed in their own terms that the seventh-day Sabbath of the Ten Words remains binding, feast-keeping groups added the appointed festivals, and Messianic Jewish congregations ordered Torah observance as Jewish covenant faithfulness together with faith in Jesus, each described from its own sources. Sunday-keeping, non-feast-keeping, and other Christian traditions answered in their own terms from resurrection, apostolic liberty, and new-covenant fulfilment, while Jewish traditions outside Messianic movements state Sabbath and festival observance from their own halakhic sources, not from Christian summaries. Observance labels are dated formulations; the record pairs the confessions and does not referee Sabbath, feasts, food, or circumcision.",
+    "timelineSet": "councils",
+    "title": "Sabbath, Feast, and Torah-Observance Controversies (1800s- )",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-sabbath-feast-torah-observance-1800s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-15-1-21",
+      "exod-19-1-8",
+      "law-covenants-jer-31-31-34",
+      "gal-3-19-29",
+      "law-covenants-eph-2-11-22"
+    ],
+    "citation": "John Nelson Darby writings (1830s onward) and C. I. Scofield, Scofield Reference Bible notes (1909; revised 1917), cited by locus only. The 1909/1917 notes are public domain by publication date; no excerpt was pinned and proofread in this batch, so no wording is displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1830,
+      "latest": 1909,
+      "note": "Packet date label: 1830s-1909 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "dispensational-formulations-1830s-1909",
+    "notes": "Paired dissent own-literature terms. Scofield 1909/1917 notes public domain by date; display still requires a pinned, proofread excerpt (none in this batch). AuthorIds []: stub candidates john-nelson-darby, c-i-scofield; none asserted. Candidates scope only. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Scofield 1909/1917 notes PD by date; no excerpt pinned/proofread, summary-only sustained; Paired dissent own-literature terms; no referee; D labels dated: dispensation as system term never projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-15-1-21, exod-19-1-8, law-covenants-jer-31-31-34, gal-3-19-29, law-covenants-eph-2-11-22.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Abrahamic promise element paired with Israel/church distinction; scope only [packet reference: Genesis 15:1-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-15-1-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Sinai holy-nation element paired with Mosaic-dispensation claim; scope only [packet reference: Exodus 19:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-19-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: new covenant parties element paired with timing/parties dispute; scope only [packet reference: Jeremiah 31:31-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-jer-31-31-34"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: guardian and promise element; scope only [packet reference: Galatians 3:19-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-19-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Gentiles near and one new humanity element paired with distinction claim; scope only [packet reference: Ephesians 2:11-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-eph-2-11-22"
+      }
+    ],
+    "primaryText": {
+      "citation": "Darby writings and Scofield Reference Bible (1909) cited by locus only; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Darby writings and Scofield Reference Bible (1909) cited by locus only; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: Darby writings and Scofield 1909/1917 notes are public domain by date, but no version-exact excerpt was pinned and proofread in this batch; summary-only sustained. Later Scofield revisions and modern dispensational literature remain copyrighted.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: dispensational periodisation and Israel/church distinction paired with covenant-theology dissent, each in own-literature terms. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Dispensational formulations, in their own literature's terms, ordered biblical history into successive dispensations or stewardships, distinguished Israel and the church as peoples with differing promises, and read the law as given to Israel under the Mosaic dispensation, with grace and the church age following. Covenant-theology and other critics answered in their own terms that one covenant of grace unites the administrations and that Israel/church distinctions are overstated. The periodisation and party labels are dated formulations, never projected back onto the passages; modern holders on each side are described from their own literature and the record does not referee Israel, church, or law.",
+    "timelineSet": "councils",
+    "title": "Dispensational Formulations (1830s-1909) - Darby and Scofield",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-dispensational-formulations-1830s-1909-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-15-1-21",
+      "law-covenants-jer-31-31-34",
+      "law-covenants-ezek-37-21-28",
+      "rom-10-4-13",
+      "gal-3-19-29"
+    ],
+    "citation": "Post-1948 literature on the state of Israel and supersessionism debates, and new-perspective literature (Sanders, Paul and Palestinian Judaism, 1977; Dunn new-perspective label, 1982), described from each position own literature; no modern wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1948,
+      "latest": 2026,
+      "note": "Packet date label: 1948- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-israel-church-law-1948",
+    "notes": "Split ruling flagged if Israel/church and new-perspective nodes need separation (scope 6.2 node 14). Jewish positions own-source. AuthorIds []: diffuse modern literature. Candidates scope only. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Modern copyright literature summary-only, own-literature terms; Jewish positions from own sources; Split ruling flagged: Israel/church vs new-perspective nodes Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-15-1-21, law-covenants-jer-31-31-34, law-covenants-ezek-37-21-28, rom-10-4-13, gal-3-19-29.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: land and offspring promise element paired with modern state reception; scope only [packet reference: Genesis 15:1-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-15-1-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: new covenant with house of Israel/Judah parties element; scope only [packet reference: Jeremiah 31:31-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-jer-31-31-34"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: one nation, everlasting covenant, and sanctuary element; scope only [packet reference: Ezekiel 37:21-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-ezek-37-21-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Christ and law, near word element paired with new-perspective dispute; scope only [packet reference: Romans 10:4-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-10-4-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: guardian, promise, and sons through faith element; scope only [packet reference: Galatians 3:19-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-19-29"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature as named in the milestone summary; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature as named in the milestone summary; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern literature is copyrighted; summary-only in own-literature terms.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: post-1948 Israel/church, supersessionism, and new-perspective literatures paired in own-literature terms. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) After 1948, Christian writers divided in their own literature over the theological significance of the modern state of Israel, over whether historic church teaching superseded or replaced Israel in God's covenants, and, from the 1970s, over the new-perspective reading of Paul, law, and covenant membership, which its holders present as recovering Second Temple Judaism from its own sources. Critics of each position answered in their own terms, defending continuity, fulfilment, or traditional readings of Paul and the law. Jewish writers state covenant and land claims from their own sources. Labels including supersessionism and new perspective are dated formulations; the record pairs the literature and never adjudicates state, covenant parties, or Paul.",
+    "timelineSet": "councils",
+    "title": "Modern Israel/Church and Law Controversies (1948- )",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-israel-church-law-1948-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "law-covenants-matt-5-17-20",
+      "gal-5-1-15",
+      "heb-8-1-13",
+      "gal-4-21-31",
+      "rom-13-8-10"
+    ],
+    "citation": "New Covenant Theology literature from the late 1970s-1980s onward (Zens, Reisinger and others; systematic statement Wells and Zaspel, 2002), described from its own literature; no modern wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1970,
+      "latest": 2026,
+      "note": "Packet date label: 1970s- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "new-covenant-theology-formulations-1970s",
+    "notes": "Paired with covenant and dispensational dissent, own-literature terms. AuthorIds []: diffuse modern movement. Candidates scope only. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Modern copyright literature summary-only, own-literature terms; Paired dissent: covenant and dispensational formulations, no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): law-covenants-matt-5-17-20, gal-5-1-15, heb-8-1-13, gal-4-21-31, rom-13-8-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: fulfil-not-abolish element paired with law-of-Christ claim; scope only [packet reference: Matthew 5:17-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-matt-5-17-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: freedom and faith working through love element; scope only [packet reference: Galatians 5:1-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-5-1-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: better covenant and obsolete first covenant element; scope only [packet reference: Hebrews 8:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-8-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: two covenants allegory element; scope only [packet reference: Galatians 4:21-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-4-21-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: love fulfilling the law element; scope only [packet reference: Romans 13:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-13-8-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern movement literature as named in the milestone summary; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Modern movement literature as named in the milestone summary; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern literature is copyrighted; summary-only in own-literature terms.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: New Covenant Theology law-of-Christ formulation paired with covenant-theology and dispensational dissent. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) New Covenant Theology, in its own literature's terms, taught that the Mosaic law as a covenant code ended with Christ, that believers live under the law of Christ in the new covenant, and that the Ten Words bind only as taken up into Christ's teaching, rejecting both the moral/ceremonial/civil sorting and dispensational periodisation. Covenant-theology and dispensational critics answered in their own terms, defending the moral law's perpetual obligation or the Israel/church distinction respectively. The movement label and law-of-Christ system are dated formulations, never projected back onto the passages; the record pairs the literature and does not referee the law's continuing authority.",
+    "timelineSet": "councils",
+    "title": "New Covenant Theology Formulations (1970s- ) - Law of Christ",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-new-covenant-theology-formulations-1970s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-20-1-17",
+      "deut-28-1-14",
+      "law-covenants-matt-5-17-20",
+      "rom-13-8-10"
+    ],
+    "citation": "Rousas John Rushdoony, The Institutes of Biblical Law (1973), Greg Bahnsen, Theonomy in Christian Ethics (1977), and later theonomy literature, described from their own literature; no modern wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1973,
+      "latest": 2026,
+      "note": "Packet date label: 1973- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "theonomy-christian-reconstruction-1973",
+    "notes": "Copyright summary-only per scope. Paired dissent own-literature terms. AuthorIds []: stub candidates rousas-john-rushdoony, greg-bahnsen; none asserted. Candidates scope only. Verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Modern copyright literature summary-only, own-literature terms; Paired dissent own-literature terms; no referee; D labels dated: theonomy/reconstruction never projected back Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-20-1-17, deut-28-1-14, law-covenants-matt-5-17-20, rom-13-8-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Ten Words element paired with civil-law programme; scope only [packet reference: Exodus 20:1-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-20-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: obedience blessings in the land element; scope only [packet reference: Deuteronomy 28:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-28-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: fulfil and least commandments element paired with standing-law claim; scope only [packet reference: Matthew 5:17-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "law-covenants-matt-5-17-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: love fulfilling the law element paired with critics' answer; scope only [packet reference: Romans 13:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-13-8-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Rushdoony (1973), Bahnsen, and later literature cited by locus only; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Rushdoony (1973), Bahnsen, and later literature cited by locus only; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern literature is copyrighted; summary-only in own-literature terms.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: theonomy civil-law formulation paired with covenant, dispensational, and other critics in own-literature terms. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Theonomy and Christian reconstruction, in their own literature's terms, taught that God's law, including its civil or judicial provisions in their general equity or standing detail, remains the binding standard for individuals and civil order unless the new covenant itself sets a provision aside. Critics across covenant, dispensational, and other traditions answered in their own terms that the judicial law expired with Israel's polity, that civil application requires the distinctions theonomy rejects, or that the programme confuses covenant administrations. The labels are dated formulations, never projected back onto Sinai or blessing/curse texts; the record pairs the literature and does not referee civil use of the law.",
+    "timelineSet": "councils",
+    "title": "Theonomy and Christian Reconstruction (1973- )",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-theonomy-christian-reconstruction-1973-001"
+    ]
+  }
+]

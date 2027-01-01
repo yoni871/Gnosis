@@ -1,0 +1,7 @@
+# Great Schism (1054) — East and West Rupture over Primacy and the Creed
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) The 1054 exchange formulated no new doctrine; it crystallized the ecclesiological rupture between Latin West and Greek East over Roman primacy and jurisdiction, the filioque addition to the creed, and differing practices (unleavened bread, clerical marriage, fasting), with each side anathematizing named persons and charges rather than, in form, whole churches. It did not decide a final, universally recognized date or mechanism of schism — communion frayed and was partially maintained in places long after — nor settle primacy or procession, which remain live East–West questions described here in each tradition's own terms. Dissenting parties, fairly: Cerularius and the Constantinopolitan synod held Rome had innovated in creed and practice and exceeded its authority; Humbert and the legates held the Greeks had cut the procession of the Spirit from the Son out of the creed and refused Roman primacy — the legates' charge treating the Latin form as original. Boundary: recorded for unity and schism (E8); the filioque as Trinitarian formulation is Trinity schism-of-1054, cross-referenced — distinct record, same event, different element.
+
+Citation: Humbert's bull of 16 July 1054 and Cerularius's synodal decree, in Will, Acta et Scripta (1861), docs VIII–X (Trinity packet precedent: summary-only); scope proposal §6.2 item 7.

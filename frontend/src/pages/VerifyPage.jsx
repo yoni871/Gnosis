@@ -35,7 +35,7 @@ export default function VerifyPage() {
         try {
             await verifyEmail(token);
             setStatus("success");
-        } catch (error) {
+        } catch {
             setStatus("invalid");
         }
     };
@@ -46,7 +46,7 @@ export default function VerifyPage() {
         try {
             await resendVerification(resendEmail);
             setResendStatus("sent");
-        } catch (error) {
+        } catch {
             setResendStatus("error");
         }
     };
@@ -129,7 +129,7 @@ export default function VerifyPage() {
                                     text-[12px]
                                     font-semibold
                                     tracking-wide
-                                    text-white
+                                    text-[var(--text-on-brand)]
                                     transition-all
                                     duration-200
                                     hover:bg-transparent
@@ -306,7 +306,7 @@ export default function VerifyPage() {
                                             text-[12px]
                                             font-semibold
                                             tracking-wide
-                                            text-white
+                                            text-[var(--text-on-brand)]
                                             transition-all
                                             duration-200
                                             hover:bg-transparent

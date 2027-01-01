@@ -1,0 +1,7 @@
+# Diocletian Persecution and the Traditores (303-305) - Surrender of the Scriptures
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Imperial edicts in 303 ordered Christian churches demolished and their Scriptures handed over for burning, under escalating penalties across the 303-304 edict sequence. Some clergy and laypeople surrendered books - the traditores, handers-over, in their critics' naming - while others hid copies, surrendered other writings, or suffered martyrdom rather than comply. After the persecution, North African churches divided over whether sacraments administered by traditores or by those ordained by them were valid, the Donatist controversy. For Scripture the episode shows the physical books treated by both persecutors and churches as the community's defining possession. It defined no canon or inspiration doctrine. Dissent in its own terms: Donatists presented themselves as the pure church of the martyrs refusing communion with traditores; their opponents held the church's holiness did not depend on the minister's purity. Boundary: surrender/recognition element here; church-purity element is Ecclesiology's - shared-node candidate.
+
+Citation: Lactantius, On the Deaths of the Persecutors, and Eusebius, Ecclesiastical History VIII and Martyrs of Palestine (public-domain translations in Ante-Nicene / Nicene and Post-Nicene Fathers). No English quoted in this batch.

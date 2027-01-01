@@ -1,8 +1,10 @@
 // Account-security notification emails for roadmap PR3.
 //
 // One email per security event that changes what can sign in to an
-// account: a first login from a new device, a password change, and a
-// two-factor authentication change (enrolled or removed). The email is
+// account: a first login from a new device, a password change, a
+// completed password reset, a two-factor authentication change
+// (enrolled or removed), and a passkey change (registered or
+// removed). The email is
 // the user's own notice — plain language, what happened and when, and
 // what to do if it was not them.
 //
@@ -30,13 +32,20 @@
 //
 // Wiring (see docs/AccountNotifications.md): the new-device email is
 // sent from services/loginDevices.js when login.new_device is
-// emitted. The password-change and MFA-change emails have templates
-// and a helper here, but no live call site yet — their features land
-// in Muse 3's PR8 (authenticated password change) and PR7 (TOTP),
-// which call notifyAccountSecurityEvent from the service function
-// that audits the matching kind. This module never re-emits
-// password_reset.completed: a password reset already notifies the
-// user through its own reset email.
+// emitted. The password-change, MFA enrol/remove, recovery-code, and
+// passkey register/remove emails are sent from the call sites that
+// audit the matching kind (routes/authRoutes.js change-password;
+// services/mfaService.js enrol, disable, regenerate, and
+// recovery-code login; routes/passkeyRoutes.js register-verify and
+// remove), immediately after the audit call and after the
+// transaction committed. The password-reset-completion email is sent
+// from routes/authRoutes.js reset-password, only after the reset
+// transaction committed and the password_reset.completed audit, and
+// is dispatched after the response (dispatchEmailAfterResponse) so
+// provider latency or failure can neither delay nor fail the reset;
+// invalid/expired-token paths return before that point and send
+// nothing. The reset-link email alone is not a completion notice:
+// it is sent when a reset is requested, not when one succeeds.
 
 const { validateEmailConfig } = require("../config/emailConfig");
 const { validateEmailAddress } = require("../utils/authValidation");
@@ -51,8 +60,13 @@ const { renderGnosisEmail } = require("../utils/emailTemplate");
 const NOTIFICATION_KINDS = Object.freeze({
     "login.new_device": "newDevice",
     "password.changed": "passwordChanged",
+    "password_reset.completed": "passwordResetCompleted",
     "mfa.enrolled": "mfaEnrolled",
     "mfa.removed": "mfaRemoved",
+    "recovery_code.used": "recoveryCodeUsed",
+    "recovery_codes.regenerated": "recoveryCodesRegenerated",
+    "passkey.registered": "passkeyRegistered",
+    "passkey.removed": "passkeyRemoved",
 });
 
 function formatWhen(when) {
@@ -98,6 +112,10 @@ function renderAccountSecurityEmail(kind, { when, frontendUrl } = {}) {
             heading = "Your Gnosis password was changed";
             intro = `Your Gnosis password was changed at ${at}. If you made this change, you don't need to do anything.`;
             break;
+        case "passwordResetCompleted":
+            heading = "Your Gnosis password was reset";
+            intro = `Your Gnosis password was reset at ${at}. All signed-in sessions were signed out. If you made this change, you don't need to do anything.`;
+            break;
         case "mfaEnrolled":
             heading = "Two-factor authentication was turned on for your Gnosis account";
             intro = `Two-factor authentication was turned on for your Gnosis account at ${at}. If you made this change, you don't need to do anything.`;
@@ -105,6 +123,22 @@ function renderAccountSecurityEmail(kind, { when, frontendUrl } = {}) {
         case "mfaRemoved":
             heading = "Two-factor authentication was turned off for your Gnosis account";
             intro = `Two-factor authentication was turned off for your Gnosis account at ${at}. Your account no longer asks for a second step when you sign in. If you made this change, you don't need to do anything.`;
+            break;
+        case "recoveryCodeUsed":
+            heading = "A recovery code was used on your Gnosis account";
+            intro = `A two-factor recovery code was used to sign in to your Gnosis account at ${at}. That code cannot be used again. If this was you, you don't need to do anything.`;
+            break;
+        case "recoveryCodesRegenerated":
+            heading = "New recovery codes were created for your Gnosis account";
+            intro = `A new set of two-factor recovery codes was created for your Gnosis account at ${at}. Your previous recovery codes no longer work. If you made this change, you don't need to do anything.`;
+            break;
+        case "passkeyRegistered":
+            heading = "A passkey was added to your Gnosis account";
+            intro = `A passkey was added to your Gnosis account at ${at}. It can now be used to sign in. If you made this change, you don't need to do anything.`;
+            break;
+        case "passkeyRemoved":
+            heading = "A passkey was removed from your Gnosis account";
+            intro = `A passkey was removed from your Gnosis account at ${at}. It can no longer be used to sign in, and your other signed-in sessions were signed out. If you made this change, you don't need to do anything.`;
             break;
         default:
             throw new Error("Unknown account notification kind.");

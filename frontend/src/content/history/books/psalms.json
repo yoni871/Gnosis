@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "bookNote": "Psalms 1–2 examines The Two Ways and the Anointed King as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-the-two-ways-and-the-anointed-king",
+      "kind": "category",
+      "narrativeOrder": 179
+    },
+    {
+      "bookNote": "Psalms 3–18 examines Davidic Prayers and Deliverance as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-davidic-prayers-and-deliverance",
+      "kind": "category",
+      "narrativeOrder": 180
+    },
+    {
+      "bookNote": "Psalms 19–24 examines Torah, Creation, and the King as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-torah-creation-and-the-king",
+      "kind": "category",
+      "narrativeOrder": 181
+    },
+    {
+      "bookNote": "Psalms 25–41 examines Penitence and Trust as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-penitence-and-trust",
+      "kind": "category",
+      "narrativeOrder": 182
+    },
+    {
+      "bookNote": "Psalms 42–52 examines Worship, Judgment, and Repentance as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-worship-judgment-and-repentance",
+      "kind": "category",
+      "narrativeOrder": 183
+    },
+    {
+      "bookNote": "Psalms 53–72 examines David's Laments and the Kingdom Psalm as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-davids-laments-and-the-kingdom-psalm",
+      "kind": "category",
+      "narrativeOrder": 184
+    },
+    {
+      "bookNote": "Psalms 73–89 examines Asaph and the Crisis as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-asaph-and-the-crisis",
+      "kind": "category",
+      "narrativeOrder": 185
+    },
+    {
+      "bookNote": "Psalms 90–106 examines Moses, Yahweh Reigns, and the History Psalms as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-moses-yahweh-reigns-and-the-history-psalms",
+      "kind": "category",
+      "narrativeOrder": 186
+    },
+    {
+      "bookNote": "Psalms 107–118 examines The Return and the Egyptian Hallel as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-the-return-and-the-egyptian-hallel",
+      "kind": "category",
+      "narrativeOrder": 187
+    },
+    {
+      "bookNote": "Psalm 119 examines The Torah Acrostic as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-the-torah-acrostic",
+      "kind": "category",
+      "narrativeOrder": 188
+    },
+    {
+      "bookNote": "Psalms 120–134 examines Songs of Ascents as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-songs-of-ascents",
+      "kind": "category",
+      "narrativeOrder": 189
+    },
+    {
+      "bookNote": "Psalms 135–150 examines Exile Remembered and Final Praise as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-psalms-exile-remembered-and-final-praise",
+      "kind": "category",
+      "narrativeOrder": 190
+    }
+  ],
+  "id": "psalms",
+  "introduction": "Psalms gathers Israel's prayers and songs across five books: the two ways and the anointed king, Davidic prayers and deliverance, Torah, creation, and the king; penitence and trust, worship, judgment, and repentance, David's laments and the kingdom psalm; Asaph and the crisis, Moses, Yahweh reigns, and the history psalms, the return and the Egyptian Hallel; the Torah acrostic, songs of ascents, and exile remembered and final praise. These twelve studies follow literary divisions; they do not claim twelve independently dated historical events. Archaeology, historical reconstruction, and later interpretation are distinguished from biblical testimony.",
+  "testament": "OT",
+  "title": "Psalms"
+}

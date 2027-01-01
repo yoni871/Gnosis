@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 
 // Explicit isolation also protects direct node --test invocations.
 process.env.GNOSIS_TEST_ISOLATION = "1";
-process.env.RATE_LIMIT_KEY_SECRET = "test-rate-limit-secret-synthetic-test-secret";
+process.env.RATE_LIMIT_KEY_SECRET = require('../helpers/syntheticSecrets').RATE_LIMIT_KEY_SECRET;
 process.env.ESV_API_KEY = "test-esv-key";
 process.env.API_BIBLE_KEY = "test-api-bible-key";
 process.env.API_BIBLE_NIV_ID = "test-niv-id";
@@ -82,6 +82,7 @@ class FakePool {
         if (sql.includes("INSERT INTO licensed_api_usage")) {
             const key = `${params[0]}:${params[1]}`;
             const calls = (this.usage.get(key) || 0) + 1;
+            if (calls > params[2]) return { rows: [] };
             this.usage.set(key, calls);
             return { rows: [{ calls }] };
         }
@@ -182,6 +183,57 @@ test("quota guard refuses a provider call once the budget is spent", async () =>
         /budget reached/
     );
     assert.equal(calls.count, 0);
+});
+
+test("distinct uncached chapters across service instances cannot spend the same last slot", async () => {
+    const pool = new FakePool();
+    const period = new Date().toISOString().slice(0, 10);
+    pool.usage.set(`esv:${period}`, 4499);
+    // A separately loaded module has its own in-flight map, like another
+    // serverless instance. Both instances share only the database pool.
+    const modulePath = require.resolve("../../src/services/licensed/licensedTranslations");
+    delete require.cache[modulePath];
+    const otherInstance = require(modulePath);
+    const query = pool.query.bind(pool);
+    let prechecks = 0;
+    let releasePrechecks;
+    const bothPrechecked = new Promise(resolve => { releasePrechecks = resolve; });
+    pool.query = async (sql, params) => {
+        if (!sql.includes("FROM licensed_api_usage")) return query(sql, params);
+        const result = await query(sql, params);
+        if (++prechecks === 2) releasePrechecks();
+        await bothPrechecked;
+        return result;
+    };
+    const { fetchImpl, calls } = fakeFetchFactory("[1] Verse one.");
+    const options = { pool, fetchImpl, rateLimitSecret: "test-rate-limit-secret" };
+    const outcomes = await Promise.allSettled([
+        getLicensedChapter(ESV_ROW, "Psalms", 40, "203.0.113.7", options),
+        otherInstance.getLicensedChapter(ESV_ROW, "Psalms", 41, "203.0.113.8", options),
+    ]);
+    assert.equal(outcomes.filter(outcome => outcome.status === "fulfilled").length, 1);
+    assert.equal(outcomes.filter(outcome => outcome.status === "rejected" && /budget reached/.test(outcome.reason.message)).length, 1);
+    assert.equal(calls.count, 1);
+    assert.equal(prechecks, 2);
+    assert.equal(pool.usage.get(`esv:${period}`), 4500);
+    otherInstance.clearInFlightForTests();
+});
+
+test("a failed provider request retains its reservation", async () => {
+    const pool = new FakePool();
+    const period = new Date().toISOString().slice(0, 10);
+    pool.usage.set(`esv:${period}`, 4499);
+    let calls = 0;
+    await assert.rejects(getLicensedChapter(ESV_ROW, "Psalms", 42, "203.0.113.7", {
+        pool, rateLimitSecret: "test-rate-limit-secret",
+        fetchImpl: async () => { calls += 1; throw new Error("network outcome unknown"); },
+    }));
+    assert.equal(pool.usage.get(`esv:${period}`), 4500);
+    await assert.rejects(getLicensedChapter(ESV_ROW, "Psalms", 43, "203.0.113.8", {
+        pool, rateLimitSecret: "test-rate-limit-secret",
+        fetchImpl: async () => { calls += 1; throw new Error("must not be reached"); },
+    }), /budget reached/);
+    assert.equal(calls, 1);
 });
 
 test("per-visitor limit refuses the 31st uncached fetch in an hour", async () => {

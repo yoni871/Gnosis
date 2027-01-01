@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "bookNote": "Job 1–2 examines Job Tested as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-job-tested",
+      "kind": "category",
+      "narrativeOrder": 169
+    },
+    {
+      "bookNote": "Job 3 examines Job Curses His Day as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-job-curses-his-day",
+      "kind": "category",
+      "narrativeOrder": 170
+    },
+    {
+      "bookNote": "Job 4–14 examines The First Debate as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-the-first-debate",
+      "kind": "category",
+      "narrativeOrder": 171
+    },
+    {
+      "bookNote": "Job 15–21 examines The Second Debate as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-the-second-debate",
+      "kind": "category",
+      "narrativeOrder": 172
+    },
+    {
+      "bookNote": "Job 22–26 examines The Third Debate as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-the-third-debate",
+      "kind": "category",
+      "narrativeOrder": 173
+    },
+    {
+      "bookNote": "Job 27–28 examines Job's Parable and the Wisdom Poem as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jobs-parable-and-the-wisdom-poem",
+      "kind": "category",
+      "narrativeOrder": 174
+    },
+    {
+      "bookNote": "Job 29–31 examines Job's Final Oath as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jobs-final-oath",
+      "kind": "category",
+      "narrativeOrder": 175
+    },
+    {
+      "bookNote": "Job 32–37 examines Elihu Speaks as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-elihu-speaks",
+      "kind": "category",
+      "narrativeOrder": 176
+    },
+    {
+      "bookNote": "Job 38–42 examines God Speaks from the Whirlwind as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-god-speaks-from-the-whirlwind",
+      "kind": "category",
+      "narrativeOrder": 177
+    },
+    {
+      "bookNote": "Job 42 examines Job Restored as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-job-restored",
+      "kind": "category",
+      "narrativeOrder": 178
+    }
+  ],
+  "id": "job",
+  "introduction": "Job records Job tested, and Job curses his day; the first debate, and the second debate; the third debate, and Job's parable and the wisdom poem; Job's final oath, and Elihu speaks; God speaks from the whirlwind, and Job restored. These ten studies follow literary divisions; they do not claim ten independently dated historical events. Archaeology, historical reconstruction, and later interpretation are distinguished from biblical testimony.",
+  "testament": "OT",
+  "title": "Job"
+}

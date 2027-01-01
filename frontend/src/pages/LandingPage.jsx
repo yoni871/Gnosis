@@ -7,10 +7,10 @@ import { Link } from "react-router-dom";
 import Seo from "../components/Seo";
 import LandingHeader from "../components/LandingHeader";
 import LandingFooter from "../components/LandingFooter";
-import LandingExplore from "../components/LandingExplore";
-import LandingPurpose from "../components/LandingPurpose";
-import LandingBibleCommentary from "../components/LandingBibleCommentary";
-import LandingBeyondText from "../components/LandingBeyondText";
+import LandingStudyShowcase from "../components/LandingStudyShowcase";
+import LandingWhyGnosis from "../components/LandingWhyGnosis";
+import ShowcaseScrollLink from "../components/ShowcaseScrollLink";
+import ArchitecturalBackdrop from "../components/ArchitecturalBackdrop";
 import {
     LANDING_TITLE,
     LANDING_DESCRIPTION,
@@ -26,32 +26,12 @@ import "./LandingHero.css";
 // warm sandstone, cream, burgundy, deep charcoal, literary serif
 // headings, clean sans-serif body.
 //
-// The hero image is supplied by Yonatan (a Gemini-generated desert
-// sunset scene with a laptop and a phone showing the study interface)
-// and is used exactly as supplied: no compositing, no screen
-// replacement, no retouching — only delivery resizing (see
-// frontend/public/images/landing/sunset-hero-images/README.md). No
-// heading, paragraph, button, navigation, or logo is baked into the
-// image; all of that is real semantic HTML below.
+// The CSS parchment scene is visible; the image asset remains available for
+// social previews through the page metadata.
+// Headings, actions, and navigation remain semantic HTML below.
 
-const STUDY_DESTINATION = "/bible/Genesis/1";
-
-const HERO_BASE = "/images/landing/sunset-hero-images/hero";
-const HERO_WIDTH = 1672;
-const HERO_HEIGHT = 941;
 const HERO_ALT =
     "A laptop and a phone showing the Gnosis Bible study app, resting on desert sand at sunset";
-
-function scrollToHowItWorks(event) {
-    // Preserve normal anchor behavior for modified clicks and URL/history.
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
-    const target = document.getElementById("how-it-works");
-    if (!target?.scrollIntoView) return;
-    event.preventDefault();
-    if (window.location.hash !== "#how-it-works") window.history.pushState(null, "", "#how-it-works");
-    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    target.scrollIntoView({ behavior: reduce ? "instant" : "smooth", block: "start" });
-}
 
 export default function LandingPage() {
     const pageRef = useRef(null);
@@ -69,8 +49,6 @@ export default function LandingPage() {
 
     return (
         <div className="public-page landing-page" ref={pageRef}>
-            <link rel="preload" href="/fonts/hero/cormorant-garamond-latin-600.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-            <link rel="preload" href="/fonts/hero/inter-latin-variable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
             <Seo
                 title={LANDING_TITLE}
                 description={LANDING_DESCRIPTION}
@@ -91,49 +69,21 @@ export default function LandingPage() {
                 }}
             />
 
-            <LandingHeader hero />
+            <LandingHeader hero showExploreAction />
             <main id="landing-main" tabIndex={-1}>
                 <div className="landing-hero-shell">
                     <div className="landing-hero-media">
-                        <div
-                            className="landing-hero-scrim"
-                            aria-hidden="true"
-                        />
-                        <picture>
-                            <source
-                                type="image/webp"
-                                srcSet={`${HERO_BASE}-480.webp 480w, ${HERO_BASE}-800.webp 800w, ${HERO_BASE}-1280.webp 1280w, ${HERO_BASE}-1672.webp 1672w`}
-                                sizes="(max-width: 1199px) max(178svh, 100vw), 100vw"
-                            />
-                            <source
-                                type="image/jpeg"
-                                srcSet={`${HERO_BASE}-480.jpg 480w, ${HERO_BASE}-800.jpg 800w, ${HERO_BASE}-1280.jpg 1280w, ${HERO_BASE}-1672.jpg 1672w`}
-                                sizes="(max-width: 1199px) max(178svh, 100vw), 100vw"
-                            />
-                            <img
-                                className="landing-hero-img"
-                                src={`${HERO_BASE}-1280.jpg`}
-                                srcSet={`${HERO_BASE}-480.jpg 480w, ${HERO_BASE}-800.jpg 800w, ${HERO_BASE}-1280.jpg 1280w, ${HERO_BASE}-1672.jpg 1672w`}
-                                sizes="(max-width: 1199px) max(178svh, 100vw), 100vw"
-                                width={HERO_WIDTH}
-                                height={HERO_HEIGHT}
-                                fetchPriority="high"
-                                decoding="async"
-                                alt={HERO_ALT}
-                            />
-                        </picture>
                     </div>
                     <section className="landing-hero" aria-labelledby="landing-hero-heading">
                         <div className="landing-hero-copy">
-                            <p className="public-eyebrow">SCRIPTURE • THEOLOGY • HISTORY</p>
+                            <p className="public-eyebrow">SCRIPTURE · THEOLOGY · HISTORY</p>
                             <h1 id="landing-hero-heading">
-                                <span>Explore Scripture.</span>{" "}
-                                <span>Discover Its Depth.</span>
+                                <span>Study Scripture.</span>{" "}
+                                <span><em>Understand it deeply.</em></span>
                             </h1>
                             <p>
-                                Discover the richness of Scripture, explore the wisdom
-                                of Christian thinkers, and grow in your understanding
-                                of God's Word.
+                                Explore the depth of God's Word through biblical history,
+                                theological study, and centuries of Christian commentary.
                             </p>
                             <div className="landing-hero-ctas">
                                 {savedState ? (
@@ -149,29 +99,20 @@ export default function LandingPage() {
                                         </span>
                                     </Link>
                                 ) : (
-                                    <Link
-                                        to={STUDY_DESTINATION}
+                                    <ShowcaseScrollLink
                                         className="landing-btn landing-btn-primary landing-btn-large"
                                     >
-                                        Start Exploring →
-                                    </Link>
+                                        Explore Scripture ↗
+                                    </ShowcaseScrollLink>
                                 )}
-                                <a
-                                    href="#how-it-works"
-                                    onClick={scrollToHowItWorks}
-                                    className="landing-btn landing-btn-secondary landing-btn-large"
-                                >
-                                    See How It Works
-                                </a>
                             </div>
                         </div>
+                        <p className="landing-hero-invitation">AN INVITATION TO DEEPER STUDY ↓</p>
                     </section>
                 </div>
-                <LandingPurpose />
-                <LandingBibleCommentary />
-                <LandingBeyondText />
-
-                <LandingExplore />
+                <ArchitecturalBackdrop />
+                <LandingStudyShowcase />
+                <LandingWhyGnosis />
             </main>
 
             <LandingFooter />

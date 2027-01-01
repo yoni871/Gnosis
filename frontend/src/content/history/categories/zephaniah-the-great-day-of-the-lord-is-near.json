@@ -1,0 +1,268 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating within Josiah's reign, and the chapter's relation to Josiah's reform, are unsettled, and the Scythian hypothesis with them. The superscription presents the word in the days of Josiah, and the chapter names no invader and no datable event. The Wikipedia *Book of Zephaniah* article reports some scholars placing the words early in Josiah's reign (640–609 BC) before his reforms of 622 BC took full effect, and others arguing that some portion of the book is postmonarchic, later than 586 BC. Ellicott assigns composition to 641–630 BC, before the iconoclasm he dates to 630 BC, answering the later-date arguments from the remnant of Baal in 1:4, the king's sons in 1:8, and the law's phrases; Barnes likewise puts the prophecy probably before the twelfth year of Josiah, which he dates to 630 BC, with the law found in the eighteenth year, 624 BC; Henry leaves both ends of the reign open, Zephaniah either influencing the reformation begun in Josiah's twelfth year or prophesying toward the latter end amid relapse. Barnes, Ellicott, Henry, and the Wikipedia *Book of Zephaniah* article do not agree on the reform's year or the reign's. The Scythian hypothesis, that a Scythian incursion toward Egypt supplied the unnamed instrument of judgment, is recorded and rejected by both Barnes and Ellicott: Barnes argues from Herodotus that the Scythians passed through Philistia unharming and were no object of fear to the Jews, and Ellicott that the only recorded southern mischief is a temple plundered at Ascalon by stragglers; the Wikipedia *Book of Zephaniah* article does not argue it. Before the reform, amid it, after it, and later editing of earlier material all remain in play. The date remains unknown.",
+      "evidence": "King James text of the range; positions from the Wikipedia *Book of Zephaniah* article, Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The superscription presents the prophet, a four-generation genealogy, and the reign, and nothing else chronological: \"The word of the LORD which came unto Zephaniah the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hizkiah, in the days of Josiah the son of Amon, king of Judah.\" The superscription spells the last ancestor Hizkiah and gives him no royal title.",
+      "evidence": "King James text of the range.",
+      "id": "clm-zephaniah-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether Hizkiah is King Hezekiah, making Zephaniah of the royal family, is debated, and the text itself does not claim it. The Wikipedia *Book of Zephaniah* article notes that Abraham ibn Ezra interpreted the name as King Hezekiah, though that is not a claim advanced in the text, and that all that is known of Zephaniah comes from within the text. Ellicott records Jerome and Aben Ezra followed by many modern commentators, argues the pedigree stopping at Hezekiah favours a well-known individual, the missing royal title being no objection and Manasseh's fifty-five years accounting for the generations, and concludes royal descent is quite possible, not certain. Barnes holds it likely the last named was someone remarkable and not impossible that Zephaniah was the king's descendant contemporary with Josiah; Henry holds the name probably refers to Hezekiah king of Judah. On the father's name, the Wikipedia *Book of Zephaniah* article reports that Cushi means Cushite or Ethiopian, that some have concluded Zephaniah was dark-skinned or African, and that Ehud Ben Zvi maintains it must be understood as a personal name rather than an indicator of nationality. Neither identification is settled.",
+      "evidence": "King James text of the range; positions from the Wikipedia *Book of Zephaniah* article, Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-01-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the book is one Josianic composition or a core expanded by later hands is debated. The Wikipedia *Book of Zephaniah* article reports some scholars arguing the book was probably composed during Josiah's reign, others holding that an original core of oracles was expanded and edited in exilic or later times, and no external evidence directly associating composition with a prophet named Zephaniah. Barnes treats the prophecy as one whole, its date prefixed by Zephaniah himself and, in his judgment, undisputed, the fullness of the descent implying personal knowledge that soon fades. Ellicott treats the composition as a single work of 641–630 BC whose diction is laden with older Scripture. Unity, growth, and the share of any later editing remain open among Barnes, Ellicott, and the Wikipedia *Book of Zephaniah* article.",
+      "evidence": "King James text of the range; positions from the Wikipedia *Book of Zephaniah* article, Barnes, and Ellicott.",
+      "id": "clm-zephaniah-01-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The oracle opens with a universal consuming before it names Judah: \"I will utterly consume all things from off the land, saith the LORD.\" \"I will consume man and beast; I will consume the fowls of the heaven, and the fishes of the sea, and the stumbling blocks with the wicked: and I will cut off man from off the land, saith the LORD.\" The Wikipedia *Book of Zephaniah* article reads the order of creatures as the opposite of the creation order, signifying an undoing of creation, with the face-of-the-earth phrase hearkening back to the flood narrative; Ellicott likewise finds a reminiscence of the flood's destruction, the fishes of the sea substituted for the creeping things, and Barnes reads the language of creation and deluge as a destruction commensurate with that creation.",
+      "evidence": "King James text of the range; readings from the Wikipedia *Book of Zephaniah* article, Barnes, and Ellicott.",
+      "id": "clm-zephaniah-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The hand is stretched upon Judah and Jerusalem against named idolatries: \"I will also stretch out mine hand upon Judah, and upon all the inhabitants of Jerusalem; and I will cut off the remnant of Baal from this place, and the name of the Chemarims with the priests;\" \"And them that worship the host of heaven upon the housetops;\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zephaniah-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"and them that worship and that swear by the LORD, and that swear by Malcham;\" Who or what Malcham is divides the readings. Barnes reads the word as better rendered their king, most probably Moloch, the Ammonite abomination whose high place Josiah defiled, so that the swearers owned God as king in words and the idol by deeds. Ellicott allows a combination of their king and the name Moloch or Molech in the title, notes Malcham elsewhere as an Ammonite deity probably identical with Moloch, and records the further supposition of the planet Saturn. Henry reads the verse as halting between Jehovah and Moloch, swearing to the Lord and to Malcham both. A divine name, a title meaning their king, and the two combined all remain in play among Barnes, Ellicott, and Henry.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, and Henry, no licensed-translation wording reproduced.",
+      "id": "clm-zephaniah-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The sentence reaches from open idolatry to indifference: \"And them that are turned back from the LORD; and those that have not sought the LORD, nor enquired for him.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zephaniah-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Hold thy peace at the presence of the Lord GOD: for the day of the LORD is at hand: for the LORD hath prepared a sacrifice, he hath bid his guests.\" The guests are not named, and who they are is read more than one way. Ellicott takes them as the foreign nations selected as ministers of chastisement, invited to banquet upon God's apostate people, the figure probably borrowed from Isaiah's sacrifice; Barnes takes them as the instruments of God's displeasure, consecrated to the work, so that those who had made offerings to other gods become the sacrifice; Henry names the Chaldeans as the prepared and invited guests who would glut themselves with slaughter and plunder. The text names no nation, and the guests' identity remains a reading in Barnes, Ellicott, and Henry, not a name the verse supplies.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"And it shall come to pass in the day of the LORD's sacrifice, that I will punish the princes, and the king's children, and all such as are clothed with strange apparel.\" Whose children are meant is disputed. Ellicott argues that on an early dating Josiah's sons Jehoahaz and Jehoiakim were mere children who could hardly have provoked the sentence, and prefers the king's brothers or uncles, other princes of the blood royal; Barnes allows brothers or uncles of Josiah, and also that God declares no rank exempt, knowing Josiah's sons would be punished for their sins; Henry reads the royal family generally, princes and king's children reckoned with for pride and foreign fashion. The strange apparel is read by Barnes, Ellicott, and Henry alike as foreign dress imitated in apostasy from the nation's appointed distinction.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"In the same day also will I punish all those that leap on the threshold, which fill their masters' houses with violence and deceit.\" What leaping on the threshold is divides the readings. Ellicott judges it probably the usage of the Philistine temples of Dagon, leaping over the threshold on entering the idol's temple and filling it with offerings gained by fraud and oppression, while recording the other interpretation, plunder and unjust acquisition alone, the leap a sudden rushing into houses to steal. Barnes rejects the Dagon custom on language, history, and context — the idiom is leaping on, not over — and reads the same persons as plunderers enriching their masters by violence and fraud. Henry likewise reads invading neighbours' rights, entering houses by force and seizing possessions. Idolatrous rite and violent housebreaking both remain in play among Barnes, Ellicott, and Henry.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, and Henry, no licensed-translation wording reproduced.",
+      "id": "clm-zephaniah-01-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The alarm runs through the city's quarters to its merchants: \"And it shall come to pass in that day, saith the LORD, that there shall be the noise of a cry from the fish gate, and an howling from the second, and a great crashing from the hills.\" \"Howl, ye inhabitants of Maktesh, for all the merchant people are cut down; all they that bear silver are cut off.\" Barnes and Ellicott place the fish gate on the city's north side, the second as the new or lower city, and the hills as Zion and Moriah; Maktesh, literally the mortar, is read by Barnes, Ellicott, and Henry as a hollow quarter of the city, in Ellicott's judgment perhaps the Tyropoeon valley, its merchant people literally the people of Canaan, a standing phrase for traders.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-01-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The search reaches the settled and secure, and their sentence is futility: \"And it shall come to pass at that time, that I will search Jerusalem with candles, and punish the men that are settled on their lees: that say in their heart, The LORD will not do good, neither will he do evil.\" \"Therefore their goods shall become a booty, and their houses a desolation: they shall also build houses, but not inhabit them; and they shall plant vineyards, but not drink the wine thereof.\" The lees image is read alike by Barnes, Ellicott, and Henry from wine grown harsh standing too long on its sediment: men stiffened and stagnated in undisturbed prosperity, who from having known no change deny that God acts in the world at all.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, and Henry, no licensed-translation wording reproduced.",
+      "id": "clm-zephaniah-01-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "The day is announced as near and hastening, and its voice itself makes the mighty cry: \"The great day of the LORD is near, it is near, and hasteth greatly, even the voice of the day of the LORD: the mighty man shall cry there bitterly.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zephaniah-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "The day is characterised in piled pairs, wrath and darkness and alarm together: \"That day is a day of wrath, a day of trouble and distress, a day of wasteness and desolation, a day of darkness and gloominess, a day of clouds and thick darkness,\" \"A day of the trumpet and alarm against the fenced cities, and against the high towers.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zephaniah-01-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "The chapter closes with distress, blindness, and wealth that cannot deliver: \"And I will bring distress upon men, that they shall walk like blind men, because they have sinned against the LORD: and their blood shall be poured out as dust, and their flesh as the dung.\" \"Neither their silver nor their gold shall be able to deliver them in the day of the LORD's wrath; but the whole land shall be devoured by the fire of his jealousy: for he shall make even a speedy riddance of all them that dwell in the land.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zephaniah-01-016"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "The day-of-wrath words have a dated liturgical afterlife: the Wikipedia *Book of Zephaniah* article reports that Zephaniah served as a major inspiration for the medieval Catholic hymn Dies Irae, whose title and opening words are from the Vulgate translation of Zephaniah 1:15–16. The hymn's authorship and precise date are not given in that report.",
+      "evidence": "Positions from the Wikipedia *Book of Zephaniah* article.",
+      "id": "clm-zephaniah-01-017"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether any New Testament writer quotes Zephaniah 1 directly is unknown. Barnes and Ellicott each note a possible reminiscence of the stumbling blocks of 1:3 in Matthew 13:41, Ellicott with a perhaps, and neither Barnes, Ellicott, Henry, nor the Wikipedia *Book of Zephaniah* article states a direct quotation or its absence.",
+      "evidence": "Barnes, Ellicott, Henry, and the Wikipedia *Book of Zephaniah* article. The direct-quotation question is not settled by the sources named.",
+      "id": "clm-zephaniah-01-018"
+    }
+  ],
+  "connections": [
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 1,
+      "id": "conn-zephaniah-01-001",
+      "note": "2 Kings 22:1 reads, \"Josiah was eight years old when he began to reign, and he reigned thirty and one years in Jerusalem. And his mother's name was Jedidah, the daughter of Adaiah of Boscath.\". The child king and long reign stand behind the dating arguments over Zephaniah 1:1, whether the words fall before, amid, or after his reform. The verse does not date Zephaniah.",
+      "startChapter": 22,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "debated",
+      "endChapter": 23,
+      "endVerse": 3,
+      "id": "conn-zephaniah-01-002",
+      "note": "2 Kings 23:3 reads, \"And the king stood by a pillar, and made a covenant before the LORD, to walk after the LORD, and to keep his commandments and his testimonies and his statutes with all their heart and all their soul, to perform the words of this covenant that were written in this book. And all the people stood to the covenant.\". The covenant renewal is the reform moment beside which Zephaniah 1 is placed early, amid, or late by Barnes, Ellicott, Henry, and the Wikipedia *Book of Zephaniah* article. Which side of it the chapter falls on is debated.",
+      "startChapter": 23,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 4,
+      "id": "conn-zephaniah-01-003",
+      "note": "2 Kings 23:4 reads, \"And the king commanded Hilkiah the high priest, and the priests of the second order, and the keepers of the door, to bring forth out of the temple of the LORD all the vessels that were made for Baal, and for the grove, and for all the host of heaven: and he burned them without Jerusalem in the fields of Kidron, and carried the ashes of them unto Bethel.\". Its Baal and host-of-heaven vessels stand beside the remnant of Baal and the housetop worship sentenced in Zephaniah 1:4–5. The pairing does not settle whether Zephaniah wrote before or after the removal.",
+      "startChapter": 23,
+      "startVerse": 4,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 5,
+      "id": "conn-zephaniah-01-004",
+      "note": "2 Kings 23:5 reads, \"And he put down the idolatrous priests, whom the kings of Judah had ordained to burn incense in the high places in the cities of Judah, and in the places round about Jerusalem; them also that burned incense unto Baal, to the sun, and to the moon, and to the planets, and to all the host of heaven.\". Ellicott identifies these idolatrous priests with the Chemarims of Zephaniah 1:4, and Henry reads the same word in both places. The identification is a reading in Ellicott and Henry, and the verse does not date Zephaniah.",
+      "startChapter": 23,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 12,
+      "id": "conn-zephaniah-01-005",
+      "note": "Isaiah 2:12 reads, \"For the day of the LORD of hosts shall be upon every one that is proud and lofty, and upon every one that is lifted up; and he shall be brought low:\". Its day upon the proud stands beside the great day of Zephaniah 1:14 falling first on princes and the king's children. Shared day-of-the-LORD language is not a quotation in either direction and dates neither passage.",
+      "startChapter": 2,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 1,
+      "id": "conn-zephaniah-01-006",
+      "note": "Joel 2:1 reads, \"Blow ye the trumpet in Zion, and sound an alarm in my holy mountain: let all the inhabitants of the land tremble: for the day of the LORD cometh, for it is nigh at hand;\". Its day nigh at hand and trumpet alarm stand beside the day at hand in Zephaniah 1:7 and the trumpet and alarm of 1:16. Barnes reads Zephaniah as renewing Joel's language; the direction and date of the borrowing are not settled by the shared words.",
+      "startChapter": 2,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 2,
+      "id": "conn-zephaniah-01-007",
+      "note": "Joel 2:2 reads, \"A day of darkness and of gloominess, a day of clouds and of thick darkness, as the morning spread upon the mountains: a great people and a strong; there hath not been ever the like, neither shall be any more after it, even to the years of many generations.\". Its darkness and gloominess, clouds and thick darkness stand in Zephaniah 1:15 in close shared wording. Barnes reads Zephaniah as accumulating Joel's words of terror; which passage is original is not settled.",
+      "startChapter": 2,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 11,
+      "id": "conn-zephaniah-01-008",
+      "note": "Joel 2:11 reads, \"And the LORD shall utter his voice before his army: for his camp is very great: for he is strong that executeth his word: for the day of the LORD is great and very terrible; and who can abide it?\". Its great and very terrible day and the LORD's voice stand beside the great day near and hastening and its voice in Zephaniah 1:14. The shared language does not amount to a full quotation and does not date Zephaniah.",
+      "startChapter": 2,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 18,
+      "id": "conn-zephaniah-01-009",
+      "note": "Amos 5:18 reads, \"Woe unto you that desire the day of the LORD! to what end is it for you? the day of the LORD is darkness, and not light.\". Its day of darkness stands behind the darkness and gloominess of Zephaniah 1:15, and the Wikipedia *Book of Zephaniah* article traces the day-of-the-LORD tradition from its first appearance in Amos, developed in Zephaniah more consistently than in any other prophetic book. The tradition's path between the two is not traced verse by verse.",
+      "startChapter": 5,
+      "startVerse": 18,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Zephaniah 1:1–18",
+    "note": "The superscription presents the word in the days of Josiah son of Amon, king of Judah, and the chapter names no invader and no datable event; dating within the reign, the relation to Josiah's reform, and the Scythian hypothesis are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "zephaniah",
+  "fullRange": {
+    "book": "Zephaniah",
+    "bookId": "zephaniah",
+    "endChapter": 1,
+    "endVerse": 18,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-zephaniah-the-great-day-of-the-lord-is-near",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Zephaniah",
+    "bookId": "zephaniah",
+    "endChapter": 1,
+    "endVerse": 18,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Category ZE01 (narrativeOrder 287) built from dossier 01_the-great-day-of-the-lord-is-near.md. 18 claims (6 established / 3 probable / 7 debated / 1 unknown / 1 traditional), 9 connection objects from 9 rows under exact-target splitting (8 probable, 1 debated preserved), coverage Zephaniah 1:1-18 (18 verses). primaryScripture Zephaniah 1:1-18 is the full range; fullRange 1:1-18. Sources 5, appendix-cited only, in first-citation order. Range text and Mechon Mamre numbering cited as the registered Mechon Mamre Zephaniah entry; the other-book King James key (6 appendix sites) stripped with no registry citation, prose already naming Amos, Joel, and Isaiah, with minimal descriptive attribution added at the 2 Kings Josiah sites (Ancient World word delta recorded in the build log). Dating and the reform relation, Hizkiah, unity, Malcham, the sacrifice guests, the king's children, and threshold-leaping preserved debated, never settled; direct New Testament quotation held unknown; the day-of-wrath liturgical afterlife traditional reception only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-zephaniah-masoretic-text",
+    "source-wikipedia-book-of-zephaniah",
+    "source-barnes-notes-zephaniah",
+    "source-ellicott-commentary-zephaniah",
+    "source-henry-commentary-zephaniah"
+  ],
+  "status": "published",
+  "title": "The Great Day of the LORD Is Near",
+  "topics": []
+}

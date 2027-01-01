@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and integrity remain debated, and no date is assigned. The letter presents Paul as its author and, in the close, Tertius as the one who wrote the epistle and Phebe as commended to the readers. Wikipedia's article reports a scholarly consensus that Paul wrote Romans, most probably at Corinth in the house of Gaius with Tertius as amanuensis, a majority dating in late 55/early 56 or late 56/early 57, some support for early 55 and early 58, and an earlier challenge at 51/52 or 54/55; it also reports that versions with only the first fourteen or fifteen chapters circulated early, strong indirect evidence for a fourteen-chapter recension in the west until the mid-fourth century, arguments that chapter 16 is a separate letter possibly to Ephesus, and Harry Gamble's conclusion that the sixteen-chapter form is likely earlier. Barnes, on 11:1, reads the chapter as an objection answered in five movements ending in Israel's return; Ellicott divides it into limitations, compensations, and consolations closed by a doxology; Henry's concise exposition reads a chosen remnant, Gentiles grafted in, and a future receiving of the Jews. None of those readings settles authorship or date. Consensus, place, and date therefore remain reported positions rather than settled facts, integrity remains debated, and no date is assigned.",
+      "evidence": "The authorship, dating, and integrity positions reported in the Wikipedia article and the commentary readings cited.",
+      "id": "clm-romans-07-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Hath God cast away his people? God forbid: the writer is himself an Israelite, of Abraham's seed and Benjamin's tribe, and God has not cast away his people which he foreknew, as the scripture of Elias shows. \"I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.\" \"God hath not cast away his people which he foreknew. Wot ye not what the scripture saith of Elias? how he maketh intercession to God against Israel, saying,\" Cast away probably means rejected or put off, and foreknew carries more than bare foresight in both older readings, though they press it differently: Barnes takes foreknew as a previous purpose or plan, so that the mass being cast off would not break a promise to those purposed to be God's people; Ellicott warns that foreknew must not be pressed into absolute indefectibility of favour, taking it as God's choice of Israel as his peculiar people whom he will not readily disown. Henry reads a chosen remnant kept according to the election of grace.",
+      "evidence": "The King James wording of Romans 11:1-2. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-romans-07-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, Elias complains that the prophets are killed, the altars digged down, he is left alone and his life sought; the answer reserves seven thousand who have not bowed the knee to Baal, and even so at this present time there is a remnant according to the election of grace. \"Lord, they have killed thy prophets, and digged down thine altars; and I am left alone, and they seek my life.\" \"But what saith the answer of God unto him? I have reserved to myself seven thousand men, who have not bowed the knee to the image of Baal.\" \"Even so then at this present time also there is a remnant according to the election of grace.\"",
+      "evidence": "The King James wording of Romans 11:3-5.",
+      "id": "clm-romans-07-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] If by grace, then no more of works, otherwise grace is no more grace; Israel has not obtained what he seeks, the election has obtained it, and the rest were blinded. \"And if by grace, then is it no more of works: otherwise grace is no more grace. But if it be of works, then is it no more grace: otherwise work is no more work.\" \"What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded.\" Election, grace, works, and hardening remain debated: Ellicott takes grace and works as really excluding each other, the remnant owing its preservation to spontaneous divine grace rather than merit, the mass trusting its own works and left to judicial blindness, and blinded as better rendered hardened; Henry takes election of grace as excluding works performed or foreseen, salvation being of grace or of debt and not a blend. Whether election here names a remnant within Israel, the nation as a whole, or individual believers, and how hardening relates to human unbelief, remains debated and is not settled by either gloss.",
+      "evidence": "The King James wording of Romans 11:6-7. Commentary gloss from Ellicott and Henry on these verses.",
+      "id": "clm-romans-07-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As it is written, God has given them the spirit of slumber, eyes that they should not see and ears that they should not hear, unto this day; and David says, let their table be a snare and trap and stumblingblock and recompence, their eyes darkened and their back bowed down alway. \"(According as it is written, God hath given them the spirit of slumber, eyes that they should not see, and ears that they should not hear;) unto this day.\" \"And David saith, Let their table be made a snare, and a trap, and a stumblingblock, and a recompence unto them:\" \"Let their eyes be darkened, that they may not see, and bow down their back alway.\" The quotations' sources and referents remain debated: Ellicott takes the slumber saying as a free combination of Isaiah and Deuteronomy passages, the psalm as probably not David's own composition with David standing for the Psalms, its words against the psalmist's persecutors here applied to unbelieving Israel, and some wording added or altered from the forms he compares; Henry takes David as foretelling by the Spirit the judgments on the Jews, such prayers being prophecy rather than personal anger. Original referent and the force of the application remain debated.",
+      "evidence": "The King James wording of Romans 11:8-10. Commentary gloss from Ellicott and Henry on these verses.",
+      "id": "clm-romans-07-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Have they stumbled that they should fall? God forbid: through their fall salvation is come to the Gentiles, to provoke them to jealousy; if their fall is the riches of the world and their diminishing the riches of the Gentiles, how much more their fulness? \"I say then, Have they stumbled that they should fall? God forbid: but rather through their fall salvation is come unto the Gentiles, for to provoke them to jealousy.\" \"Now if the fall of them be the riches of the world, and the diminishing of them the riches of the Gentiles; how much more their fulness?\" Fall, diminishing, and fulness remain debated: Barnes takes the stumbling as not a final, irrecoverable fall: the fall is the occasion of riches to the Gentiles at 11:11–12, not its purpose, and at 11:19–20 the branches were broken off for unbelief, not in order to admit the Gentiles; Ellicott takes diminishing as reduction to a small remnant and fulness as the full complement restored, every Jew a member of the Messianic kingdom with none missing; Henry takes the future receiving as a change resembling a general resurrection of the dead in sin. Whether fulness is numerical completeness, national restoration, or fullness of blessing, and when, remains debated.",
+      "evidence": "The King James wording of Romans 11:11-12. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-romans-07-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, the writer speaks to Gentiles as apostle of the Gentiles, magnifying his office to provoke his own flesh to emulation and save some of them; if the casting away of them is the reconciling of the world, their receiving shall be life from the dead. \"For I speak to you Gentiles, inasmuch as I am the apostle of the Gentiles, I magnify mine office:\" \"If by any means I may provoke to emulation them which are my flesh, and might save some of them.\" \"For if the casting away of them be the reconciling of the world, what shall the receiving of them be, but life from the dead?\"",
+      "evidence": "The King James wording of Romans 11:13-15.",
+      "id": "clm-romans-07-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "If the firstfruit is holy, the lump is holy, and if the root is holy, so are the branches; some branches are broken off and the wild olive is graffed in among them, partaking of the root and fatness, and must not boast against the branches, for the root bears it, not it the root. \"For if the firstfruit be holy, the lump is also holy: and if the root be holy, so are the branches.\" \"And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree;\" \"Boast not against the branches. But if thou boast, thou bearest not the root, but the root thee.\" Firstfruit, root, and branches probably carry the patriarchal origin of the people into the present argument: Ellicott takes the firstfruit from the consecrated portion of dough, the forefathers as first recipients of the promise, and Gentile privilege as derived rather than original, held conditionally on faith; Henry takes Abraham as the root of the church, Jews as its branches until national rejection, and Gentiles grafted in by free grace with a warning against self-confidence. Whom the root finally names remains a matter of interpretation, not assertion.",
+      "evidence": "The King James wording of Romans 11:16-18. Commentary gloss from Ellicott and Henry on these verses.",
+      "id": "clm-romans-07-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Thou wilt say, the branches were broken off that I might be graffed in: because of unbelief they were broken off and thou standest by faith; be not highminded but fear, for if God spared not the natural branches, take heed lest he spare not thee; behold goodness and severity, severity on them which fell and goodness toward thee if thou continue in his goodness, otherwise thou also shalt be cut off. \"Thou wilt say then, The branches were broken off, that I might be graffed in.\" \"Well; because of unbelief they were broken off, and thou standest by faith. Be not highminded, but fear:\" \"For if God spared not the natural branches, take heed lest he also spare not thee.\" \"Behold therefore the goodness and severity of God: on them which fell, severity; but toward thee, goodness, if thou continue in his goodness: otherwise thou also shalt be cut off.\" Continuance and cutting off remain debated: Ellicott takes the Gentile position as not absolutely secured, held on the tenure of faith, with the relation of goodness and severity able to reverse; Henry takes standing as by faith only, kept in a justified state by a faith that works by love, with pride and unbelief forfeiting privilege; Wikipedia reports Catholic interpretation appealing to 11:22 for the possibility of losing justification by turning from cooperation with the Holy Spirit, beside Protestant readings of assurance from chapters 5–8. Whether the warning addresses individuals, Gentile churches corporately, or both remains debated.",
+      "evidence": "The King James wording of Romans 11:19-22. Commentary gloss from Wikipedia, Ellicott, and Henry on these verses.",
+      "id": "clm-romans-07-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They also, if they abide not still in unbelief, shall be graffed in, for God is able to graff them in again; if the wild olive was graffed contrary to nature into a good olive tree, how much more shall the natural branches be graffed into their own olive tree? \"And they also, if they abide not still in unbelief, shall be graffed in: for God is able to graff them in again.\" \"For if thou wert cut out of the olive tree which is wild by nature, and wert graffed contrary to nature into a good olive tree: how much more shall these, which be the natural branches, be graffed into their own olive tree?\" Graffed in again probably turns on the removal of unbelief rather than a second root: Barnes takes unbelief as the sole cause of rejection, so its removal allows restoration, God having both power to restore and no utter bond to reject for ever; Ellicott takes the covenant made originally with the Jew as a guarantee of restoration if unbelief is dismissed; Henry takes restoration as less improbable, in the course of things, than the call of the Gentiles. The manner and timing remain unstated.",
+      "evidence": "The King James wording of Romans 11:23-24. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-romans-07-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] I would not have you ignorant of this mystery, lest ye be wise in your own conceits, that blindness in part is happened to Israel until the fulness of the Gentiles be come in; and so all Israel shall be saved, as it is written, there shall come out of Sion the Deliverer and turn away ungodliness from Jacob, for this is my covenant unto them when I shall take away their sins. \"For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in.\" \"And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob:\" \"For this is my covenant unto them, when I shall take away their sins.\" All Israel, fulness of the Gentiles, and the covenant quotation remain debated and unsettled: Barnes takes all Israel as the Jews as a people recovered in the great mass, not every Jew of every age and not clearly every individual then living, the time concealed, fulness as great numbers of Gentiles converted with Jewish conversion intermingled rather than strictly after, and the covenant words as joining Isaiah with an abridged Jeremiah promise, without requiring a personal reappearance or restoration to the land; Ellicott takes blindness as hardness in part, fulness as the complete number of Gentiles, Israel's turn following that ingathering, out of Sion as varying from the forms he compares, and the covenant clause as drawn from another Isaiah passage; Henry takes the Jews as brought to believe in Christ, one sheep-fold with the Gentiles, not restored to priesthood, temple, and ceremonies; Wikipedia summarises chapters 9–11 as hoping all Israelites will realise the truth and Israel chosen again when it sets aside unbelief. Who all Israel finally includes, whether and so is temporal or modal, and what form restoration takes remain debated.",
+      "evidence": "The King James wording of Romans 11:25-27. Commentary gloss from Wikipedia, Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-romans-07-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As concerning the gospel they are enemies for your sakes, but as touching the election they are beloved for the fathers' sakes; for the gifts and calling of God are without repentance. \"As concerning the gospel, they are enemies for your sakes: but as touching the election, they are beloved for the fathers' sakes.\" \"For the gifts and calling of God are without repentance.\" Enemies, beloved, election, and without repentance remain debated: Barnes takes enemies as opposed to God and cast off in respect of the gospel, beloved as still regarded with purposes of mercy for the fathers' covenant sake, election here as the fathers' and nation's rather than external privilege, and the security as no ground for carelessness; Ellicott takes estrangement as making room for Gentiles without abrogating God's original choice, and without repentance as not to be revoked, withdrawn, or regretted; Henry takes them as enemies through rejecting the gospel yet favoured for their pious fathers, God's love to the fathers remembered when his time comes. How present enmity and irrevocable calling hold together remains debated.",
+      "evidence": "The King James wording of Romans 11:28-29. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-romans-07-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As ye in times past have not believed God yet have obtained mercy through their unbelief, even so these also now have not believed, that through your mercy they also may obtain mercy; for God hath concluded them all in unbelief, that he might have mercy upon all. \"For as ye in times past have not believed God, yet have now obtained mercy through their unbelief:\" \"Even so have these also now not believed, that through your mercy they also may obtain mercy.\" \"For God hath concluded them all in unbelief, that he might have mercy upon all.\" Mercy upon all remains debated: Ellicott takes not believed as better disobeyed, the sight of Gentile admission as a stimulus to Jewish renewal, and the conclusion as a merciful object ending in reunion, one flock under one shepherd; Henry takes those who find mercy as bound to seek mercy for others, the final mercy and blessed restoration showing God's patience and love. Whether all is every individual without exception, Jew and Gentile as groups, or all who believe remains debated and is not settled.",
+      "evidence": "The King James wording of Romans 11:30-32. Commentary gloss from Ellicott and Henry on these verses.",
+      "id": "clm-romans-07-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, the argument closes in praise: O the depth of the riches both of the wisdom and knowledge of God, his judgments unsearchable and his ways past finding out; who has known the mind of the Lord or been his counsellor, or first given to him to be recompensed again? For of him, through him, and to him are all things, to whom be glory for ever. Amen. \"O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are his judgments, and his ways past finding out!\" \"For who hath known the mind of the Lord? or who hath been his counsellor?\" \"Or who hath first given to him, and it shall be recompensed unto him again?\" \"For of him, and through him, and to him, are all things: to whom be glory for ever. Amen.\" The praise as presented is claimed as stated; whether this doxology closed the letter as sent, and how it relates to the integrity questions around the letter's ending, remains debated.",
+      "evidence": "The King James wording of Romans 11:33-36.",
+      "id": "clm-romans-07-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Philippians",
+      "bookId": "philippians",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 5,
+      "id": "conn-romans-07-001",
+      "note": "“Circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, an Hebrew of the Hebrews; as touching the law, a Pharisee;” Of the stock of Israel, of the tribe of Benjamin, beside an Israelite of the seed of Abraham, of the tribe of Benjamin in Romans 11:1. Limits: parallel self-description only; the Philippians list continues to circumcision and Pharisee, which Romans 11 does not repeat here.",
+      "startChapter": 3,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 10,
+      "id": "conn-romans-07-002",
+      "note": "“And he said, I have been very jealous for the LORD God of hosts: for the children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets with the sword; and I, even I only, am left; and they seek my life, to take it away.” I only am left and they seek my life, beside they have killed thy prophets, digged down thine altars, I am left alone in Romans 11:3. Limits: quotation as presented only; wording and order differ, and whether the complaint describes the whole nation or the prophets remains debated.",
+      "startChapter": 19,
+      "startVerse": 10,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-romans-07-003",
+      "note": "“Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal, and every mouth which hath not kissed him.” Seven thousand in Israel whose knees have not bowed unto Baal, beside seven thousand men who have not bowed the knee to the image of Baal in Romans 11:4. Limits: the target adds every mouth which hath not kissed him, Romans adds image, and whether seven thousand is exact or a round number remains debated.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 29,
+      "endVerse": 4,
+      "id": "conn-romans-07-004",
+      "note": "“Yet the LORD hath not given you an heart to perceive, and eyes to see, and ears to hear, unto this day.” Eyes to see and ears to hear not given unto this day, beside eyes that they should not see and ears that they should not hear unto this day in Romans 11:8. Limits: one strand of a combined quotation only; the target speaks of heart, eyes, and ears in Moses' address, and original referent remains debated.",
+      "startChapter": 29,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 29,
+      "endVerse": 10,
+      "id": "conn-romans-07-005",
+      "note": "“For the LORD hath poured out upon you the spirit of deep sleep, and hath closed your eyes: the prophets and your rulers, the seers hath he covered.” The spirit of deep sleep poured out and eyes closed, beside the spirit of slumber and eyes that they should not see in Romans 11:8. Limits: one strand of a combined quotation only; prophets, rulers, and seers in the target have no counterpart in Romans, and original referent remains debated.",
+      "startChapter": 29,
+      "startVerse": 10,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 69,
+      "endVerse": 22,
+      "id": "conn-romans-07-006",
+      "note": "“Let their table become a snare before them: and that which should have been for their welfare, let it become a trap.” Let their table become a snare and that which should have been for their welfare a trap, beside let their table be made a snare, and a trap, and a stumblingblock, and a recompence in Romans 11:9. Limits: stumblingblock and recompence have no exact counterpart in the target, and whether the psalm first names David's persecutors or a later people remains debated.",
+      "startChapter": 69,
+      "startVerse": 22,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 69,
+      "endVerse": 23,
+      "id": "conn-romans-07-007",
+      "note": "“Let their eyes be darkened, that they see not; and make their loins continually to shake.” Let their eyes be darkened that they see not, beside let their eyes be darkened that they may not see in Romans 11:10. Limits: the target continues with loins continually to shake where Romans has bow down their back alway, and original referent remains debated.",
+      "startChapter": 69,
+      "startVerse": 23,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 32,
+      "endVerse": 21,
+      "id": "conn-romans-07-008",
+      "note": "“They have moved me to jealousy with that which is not God; they have provoked me to anger with their vanities: and I will move them to jealousy with those which are not a people; I will provoke them to anger with a foolish nation.” I will move them to jealousy with those which are not a people, beside salvation come unto the Gentiles to provoke them to jealousy in Romans 11:11. Limits: thematic quotation background only; Romans 11 does not quote the verse in full, and who the foolish nation first names remains debated.",
+      "startChapter": 32,
+      "startVerse": 21,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 20,
+      "id": "conn-romans-07-009",
+      "note": "“Ye shall offer up a cake of the first of your dough for an heave offering: as ye do the heave offering of the threshingfloor, so shall ye heave it.” A cake of the first of your dough for an heave offering, beside if the firstfruit be holy the lump is also holy in Romans 11:16. Limits: thematic firstfruit background only; no quotation is claimed, and whether firstfruit here names patriarchs, remnant, or Christ remains a matter of interpretation, and the target's original referent and setting remain debated and are not settled by this use.",
+      "startChapter": 15,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 59,
+      "endVerse": 20,
+      "id": "conn-romans-07-010",
+      "note": "“And the Redeemer shall come to Zion, and unto them that turn from transgression in Jacob, saith the LORD.” The Redeemer shall come to Zion and unto them that turn from transgression in Jacob, beside there shall come out of Sion the Deliverer and shall turn away ungodliness from Jacob in Romans 11:26. Limits: to Zion and out of Sion differ, who turns from ungodliness differs in agency, and original referent remains debated.",
+      "startChapter": 59,
+      "startVerse": 20,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 59,
+      "endVerse": 21,
+      "id": "conn-romans-07-011",
+      "note": "“As for me, this is my covenant with them, saith the LORD; My spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed's seed, saith the LORD, from henceforth and for ever.” This is my covenant with them, beside this is my covenant unto them in Romans 11:27. Limits: the target continues with spirit and words in the mouth and seed for ever, Romans continues when I shall take away their sins, and the join between sources remains debated.",
+      "startChapter": 59,
+      "startVerse": 21,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 27,
+      "endVerse": 9,
+      "id": "conn-romans-07-012",
+      "note": "“By this therefore shall the iniquity of Jacob be purged; and this is all the fruit to take away his sin; when he maketh all the stones of the altar as chalkstones that are beaten in sunder, the groves and images shall not stand up.” The iniquity of Jacob purged and this is all the fruit to take away his sin, beside my covenant unto them when I shall take away their sins in Romans 11:27. Limits: a possible strand of the combined covenant saying only; altar stones, groves, and images in the target have no counterpart in Romans, and the source join remains debated.",
+      "startChapter": 27,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 31,
+      "endVerse": 33,
+      "id": "conn-romans-07-013",
+      "note": "“But this shall be the covenant that I will make with the house of Israel; After those days, saith the LORD, I will put my law in their inward parts, and write it in their hearts; and will be their God, and they shall be my people.” The covenant made with the house of Israel, law in inward parts and written in hearts, beside this is my covenant unto them in Romans 11:27. Limits: a possible strand of the combined covenant saying only; Romans names neither law nor hearts here, and how the new covenant relates to Israel and Gentiles remains debated.",
+      "startChapter": 31,
+      "startVerse": 33,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 31,
+      "endVerse": 34,
+      "id": "conn-romans-07-014",
+      "note": "“And they shall teach no more every man his neighbour, and every man his brother, saying, Know the LORD: for they shall all know me, from the least of them unto the greatest of them, saith the LORD: for I will forgive their iniquity, and I will remember their sin no more.” I will forgive their iniquity and remember their sin no more, beside when I shall take away their sins in Romans 11:27. Limits: a possible strand of the combined covenant saying only; teaching neighbour and brother in the target has no counterpart in Romans, and the source join remains debated.",
+      "startChapter": 31,
+      "startVerse": 34,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 40,
+      "endVerse": 13,
+      "id": "conn-romans-07-015",
+      "note": "“Who hath directed the Spirit of the LORD, or being his counsellor hath taught him?” Who hath directed the Spirit of the LORD, or being his counsellor hath taught him, beside who hath known the mind of the Lord or been his counsellor in Romans 11:34. Limits: mind and Spirit differ in wording, and whether the question first answers exile despair or a general doctrine of God remains debated.",
+      "startChapter": 40,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "debated",
+      "endChapter": 41,
+      "endVerse": 11,
+      "id": "conn-romans-07-016",
+      "note": "“Who hath prevented me, that I should repay him? whatsoever is under the whole heaven is mine.” Who hath prevented me that I should repay him, beside who hath first given to him and it shall be recompensed unto him again in Romans 11:35. Limits: thematic parallel only; the target continues whatsoever is under the whole heaven is mine inside the Leviathan speech, and a direct quotation is not claimed as settled.",
+      "startChapter": 41,
+      "startVerse": 11,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Romans 11:1–36",
+    "note": "Authorship as presented, date, destination, and the letter's integrity are debated; no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "romans",
+  "fullRange": {
+    "book": "Romans",
+    "bookId": "romans",
+    "endChapter": 11,
+    "endVerse": 36,
+    "startChapter": 11,
+    "startVerse": 1
+  },
+  "id": "category-romans-hath-god-cast-away-his-people",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Romans",
+    "bookId": "romans",
+    "endChapter": 11,
+    "endVerse": 36,
+    "startChapter": 11,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category RM07 (narrativeOrder 378) built from the approved Romans dossier for Romans 11:1-36. 14 claims (3 established / 3 probable / 8 debated), 16 connection objects from 16 rows, each a single exact target (2 probable, 14 debated preserved), coverage Romans 11:1-36 (36 verses). primaryScripture Romans 11:1-36 is the full range. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (21 appendix sites) stripped with no registry citation; descriptive attribution inserted at 20 sites (Philippians, 1 Kings, Deuteronomy, Isaiah, the psalm, Numbers, Jeremiah, and Job), prose already naming its quotations generically at 1 site. Authorship as presented, date, destination, and integrity, grace against works and the election obtaining while the rest were blinded, slumber, snare, and darkened eyes, stumbling, fall, jealousy, and fulness, branches broken off, continuance, and cutting off, blindness in part, the fulness of the Gentiles, and all Israel, enemies and beloved with gifts without repentance, mercy through unbelief and all concluded in unbelief, and every quotation's original referent per site preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-romans",
+    "source-wikipedia-epistle-to-the-romans",
+    "source-barnes-notes-romans",
+    "source-ellicott-commentary-romans",
+    "source-henry-commentary-romans"
+  ],
+  "status": "published",
+  "title": "Hath God Cast Away His People",
+  "topics": []
+}

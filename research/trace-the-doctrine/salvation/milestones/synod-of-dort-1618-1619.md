@@ -1,0 +1,5 @@
+# Synod of Dort (1618–1619) — Canons on the Five Heads
+
+Status: editorially-approved. Integrated from the verified Salvation content packet (2026-12-25/26).
+
+(D) Dort answered the Remonstrance head by head: election is God's unchangeable purpose, of mere grace, to choose a certain number from fallen humanity to redemption in Christ, not founded on foreseen faith or holiness; Christ's death is of infinite worth and abundantly sufficient for the whole world, while its saving efficacy extends to the elect; fallen people cannot convert themselves, and regeneration/conversion is God's work through Word and Spirit, not a mere moral suasion leaving the decisive act to free will; and those God effectually calls he preserves so they neither totally nor finally fall away. It did not adopt the later five-point TULIP acronym or order, did not settle supra- versus infralapsarian ordering, and expressly denied that election doctrine licenses carnal security. Dissenting party: the Remonstrants, whose five articles were rejected and whose ministers were deposed; Arminian churches and later Wesleyan traditions continue the dissent.

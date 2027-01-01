@@ -10,6 +10,7 @@ import ThemeContext from "../../context/ThemeContext";
 import useClickOutside from "../../hooks/useClickOutside";
 import AuthContext from "../../context/AuthContext";
 import AuthActions from "./AuthActions";
+import ReaderExplore from "./ReaderExplore";
 
 export default function MobileMenu({ showSearch, variant, translation }) {
     const menuButtonRef = useRef(null);
@@ -25,8 +26,11 @@ export default function MobileMenu({ showSearch, variant, translation }) {
         setIsMobileProfileOpen(false);
     });
 
-    const handleLogout = () => {
-        logout();
+    const handleLogout = (event) => {
+        if (logout() === false) {
+            event.preventDefault();
+            return;
+        }
         setIsMobileProfileOpen(false);
         setIsMenuOpen(false);
     };
@@ -80,7 +84,15 @@ export default function MobileMenu({ showSearch, variant, translation }) {
                     </div>
                 )}
 
-                
+                {variant === "default" && (
+                    <ReaderExplore
+                        mobile
+                        onNavigate={() => {
+                            setIsMenuOpen(false);
+                            setIsMobileProfileOpen(false);
+                        }}
+                    />
+                )}
 
                 <button
                     className="
@@ -121,7 +133,7 @@ export default function MobileMenu({ showSearch, variant, translation }) {
                                 rounded-full
                                 bg-[var(--color-brand)]
                                 text-xs font-bold
-                                text-white
+                                text-[var(--text-on-brand)]
                             ">
                                 {`${user.first_name[0]}${user.last_name[0]}`}
                             </div>
@@ -188,6 +200,25 @@ export default function MobileMenu({ showSearch, variant, translation }) {
                                     hover:bg-[var(--hover-bg)]
                                 ">
                                     Settings
+                                </Link>
+
+                                <Link
+                                    to="/sessions"
+                                    onClick={() => {
+                                        setIsMobileProfileOpen(false);
+                                        setIsMenuOpen(false);
+                                    }}
+                                    className="
+                                        flex w-full
+                                        rounded-md
+                                        px-2 py-2
+                                        text-left
+                                        text-sm
+                                        text-[var(--text-primary)]
+                                        hover:bg-[var(--hover-bg)]
+                                    "
+                                >
+                                    Sessions &amp; password
                                 </Link>
 
                                 <Link 

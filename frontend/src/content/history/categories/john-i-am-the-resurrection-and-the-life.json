@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, synoptic relations, and the place of the Lazarus sign are unsettled. The text names no author. Wikipedia's article reports traditional attribution to John the Apostle, first found in Irenaeus, beside no consensus on the beloved disciple and a plurality opting for John the Elder, a scholarly consensus dating the writing to 90–100, seven signs culminating in the raising of Lazarus, that raising not paralleled in the synoptics, and disagreement over whether John knew or used the Synoptics or stands in parallel autonomous tradition. Barnes and Henry's chapter summary, by contrast, explain the raising's absence from the other evangelists by Lazarus still living and the danger or humility of recording it, and treat it as a signal proof of mission. Neither the author, the date, the direction of synoptic relation, nor the sign's historical standing is settled here, and no date is assigned.",
+      "evidence": "Positions paraphrased from Wikipedia, Barnes, Henry as read.",
+      "id": "clm-john-07-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Lazarus of Bethany, the town of Mary and her sister Martha, is sick; Mary is identified as she which anointed the Lord and wiped his feet with her hair; the sisters send, Lord, behold, he whom thou lovest is sick. \"Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.\" \"(It was that Mary which anointed the Lord with ointment, and wiped his feet with her hair, whose brother Lazarus was sick.)\" \"Therefore his sisters sent unto him, saying, Lord, behold, he whom thou lovest is sick.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-07-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "This sickness is not unto death, but for the glory of God, that the Son of God might be glorified thereby; Jesus loved Martha, and her sister, and Lazarus, yet abode two days still in the same place where he was. The delay probably belongs to the sign's appointed hour rather than indifference: Barnes takes not unto death as not remaining under death and the two days as leaving no doubt Lazarus was dead, Ellicott connects the delay with hours marked out for the work and Lazarus living when the word was spoken, and Henry reads love itself as the reason for lingering, to try the sisters and do more than cure a sickness. \"When Jesus heard that, he said, This sickness is not unto death, but for the glory of God, that the Son of God might be glorified thereby.\" \"Now Jesus loved Martha, and her sister, and Lazarus.\" \"When he had heard therefore that he was sick, he abode two days still in the same place where he was.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, Henry as read.",
+      "id": "clm-john-07-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Let us go into Judaea again, though the Jews of late sought to stone thee; are there not twelve hours in the day, and he that walketh in the day stumbleth not, while he that walketh in the night stumbleth, because there is no light in him. The twelve hours probably denote an allotted time for the work before night comes: Barnes takes the day divided from sunrise to sunset and a remnant of appointed life still left for labour, and Ellicott takes the natural day's sure limits applied to the day of his life and work. \"Then after that saith he to his disciples, Let us go into Judaea again.\" \"His disciples say unto him, Master, the Jews of late sought to stone thee; and goest thou thither again?\" \"Jesus answered, Are there not twelve hours in the day? If any man walk in the day, he stumbleth not, because he seeth the light of this world.\" \"But if a man walk in the night, he stumbleth, because there is no light in him.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Our friend Lazarus sleepeth, but I go, that I may awake him out of sleep; the disciples take rest in sleep, Jesus says plainly, Lazarus is dead, and is glad he was not there, to the intent ye may believe; Thomas, called Didymus, says, Let us also go, that we may die with him. Sleep probably names death as not final, and Thomas probably speaks of dying with Jesus: Barnes glosses sleep as intimating an awaking and takes die with him, probably more correctly, of Jesus, while Ellicott notes sleep as a favourable symptom in sickness and Thomas as following in darkest apprehension yet devoted love. \"These things said he: and after that he saith unto them, Our friend Lazarus sleepeth; but I go, that I may awake him out of sleep.\" \"Then said his disciples, Lord, if he sleep, he shall do well.\" \"Howbeit Jesus spake of his death: but they thought that he had spoken of taking of rest in sleep.\" \"Then said Jesus unto them plainly, Lazarus is dead.\" \"And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless let us go unto him.\" \"Then said Thomas, which is called Didymus, unto his fellowdisciples, Let us also go, that we may die with him.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When Jesus came, Lazarus had lain in the grave four days already; Bethany was nigh unto Jerusalem, about fifteen furlongs off, and many of the Jews came to Martha and Mary, to comfort them concerning their brother. Fifteen furlongs is probably not much short of two miles, accounting for the comforters: Barnes and Ellicott both gloss the distance so, Ellicott adding mourning customs of weeping and lamentation and the family as one of position. \"Then when Jesus came, he found that he had lain in the grave four days already.\" \"Now Bethany was nigh unto Jerusalem, about fifteen furlongs off:\" \"And many of the Jews came to Martha and Mary, to comfort them concerning their brother.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Martha, as soon as she heard that Jesus was coming, went and met him, but Mary sat still in the house; Martha says, Lord, if thou hadst been here, my brother had not died, but I know, that even now, whatsoever thou wilt ask of God, God will give it thee. \"Then Martha, as soon as she heard that Jesus was coming, went and met him: but Mary sat still in the house.\" \"Then said Martha unto Jesus, Lord, if thou hadst been here, my brother had not died.\" \"But I know, that even now, whatsoever thou wilt ask of God, God will give it thee.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-07-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Thy brother shall rise again; Martha knows he shall rise again in the resurrection at the last day; Jesus says, I am the resurrection, and the life, he that believeth in me, though he were dead, yet shall he live, and whosoever liveth and believeth in me shall never die; Martha confesses, thou art the Christ, the Son of God, which should come into the world. The saying probably brings resurrection from a distant event into a present person: Ellicott takes resurrection as his person and actually present, not simply at the last day, Barnes takes I am the resurrection as author or cause of it with power to raise now, and Henry, on 11:25–33, takes Martha's confession as the ground on which she believes the promise. \"Jesus saith unto her, Thy brother shall rise again.\" \"Martha saith unto him, I know that he shall rise again in the resurrection at the last day.\" \"Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:\" \"And whosoever liveth and believeth in me shall never die. Believest thou this?\" \"She saith unto him, Yea, Lord: I believe that thou art the Christ, the Son of God, which should come into the world.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, Henry as read.",
+      "id": "clm-john-07-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Martha called Mary her sister secretly, saying, The Master is come, and calleth for thee; Mary arose quickly and came to him where Martha met him, the Jews which were with her following and saying, She goeth unto the grave to weep there; Mary fell down at his feet, saying, Lord, if thou hadst been here, my brother had not died. \"And when she had so said, she went her way, and called Mary her sister secretly, saying, The Master is come, and calleth for thee.\" \"As soon as she heard that, she arose quickly, and came unto him.\" \"Now Jesus was not yet come into the town, but was in that place where Martha met him.\" \"The Jews then which were with her in the house, and comforted her, when they saw Mary, that she rose up hastily and went out, followed her, saying, She goeth unto the grave to weep there.\" \"Then when Mary was come where Jesus was, and saw him, she fell down at his feet, saying unto him, Lord, if thou hadst been here, my brother had not died.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-07-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When Jesus saw her weeping, and the Jews also weeping which came with her, he groaned in the spirit, and was troubled, and said, Where have ye laid him; Jesus wept; the Jews say, Behold how he loved him, and some, Could not this man, which opened the eyes of the blind, have caused that even this man should not have died. The groaning probably joins sympathy with indignation, and the weeping calm tears rather than lamentation: Ellicott takes the word as vehement agitation and righteous indignation beside hypocritical comfort, with a different word for Jesus wept, while Barnes takes the groaning as deep internal grief and the tears as tender friendship and sympathy. \"When Jesus therefore saw her weeping, and the Jews also weeping which came with her, he groaned in the spirit, and was troubled,\" \"And said, Where have ye laid him? They said unto him, Lord, come and see.\" \"Jesus wept.\" \"Then said the Jews, Behold how he loved him!\" \"And some of them said, Could not this man, which opened the eyes of the blind, have caused that even this man should not have died?\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus again groaning in himself cometh to the grave, a cave with a stone upon it; take ye away the stone, though Martha says, by this time he stinketh, for he hath been dead four days; if thou wouldest believe, thou shouldest see the glory of God; the stone is taken away, thanks are given that the people may believe thou hast sent me, he cried, Lazarus, come forth, and he that was dead came forth bound hand and foot with graveclothes, his face bound about with a napkin: Loose him, and let him go. What this sign is and why it stands here alone is unsettled in the readings: Wikipedia reports seven signs culminating in this raising, the incident not paralleled in the synoptics, and in John the arrest triggered by it rather than by a temple cleansing, with signs-source and independence questions debated; Barnes argues the four days, witnesses, and openness leave no possibility of deception and prove divine mission; Henry's chapter summary calls it an illustrious miracle and earnest of Christ's own resurrection, recorded only by this evangelist; Ellicott treats it as a sign leading beyond restored life to the truth that he is the Resurrection and the Life. The presentation is recorded exactly; its historical and compositional standing is not settled. \"Jesus therefore again groaning in himself cometh to the grave. It was a cave, and a stone lay upon it.\" \"Jesus said, Take ye away the stone. Martha, the sister of him that was dead, saith unto him, Lord, by this time he stinketh: for he hath been dead four days.\" \"Jesus saith unto her, Said I not unto thee, that, if thou wouldest believe, thou shouldest see the glory of God?\" \"Then they took away the stone from the place where the dead was laid. And Jesus lifted up his eyes, and said, Father, I thank thee that thou hast heard me.\" \"And I knew that thou hearest me always: but because of the people which stand by I said it, that they may believe that thou hast sent me.\" \"And when he thus had spoken, he cried with a loud voice, Lazarus, come forth.\" \"And he that was dead came forth, bound hand and foot with graveclothes: and his face was bound about with a napkin. Jesus saith unto them, Loose him, and let him go.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, Henry as read.",
+      "id": "clm-john-07-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Many of the Jews which came to Mary, and had seen the things which Jesus did, believed on him, but some of them went their ways to the Pharisees, and told them what things Jesus had done. Those who went probably reported as believers seeking a judgment rather than simply as informers, though the effect was hardening: Ellicott argues it is contrary to their position as believers to think they went as informers and takes them to demand a judgment on the facts, while Barnes stresses the different effect of the same evidence, some converted and others hardened. \"Then many of the Jews which came to Mary, and had seen the things which Jesus did, believed on him.\" \"But some of them went their ways to the Pharisees, and told them what things Jesus had done.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The chief priests and the Pharisees gathered a council, saying, What do we, for this man doeth many miracles; if we let him thus alone, all men will believe on him, and the Romans shall come and take away both our place and nation. Our place probably means their standing and position, or the temple, under Roman sufferance: Ellicott questions a local meaning and suggests standing or position, their existence as rulers depending on law and temple service Rome had not interfered with, while Barnes takes place probably as the temple and the fear as a supposed temporal kingdom provoking Roman vengeance. \"Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.\" \"If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Caiaphas, being the high priest that same year, says, Ye know nothing at all, nor consider that it is expedient for us, that one man should die for the people, and that the whole nation perish not; this spake he not of himself, but being high priest that year, he prophesied that Jesus should die for that nation, and not for that nation only, but gather together in one the children of God scattered abroad; from that day forth they took counsel together for to put him to death. In what sense this is prophecy is unsettled in the readings: Barnes takes Caiaphas as unconscious of the atonement sense, his words proving true in a sense he did not intend, and not a true prophet endowed with prophecy; Ellicott takes an unconscious prophecy, the high priest as official representative bearing an oracle, with a meaning far beyond his intent. Intent, office, and fulfilment are not settled into one account here. \"And one of them, named Caiaphas, being the high priest that same year, said unto them, Ye know nothing at all,\" \"Nor consider that it is expedient for us, that one man should die for the people, and that the whole nation perish not.\" \"And this spake he not of himself: but being high priest that year, he prophesied that Jesus should die for that nation;\" \"And not for that nation only, but that also he should gather together in one the children of God that were scattered abroad.\" \"Then from that day forth they took counsel together for to put him to death.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus walked no more openly among the Jews, but went unto a country near to the wilderness, into a city called Ephraim, and there continued with his disciples; the Jews' passover was nigh, many went up to Jerusalem before the passover to purify themselves, sought Jesus in the temple, and the chief priests and Pharisees had given a commandment that any who knew where he were should shew it, that they might take him. Ephraim's position is probably uncertain and purification probably varied by defilement: Ellicott leaves the city's position in uncertainty among proposed sites and takes purification time as varying from one to six days, while Barnes places Ephraim probably about five miles west of Jericho and purification as prescribed measures, longer after contact with the dead. \"Jesus therefore walked no more openly among the Jews; but went thence unto a country near to the wilderness, into a city called Ephraim, and there continued with his disciples.\" \"And the Jews' passover was nigh at hand: and many went out of the country up to Jerusalem before the passover, to purify themselves.\" \"Then sought they for Jesus, and spake among themselves, as they stood in the temple, What think ye, that he will not come to the feast?\" \"Now both the chief priests and the Pharisees had given a commandment, that, if any man knew where he were, he should shew it, that they might take him.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Six days before the passover Jesus came to Bethany, where Lazarus was, which had been dead, whom he raised from the dead; there they made him a supper, Martha served, Lazarus sat at the table, and Mary took a pound of ointment of spikenard, very costly, anointed the feet of Jesus, and wiped his feet with her hair, and the house was filled with the odour. How this anointing relates to the other accounts is unsettled in the readings: Ellicott takes the supper in Matthew and Mark as clearly the same, in Simon the leper's house, John alone naming Mary, the pound, Martha serving, and Lazarus present, and feet anointed where the others say head; Barnes likewise places the supper at Simon the leper's house and refers the passage to Matthew's account; Henry inclines, with Lightfoot, to two different entertainments, this six days before in Lazarus's house and Matthew's later in Simon's, Mary gracing both. Same or distinct, head or feet, and the day are not settled. \"Then Jesus six days before the passover came to Bethany, where Lazarus was, which had been dead, whom he raised from the dead.\" \"There they made him a supper; and Martha served: but Lazarus was one of them that sat at the table with him.\" \"Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus, and wiped his feet with her hair: and the house was filled with the odour of the ointment.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, Henry as read.",
+      "id": "clm-john-07-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Judas Iscariot, Simon's son, which should betray him, asks why the ointment was not sold for three hundred pence and given to the poor; this he said, not that he cared for the poor, but because he was a thief, and had the bag, and bare what was put therein. The bag probably was a common purse or portable chest for the band and the poor, and bare probably bare away: Barnes and Ellicott both gloss the bag so and the carrying as stealing or purloining what was put in. \"Then saith one of his disciples, Judas Iscariot, Simon's son, which should betray him,\" \"Why was not this ointment sold for three hundred pence, and given to the poor?\" \"This he said, not that he cared for the poor; but because he was a thief, and had the bag, and bare what was put therein.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Let her alone: against the day of my burying hath she kept this; for the poor always ye have with you, but me ye have not always. Kept probably looks to a burying still to come, the anointing significant of the approaching embalmment: Ellicott notes a reading, that she keep this against the day of my burying, adapted in the common reading to harmonise with the earlier accounts, and takes her act as significant of the future approaching. \"Then said Jesus, Let her alone: against the day of my burying hath she kept this.\" \"For the poor always ye have with you; but me ye have not always.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Ellicott as read.",
+      "id": "clm-john-07-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Much people of the Jews knew he was there, and came not for Jesus' sake only, but that they might see Lazarus also, whom he had raised from the dead; the chief priests consulted that they might put Lazarus also to death, because by reason of him many of the Jews went away, and believed on Jesus. \"Much people of the Jews therefore knew that he was there: and they came not for Jesus' sake only, but that they might see Lazarus also, whom he had raised from the dead.\" \"But the chief priests consulted that they might put Lazarus also to death;\" \"Because that by reason of him many of the Jews went away, and believed on Jesus.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-07-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] On the next day much people that were come to the feast, when they heard that Jesus was coming to Jerusalem, took branches of palm trees, went forth to meet him, and cried, Hosanna: Blessed is the King of Israel that cometh in the name of the Lord. How the entry accounts relate is unsettled in the readings: Ellicott takes the entry as common to John and the earlier gospels, John's outer incidents briefer, palm branches and King of Israel peculiar to John, and all accounts differing while preserving distinctive acclamations; Barnes refers the passage to the explanations of Matthew, Mark, and Luke without separate comment here; Henry's chapter summary balances the honour of the people's acclamations against the preceding dishonour. Agreement and difference are recorded; dependence and exact wording are not settled. \"On the next day much people that were come to the feast, when they heard that Jesus was coming to Jerusalem,\" \"Took branches of palm trees, and went forth to meet him, and cried, Hosanna: Blessed is the King of Israel that cometh in the name of the Lord.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, Henry as read.",
+      "id": "clm-john-07-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus, when he had found a young ass, sat thereon; as it is written, Fear not, daughter of Sion: behold, thy King cometh, sitting on an ass's colt; these things understood not his disciples at the first, but when Jesus was glorified, then remembered they that these things were written of him, and that they had done these things unto him. The citation's form and the disciples' later understanding are unsettled in the readings: Ellicott takes the quotation as free and abbreviated, John's rendering nearer the Hebrew than the Greek form, the connection with prophecy mentioned only in John and Matthew, and the remembering as a touch peculiar to John; Barnes takes was glorified as raised and ascended. What was understood then, and what the written words originally denoted, is not settled here. \"And Jesus, when he had found a young ass, sat thereon; as it is written,\" \"Fear not, daughter of Sion: behold, thy King cometh, sitting on an ass's colt.\" \"These things understood not his disciples at the first: but when Jesus was glorified, then remembered they that these things were written of him, and that they had done these things unto him.\"",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott as read.",
+      "id": "clm-john-07-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "The people that was with him when he called Lazarus out of his grave, and raised him from the dead, bare record; for this cause the people also met him, for they heard he had done this miracle; the Pharisees said among themselves, Perceive ye how ye prevail nothing, behold, the world is gone after him. \"The people therefore that was with him when he called Lazarus out of his grave, and raised him from the dead, bare record.\" \"For this cause the people also met him, for that they heard that he had done this miracle.\" \"The Pharisees therefore said among themselves, Perceive ye how ye prevail nothing? behold, the world is gone after him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-07-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 2,
+      "id": "conn-john-07-001",
+      "note": "Targets Daniel 12:2 (\"And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.\"). Sleep in the dust awaking to everlasting life, beside Martha's resurrection at the last day in John 11:24. Limits: thematic resurrection parallel only; the target divides awakening to life and contempt, and Martha's expectation is not settled from it.",
+      "startChapter": 12,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 16,
+      "id": "conn-john-07-002",
+      "note": "Targets Matthew 16:16 (\"And Simon Peter answered and said, Thou art the Christ, the Son of the living God.\"). Thou art the Christ, the Son of the living God, beside Martha's confession in John 11:27. Limits: parallel confession only, direction of dependence debated; the speaker, setting, and living God wording differ.",
+      "startChapter": 16,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 38,
+      "id": "conn-john-07-003",
+      "note": "Targets Luke 10:38 (\"Now it came to pass, as they went, that he entered into a certain village: and a certain woman named Martha received him into her house.\"). Martha receiving him into her house in a village, beside the Bethany household of John 11:1. Limits: background for the sisters' household only; the target names no Mary, Lazarus, or Bethany.",
+      "startChapter": 10,
+      "startVerse": 38,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 22,
+      "id": "conn-john-07-004",
+      "note": "Targets Luke 16:22 (\"And it came to pass, that the beggar died, and was carried by the angels into Abraham's bosom: the rich man also died, and was buried;\"). The beggar Lazarus dying and carried into Abraham's bosom, beside Lazarus sick and dead in John 11:1–14. Limits: name parallel only; whether the parable's form was suggested by these incidents, as Ellicott suggests, is debated and not settled.",
+      "startChapter": 16,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 41,
+      "id": "conn-john-07-005",
+      "note": "Targets Mark 5:41 (\"And he took the damsel by the hand, and said unto her, Talitha cumi; which is, being interpreted, Damsel, I say unto thee, arise.\"). The damsel taken by the hand and told to arise, beside Lazarus called forth in John 11:43–44. Limits: raising parallel only; the target is a child newly dead, taken by the hand, without four days, cave, or graveclothes.",
+      "startChapter": 5,
+      "startVerse": 41,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-john-07-006",
+      "note": "Targets Luke 7:14 (\"And he came and touched the bier: and they that bare him stood still. And he said, Young man, I say unto thee, Arise.\"). The young man on the bier told to arise, beside Lazarus come forth in John 11:43. Limits: raising parallel only; the target interrupts a funeral procession and has no sisters, stone, or council following.",
+      "startChapter": 7,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 26,
+      "endVerse": 7,
+      "id": "conn-john-07-007",
+      "note": "Targets Matthew 26:7 (\"There came unto him a woman having an alabaster box of very precious ointment, and poured it on his head, as he sat at meat.\"). A woman pouring precious ointment on his head at meat, beside Mary anointing his feet in John 12:3. Limits: parallel account only, sameness and dependence debated; head, unnamed woman, and timing differ from John.",
+      "startChapter": 26,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 14,
+      "endVerse": 3,
+      "id": "conn-john-07-008",
+      "note": "Targets Mark 14:3 (\"And being in Bethany in the house of Simon the leper, as he sat at meat, there came a woman having an alabaster box of ointment of spikenard very precious; and she brake the box, and poured it on his head.\"). A woman in Bethany, in Simon the leper's house, breaking spikenard on his head, beside John 12:1–3. Limits: parallel account only, sameness debated; Simon's house and head differ from John's supper and feet, and Henry inclines to two entertainments.",
+      "startChapter": 14,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 38,
+      "id": "conn-john-07-009",
+      "note": "Targets Luke 7:38 (\"And stood at his feet behind him weeping, and began to wash his feet with tears, and did wipe them with the hairs of her head, and kissed his feet, and anointed them with the ointment.\"). Feet washed with tears, wiped with hairs, kissed and anointed, beside Mary wiping his feet with her hair in John 12:3. Limits: feet-and-hair parallel only; identifying the women is debated, Ellicott finding no sufficient reason to identify Mary of Bethany with the woman which was a sinner.",
+      "startChapter": 7,
+      "startVerse": 38,
+      "type": "thematic"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 9,
+      "endVerse": 9,
+      "id": "conn-john-07-010",
+      "note": "Targets Zechariah 9:9 (\"Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.\"). Thy King cometh, lowly, riding upon an ass and a colt, beside the ass's colt in John 12:14–15. Limits: the target's just and having salvation and rejoicing are not imported whole, John's quotation is free and abbreviated, and the original referent is not settled here.",
+      "startChapter": 9,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 118,
+      "endVerse": 26,
+      "id": "conn-john-07-011",
+      "note": "Targets Psalms 118:26 (\"Blessed be he that cometh in the name of the LORD: we have blessed you out of the house of the LORD.\"). Blessed be he that cometh in the name of the LORD, beside Hosanna and the King of Israel in John 12:13. Limits: acclamation parallel only; the target blesses from the house of the LORD without palms or King of Israel, and its original referent is not settled.",
+      "startChapter": 118,
+      "startVerse": 26,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 21,
+      "endVerse": 9,
+      "id": "conn-john-07-012",
+      "note": "Targets Matthew 21:9 (\"And the multitudes that went before, and that followed, cried, saying, Hosanna to the son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest.\"). Hosanna to the son of David, blessed is he that cometh in the name of the Lord, beside John 12:13. Limits: parallel entry cry only, dependence debated; son of David and Hosanna in the highest differ from John's King of Israel.",
+      "startChapter": 21,
+      "startVerse": 9,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated John 11:1–12:19",
+    "note": "The text names no author; traditional attribution to John the Apostle and identifications of the beloved disciple are carried as reception, and dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "john",
+  "fullRange": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 12,
+    "endVerse": 19,
+    "startChapter": 11,
+    "startVerse": 1
+  },
+  "id": "category-john-i-am-the-resurrection-and-the-life",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 12,
+    "endVerse": 19,
+    "startChapter": 11,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "John category 07 (narrativeOrder 352) built from the approved research after source registration. 22 claims ({'debated': 6, 'established': 5, 'probable': 11}), 12 connection objects from 12 connection rows (exact-target), coverage John 11:1–12:19. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (6) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-john",
+    "source-ellicott-commentary-john",
+    "source-henry-commentary-john",
+    "source-king-james-version-john",
+    "source-wikipedia-gospel-of-john"
+  ],
+  "status": "published",
+  "title": "I Am the Resurrection and the Life",
+  "topics": []
+}

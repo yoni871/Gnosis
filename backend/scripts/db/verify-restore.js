@@ -9,9 +9,12 @@
 // Both URLs must be direct (not -pooler) endpoints. Remote URLs require
 // sslmode=verify-full; loopback URLs (local restore tests) connect plain,
 // with no certificates — the same rule as the OL importer.
-// The script issues SELECTs only; it never writes. Run it with a
-// read-only role or the owner. It never prints a connection string,
-// password, or row data — only table names, counts, and hashes.
+// Both connections run in read-only transactions with row_security=off.
+// PostgreSQL then rejects a query whose rows would be filtered by RLS,
+// instead of silently returning zero. Complete verification of FORCE RLS
+// tables requires an authorized BYPASSRLS verification role (or superuser)
+// with SELECT privileges on both databases. An owner without BYPASSRLS
+// fails closed. No table policy or FORCE flag is ever changed.
 //
 // What it checks, per public table present on the source:
 //   * row count matches on the restored branch;
@@ -19,11 +22,17 @@
 //     id list also matches (catches silent row substitution);
 //   * the pgmigrations history (when present) has the same row count and
 //     the same migration names in the same order.
-// Exit 0 when everything matches, 1 on any mismatch or error.
+//   * the FORCE ROW LEVEL SECURITY flags on the RLS tables agree between
+//     source and target — a restored branch that lost FORCE is a broken
+//     restore even when the row counts match.
+// Exit 0 when everything matches, 1 on any mismatch, on any error, or
+// when a role cannot read every row of an RLS table.
 //
 // A restored branch is created by the operator (Neon console or API:
-// create a branch with parent_id + parent_timestamp inside the 6-hour
-// restore window), verified with this script, and then deleted. Creating
+// create a branch with parent_id + parent_timestamp inside the project's
+// verified restore window, checked per project in the console — the older
+// six-hour restore-window claim is unverified; do not rely on it),
+// verified with this script, and then deleted. Creating
 // the branch, and deleting it afterwards, are operator steps that need
 // Yonatan's approval — this script never creates or deletes anything.
 
@@ -73,8 +82,9 @@ async function warmUp(client) {
 
 async function publicTables(client) {
     const result = await client.query(
-        "SELECT table_name FROM information_schema.tables " +
-        "WHERE table_schema = 'public' AND table_type = 'BASE TABLE' ORDER BY table_name");
+        "SELECT c.relname AS table_name FROM pg_catalog.pg_class c " +
+        "JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace " +
+        "WHERE n.nspname = 'public' AND c.relkind IN ('r', 'p') ORDER BY c.relname");
     return result.rows.map((row) => row.table_name);
 }
 
@@ -96,17 +106,29 @@ async function idHash(client, table) {
 async function migrationHistory(client) {
     const histories = {};
     for (const table of ['pgmigrations', 'pgmigrations_app', 'pgmigrations_bible', 'pgmigrations_commentary']) {
-        try {
-            const result = await client.query(`SELECT name FROM ${table} ORDER BY id`);
-            histories[table] = result.rows.map((row) => row.name);
-        } catch {
-            // Table absent on this branch — not an error.
-        }
+        const exists = await client.query('SELECT to_regclass($1) IS NOT NULL AS present', [`public.${table}`]);
+        if (!exists.rows[0].present) continue;
+        const result = await client.query(`SELECT name FROM public.${table} ORDER BY id`);
+        histories[table] = result.rows.map((row) => row.name);
     }
     return histories;
 }
 
 const HASH_TABLES = new Set(['bible_verses', 'commentary_entries']);
+
+// The user-scoped tables whose FORCE flags must match after a restore.
+const RLS_TABLES = ['notes', 'bookmarks', 'highlights', 'user_reading_state',
+    'user_mfa', 'mfa_recovery_codes', 'known_login_devices', 'user_terms_acceptances'];
+
+async function rlsTableStates(client) {
+    const result = await client.query(
+        `SELECT c.relname AS table_name, c.relforcerowsecurity AS forced
+         FROM pg_class c JOIN pg_namespace n ON n.oid = c.relnamespace
+         WHERE n.nspname = 'public' AND c.relkind = 'r' AND c.relname = ANY($1)
+         ORDER BY c.relname`,
+        [RLS_TABLES]);
+    return result.rows;
+}
 
 async function main() {
     const source = new Client(connectionConfig(process.env.RESTORE_SOURCE_DATABASE_URL, 'RESTORE_SOURCE_DATABASE_URL'));
@@ -117,7 +139,16 @@ async function main() {
         await target.connect();
         await warmUp(source);
         await warmUp(target);
+        for (const client of [source, target]) {
+            await client.query('BEGIN READ ONLY');
+            await client.query('SET LOCAL row_security = off');
+        }
+        const sourceStates = await rlsTableStates(source);
+        const targetStates = await rlsTableStates(target);
         const tables = await publicTables(source);
+        const targetTables = await publicTables(target);
+        const tableSetMismatch = tables.filter((table) => !targetTables.includes(table))
+            .concat(targetTables.filter((table) => !tables.includes(table)));
         for (const table of tables) {
             const sourceCount = await countRows(source, table);
             const targetCount = await countRows(target, table);
@@ -144,10 +175,26 @@ async function main() {
             };
             historyMatch = historyMatch && match;
         }
+        // Compare FORCE flags without changing either database.
+        const sourceForced = new Map(sourceStates.map((row) => [row.table_name, row.forced]));
+        const targetForced = new Map(targetStates.map((row) => [row.table_name, row.forced]));
+        const forceMismatch = RLS_TABLES.filter((table) =>
+            sourceForced.get(table) !== targetForced.get(table));
+        if (forceMismatch.length) {
+            console.error(
+                `WARNING: FORCE ROW LEVEL SECURITY differs between source and target on: ${forceMismatch.join(', ')}. ` +
+                'The restored database must have FORCE re-enabled (see the restore runbook) before it is relied on.');
+        }
         const failed = checks.filter((c) => !c.match);
-        const summary = { tables: checks.length, mismatches: failed.map((c) => c.table), history };
+        const summary = {
+            tables: checks.length,
+            mismatches: failed.map((c) => c.table),
+            tableSetMismatch,
+            forceMismatch,
+            history,
+        };
         console.log(JSON.stringify(summary, null, 2));
-        if (failed.length || !historyMatch) {
+        if (failed.length || tableSetMismatch.length || !historyMatch || forceMismatch.length) {
             process.exitCode = 1;
         }
     } finally {
@@ -157,6 +204,11 @@ async function main() {
 }
 
 main().catch((error) => {
-    console.error(`Restore verification failed: ${error.message}`);
+    // pg errors can include SQL or connection details; report a fixed
+    // explanation for expected verification failures.
+    const message = error.code === '42501'
+        ? 'Restore verification requires a role that can read all RLS rows on both databases.'
+        : 'Restore verification could not complete; inspect the database and connection configuration.';
+    console.error(`Restore verification failed: ${message}`);
     process.exitCode = 1;
 });

@@ -5,8 +5,8 @@ const path = require("node:path");
 
 // Explicit isolation also protects direct node --test invocations.
 process.env.GNOSIS_TEST_ISOLATION = "1";
-process.env.JWT_SECRET = "synthetic-jwt-secret-for-tests-only";
-process.env.RATE_LIMIT_KEY_SECRET = "synthetic-rate-limit-secret-for-tests-only";
+process.env.JWT_SECRET = require('../helpers/syntheticSecrets').JWT_SECRET;
+process.env.RATE_LIMIT_KEY_SECRET = require('../helpers/syntheticSecrets').RATE_LIMIT_KEY_SECRET;
 // Issue #9: app.js validates email configuration at import time.
 process.env.RESEND_API_KEY = "synthetic-resend-key";
 process.env.EMAIL_FROM = 'Gnosis Test <test@example.invalid>';
@@ -505,6 +505,12 @@ test("GET occurrences validates the Strong's number, match, limit and offset", a
     assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?limit=0")).response.status, 400);
     assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?limit=101")).response.status, 400);
     assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?offset=-1")).response.status, 400);
+    // Phase 4: offset is bounded (100,000) so a caller cannot force an
+    // arbitrary OFFSET scan; the boundary itself stays valid.
+    assert.equal((await request("/api/original-language/lemmas/H7225G/occurrences?offset=100000")).response.status, 200);
+    assert.deepEqual(occurrencesParams.slice(1), [20, 100000]);
+    assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?offset=100001")).response.status, 400);
+    assert.equal((await request("/api/original-language/lemmas/H7225/occurrences?offset=999999999")).response.status, 400);
     const strong = await request("/api/original-language/lemmas/h7225g/occurrences?match=strong");
     assert.equal(strong.response.status, 200);
     assert.equal(strong.json.match, "strong");

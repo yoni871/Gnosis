@@ -1,0 +1,7 @@
+# Second Temple Determinism and Human Responsibility (c. 200 BC-AD 70) - Background and Dissent
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Background/dissent only, never passage records. Second Temple traditions did not speak with one voice about divine ordering and human responsibility: some Qumran writings order human lots and times under God's prior determination and opposed spirits, Sirach insists on human choice and warns against blaming God for sin, and Wisdom presents God's governance of history and care for the righteous amid suffering. Jewish traditions receiving these writings, and Roman Catholic and Orthodox traditions receiving Sirach and Wisdom as Scripture, are described from their own sources, never as a foil, and none is flattened into a single determinism or free-will system. Determinism and responsibility are paired in their own terms, with no referee. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.
+
+Citation: Qumran writings, Sirach, and Wisdom cited by locus only; described from the traditions that receive them. No English wording displayed.

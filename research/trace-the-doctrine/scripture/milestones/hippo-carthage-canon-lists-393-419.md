@@ -1,0 +1,7 @@
+# Hippo (393) / Carthage (397, 419) - North African Canon Lists
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) North African councils at Hippo and Carthage listed the books to be read in church as canonical Scripture, including the deuterocanonical books (Tobit, Judith and the two Maccabees named, Wisdom and Sirach within the five books of Solomon; Baruch not separately named) alongside the books of the Hebrew canon, and the full New Testament including Hebrews, James, 2 Peter, 2-3 John, Jude and Revelation. The lists were regional conciliar acts, later received widely in the West and cited at Trent. Whether such lists recognized a canon already received or conferred canonical status by conciliar act is itself contested between traditions and is recorded as contested, in each side's own terms: Catholic teaching receives the lists within the church's authoritative discernment of the canon; many Protestant accounts describe them as recognition of books already received on apostolic grounds, while not receiving the deuterocanonical books as canonical. Boundary: canon list is D, dated; recognition language in passage records stays layer A/C and is not upgraded by this node.
+
+Citation: Canons of Hippo (393) and Carthage (397, 419), canon on the Scriptures to be read in church, in Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900; public domain). No English quoted; paraphrase retained, no excerpt pinned and proofread in this batch.

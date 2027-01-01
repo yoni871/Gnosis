@@ -1,0 +1,1108 @@
+[
+  {
+    "authorIds": [
+      "paul",
+      "barnabas",
+      "peter",
+      "james-the-just"
+    ],
+    "citation": "Acts 15:1–35 and Galatians 2:1–10 (references only; no licensed wording quoted); scope proposal §6.2 item 1. Historical discussion to be verified against a named commentary/history at verification.",
+    "date": {
+      "certainty": "range",
+      "earliest": 48,
+      "latest": 49,
+      "note": "Conventional dating c. 48–49 (chronology of Paul's visits debated); the meeting is narrated in Acts 15, with a related account in Galatians 2 whose identification with Acts 15 is debated. Displayed text: none — summary-only, Scripture is passage lane."
+    },
+    "displayRole": "primary",
+    "id": "jerusalem-council-acts-15-c48-49",
+    "notes": "Evidenced references in the narrative itself: Acts 15:7–11 (Peter), 15:13–18 (James citing Amos 9:11–12), 15:19–21, 15:28–29 (letter), Gal 2:1–10 (related account, identification debated). passageIds [] — Ecclesiology passage ids not yet frozen in this batch; no id invented. Author ids are parties named in the narrative, not verified authors of a decree text; stubs/registry check needed. Version-exact label: no decree text displayed; any future display must name the translation and its public-domain basis. Primary-text flags: SUMMARY-ONLY by design: the primary text is Scripture, handled in the passage lane with stored translations; no decree wording is quoted here; Galatians 2 identification with Acts 15 is debated — do not harmonize in display",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Acts 15 (reference only); no translation displayed",
+      "displayMode": "summary-only",
+      "edition": "Acts 15 (reference only); no translation displayed",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; Scripture wording is passage-lane and licensed translations are never quoted",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): In Acts 15 the apostles and elders at Jerusalem, after dispute over whether Gentile converts must be circumcised, send a letter to the Gentile believers in Antioch, Syria, and Cilicia: no circumcision requirement is laid on them, but they are asked to abstain from things polluted by idols, from sexual immorality, from what is strangled, and from blood. James's speech cites Amos on the rebuilding of David's tent and the nations called by God's name (Acts 15:13–18, reference only).",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) As narrated, the Jerusalem meeting formulated the church's first recorded corporate decision on belonging: Gentile believers were not to be required to be circumcised or to keep the law of Moses as a condition of fellowship, while the letter sent to Antioch, Syria, and Cilicia asked abstinence from things polluted by idols, sexual immorality, what is strangled, and blood — terms whose precise rationale (moral, pastoral, table-fellowship) later readers have weighed differently. It did not decide a permanent conciliar constitution, a theory of apostolic succession, the later sacrament/ordinance vocabulary, or whether its food terms bind all churches in all ages. Dissenting party: the circumcision party, including believers from the Pharisees in the narrative, who argued from covenant continuity that Gentile converts must be circumcised and ordered to keep the law; their concern for Israel's Scriptures and the holiness of the people is stated in the text, not a mere obstruction. Boundary: recorded for church belonging and corporate decision (E4/E8); justification by faith as such is Salvation's element, cross-referenced, and the council-pattern inference for later polity is labelled B/D, never read back as what Acts itself prescribes.",
+    "timelineSet": "councils",
+    "title": "Jerusalem Council (Acts 15, c. 48–49) — Gentiles Received without Circumcision",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-jerusalem-council-acts-15-c48-49-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "montanus",
+      "priscilla-montanist",
+      "maximilla",
+      "victor-i",
+      "polycrates-of-ephesus"
+    ],
+    "citation": "Eusebius, Ecclesiastical History V.16–19, V.23–25 (Montanist oracles and Quartodeciman correspondence as transmitted); scope proposal §6.2 item 2. Edition/translation to be pinned at verification; no English quoted in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 156,
+      "latest": 200,
+      "note": "Montanist movement from c. 156/172 (dating disputed) in Phrygia; Quartodeciman dispute sharpest under Victor I of Rome c. 189–199, with Polycrates of Ephesus defending the Asian practice. No single council or surviving decree; displayed text: none — paraphrase of fragmentary/hostile transmission."
+    },
+    "displayRole": "primary",
+    "id": "montanist-quartodeciman-controversies-2nd-century",
+    "notes": "Hostile-witness caution: Montanist oracles survive mainly through opponents (Eusebius V.16–19); Quartodeciman letters survive in excerpt (Eusebius V.24). Evidenced references: none in a displayed text (none displayed); thematic links (1 Cor 14 on prophecy/order) are not evidenced links and ground no passageId. Author stubs needed: montanus, priscilla-montanist, maximilla, victor-i, polycrates-of-ephesus (registry check). Dates conventional, to verify. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; upgrade to quote only from a checked public-domain translation of Eusebius, naming book/chapter; Montanist side is hostile-transmitted; dissent stated in milestone summary",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Eusebius, Ecclesiastical History V.16–19, V.23–25, transmitting Montanist oracles and the Victor–Polycrates correspondence in excerpt; no checked public-domain English pinned in this batch",
+      "displayMode": "paraphrase",
+      "edition": "Eusebius, Ecclesiastical History V.16–19, V.23–25, transmitting Montanist oracles and the Victor–Polycrates correspondence in excerpt; no checked public-domain English pinned in this batch",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; fragments survive through opponents and no verbatim English is quoted without a checked edition",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Eusebius transmits short Montanist oracles in which the Spirit speaks in the first person through the prophets, and reports opponents testing and rejecting the movement's claims and discipline. In the Easter dispute, Victor of Rome is reported to have threatened to cut off the Asian churches for keeping 14 Nisan; Polycrates replies by appealing to the apostolic tradition handed down in Asia; Irenaeus writes urging Victor not to break communion over a difference of custom, recalling earlier bishops who kept peace despite differing practice.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Two second-century disputes formulated, by reaction, the emerging mainstream church's boundaries: against Montanist 'New Prophecy' claims of continuing inspired utterance, stricter discipline, and imminent expectation, opponents insisted prophecy be tested and subordinated to the received rule and episcopal order; in the Quartodeciman dispute, Victor of Rome pressed a Sunday Easter on the Asian churches, which kept 14 Nisan, and Irenaeus urged that difference in fasting/Easter custom need not break communion. It did not decide a canon list, a settled cessationist doctrine, or a universal Easter computus (Nicaea later addressed Easter practice). Dissenting parties, fairly: Montanus, Priscilla, and Maximilla presented their oracles as the Paraclete's present speech and their rigor as holiness, and their movement endured for centuries; Polycrates appealed to apostolic tradition in Asia (John, Polycarp) for the Quartodeciman practice — an antiquity claim, not mere stubbornness. Boundary: recorded for unity, discipline, and worship order (E5/E8); the Spirit's person and gifts as such belong to Pneumatology, and continuation/cessation is recorded as dated formulation/dissent (C/D), never asserted.",
+    "timelineSet": "councils",
+    "title": "Montanist and Quartodeciman Controversies (2nd Century) — Prophecy, Easter, and Unity",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-montanist-quartodeciman-controversies-2nd-century-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "donatus-of-carthage",
+      "caecilian-of-carthage",
+      "augustine",
+      "cyprian"
+    ],
+    "citation": "Augustine, On Baptism, Against the Donatists, and the Acts of the Conference of Carthage (411) as transmitted; Cyprian, Letters on rebaptism (background); scope proposal §6.2 item 3. Editions/translations to be pinned at verification; no English quoted in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 311,
+      "latest": 411,
+      "note": "From the disputed Carthage episcopal election (311/312, Caecilian vs Majorinus/Donatus) through imperial hearings (313–316), to Augustine's anti-Donatist campaign and the imperially convened Conference of Carthage (411). Displayed text: none — paraphrase; no Augustine excerpt quoted without a checked edition pinned."
+    },
+    "displayRole": "primary",
+    "id": "donatist-controversy-carthage-311-411",
+    "notes": "Evidenced references in the controversy (not in a displayed text): Matt 13:24–30 (wheat/weeds, Augustine's mixed-church argument), Eph 4:5 (one baptism, invoked both sides) — recorded here only, passageIds []. Dedupe: Salvation council-of-carthage-418 is a different Carthage council (anti-Pelagian); never merge the two nodes. Author stubs needed: donatus-of-carthage, caecilian-of-carthage (augustine and cyprian already in registry). Hostile/imperial-source caution for the 411 acts. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Donatist position survives largely through opponents and the 411 acts; stated fairly in milestone summary",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Augustine, On Baptism, Against the Donatists; Acts of the Conference of Carthage (411); no checked public-domain English excerpt pinned in this batch",
+      "displayMode": "paraphrase",
+      "edition": "Augustine, On Baptism, Against the Donatists; Acts of the Conference of Carthage (411); no checked public-domain English excerpt pinned in this batch",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase only until a checked public-domain translation (e.g. NPNF1) is pinned by book/chapter",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Augustine argues that baptism given even by a schismatic or unworthy minister is Christ's baptism and must not be repeated, that the church in this age contains both righteous and wicked until the final separation, and that separation from catholic unity, not the minister's sin, is what makes reception unfruitful. The Donatist bishops at Carthage in 411 maintained that communion with traditores polluted the church and that baptism outside their pure communion was no baptism.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The North African schism formulated the Western doctrine that the church on earth is mixed — wheat and weeds together until judgment — and that baptism and ordination administered by unworthy or schismatic ministers are not thereby null, so converts from schism are received without rebaptism; Augustine argued the sacrament's validity rests on Christ's institution, not the minister's purity, while still distinguishing validity from fruitful reception in charity and unity. It did not decide the later medieval sacramental system in full, a general theory of coercion (Augustine's later acceptance of imperial pressure remains contested and is recorded, not endorsed), or Eastern rebaptism practice, which developed differently. Dissenting party: the Donatists, who held that traditores — clergy who had handed over Scriptures under Diocletian's persecution — and those ordained by them could not confer true sacraments, that the true church must be a pure communion, and who appealed to Cyprian's rebaptism precedent; their martyrs' memory and rigor were sincerely held, and they were for long the majority in parts of Numidia. Boundary: recorded for marks, sacraments, and schism (E3/E6/E8); baptism's relation to salvation as such is cross-referenced to Salvation, and the 418 Carthage anti-Pelagian canons are Salvation's node, not this one.",
+    "timelineSet": "councils",
+    "title": "Donatist Controversy and the Carthage Conference (311–411) — Purity, Rebaptism, and the Mixed Church",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-donatist-controversy-carthage-311-411-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Canons of Nicaea (325), Canon VI, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 325,
+      "latest": null,
+      "note": "Council met at Nicaea in 325 under Constantine. Node scope is the twenty canons on order (ordination, provincial/metropolitan structure, clergy discipline, readmission), not the creed; displayed text is the first part of Canon VI (ancient-customs sentences) in Percival's translation; the metropolitan-consent remainder is not displayed."
+    },
+    "displayRole": "primary",
+    "id": "council-of-nicaea-325-canons-ecclesiology",
+    "notes": "Evidenced references: none in Canon VI (no Scripture cited); passageIds []. Dedupe vs Trinity/Salvation: Trinity and Christology display the 325 creed; this node displays Canon VI — same council, different element and text, distinct id with -canons-ecclesiology suffix. Version-exact label: Percival 1900 English of the Greek canons, Canon VI excerpt (first two sentences; metropolitan-consent remainder omitted); canon numbering is the standard twenty-canon numbering. Primary-text flags: Excerpt: first two sentences of Canon VI only; the metropolitan-consent remainder of the canon is not displayed; Canon VI only; Canons IV-V (provincial ordination and synods) summarized in milestone, not displayed; 'Ancient customs' wording matters: the canon recognizes existing practice, it does not create the jurisdictions",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Canons of Nicaea (325), Canon VI, trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "displayMode": "quote",
+      "edition": "Canons of Nicaea (325), Canon VI, trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Let the ancient customs in Egypt, Libya and Pentapolis prevail, that the Bishop of Alexandria have jurisdiction in all these, since the like is customary for the Bishop of Rome also. Likewise in Antioch and the other provinces, let the Churches retain their privileges."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Nicaea's canons formulated an ordered, provincial episcopate: bishops ordained with the participation of the province's bishops and ratified by the metropolitan (Canon IV), provincial synods twice yearly (Canon V), and — in the displayed Canon VI — the ancient customs of Alexandria, Rome, and Antioch recognized as jurisdictional precedents rather than created by the council. The canons also regulated clergy discipline and the readmission of lapsed and schismatic clergy. They did not decide a universal papal jurisdiction in later form, the threefold order's theological necessity in later terms, or the creed's Christology (Trinity/Christology nodes). Dissenting party: none named in Canon VI; the canons' opponents in practice were clergy ordained or acting outside provincial order (cf. Canon VIII on Cathar/Novatian clergy, Canon XVI on wandering clergy), whose rigorist or irregular claims the canons regularize rather than merely condemn. Boundary: recorded for ministry, office, and order (E7/E8); the 325 creed element is Trinity council-of-nicaea-325 / Christology council-of-nicaea-325-christology — distinct record, display dedupe is coordinator's decision, never show the creed text for this canons node.",
+    "timelineSet": "councils",
+    "title": "Council of Nicaea (325), Canons — Episcopal Order and Ancient Customs",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-nicaea-325-canons-ecclesiology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "leo-i",
+      "anatolius-of-constantinople"
+    ],
+    "citation": "Canon 28 of Chalcedon (451), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900); and Leo I, Letters 104-106 (rejection of Canon 28). Scope proposal §6.2 item 5.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 451,
+      "latest": null,
+      "note": "Council met at Chalcedon in October 451; Canon 28 was adopted in the council's final sessions (traditionally 31 October 451) over the protest of Leo I's legates. Displayed text: Canon 28 in Percival's translation (1900)."
+    },
+    "displayRole": "primary",
+    "id": "council-of-chalcedon-451-canon-28",
+    "notes": "Evidenced references: Canon 28 invokes Constantinople I Canon 3 and Nicaea's ordering is invoked against it by Leo; no Scripture cited in the canon — passageIds []. Dedupe: Christology council-of-chalcedon-451 displays the Definition; this is a distinct canon-28 record. Author stub needed: anatolius-of-constantinople (leo-i already in registry). Displayed text verified verbatim against Percival 1900; Greek parenthetical (isa presbeia) omitted and flagged in the primary-text record. Primary-text flags: Canon 28 in full; Greek parenthetical (isa presbeia, 'equal privileges') in Percival omitted; Leo's rejection is part of the record; the canon's reception differed East and West — dissent stated in milestone summary, not in left column",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Canon 28 of Chalcedon (451), trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "displayMode": "quote",
+      "edition": "Canon 28 of Chalcedon (451), trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Following in all things the decisions of the holy Fathers, and acknowledging the canon, which has been just read, of the One Hundred and Fifty Bishops beloved-of-God (who assembled in the imperial city of Constantinople, which is New Rome, in the time of the Emperor Theodosius of happy memory), we also do enact and decree the same things concerning the privileges of the most holy Church of Constantinople, which is New Rome. For the Fathers rightly granted privileges to the throne of old Rome, because it was the royal city. And the One Hundred and Fifty most religious Bishops, actuated by the same consideration, gave equal privileges to the most holy throne of New Rome, justly judging that the city which is honoured with the Sovereignty and the Senate, and enjoys equal privileges with the old imperial Rome, should in ecclesiastical matters also be magnified as she is, and rank next after her; so that, in the Pontic, the Asian, and the Thracian dioceses, the metropolitans only and such bishops also of the Dioceses aforesaid as are among the barbarians, should be ordained by the aforesaid most holy throne of the most holy Church of Constantinople; every metropolitan of the aforesaid dioceses, together with the bishops of his province, ordaining his own provincial bishops, as has been declared by the divine canons; but that, as has been above said, the metropolitans of the aforesaid Dioceses should be ordained by the archbishop of Constantinople, after the proper elections have been held according to custom and have been reported to him."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Canon 28 formulated a rank-order of sees on a political rationale: following Constantinople I (381) Canon 3, it granted the throne of Constantinople, New Rome, privileges equal to Old Rome because both were imperial cities, ranking Constantinople next after Rome and assigning it ordination of metropolitans in the Pontic, Asian, and Thracian dioceses. It did not decide the Definition of Faith's Christology (Christology council-of-chalcedon-451), a doctrine of universal jurisdiction for either see in later form, or the filioque. Dissenting party: Leo I and his legates, who protested that the canon violated Nicaea's ordering (Canon VI) and exalted a see by civic status rather than apostolic foundation; Leo accepted Chalcedon's Definition while rejecting Canon 28, and Rome did not recognize the canon for centuries, while the East received it — both receptions are recorded, neither adjudicated. Boundary: recorded for order and primacy (E7/E8); Leo's Tome as Christology is cross-referenced, not duplicated.",
+    "timelineSet": "councils",
+    "title": "Council of Chalcedon (451), Canon 28 — Constantinople Ranked Next after Rome",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-chalcedon-451-canon-28-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "dioscorus-of-alexandria",
+      "severus-of-antioch",
+      "leo-i",
+      "cyril-alexandria"
+    ],
+    "candidatePassageIds": [
+      "john-17-20-23",
+      "1-cor-1-10-17",
+      "1-cor-12-12-27"
+    ],
+    "citation": "Council of Chalcedon, Definition of Faith (451), in Henry R. Percival, ed., The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900); displayed dissenting voice: Severus of Antioch, Sixth Book of Select Letters I.5, to Peter of Apamea [514-518], trans. E. W. Brooks (1903), from the Syriac.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 451,
+      "latest": 451,
+      "note": "Council of Chalcedon, October 451. The date marks the conciliar rupture and deposition of Dioscorus; separate Oriental Orthodox communions hardened over following decades, not instantaneously everywhere in 451. Displayed primary text is a later non-Chalcedonian voice (Severus, 514-518), flagged as such."
+    },
+    "displayLabel": "Oriental Orthodox — Chalcedon split (451)",
+    "displayRole": "primary",
+    "id": "chalcedon-oriental-orthodox-split-451",
+    "notes": "Split node added 2026-12-26. No explicit Scripture citation is claimed for the Definition; asserted links are formulation-scope only, element-flagged. Primary text is the non-Chalcedonian side later voice, not a 451 decree and not the Chalcedonian Definition (which would duplicate Christology). Primary-text flags: Later non-Chalcedonian voice (514-518), not a 451 text; the 451 trigger document is the Chalcedonian Definition, summarized in the milestone and not duplicated here; Excerpt begins mid-sentence in Brooks; capitalization follows the excerpt as displayed; Syriac version of a lost Greek original; do not present as Severus Greek wording.",
+    "passageIds": [
+      "eph-4-1-6",
+      "matt-16-13-20",
+      "acts-15-1-35"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Severus, Select Letters I.5 (Brooks 1903): one grace, one faith, one church under the whole heaven",
+        "note": "Unity-of-faith/church formulation scope (vv.4-6 principally); not exegesis of Ephesians 4 and no citation claimed.",
+        "passageId": "eph-4-1-6"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Definition of Chalcedon, paragraph receiving Leo Tome as agreeable to the confession of Peter; Canon 28 jurisdiction dispute",
+        "note": "Explicit Peter-confession reference, not an explicit Matthew 16 citation; jurisdiction scope only.",
+        "passageId": "matt-16-13-20"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Definition of Chalcedon, opening and concluding paragraphs",
+        "note": "Assembled synod claims binding, ecumenical settlement with deposition/anathema for a different faith; conciliar-authority scope, not direct treatment of Acts 15.",
+        "passageId": "acts-15-1-35"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "General unity theme",
+        "note": "Candidate only: no tighter formulation locator verified.",
+        "passageId": "john-17-20-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Definition opening purpose re disagreement",
+        "note": "Candidate only: division-over-confession theme, no Pauline citation.",
+        "passageId": "1-cor-1-10-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "General body theme",
+        "note": "Candidate only: generic body link not asserted.",
+        "passageId": "1-cor-12-12-27"
+      }
+    ],
+    "passageLinkStatus": "asserted",
+    "primaryText": {
+      "citation": "Severus of Antioch, Sixth Book of Select Letters I.5, to Peter, bishop of Apamea [514-518], trans. E. W. Brooks (1903), from the Syriac version",
+      "displayMode": "quote",
+      "edition": "Severus of Antioch, Sixth Book of Select Letters I.5, to Peter, bishop of Apamea [514-518], trans. E. W. Brooks (1903), from the Syriac version",
+      "gloss": "Severus argues that ordination grace, faith, and the church of those holding the same confession are one across different bishops and places.",
+      "language": "English",
+      "publicDomainBasis": "1903 English translation published in the United States; public domain. Modern editorial apparatus not covered.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the grace of the fisher was one, because the faith also is one, and the church under the whole heaven of those who hold the same things is one"
+    },
+    "splitLabel": "Oriental Orthodox",
+    "status": "editorially-approved",
+    "summary": "(D) Chalcedon received Leo I's Tome and Cyril of Alexandria's synodical letters, deposed Dioscorus of Alexandria, and defined Christ as one person confessed in two natures. Churches and theologians especially in Egypt, Syria, and Armenia who claimed Cyril's authority rejected that formulation, hearing 'in two natures' after the union, with Leo's language about each nature's activity, as dividing the one Christ in a Nestorian direction; their preferred Cyrilline language was one incarnate nature of God the Word, Christ from/out of two natures. The resulting Oriental Orthodox family (Coptic, Syriac, Armenian Apostolic, Ethiopian, Eritrean, and Malankara churches) recognizes Nicaea, Constantinople I, and Ephesus, but not Chalcedon or the later councils counted ecumenical by Eastern Orthodox and Roman Catholic churches. Terminology: miaphysite, not 'monophysite', is the descriptive label; mia physis means one united incarnate nature, fully consubstantial with the Father in divinity and with humanity in manhood, and Oriental Orthodox churches condemn Eutyches. Dioscorus was deposed on procedural/disciplinary grounds connected with Ephesus II and non-appearance, not simply condemned there as a heretic, though Chalcedonian tradition later treated his cause as heterodox. Imperial enforcement, rival patriarchs, and jurisdiction (including Canon 28, separate node) compounded the rupture. Modern agreed statements (1989-1990) found substantial Christological convergence without by itself restoring full communion. Distinct from council-of-chalcedon-451-canon-28 (rank of sees) and from Christology's Definition node.",
+    "timelineSet": "councils",
+    "title": "Chalcedon and the Oriental Orthodox Split (451) — Non-Reception of the Definition",
+    "traditionLabel": "Oriental Orthodox",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-chalcedon-oriental-orthodox-split-451-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "leo-iii",
+      "constantine-v",
+      "john-of-damascus",
+      "tarasios-of-constantinople"
+    ],
+    "citation": "Second Council of Nicaea (787), Decree (Definition), trans. Henry R. Percival, NPNF2 vol. 14 (1900), pp. 549–551, via Fordham https://sourcebooks.web.fordham.edu/source/nicea2-dec.asp (same displayed text as Christology iconoclasm-second-council-of-nicaea-787).",
+    "date": {
+      "certainty": "range",
+      "earliest": 726,
+      "latest": 787,
+      "note": "First iconoclasm from Leo III (c. 726) through Constantine V and the Council of Hieria (754) to the Second Council of Nicaea (787), whose decree is displayed (text reused verbatim from the Christology packet). A second iconoclasm (815–843) followed and is noted, not separately noded. Iconoclasm included per approved defaults."
+    },
+    "displayRole": "primary",
+    "id": "iconoclasm-nicaea-ii-726-787-ecclesiology",
+    "notes": "Evidenced reference: Exod 20:4–5 in the iconoclast argument as transmitted (hostile witness), recorded here only; displayed decree excerpt avoids embedded Scripture quotations; passageIds []. Dedupe: Christology iconoclasm-second-council-of-nicaea-787 displays the same Percival decree text for the Christ element; this distinct record carries the worship/tradition element — coordinator decides display dedupe so the same left column is not shown twice without labelling. Author stubs needed: leo-iii, tarasios-of-constantinople (constantine-v, john-of-damascus per Christology precedent; registry check). Primary-text flags: Same displayed text as Christology iconoclasm-second-council-of-nicaea-787 (reused verbatim from that packet); ecclesiology element is tradition/worship, Christology element is depictability — display dedupe to coordinator; Ellipsis joins the tradition paragraph to the defining paragraph, omitting intervening material; Greek terms in parentheses in the edition omitted; Iconoclast argument stated in milestone summary from hostile transmission, not in left column",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Second Council of Nicaea (787), Decree (Definition), trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), pp. 549–551, via Fordham https://sourcebooks.web.fordham.edu/source/nicea2-dec.asp",
+      "displayMode": "quote",
+      "edition": "Second Council of Nicaea (787), Decree (Definition), trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), pp. 549–551, via Fordham https://sourcebooks.web.fordham.edu/source/nicea2-dec.asp",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "To make our confession short, we keep unchanged all the ecclesiastical traditions handed down to us, whether in writing or verbally, one of which is the making of pictorial representations, agreeable to the history of the preaching of the Gospel, a tradition useful in many respects, but especially in this, that so the incarnation of the Word of God is shown forth as real and not merely phantastic, for these have mutual indications and without doubt have also mutual significations. … We, therefore, following the royal pathway and the divinely inspired authority of our Holy Fathers and the traditions of the Catholic Church (for, as we all know, the Holy Spirit indwells her), define with all certitude and accuracy that just as the figure of the precious and life-giving Cross, so also the venerable and holy images, as well in painting and mosaic as of other fit materials, should be set forth in the holy churches of God, and on the sacred vessels and on the vestments and on hangings and in pictures both in houses and by the wayside, to wit, the figure of our Lord God and Saviour Jesus Christ, of our spotless Lady, the Mother of God, of the honourable Angels, of all Saints and of all pious people. For by so much more frequently as they are seen in artistic representation, by so much more readily are men lifted up to the memory of their prototypes, and to a longing after them; and to these should be given due salutation and honourable reverence, not indeed that true worship of faith which pertains alone to the divine nature; but to these, as to the figure of the precious and life-giving Cross and to the Book of the Gospels and to the other holy objects, incense and lights may be offered according to ancient pious custom. For the honour which is paid to the image passes on to that which the image represents, and he who reveres the image reveres in it the subject represented."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Nicaea II formulated the church's worship settlement on images: the making and veneration of images of Christ, his mother, angels, and saints is a received ecclesiastical tradition, honour shown the image passes to the prototype, and such reverence is distinguished from the worship due to the divine nature alone; refusal was anathematized. For ecclesiology the operative claims are tradition's authority in worship and the visible church's continuity of practice. It did not decide the antiquity of every later devotional practice, persuade the Frankish West (the Libri Carolini and Frankfurt 794 rejected its reception as they understood it), or end iconoclasm, which resumed 815–843. Dissenting party: the iconoclast emperors and the Hieria synod (754), who argued from the prohibition of images (Exod 20:4–5, as transmitted) and a circumscription dilemma — depict Christ's humanity alone and divide him, or claim to depict his divinity and circumscribe the uncircumscribable — and who charged image-veneration with idolatry; their acts survive mainly through opponents. Boundary: recorded for gathered worship and tradition (E5/E8); the incarnation-depictability element is Christology's node, saints/relics cult as such excluded beyond the decree's own terms.",
+    "timelineSet": "councils",
+    "title": "Iconoclasm and Second Council of Nicaea (726–787) — Images, Tradition, and the Church's Worship",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-iconoclasm-nicaea-ii-726-787-ecclesiology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "michael-cerularius",
+      "humbert-of-silva-candida",
+      "leo-ix"
+    ],
+    "citation": "Humbert's bull of 16 July 1054 and Cerularius's synodal decree, in Will, Acta et Scripta (1861), docs VIII–X (Trinity packet precedent: summary-only); scope proposal §6.2 item 7.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1054,
+      "latest": null,
+      "note": "Humbert's legates laid the bull excommunicating Michael Cerularius on Hagia Sophia's altar 16 July 1054; Leo IX was already dead (19 April 1054); Cerularius's synod counter-anathematized the legates. The schism hardened over following centuries; 1054 is the conventional node date, not a single-day total rupture."
+    },
+    "displayRole": "primary",
+    "id": "great-schism-1054-ecclesiology",
+    "notes": "Evidenced references: none displayed; passageIds []. Dedupe vs Trinity schism-of-1054 (summary-only precedent there, followed here): distinct ecclesiology record for primacy/unity element; coordinator decides display dedupe. Author stubs: michael-cerularius and humbert-of-silva-candida already stubbed in the Trinity packet (trinity-timeline-authors-new.json); leo-ix still needed. No English quoted: checked modern translations are in copyright (Trinity QA precedent). Primary-text flags: SUMMARY-ONLY per Trinity QA precedent: English checked is modern/copyrighted; never substitute unattributed online English; Leo IX already dead when the bull was laid — legates' authority is part of the record",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Humbert's bull (16 July 1054) and Cerularius's counter-decree, in Will (1861), docs VIII–X; no checked public-domain English pinned",
+      "displayMode": "summary-only",
+      "edition": "Humbert's bull (16 July 1054) and Cerularius's counter-decree, in Will (1861), docs VIII–X; no checked public-domain English pinned",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Ancient texts, 1861 edition; no text displayed",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): On 16 July 1054 Humbert's legates laid on Hagia Sophia's altar a bull excommunicating Patriarch Michael Cerularius, charging among other things innovation and refusal of Roman authority, including — in paraphrase — that the Greeks had removed the Spirit's procession from the Son from the creed. Cerularius's synod replied with a counter-anathema against the legates. Leo IX had died that April; the mutual anathemas named persons, and the wider East–West schism hardened over the following centuries.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The 1054 exchange formulated no new doctrine; it crystallized the ecclesiological rupture between Latin West and Greek East over Roman primacy and jurisdiction, the filioque addition to the creed, and differing practices (unleavened bread, clerical marriage, fasting), with each side anathematizing named persons and charges rather than, in form, whole churches. It did not decide a final, universally recognized date or mechanism of schism — communion frayed and was partially maintained in places long after — nor settle primacy or procession, which remain live East–West questions described here in each tradition's own terms. Dissenting parties, fairly: Cerularius and the Constantinopolitan synod held Rome had innovated in creed and practice and exceeded its authority; Humbert and the legates held the Greeks had cut the procession of the Spirit from the Son out of the creed and refused Roman primacy — the legates' charge treating the Latin form as original. Boundary: recorded for unity and schism (E8); the filioque as Trinitarian formulation is Trinity schism-of-1054, cross-referenced — distinct record, same event, different element.",
+    "timelineSet": "councils",
+    "title": "Great Schism (1054) — East and West Rupture over Primacy and the Creed",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-great-schism-1054-ecclesiology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "innocent-iii"
+    ],
+    "citation": "Lateran IV, canon 21, trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/basis/lateran4.asp (public-domain basis as recorded in the Trinity packet).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1215,
+      "latest": null,
+      "note": "Lateran IV met November 1215 under Innocent III; node scope is Canon 1 (faith, including the term transubstantiation) and Canon 21 (annual confession and Easter communion); displayed text is Canon 21, first sentence, in Schroeder's translation as recorded in the Trinity/Salvation packets."
+    },
+    "displayRole": "primary",
+    "id": "lateran-iv-1215-ecclesiology",
+    "notes": "Evidenced references: none in displayed Canon 21 sentence; passageIds []. Dedupe: Trinity displays Canon 1 (Schroeder, with 'essense' [sic] flag), Salvation displays this same Canon 21 sentence for penance; this record carries the church-order element — same left-column text as Salvation, coordinator decides dedupe/labelling. Version-exact label: Schroeder 1937 English; Canon 1's transubstantiation clause summarized, not displayed, in this batch. Author stub needed: innocent-iii (registry check). Primary-text flags: Excerpt: first sentence of canon 21 only; confessor-secrecy remainder summarized in milestone; Parenthetical '(parish)' and '(excommunicated)' are Schroeder's, retained; Same displayed text as Salvation lateran-iv-1215-penance (reused verbatim); Canon 1 transubstantiation clause is summarized in the milestone, not displayed — never present Canon 21 as the transubstantiation text",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Lateran IV, canon 21, trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/basis/lateran4.asp",
+      "displayMode": "quote",
+      "edition": "Lateran IV, canon 21, trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/basis/lateran4.asp",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "US public domain by copyright non-renewal: H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937); B. Herder's list was bought by TAN Books, which confirmed (Jan 1996, recorded by Fordham Internet Medieval Sourcebook) that US copyright was not renewed after the statutory 28 years. Basis is US-specific; other jurisdictions may differ. (Basis as recorded in the Trinity packet.)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "All the faithful of both sexes shall after they have reached the age of discretion faithfully confess all their sins at least once a year to their own (parish) priest and perform to the best of their ability the penance imposed, receiving reverently at least at Easter the sacrament of the Eucharist, unless perchance at the advice of their own priest they may for a good reason abstain for a time from its reception; otherwise they shall be cut off from the Church (excommunicated) during life and deprived of Christian burial in death."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Lateran IV formulated two durable Western settlements: Canon 1 confessed the bread and wine changed in substance into Christ's body and blood, giving the term transubstantiation conciliar authority; Canon 21 required every faithful person of discretion to confess annually to their own parish priest and receive the Eucharist at least at Easter, on pain of excommunication and denial of Christian burial — binding sacramental practice to parochial order and discipline. It did not decide later scholastic accounts of the change in full, Eastern eucharistic theology (which does not use the Latin term in the same way), or the Reformation disputes it later framed. Dissenting parties: the Cathars and Waldensians named in Canon 3's anti-heresy provisions, who rejected the Catholic priesthood/sacraments (Cathars) or unauthorized preaching and clerical wealth (Waldensians) on grounds they stated as apostolic poverty and Scripture; Joachim of Fiore's Trinitarian teaching is condemned in Canon 2, which is Trinity's element. Boundary: recorded for Supper, penance, and parish order (E6/E8); Canon 1's Trinity confession is Trinity fourth-lateran-council-1215 and Canon 21's penance element is Salvation lateran-iv-1215-penance — distinct record, display dedupe to coordinator.",
+    "timelineSet": "councils",
+    "title": "Fourth Lateran Council (1215) — Transubstantiation Named, Annual Confession Required",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-lateran-iv-1215-ecclesiology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "jan-hus",
+      "john-wycliffe"
+    ],
+    "citation": "Decrees of Constance, Haec Sancta (6 April 1415), trans. J. H. Robinson, in Translations and Reprints from the Original Sources of European History, Series I, vol. III:6 (Philadelphia: University of Pennsylvania Press, 1912), pp. 31-32; condemnation of Hus (1415) summarized; Hus, On the Church (De Ecclesia, 1413) as background. Scope proposal §6.2 item 9.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1414,
+      "latest": 1418,
+      "note": "Council of Constance 1414–1418, ending the Western Schism (Martin V elected 1417); Jan Hus, summoned under safe-conduct, was condemned and burned 6 July 1415; Jerome of Prague 1416. Displayed text: Haec Sancta decree sentence in Robinson's translation (1912); Hus condemnation summarized, not displayed."
+    },
+    "displayRole": "primary",
+    "id": "council-of-constance-hus-1414-1418",
+    "notes": "Evidenced references: Hus's appeal invoked Scripture generally and Matt 16:18 on the rock in De Ecclesia tradition — recorded here only, not in a displayed text; passageIds []. Author stubs needed: jan-hus, john-wycliffe (registry check; fathers-set Wycliffe/Hus decision is separate). Safe-conduct circumstances are contested in detail and must be stated with attribution at verification. Primary-text flags: Haec Sancta decree sentence only; preamble and the John XXIII provisions are not displayed; Hus's condemnation and his own voice (De Ecclesia, 1413) are summarized in the milestone, not displayed — one-sided left column",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Haec Sancta, Council of Constance, fifth session (6 April 1415), trans. J. H. Robinson, Translations and Reprints from the Original Sources of European History, Series I, vol. III:6 (1912), pp. 31-32",
+      "displayMode": "quote",
+      "edition": "Haec Sancta, Council of Constance, fifth session (6 April 1415), trans. J. H. Robinson, Translations and Reprints from the Original Sources of European History, Series I, vol. III:6 (1912), pp. 31-32",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1912 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It first declares that this same council, legitimately assembled in the Holy Ghost, forming a general council and representing the Catholic Church militant, has its power immediately from Christ, and every one, whatever his state or position, even if it be the Papal dignity itself, is bound to obey it in all those things which pertain to the faith and the healing of the said schism, and to the general reformation of the Church of God, in head and members."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Constance formulated conciliarism in Haec Sancta: a general council, representing the church, holds authority immediately from Christ to which even a pope must obey in matters of faith, schism, and reform — and it acted on that claim to depose rival popes and elect Martin V. In the same sessions it condemned Hus's teaching on the church (the true church as the body of the predestined, Christ not the pope as its head in the sense Hus argued) and Wycliffe's articles, and Hus was executed despite the imperial safe-conduct. It did not decide a lasting constitutional settlement — later popes rejected conciliar superiority, and the question was reopened at Basel and beyond — nor the Reformation's later doctrines, though Hus became a cited forerunner. Dissenting party: Hus, who appealed to Scripture and Christ's headship, denied that a pope or council could command against God's law, and refused to recant articles he said were falsely attributed or unproven from Scripture; his Bohemian followers' Four Articles (1420, communion in both kinds among them) continued the dissent. Boundary: recorded for order, authority, and reform dissent (E7/E8); Hus's predestination element is cross-referenced to Salvation, not argued here.",
+    "timelineSet": "councils",
+    "title": "Council of Constance and Jan Hus (1414–1418) — Conciliar Reform and a Condemned Reformer",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-constance-hus-1414-1418-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "michael-sattler"
+    ],
+    "candidatePassageIds": [],
+    "citation": "Swiss/South German Brethren, Brotherly Union of a Number of Children of God Concerning Seven Articles (Schleitheim Articles, 24 Feb 1527), Article 1, in W. J. McGlothlin, Baptist Confessions of Faith (Philadelphia: American Baptist Publication Society, 1911), pp. 3-9. German text with chapter citations in modern scholarly presentation (GHDI document 4315).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1527,
+      "latest": 1527,
+      "note": "Adopted 24 February 1527 (St Matthias Day). Place transmitted as Schlaten/Schlatten am Randen, conventionally Schleitheim; do not present the modern place-name as uncontested."
+    },
+    "displayLabel": "Anabaptist — Schleitheim Articles (1527)",
+    "displayRole": "primary",
+    "id": "anabaptist-schleitheim-1527",
+    "notes": "Split node added 2026-12-26. Michael Sattler is attributed chief drafter, not sole signed author; corporate authorship is the assembled Brethren. Article 1/2 Scripture citations are chapter-level in the original; verse narrowing to frozen ranges is editorial and flagged per link. Primary-text flags: McGlothlin translates Zwingli 1527 Latin version, not directly the German; wording differs from modern German-based translations; Do not substitute Wenger (1945) or Yoder wording; Yoder translation is rights-reserved; McGlothlin/Zwingli form lacks the cover letter and Article 1 citation list; citation evidence is from the German text; Proofread against the 1911 scan image before ingest; archive OCR is imperfect. Passage id acts-2-37-41 in packet maps to ecclesiology-acts-2-37-41 in the integrated tree (collision-prefixed id).",
+    "passageIds": [
+      "matt-28-18-20",
+      "ecclesiology-acts-2-37-41",
+      "acts-8-35-38",
+      "acts-16-30-34",
+      "matt-18-15-20",
+      "1-cor-10-16-22",
+      "rom-6-3-11",
+      "eph-4-1-6",
+      "1-tim-3-1-13"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Schleitheim Article 1, closing chapter-citation list: Mt. 28 (with Mk 16; Acts 2, 8, 16, 19)",
+        "note": "Chapter-level citation as apostolic foundation for believers baptism; verse narrowing editorial.",
+        "passageId": "matt-28-18-20"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Schleitheim Article 1 citation list: Acts 2",
+        "note": "Chapter-level only; do not claim quotation of vv.37-41 specifically.",
+        "passageId": "ecclesiology-acts-2-37-41"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Schleitheim Article 1 citation list: Acts 8",
+        "note": "Chapter-level only.",
+        "passageId": "acts-8-35-38"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Schleitheim Article 1 citation list: Acts 16",
+        "note": "Chapter-level only.",
+        "passageId": "acts-16-30-34"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Schleitheim Article 2 (ban): twice in secret, third time publicly, according to the command of Christ, Mt. 18",
+        "note": "Chapter citation for discipline procedure before breaking of bread.",
+        "passageId": "matt-18-15-20"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Schleitheim Article 3: Paul invoked on the Lord table/cup versus table/cup of demons",
+        "note": "Explicit treatment; 1 Cor 10:21 editorially identified, inside frozen range.",
+        "passageId": "1-cor-10-16-22"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Schleitheim Article 1: candidates wish to be buried with Christ in death and rise/walk in resurrection",
+        "note": "Baptismal death/resurrection formulation scope; no citation printed.",
+        "passageId": "rom-6-3-11"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Schleitheim Article 3: one faith, one baptism, one Spirit, one body before one bread",
+        "note": "Direct echo/scope (vv.4-6 principally); no citation printed.",
+        "passageId": "eph-4-1-6"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Schleitheim Article 5 (shepherds): pastor according to the rule of Paul, of good report among outsiders",
+        "note": "Overseer-qualification scope (cf. v.7 editorially); no citation printed.",
+        "passageId": "1-tim-3-1-13"
+      }
+    ],
+    "passageLinkStatus": "asserted",
+    "primaryText": {
+      "citation": "Schleitheim Articles (1527), Article 1, trans. W. J. McGlothlin, in Baptist Confessions of Faith (1911), pp. 3-9",
+      "displayMode": "quote",
+      "edition": "Schleitheim Articles (1527), Article 1, trans. W. J. McGlothlin, in Baptist Confessions of Faith (1911), pp. 3-9",
+      "gloss": "Article 1 restricts baptism to taught, repentant believers who request it and excludes infant baptism.",
+      "language": "English",
+      "publicDomainBasis": "1911 United States publication; public domain in the US.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Baptism ought to be administered to all who have been taught repentance and a change of life"
+    },
+    "splitLabel": "Anabaptist",
+    "status": "editorially-approved",
+    "summary": "(D) At Schleitheim, Swiss and South German Brethren agreed seven articles defining a separated, disciplined congregation over against the Roman church, the magisterial Reformers, and undisciplined fellow radicals. Baptism is only for those taught repentance who believe and request it, infant baptism expressly excluded, so membership follows personal profession rather than birth or territory. The ban, after private admonitions then public correction before the breaking of bread, makes discipline rather than the civil sword the congregation's coercive instrument. Only those first united by baptism into the one body may break the one bread and drink the one cup. Separation, refusal of the sword and of oaths, and shepherds chosen for good report complete a voluntary, nonresistant, oath-refusing church distinct from state churches. Boundary: a Swiss/South-German Brethren node, not all Anabaptists; Hubmaier-type Anabaptists accepted a Christian magistracy, Hutterites and later Dutch Mennonites differed on goods, separation, and shunning, and Muenster (1534-35) must not be read back into Schleitheim.",
+    "timelineSet": "councils",
+    "title": "Anabaptist (Swiss Brethren) — Schleitheim Articles (1527)",
+    "traditionLabel": "Anabaptist (Swiss Brethren)",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-anabaptist-schleitheim-1527-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "philip-melanchthon",
+      "martin-luther"
+    ],
+    "citation": "Augsburg Confession, Articles VII–VIII, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921). Articles XIII–XIV summarized in milestone, not displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1530,
+      "latest": null,
+      "note": "Confession presented at Augsburg 25 June 1530, drafted chiefly by Philip Melanchthon; node scope Articles VII–VIII (church, mixed assembly) and XIII–XIV (use of sacraments, ecclesiastical order); displayed text is Article VII in full and Article VIII, in the Triglot Concordia translation."
+    },
+    "displayRole": "primary",
+    "id": "augsburg-confession-1530-articles-vii-viii-xiii-xiv",
+    "notes": "Evidenced references in displayed text: Eph 4:5–6 (Art. VII, cited by reference), Matt 23:2 (Art. VIII, cited by reference) — recorded here only; passageIds []. Version-exact label: Triglot 1921 English, Latin-based text of 1530 (German text differs in places; Variata of 1540 is a different form and is not displayed). Authors philip-melanchthon and martin-luther are both already in the registry; no new stub needed. Primary-text flags: Articles VII–VIII displayed; XIII–XIV summarized in milestone, not displayed; Latin-based Triglot text of the 1530 confession; the 1540 Variata is a different form — never label this wording Variata; Scripture references are the articles' own; no Bible wording quoted Reformation label added 2026-12-26: this Augsburg record is the existing Reformation-era node; no separate generic Reformation node was created, and the verified title is unchanged. Adapter renders displayLabel so \"Reformation (Lutheran)\" is visible on the timeline.",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Augsburg Confession, Articles VII–VIII, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921)",
+      "displayMode": "quote",
+      "edition": "Augsburg Confession, Articles VII–VIII, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1921 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Also they teach that one holy Church is to continue forever. The Church is the congregation of saints, in which the Gospel is rightly taught and the Sacraments are rightly administered. And to the true unity of the Church it is enough to agree concerning the doctrine of the Gospel and the administration of the Sacraments. Nor is it necessary that human traditions, that is, rites or ceremonies, instituted by men, should be everywhere alike. As Paul says: One faith, one Baptism, one God and Father of all, etc. Eph. 4, 5. 6. Although the Church properly is the congregation of saints and true believers, nevertheless, since in this life many hypocrites and evil persons are mingled therewith, it is lawful to use Sacraments administered by evil men, according to the saying of Christ: The Scribes and the Pharisees sit in Moses' seat, etc. Matt. 23, 2. Both the Sacraments and Word are effectual by reason of the institution and commandment of Christ, notwithstanding they be administered by evil men. They condemn the Donatists, and such like, who denied it to be lawful to use the ministry of evil men in the Church, and who thought the ministry of evil men to be unprofitable and of none effect."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Augsburg formulated the Lutheran marks: one holy church continues forever, the congregation of saints where the Gospel is rightly taught and the sacraments rightly administered, and true unity requires agreement in Gospel doctrine and sacramental administration, not uniform human traditions (VII); because hypocrites are mingled in this life, sacraments administered by evil men remain effectual by Christ's institution, against the Donatists (VIII); sacraments are signs and testimonies to awaken faith, not mere badges (XIII); and no one should publicly teach or administer sacraments without a regular call (XIV). It did not decide a single polity (episcopal order was retained where possible), the later Formula of Concord settlements, or Anabaptist and Reformed accounts of the Supper and baptism, which it rejects or passes over in other articles. Dissenting parties: the Roman Confutation (1530) rejected the articles' sufficiency and defended papal/episcopal authority and tradition; Anabaptists, condemned in Articles IX and XII, held believers' baptism and a gathered, disciplined church — stated here from the confession's rejection and their own confessions, not from the rejection alone. Boundary: recorded for nature/marks, sacraments, and ministry (E3/E6/E7); Article IV justification is Salvation augsburg-confession-1530-article-iv and Article I is Trinity augsburg-confession-1530 — distinct articles, distinct record.",
+    "timelineSet": "councils",
+    "title": "Augsburg Confession (1530), Articles VII–VIII, XIII–XIV — Marks of the Church and Rightly Ordered Ministry",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-augsburg-confession-1530-articles-vii-viii-xiii-xiv-001"
+    ],
+    "displayLabel": "Reformation (Lutheran) — Augsburg Confession (1530)",
+    "splitLabel": "Reformation",
+    "traditionLabel": "Reformation (Lutheran)"
+  },
+  {
+    "authorIds": [
+      "thomas-cranmer",
+      "matthew-parker"
+    ],
+    "candidatePassageIds": [
+      "ecclesiology-acts-2-37-41",
+      "rom-6-3-11",
+      "acts-20-17-35"
+    ],
+    "citation": "Church of England, Thirty-nine Articles of Religion (agreed 1562/63; English text ratified 1571), Article XIX, English edition of 1571 (John Cawood) as reprinted in Philip Schaff, The Creeds of Christendom, vol. 3 (1877). Settlement narrative: Acts of Supremacy 1534 and 1559, Act of Uniformity 1559.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1534,
+      "latest": 1571,
+      "note": "Process node, not a single founding event: 1534 Act of Supremacy begins the statutory jurisdictional break with Rome; Edwardian reform and Marian reversal (1553-1558) intervene; 1559 restores royal supremacy as Supreme Governor with Prayer Book uniformity; Thirty-nine Articles agreed 1562/63, ratified in final English form 1571. Displayed text: Article XIX, English 1571."
+    },
+    "displayLabel": "Anglican — split and settlement (1534-1571)",
+    "displayRole": "primary",
+    "id": "anglican-split-settlement-1534-1571",
+    "notes": "Split node added 2026-12-26. Cranmer/Parker are actor stubs, not sole formulary authors; the Articles are a corporate formulary. Articles print no systematic marginal Scripture references; links are formulation-scope except the Article XXV Pauline allusion, flagged. Primary-text flags: Old spelling is the 1571 English column in Schaff; do not silently modernize inside quotation marks; Schaff prints Latin 1563, English 1571, and American revision 1801 in parallel; use only the English 1571 column for this node; Faithful men is period generic language; Cite Schaff public-domain edition for the stored quotation, not a modern Prayer Book webpage reproduction. Passage id acts-2-37-41 in packet maps to ecclesiology-acts-2-37-41 in the integrated tree (collision-prefixed id).",
+    "passageIds": [
+      "matt-16-13-20",
+      "acts-15-1-35",
+      "eph-4-1-6",
+      "matt-28-18-20",
+      "luke-22-14-20",
+      "1-cor-11-23-34",
+      "1-tim-3-1-13",
+      "titus-1-5-9"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XIX (Rome has erred in faith) and XXXVII (Bishop of Rome has no jurisdiction in England)",
+        "note": "Contests papal-jurisdiction reading associated with Peter confession; Matthew 16 not explicitly cited.",
+        "passageId": "matt-16-13-20"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XX-XXI: church authority; general councils may err, bind only as shown from Scripture",
+        "note": "Conciliar-authority scope, not direct treatment of Acts 15.",
+        "passageId": "acts-15-1-35"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XIX, XXXIII (cut off from unity of the church), XXXIV (diverse traditions, common order)",
+        "note": "Visible-unity scope amid particular churches.",
+        "passageId": "eph-4-1-6"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XIX (sacraments according to Christ ordinance), XXIII (lawfully called and sent), XXVII (baptism agreeable to Christ institution)",
+        "note": "Commission/sending/baptizing/teaching scope.",
+        "passageId": "matt-28-18-20"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XXV, XXVIII, XXX: Lord Supper a Gospel sacrament, both kinds according to Christ ordinance and commandment",
+        "note": "Institution/administration scope.",
+        "passageId": "luke-22-14-20"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit-allusion",
+        "locator": "Article XXV: unworthy receivers, as Saint Paul saith; Articles XXVIII-XXX on worthy reception and both kinds",
+        "note": "Explicit Pauline allusion inside frozen range; not a formal verse citation in the Articles.",
+        "passageId": "1-cor-11-23-34"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XXXII, XXXVI: bishops, priests, deacons as continuing orders, lawful consecration/ordering",
+        "note": "Office/qualification scope for overseers and deacons.",
+        "passageId": "1-tim-3-1-13"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XXIII, XXXVI: public preaching/sacramental ministry only for those lawfully called and sent; ordering affirmed",
+        "note": "Appointment/ordering of elders/overseers scope.",
+        "passageId": "titus-1-5-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Article XXVII baptismal grafting into the church",
+        "note": "Candidate only: baptismal-incorporation scope, weaker locator.",
+        "passageId": "ecclesiology-acts-2-37-41"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Article XXVII baptism as sign of regeneration/new birth",
+        "note": "Candidate only: Romans 6 not explicitly cited.",
+        "passageId": "rom-6-3-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Articles XXIII, XXXVI lawful calling and ordering",
+        "note": "Candidate only: Acts 20 not explicitly cited.",
+        "passageId": "acts-20-17-35"
+      }
+    ],
+    "passageLinkStatus": "asserted",
+    "primaryText": {
+      "citation": "Thirty-nine Articles, Article XIX, English edition of 1571 (John Cawood), old spelling, as reprinted in Philip Schaff, The Creeds of Christendom, vol. 3 (1877)",
+      "displayMode": "quote",
+      "edition": "Thirty-nine Articles, Article XIX, English edition of 1571 (John Cawood), old spelling, as reprinted in Philip Schaff, The Creeds of Christendom, vol. 3 (1877)",
+      "gloss": "In modern spelling: the visible Church of Christ is a congregation of faithful people in which the pure Word of God is preached and the sacraments duly ministered according to Christ ordinance in all things necessarily requisite. Article XIX continues that Jerusalem, Alexandria, Antioch, and Rome have erred, Rome also in matters of faith.",
+      "language": "English",
+      "publicDomainBasis": "Underlying text 1571; Schaff edition 1877; public domain.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The visible Church of Christe, is a congregation of faythfull men in the which the pure worde of God is preached, and the Sacramentes be duely ministred, accordyng to Christes ordinaunce in all those thynges that of necessitie are requisite to the same."
+    },
+    "splitLabel": "Anglican",
+    "status": "editorially-approved",
+    "summary": "(D) The English break with Rome began jurisdictionally under Henry VIII, especially the 1534 Act of Supremacy declaring the king supreme head of the Church of England in place of the pope, while bishops, dioceses, cathedrals, and much inherited worship were retained. Under Edward VI reform moved in a more Protestant direction (vernacular Prayer Books, revised ordination rites); Mary I briefly restored papal authority. Elizabeth I's 1559 settlement again rejected papal jurisdiction, styled the monarch Supreme Governor, and imposed a revised Prayer Book; the Thirty-nine Articles supplied the doctrinal formulary: Scripture the sufficient rule, the visible church identified by pure preaching and due administration of the sacraments, particular churches including Rome capable of error, general councils fallible, two Gospel sacraments, lawful calling to ministry, retained episcopal ordering, and no jurisdiction for the Bishop of Rome in England. Continuity claims (creeds, episcopal ministry, parishes, liturgy; catholic and reformed) are Anglican self-description and are contested: Rome treated the settlement as schism and in Apostolicae Curae (1896) declared Anglican orders invalid, answered by Saepius Officio (1897); Puritan critics judged it insufficiently reformed. Via media is a later interpretation, not a simple 1559 definition. Scope: established Church of England and origins of later Anglicanism, not the founding of the worldwide Anglican Communion.",
+    "timelineSet": "councils",
+    "title": "Anglican Split and Elizabethan Settlement (1534-1571) — Thirty-nine Articles, Article XIX",
+    "traditionLabel": "Anglican",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-anglican-split-settlement-1534-1571-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Council of Trent, Session XIII Canon I and Session XXIII Canon I, trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848).",
+    "date": {
+      "certainty": "range",
+      "earliest": 1551,
+      "latest": 1563,
+      "note": "Node scope: Session XIII, Decree on the Eucharist (11 October 1551), Session XXI–XXII (communion under both kinds; sacrifice of the Mass, 1562), and Session XXIII, Decree on Orders (15 July 1563). Displayed text: Session XIII Canon I and Session XXIII Canon I, in Waterworth's translation."
+    },
+    "displayRole": "primary",
+    "id": "council-of-trent-eucharist-orders-1551-1563",
+    "notes": "Evidenced references: none in the two displayed canons; passageIds []. Dedupe vs Salvation Trent 1547 (Waterworth 1848 precedent there, followed here). Version-exact label: Waterworth 1848 English; canon numbering is Session XIII Canon I and Session XXIII Canon I — always name session with canon. Corporate council node: authorIds [] per Trinity/Salvation practice. Primary-text flags: Two canons displayed, Session XIII Canon I then Session XXIII Canon I, joined by ellipsis; sessions must always be named with canon numbers; Anathema form is the council's; dissenting positions are stated fairly in the milestone summary, not from the canons alone",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Council of Trent, Session XIII Canon I (1551) and Session XXIII Canon I (1563), trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848)",
+      "displayMode": "quote",
+      "edition": "Council of Trent, Session XIII Canon I (1551) and Session XXIII Canon I (1563), trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1848 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If any one denieth, that, in the sacrament of the most holy Eucharist, are contained truly, really, and substantially, the body and blood together with the soul and divinity of our Lord Jesus Christ, and consequently the whole Christ; but saith that He is only therein as in a sign, or in figure, or virtue; let him be anathema. … If any one saith, that there is not in the New Testament a visible and external priesthood; or that there is not any power of consecrating and offering the true body and blood of the Lord, and of forgiving and retaining sins; but only an office and bare ministry of preaching the Gospel, or, that those who do not preach are not priests at all; let him be anathema."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Trent formulated the Roman Catholic settlement against the Reformation: in the Eucharist Christ is contained truly, really, and substantially, the whole Christ under each species, with transubstantiation as the apt term for the change (XIII); the Mass is a true propitiatory sacrifice (XXII); communion under both kinds is not necessary for all (XXI); and orders is a true sacrament conferring a visible, external priesthood with power to consecrate, offer, and forgive or retain sins, in a hierarchy of bishops, priests, and ministers (XXIII). It did not decide later questions of eucharistic devotion in detail, Eastern practice, or the modern ecumenical formulations; its anathemas address sixteenth-century propositions as the fathers understood them. Dissenting parties: Lutheran, Reformed, and Anabaptist teachers named by the canons' propositions, who held respectively real presence without transubstantiation, spiritual presence by faith, and memorial/gathered-church accounts, and who rejected a sacrificing priesthood distinct from the ministry of the word — each stated in its own confessions' terms at verification, not from the anathemas alone. Boundary: recorded for Supper and orders (E6/E7); Trent's justification decree (1547) is Salvation council-of-trent-1547-justification — distinct sessions, distinct record.",
+    "timelineSet": "councils",
+    "title": "Council of Trent (1551–1563), Eucharist and Orders — Catholic Formulation and Anathemas",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-trent-eucharist-orders-1551-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Westminster Confession of Faith, Chapter XXV, sections 1-2, 1646 original text (first printed London, Dec 1646, 1647 imprint); not the CCEL text, which carries the American revised wording of XXV.2 (chapters XXVI-XXXI summarized in milestone).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Confession completed by the Westminster Assembly and presented to Parliament in December 1646; first printed London Dec 1646 (1647 imprint). Node scope chapters XXV–XXXI; displayed text chapter XXV sections 1–2, CCEL edition."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-1646-chapters-xxv-xxxi",
+    "notes": "Evidenced references: proof texts are not part of the confession and ground no links (Salvation/Christology precedent); passageIds []. Version-exact label: 1646 original text; the CCEL edition is the American revised form and must not be cited for this wording. Printings vary in hyphenation, capitalization, and 'fulness/fullness' — do not mix editions. Corporate confession node: authorIds []. Primary-text flags: Chapter XXV sections 1-2 only; XXVI-XXXI summarized in milestone, not displayed; 1646 original form only; the CCEL text is the American revised form of XXV.2 and must never be substituted or cited for this wording; printings vary in hyphenation, capitalization, and 'fulness/fullness' — do not mix editions; Scripture proof texts are not part of the confession and are not displayed",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith, Chapter XXV, sections 1-2, 1646 original text (first printed London, Dec 1646, 1647 imprint)",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith, Chapter XXV, sections 1-2, 1646 original text (first printed London, Dec 1646, 1647 imprint)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1646 text",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "1. The catholic or universal Church, which is invisible, consists of the whole number of the elect, that have been, are, or shall be gathered into one, under Christ the Head thereof; and is the spouse, the body, the fulness of Him that filleth all in all. 2. The visible Church, which is also catholic or universal under the Gospel (not confined to one nation, as before under the law), consists of all those throughout the world that profess the true religion; and of their children: and is the kingdom of the Lord Jesus Christ, the house and family of God, out of which there is no ordinary possibility of salvation."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Westminster formulated the Reformed settlement: the catholic or universal church invisible consists of the whole number of the elect gathered under Christ its head; the visible church consists of all who profess the true religion and their children, outside which there is no ordinary possibility of salvation (XXV); communion of saints (XXVI), sacraments as signs and seals of the covenant of grace, two only, baptism and the Supper, rightly administered by lawfully ordained ministers (XXVII–XXIX), church censures and discipline (XXX), and synods and councils, which may err and are not the rule of faith (XXXI). It did not decide Presbyterian polity in the confession itself (the Form of Presbyterial Church Government is a separate document), the Baptist dissent on subjects of baptism, or later revisions (American revisions on church and state are a different form). Dissenting parties: Baptists and congregationalists, who accepted much of the confession while rejecting infant baptism and/or presbyterian government (next node), and Roman Catholic and Anglican critics who rejected its visible-church and sacramental limits on grounds stated in their own confessions. Boundary: recorded for nature/marks, sacraments, discipline, and councils (E3/E6/E8); chapter II.3 is Trinity westminster-confession-1646, VIII is Christology, X–XVIII/XI is Salvation — distinct chapters, distinct record.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession (1646), Chapters XXV–XXXI — Visible and Invisible Church, Sacraments, Discipline",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-westminster-confession-1646-chapters-xxv-xxxi-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "john-owen"
+    ],
+    "citation": "Second London Baptist Confession of Faith (1689), chapter XXVI paragraph 1 and chapter XXIX paragraph 2, 1689 published form in original spelling (lwalen/lbcf transcription); Savoy Declaration (1658), church-order articles summarized in milestone.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1658,
+      "latest": 1689,
+      "note": "Savoy Declaration adopted by congregational churches at the Savoy, London, 1658; Second London Baptist Confession drawn up 1677, published 1689 after the Toleration Act. Displayed text: 1689 chapter XXVI paragraph 1 and chapter XXIX paragraph 2; Savoy summarized, not displayed."
+    },
+    "displayRole": "primary",
+    "id": "savoy-1658-second-london-baptist-1689",
+    "notes": "Evidenced references: none in displayed paragraphs; proof texts ground no links; passageIds []. Version-exact labels: Savoy 1658 form and 1689 published form of the Baptist confession in original spelling (1677 draft is a different state — never date displayed wording 1677 without naming the state; modernised-spelling transcriptions are a different form and must be labelled as such if ever used). Author stub needed: john-owen as Savoy-associated figure, not sole author (registry check); 1689 corporate, no single author asserted. Primary-text flags: 1689 chapter XXVI.1 then XXIX.2, joined by ellipsis; Savoy Declaration (1658) summarized in milestone, not displayed; 1689 published form in original spelling; the 1677 draft state must not be conflated with it, and modernised-spelling transcriptions ('fills', 'profess', 'Lord Jesus Christ') are a different form; Proof texts are not part of the confession text displayed",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Second London Baptist Confession of Faith (1689), chapter XXVI paragraph 1 and chapter XXIX paragraph 2, 1689 published form in original spelling (lwalen/lbcf transcription)",
+      "displayMode": "quote",
+      "edition": "Second London Baptist Confession of Faith (1689), chapter XXVI paragraph 1 and chapter XXIX paragraph 2, 1689 published form in original spelling (lwalen/lbcf transcription)",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1689 text",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Catholick or universal Church, which (with respect to the internal work of the Spirit, and truth of grace) may be called invisible, consists of the whole number of the Elect, that have been, are, or shall be gathered into one, under Christ the head thereof; and is the spouse, the body, the fulness of him that filleth all in all. … Those who do actually professe repentance towards God, faith in, and obedience, to our Lord Jesus, are the only proper subjects of this ordinance."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The two dissenting confessions formulated gathered-church order within broadly Reformed doctrine: Savoy retained Westminster's theology while recasting church government congregationally — each particular church, gathered by Christ's appointment, holds the keys and elects its officers without subordination to presbyteries or synods with jurisdiction; the 1689 Baptist confession likewise made particular churches congregational and restricted baptism to those who actually profess repentance, faith, and obedience, by immersion, while keeping Westminster's invisible/visible church language in chapter XXVI. They did not decide later Baptist diversity (open/closed communion, general/particular atonement debates), the paedobaptist reply, or modern congregational polity in full. Dissenting parties, in both directions: paedobaptist Presbyterians and Anglicans held infant baptism and national/parochial order from covenant continuity; the Savoy and Baptist churches held they were recovering apostolic practice, not innovating — each side's Scripture arguments are recorded with attribution, neither adjudicated. Boundary: recorded for belonging, baptism, and order (E4/E6/E8); their shared Westminster soteriology is cross-referenced to Salvation, not re-argued.",
+    "timelineSet": "councils",
+    "title": "Savoy Declaration (1658) and Second London Baptist Confession (1689) — Congregational and Baptist Dissent",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-savoy-1658-second-london-baptist-1689-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "john-wesley",
+      "thomas-coke",
+      "francis-asbury"
+    ],
+    "candidatePassageIds": [
+      "titus-1-5-9",
+      "heb-10-19-25"
+    ],
+    "citation": "John Wesley, Letter to Dr Coke, Mr Asbury, and Our Brethren in North America (Bristol, 10 September 1784), section 4, in Letters of the Rev. John Wesley, ed. Telford, vol. VII, pp. 237-239; Christmas Conference organization and 1784 founding date: United Methodist Church glossary/history; Wesley abridged Articles of Religion (1784), Articles XVI-XIX, text in Schaff, Creeds of the Evangelical Protestant Churches, from Doctrines and Discipline (1872).",
+    "date": {
+      "certainty": "range",
+      "earliest": 1784,
+      "latest": 1785,
+      "note": "Christmas Conference, Lovely Lane Chapel, Baltimore, from 24 December 1784 to 2/3 January 1785 (one-day variance in accounts). Precursor: Wesley societies from late 1739 (General Rules 1743) inside the Church of England, not a separate church. Wesley ordinations/appointments for America: Bristol, September 1784; displayed letter dated 10 September 1784."
+    },
+    "displayLabel": "Methodist — Christmas Conference (1784)",
+    "displayRole": "primary",
+    "id": "methodist-episcopal-church-1784",
+    "notes": "Split node added 2026-12-26. No explicit chapter-citation list exists in the 1784 letter/Articles; all asserted links are scope/verbal treatment and must not be upgraded to explicit citation. No Christmas Conference minutes survive; organization reconstructed from journals/Discipline. Primary-text flags: Capitalization/punctuation vary slightly between editions (Joint Superintendents); quote this edition consistently; Wesley remained an Anglican priest; this letter authorizes American organization, not English separation.",
+    "passageIds": [
+      "1-cor-10-16-22",
+      "1-cor-11-23-34",
+      "luke-22-14-20",
+      "1-tim-3-1-13"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Methodist Articles XVIII (1784): bread/cup of blessing as partaking of Christ body/blood",
+        "note": "Verbal formulation of the Supper in 1 Cor 10 terms; no citation printed.",
+        "passageId": "1-cor-10-16-22"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XVI-XIX and Wesley direction that elders baptize/administer the Lord Supper, weekly administration advised",
+        "note": "Node legislates who may administer the instituted Supper and right/worthy reception.",
+        "passageId": "1-cor-11-23-34"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Articles XVIII-XIX: Supper as sacrament of redemption by Christ death, both kinds to laity",
+        "note": "Institution scope only.",
+        "passageId": "luke-22-14-20"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Wesley letter sections 2-4 and conference ordinations: bishops/presbyters one order, right to ordain, superintendents/elders/deacons",
+        "note": "Office/ordination formulation scope; do not claim Wesley cites 1 Tim 3 here.",
+        "passageId": "1-tim-3-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Same ordination settlement",
+        "note": "Candidate only: weaker than 1 Tim 3, dropped first if office scope links are narrowed.",
+        "passageId": "titus-1-5-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "General Rules/society discipline carried into 1784 Discipline: assembling, exhortation, mutual oversight",
+        "note": "Candidate only: precursor society practice, not a 1784 separation proof-text.",
+        "passageId": "heb-10-19-25"
+      }
+    ],
+    "passageLinkStatus": "asserted",
+    "primaryText": {
+      "citation": "John Wesley, Letter to Dr Coke, Mr Asbury, and Our Brethren in North America (Bristol, 10 September 1784), section 4, text in Letters of the Rev. John Wesley, ed. Telford, vol. VII, pp. 237-239",
+      "displayMode": "quote",
+      "edition": "John Wesley, Letter to Dr Coke, Mr Asbury, and Our Brethren in North America (Bristol, 10 September 1784), section 4, text in Letters of the Rev. John Wesley, ed. Telford, vol. VII, pp. 237-239",
+      "gloss": "Wesley appoints Coke and Asbury joint superintendents; at Baltimore Asbury insisted on conference election before consecration, so the American church was not simply imposed by Wesley.",
+      "language": "English",
+      "publicDomainBasis": "Original English letter 1784; author died 1791; public domain. Modern editors introductions/notes not covered.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I have accordingly appointed Dr. Coke and Mr. Francis Asbury to be joint Superintendents over our brethren in North America"
+    },
+    "splitLabel": "Methodist",
+    "status": "editorially-approved",
+    "summary": "(D) Methodism began as disciplined societies for prayer, exhortation, class/band oversight, and the means of grace supplementing parish worship, not replacing it; membership required a desire for salvation shown by doing no harm, doing good, and attending the ordinances, not subscription to a new confession. War and American independence left the societies without Anglican clergy to baptize or administer the Supper, and the Bishop of London would not ordain Wesley's preachers for America. Wesley argued bishops and presbyters are one order with the same right to ordain, ordained elders and set apart Thomas Coke as superintendent in September 1784, and sent a liturgy and abridged Articles. At Baltimore the preachers did not merely receive the plan: Asbury insisted on election by the conference, which organized an episcopal church with superintendents, elders, and deacons and adopted its Discipline. Boundary crossed: ordination and sacramental administration without Anglican bishops and a self-governing conference, not a new baptismal or eucharistic doctrine (infant baptism retained; Supper defined in inherited Anglican article language). Dissent: many Anglicans regarded presbyteral ordinations as invalid/irregular, Charles Wesley objected, Wesley disliked the title bishop soon used, and English Methodists did not thereby become a separate church in 1784. American scope only; British separation was gradual and later.",
+    "timelineSet": "councils",
+    "title": "Methodist Episcopal Church Organized (Christmas Conference, Baltimore, 1784)",
+    "traditionLabel": "Methodist",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-methodist-episcopal-church-1784-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "thomas-campbell",
+      "alexander-campbell",
+      "barton-w-stone"
+    ],
+    "candidatePassageIds": [],
+    "citation": "Thomas Campbell, Declaration and Address of the Christian Association of Washington (Washington, Pennsylvania: Brown and Sample, 1809), Proposition 1 and Appendix; Stone-Campbell union, Lexington, 1 January 1832; Alexander Campbell baptism argument in A Debate on Christian Baptism between W. L. Maccalla and Alexander Campbell (1824), for the later Acts 2:38 link only.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1809,
+      "latest": 1832,
+      "note": "Thomas Campbell Declaration and Address agreed/ordered printed 7 September 1809; Stone-Campbell union expressed at Lexington, Kentucky, 1 January 1832. Sort year 1809 (originating document); union is the range end, not a single legal merger."
+    },
+    "displayLabel": "Restorationist — Stone-Campbell (1809/1832)",
+    "displayRole": "primary",
+    "id": "stone-campbell-restoration-1809-1832",
+    "notes": "Split node added 2026-12-26. Asserted links are evidenced verbal/scope use in the 1809 text except acts-2-37-41, which is later movement evidence (1823 debate/1824 publication) and flagged not 1809. Primary-text flags: Capitalization follows checked full-text transcription; consult first-edition text if diplomatic transcription is required; Association said it was not itself a church; do not present 1809 as founding a denomination. Passage id acts-2-37-41 in packet maps to ecclesiology-acts-2-37-41 in the integrated tree (collision-prefixed id).",
+    "passageIds": [
+      "john-17-20-23",
+      "1-cor-1-10-17",
+      "eph-4-1-6",
+      "1-cor-12-12-27",
+      "ecclesiology-acts-2-37-41"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Declaration and Address, closing Address: language of Jesus prayer for unity of future believers and witness to the world",
+        "note": "Evidenced verbal use; no modern chapter-verse citation attached at that point.",
+        "passageId": "john-17-20-23"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Address and Proposition 2: no divisions, same mind and judgment against schism",
+        "note": "Clear verbal echo of v.10 principally, not evidence for all vv.10-17.",
+        "passageId": "1-cor-1-10-17"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Appendix (first edition c. p. 50): one Spirit, Lord, faith, baptism, hope, God and Father",
+        "note": "Adapted order/wording, vv.4-6 principally; no exact Ephesians citation there.",
+        "passageId": "eph-4-1-6"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Appendix: no schism in the body, members same care for one another",
+        "note": "Body-unity scope, vv.25-26 principally, not every verse in range.",
+        "passageId": "1-cor-12-12-27"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Alexander Campbell, 1823 Maccalla debate, published 1824: believer baptism and remission, Acts 2:38",
+        "note": "Later than 1809 document; movement evidence by union period, v.38 only.",
+        "passageId": "ecclesiology-acts-2-37-41"
+      }
+    ],
+    "passageLinkStatus": "asserted",
+    "primaryText": {
+      "citation": "Thomas Campbell, Declaration and Address of the Christian Association of Washington, first edition (Washington, Pennsylvania: Brown and Sample, 1809), Proposition 1",
+      "displayMode": "quote",
+      "edition": "Thomas Campbell, Declaration and Address of the Christian Association of Washington, first edition (Washington, Pennsylvania: Brown and Sample, 1809), Proposition 1",
+      "gloss": "Proposition 1 continues by defining the church membership; the excerpt is its opening confession of essential unity, not the whole proposition.",
+      "language": "English",
+      "publicDomainBasis": "Published 1809; author died 1854; public domain.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "That the Church of Christ upon earth is essentially, intentionally, and constitutionally one"
+    },
+    "splitLabel": "Restorationist",
+    "status": "editorially-approved",
+    "summary": "(D) Thomas Campbell's Declaration and Address, issued by the Christian Association of Washington, Pennsylvania, in 1809, protested denominational division and human creeds/opinions as tests of fellowship; the association expressly said it was not itself a church and sought unity by return to the express teaching and precedent of the New Testament. Alexander Campbell became the movement's leading editor and debater, while Barton W. Stone's Kentucky Christians, from the Cane Ridge revival and dissolution of the Springfield Presbytery, pursued a related restoration and anti-creedal plea. The streams expressed union at Lexington on 1 January 1832 (Stone and John Raccoon Smith for Campbell's followers; Alexander Campbell absent), gradual and congregational rather than a single legal merger, with differences over names, communion, baptism, and the Spirit remaining. Believer immersion, weekly Lord's Supper, congregational autonomy, and rejection of creedal tests became prominent with varied formulation and boundaries. Later disputes over missionary societies, instrumental music, interpretation, open membership, and ecumenism produced Churches of Christ, independent Christian Churches/Churches of Christ, and the Christian Church (Disciples of Christ); Restorationist is a later label for a non-monolithic movement, not one unchanged denomination.",
+    "timelineSet": "councils",
+    "title": "Declaration and Address and the Stone-Campbell Union (1809-1832)",
+    "traditionLabel": "Restorationist (Stone-Campbell)",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-stone-campbell-restoration-1809-1832-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "pius-ix",
+      "paul-vi"
+    ],
+    "citation": "Vatican I, Pastor Aeternus (1870); Vatican II, Lumen Gentium (1964) — cited by document and chapter only, no wording quoted. Scope proposal §6.2 item 14.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1870,
+      "latest": 1964,
+      "note": "Combined modern node per approved defaults: Vatican I, Pastor Aeternus (18 July 1870); Vatican II, Lumen Gentium promulgated 21 November 1964. Displayed text: none — summary-only; Vatican II text is in copyright and no English is quoted."
+    },
+    "displayRole": "primary",
+    "id": "vatican-i-1870-vatican-ii-lumen-gentium-1964",
+    "notes": "Evidenced references: Lumen Gentium chapters 1–3 structure recorded here only; no Scripture wording quoted; passageIds []. Copyright: Vatican II English translations are in copyright — summary-only is mandatory in this batch; Vatican I public-domain translations exist but are not displayed, to keep the combined node uniform and avoid implying Vatican II wording. Author stubs needed: pius-ix, paul-vi as promulgating popes, not sole authors (registry check). Primary-text flags: SUMMARY-ONLY mandatory for Vatican II (copyrighted); never quote or closely paraphrase its English in the left column; Combined node: 1870 and 1964 formulations must always be dated separately in display",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Vatican I, Pastor Aeternus (1870); Vatican II, Lumen Gentium (1964), cited by document/chapter only",
+      "displayMode": "summary-only",
+      "edition": "Vatican I, Pastor Aeternus (1870); Vatican II, Lumen Gentium (1964), cited by document/chapter only",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; Vatican II is in copyright",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): Vatican I (1870) defined the pope's primacy of jurisdiction and his infallibility when defining faith or morals ex cathedra. Vatican II's Lumen Gentium (1964) describes the church as sacrament and people of God, treats the episcopal college acting with and under the pope, the laity and universal call to holiness, and acknowledges elements of sanctification and truth beyond the Catholic Church's visible bounds, while reaffirming Vatican I. The two documents are summarized here in editorial words only.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Vatican I formulated papal primacy of jurisdiction and, in Pastor Aeternus chapter 4, that the pope speaking ex cathedra on faith or morals is preserved from error, such definitions being irreformable of themselves and not from the church's consent. Vatican II's Lumen Gentium formulated a broader ecclesiology: the church as sacrament and people of God (chapters 1–2), the church of Christ subsisting in the Catholic Church, episcopal collegiality with and under the pope (chapter 3), the laity, universal call to holiness, and elements of sanctification and truth outside the Catholic Church's visible structure. It did not decide the other's questions away: Vatican II did not repeal Vatican I, and the relation of collegiality to primacy, and of 'subsists in' to earlier identity language, remains interpreted differently within and outside Catholic theology. Dissenting parties: Old Catholic churches rejected Vatican I's definitions and separated; Orthodox and Protestant churches reject papal infallibility and universal jurisdiction while variously receiving Lumen Gentium's people-of-God and ecumenical elements — each described in its own statements, not from Catholic summaries. Boundary: recorded for order, primacy, and nature/marks (E3/E7/E8) as the modern Catholic formulation; no other tradition's modern documents are noded here, and composition approval is not display approval for any copyrighted text.",
+    "timelineSet": "councils",
+    "title": "Vatican I (1870) and Vatican II, Lumen Gentium (1964) — Papal Infallibility and the People of God",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-i-1870-vatican-ii-lumen-gentium-1964-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "william-j-seymour",
+      "charles-f-parham",
+      "clara-e-lum"
+    ],
+    "candidatePassageIds": [
+      "1-cor-12-4-11"
+    ],
+    "citation": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section and opening reports; William J. Seymour, leader of the Azusa Street Apostolic Faith Mission. Historical framing: Azusa Street Revival 1906-1909; classical Pentecostal divisions; Charismatic Renewal distinction (c.1960 Protestant, 1967 Catholic).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1906,
+      "latest": 1906,
+      "note": "9 April 1906 marks the Bonnie Brae cottage-meeting outbreak in Los Angeles; meetings soon moved to 312 Azusa Street. Not the founding date of a single Pentecostal denomination. Displayed text: The Apostolic Faith, vol. I no. 1, September 1906."
+    },
+    "displayLabel": "Pentecostal/Charismatic — Azusa Street (1906)",
+    "displayRole": "primary",
+    "id": "azusa-street-pentecostal-revival-1906",
+    "notes": "Split node added 2026-12-26. Displayed sentence is unsigned/collective mission teaching; do not attribute solely to Seymour without qualification. Participant claims about experience are not independent verification of healings, languages, or numbers. Primary-text flags: Unsigned/collective mission teaching; Seymour led the mission and contributed signed material, but do not attribute this sentence solely to him; Preserve Holy Ghost and original punctuation; Participant claim about religious experience, not independent verification.",
+    "passageIds": [
+      "acts-1-6-8",
+      "acts-2-1-21",
+      "acts-10-44-48"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "The Apostolic Faith, Sept 1906: expressly cites/discusses Acts 1:4-8 on waiting for power",
+        "note": "Partial-range scope: only vv.6-8 overlap frozen passage; vv.4-5 outside it.",
+        "passageId": "acts-1-6-8"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Mission teaching expressly cites Acts 2:3-4; same issue invokes Acts 2:6-8 and 2:12-17",
+        "note": "Pentecost-account scope; does not show explicit use of every verse 1-21.",
+        "passageId": "acts-2-1-21"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Mission teaching expressly cites Acts 10:45-46; issue discusses Cornelius household tongues as evidence Gentiles received the Spirit",
+        "note": "Partial-range scope: vv.44 and 47-48 not separately cited in checked material.",
+        "passageId": "acts-10-44-48"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Sept 1906 issue: Paul speaks of nine specific gifts in Corinthian correspondence",
+        "note": "Candidate only, medium confidence: exact 1 Corinthians 12 reference not given in that sentence.",
+        "passageId": "1-cor-12-4-11"
+      }
+    ],
+    "passageLinkStatus": "asserted",
+    "primaryText": {
+      "citation": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section",
+      "displayMode": "quote",
+      "edition": "The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section",
+      "gloss": "The mission taught Spirit baptism as power upon the sanctified life, evidenced as at Pentecost by speaking in tongues, citing Acts 2:3-4 by reference only.",
+      "language": "English",
+      "publicDomainBasis": "United States periodical published 1906; underlying newspaper text public domain in the US. Modern editorial introductions, notes, selection, and transcription apparatus not covered.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The Baptism with the Holy Ghost is a gift of power upon the sanctified life; so when we get it we have the same evidence as the Disciples received on the Day of Pentecost (Acts 2:3,4), in speaking in new tongues."
+    },
+    "splitLabel": "Pentecostal/Charismatic",
+    "status": "editorially-approved",
+    "summary": "(D) In Los Angeles in 1906 meetings led by William J. Seymour moved from a Bonnie Brae Street cottage to the Apostolic Faith Mission at 312 Azusa Street. Seymour had learned from Charles F. Parham's earlier Topeka teaching that baptism with the Holy Spirit was distinct from conversion and, in the mission's original Holiness framework, subsequent to sanctification, with speaking in tongues presented as its biblical evidence. The meetings were notably interracial for segregated Los Angeles, drew visitors and missionaries, and spread through Seymour's free newspaper The Apostolic Faith. The dissent was not initially one denomination: participants challenged churches identifying Spirit baptism simply with sanctification or treating tongues and gifts as unavailable, while many existing churches rejected or expelled Pentecostal adherents. Classical Pentecostalism subsequently divided over sanctification, doctrine of God and baptismal formula, race, and organization (Holiness, Finished Work, Trinitarian, and Oneness bodies), and Azusa was not its only origin (Topeka 1901 preceded it; roughly contemporary movements elsewhere). Later Charismatic Renewal was distinct: from c.1960 among Protestants and 1967 among Roman Catholics, charismatics generally sought renewal through spiritual gifts while remaining inside historic churches, whereas classical Pentecostals usually formed separate churches.",
+    "timelineSet": "councils",
+    "title": "Azusa Street Revival and the Emergence of Classical Pentecostalism (1906)",
+    "traditionLabel": "Pentecostal/Charismatic",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-azusa-street-pentecostal-revival-1906-001"
+    ]
+  }
+]

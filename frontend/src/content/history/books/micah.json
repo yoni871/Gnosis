@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "bookNote": "Micah 1–2 examines The LORD Is Come Forth Out of His Place as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-micah-the-lord-is-come-forth-out-of-his-place",
+      "kind": "category",
+      "narrativeOrder": 277
+    },
+    {
+      "bookNote": "Micah 3–4 examines Hear, I Pray You, O Heads of Jacob as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-micah-hear-i-pray-you-o-heads-of-jacob",
+      "kind": "category",
+      "narrativeOrder": 278
+    },
+    {
+      "bookNote": "Micah 5–6 examines But Thou, Bethlehem Ephratah as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-micah-but-thou-bethlehem-ephratah",
+      "kind": "category",
+      "narrativeOrder": 279
+    },
+    {
+      "bookNote": "Micah 7 examines Who Is a God Like unto Thee as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-micah-who-is-a-god-like-unto-thee",
+      "kind": "category",
+      "narrativeOrder": 280
+    }
+  ],
+  "id": "micah",
+  "introduction": "Micah addresses Samaria and Jerusalem in the days the book assigns to Jotham, Ahaz, and Hezekiah, moving between judgment on corrupt rulers, priests, and prophets and promises of a gathered remnant, a ruler from Bethlehem Ephratah, and a God who pardons iniquity. These four studies follow the book's own movements; they do not claim four independently dated historical events. Proposals for the book's authorship, date, and unity, the horizon of its Assyria passages, and the Bethlehem oracle's original reference are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation, including Matthew's citation of the Bethlehem passage.",
+  "testament": "OT",
+  "title": "Micah"
+}

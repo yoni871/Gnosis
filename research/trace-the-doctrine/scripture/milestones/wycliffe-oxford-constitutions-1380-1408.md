@@ -1,0 +1,7 @@
+# Wycliffe, Lollard Translation and the Oxford Constitutions (1380s-1408) - Scripture in English
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) John Wycliffe taught that Scripture is the supreme authority for the church and that it should be available to laypeople in their own language; translators associated with his circle produced the first complete English Bible in the 1380s, and Lollard preachers carried English Scripture and criticism of clerical practice widely. The Oxford Constitutions of 1408 answered by forbidding translation of Scripture into English, and ownership or reading of such translations, without diocesan approval, alongside restrictions on preaching. The constitutions did not end English Scripture, which circulated in manuscript despite them, and the controversy anticipated Reformation-era translation disputes. Dissent in its own terms: Lollards presented vernacular Scripture as the ploughman's right and the test of clerical teaching; the hierarchy presented its restrictions as guarding the unlearned from heretical mistranslation and unauthorized preaching. Boundary: vernacular-access element here; church-authority element is Ecclesiology's - shared-node candidate.
+
+Citation: Wycliffe, On the Truth of Holy Scripture (1378) and related works; Oxford Constitutions of Thomas Arundel (1408), in David Wilkins, Concilia Magnae Britanniae (1737; public domain). No English quoted; no excerpt pinned in this batch.

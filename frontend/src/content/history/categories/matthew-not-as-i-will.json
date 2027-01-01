@@ -1,0 +1,334 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, and synoptic relations are not settled. Wikipedia reports anonymous composition, traditional Matthew defended, predominant last-quarter-first-century setting with earlier argued, Mark-plus-Q majority with alternatives. Barnes defends Matthean authorship before Jerusalem's destruction. Ellicott notes passion common to four gospels, Synoptics substantially agreeing in order and time, John differing on supper and Passover timing, omitting institution and agony, variations explained by common oral history in his reading. No author, date, dependence, or harmonisation is asserted; date remains unknown.",
+      "evidence": "Positions from Wikipedia, Barnes, Ellicott.",
+      "id": "clm-matthew-15-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "When Jesus had finished all these sayings, he told his disciples that after two days is the feast of the Passover, and the Son of man is betrayed to be crucified.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-15-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The chief priests, scribes, and elders of the people assemble at the palace of Caiaphas the high priest and consult together to take Jesus by subtilty and kill him, but not on the feast day, lest there be an uproar among the people. Ellicott canvasses formal Sanhedrin or informal conference, preferring formal, chief priests as heads of courses, Caiaphas and Annas influence; Barnes and Henry read plot by stealth fearing people.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] At Bethany, in the house of Simon the leper, a woman comes with an alabaster box of very precious ointment and pours it on Jesus' head as he sits at meat; the disciples are indignant at the waste, saying it might have been sold for much and given to the poor. Barnes and Ellicott identify woman as Mary sister of Lazarus from John, Ellicott noting Matthew and Mark suppression, order six days before Passover in John against placement here, head and feet together; Henry reports Mary identification and Lightfoot's Magdalene suggestion. Identity, timing, and order across accounts are debated.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus asks why they trouble the woman, for she has wrought a good work upon him: the poor they have always with them, but him they have not always; in pouring the ointment she has prepared his body for burial, and wherever the gospel is preached in the whole world, what she has done will be told for a memorial of her. Barnes, Ellicott, and Henry read love recognised, poor's prior claim not cancelling this act, burial preparation understood by Jesus if not disciples.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Judas Iscariot, one of the twelve, goes to the chief priests and asks what they will give him if he delivers Jesus to them; they covenant with him for thirty pieces of silver, and from that time he seeks opportunity to betray him. Barnes reads avarice and slave price; Ellicott reads mixed motives, greed, disappointment, priests gauging baseness; Henry reads purse-bearer covetousness.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] On the first day of the feast of unleavened bread the disciples ask where they should prepare the Passover; they are sent into the city to such a man with the message that the Master says his time is at hand and he will keep the Passover at the man's house with his disciples, and the disciples do as appointed and make ready the Passover. Barnes discusses possible anticipation or one-day difference from John conditionally; Ellicott reads Synoptics emphatic supper was Paschal feast, John prima facie different, host probably secret disciple, sign agreed or prescience with Scripture silent; Henry reads appointed preparation. Timing and host arrangement are debated.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When the even is come, Jesus sits down with the twelve and says that one of them shall betray him; they are exceeding sorrowful and begin every one to say, Lord, is it I? The betrayer is the one who dippeth his hand with him in the dish; the Son of man goeth as it is written of him, but woe to that man by whom he is betrayed, for whom it had been good if he had not been born; Judas asks, Master, is it I? and is answered, Thou hast said. Barnes harmonises Judas absent at institution; Ellicott sequences sop, Satan, going out before bread and cup, words heard by nearest; Henry reads self-suspicion and familiar-friend treachery. Sequence and presence through supper are debated.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Take, eat; this is my body.\" \"Drink ye all of it;\" \"For this is my blood of the new testament, which is shed for many for the remission of sins.\" Barnes reads bread and cup representing body and blood, memorial, covenant sealed, against literal change. Ellicott rejects transubstantiation and consubstantiation speculation as alien, reads figurative boldness and sharing life, states better manuscripts omit article before cup and omit new here and in Mark, probably harmonised to Luke, covenant blood reaching to Exodus sprinkling and Jeremiah new covenant. Henry reads sacramental signification, body represented, blood of new testament shed for many. Wording, presence, and covenant relation are debated and not settled.",
+      "evidence": "King James text of the range; variant sites and positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jesus says he will not drink henceforth of this fruit of the vine until the day when he drinks it new with them in his Father's kingdom; when they have sung a hymn, they go out into the mount of Olives.",
+      "evidence": "King James text of the range.",
+      "id": "clm-matthew-15-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] All the disciples will be offended because of Jesus this night, \"for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad\"; but after he is risen again, he will go before them into Galilee. Fulfilment graded at this site only: Barnes affirms shepherd as Jesus and sheep particularly apostles fulfilled; Ellicott reads citation showing Jesus' thoughts dwelling on Zechariah chapter applicable to himself; Henry reads smiting under divine sword and scattering flight, gathering after. Zechariah 13:7's original referent, shepherd identity in its own setting, and little ones remain debated, consistent with Zechariah's unsettled points.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Peter answers that though all men shall be offended, yet will he never be offended; Jesus replies that this night, before the cock crow, Peter shall deny him thrice, and Peter insists that though he should die with him, yet will he not deny him, as likewise say all the disciples. Barnes and Ellicott note placement differences across accounts and prevision; Henry reads overconfidence.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "At Gethsemane Jesus tells the disciples to sit while he goes and prays yonder, taking Peter and the two sons of Zebedee with him; he begins to be sorrowful and very heavy and says his soul is exceeding sorrowful, even unto death, asking them to tarry and watch with him. Barnes notes location uncertainty; Ellicott explains sorrow words and favoured three; Henry reads agony beginning.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt.\" He finds the disciples asleep and asks whether they could not watch with him one hour, bidding them watch and pray that they enter not into temptation, for the spirit indeed is willing but the flesh is weak. Barnes, Ellicott, and Henry read human shrinking and submission, cup of suffering, learned obedience; how possible, cup, and wills relate is debated beyond presented prayer. Mark's Abba form stands beside without settling dependence.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the second prayer he says that if the cup may not pass away except he drink it, God's will be done; he finds them asleep again, for their eyes are heavy, prays a third time in the same words, and then tells them to sleep on and take their rest, for the hour is at hand and the Son of man is betrayed into the hands of sinners; they are to rise and go, for the betrayer is at hand. Ellicott reads acceptance deepening, angel and sweat from Luke placed here probably; Henry reads repetition intensity and answer by strengthening.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Judas comes with a great multitude with swords and staves from the chief priests and elders, having given them the sign that the one he kisses is the man and they are to hold him fast; he says, Hail, master, and kisses Jesus, who answers, Friend, wherefore art thou come? and they lay hands on him and take him. Ellicott explains kiss salutation and friend as comrade; Barnes and Henry read familiar sign profaned.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] One of those with Jesus stretches out his hand, draws his sword, and strikes a servant of the high priest, smiting off his ear; Jesus tells him to put up the sword into its place, for all who take the sword shall perish with the sword, and asks whether he thinks Jesus cannot pray to his Father, who would presently give him more than twelve legions of angels; but then how would the scriptures be fulfilled, that thus it must be? Ellicott notes John alone names Peter and Malchus, Synoptic reticence unexplained, sword saying occasion-limited not general warfare rule; Barnes and Henry read needless defence refused. Naming, scope, and legions are debated.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus asks the multitude whether they have come out as against a thief with swords and staves to take him, when he sat daily teaching in the temple and they laid no hold on him; all this was done that the scriptures of the prophets might be fulfilled, and then all the disciples forsake him and flee. Barnes, Ellicott, and Henry read scattering as foretold, flight weariness and fear.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus is led away to Caiaphas the high priest, where the scribes and elders are assembled; Peter follows him afar off and sits with the servants to see the end. Ellicott notes Annas preliminary in John and night council irregularity; Henry reads following afar as beginning denial.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry.",
+      "id": "clm-matthew-15-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The council seeks false witness against Jesus to put him to death and finds none, though many false witnesses come; at last two come forward saying he claimed to be able to destroy the temple of God and build it in three days, and the high priest asks whether he answers nothing to what these witness against him. Ellicott reads two-witness rule, discrepancy, temple charge distorting destroy this temple saying, silence beside Isaiah's sheep; Henry reads misrecited and misunderstood words, no capital crime even as charged. Charge source and hearing legality are debated.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus holds his peace until the high priest adjures him by the living God to tell whether he is the Christ, the Son of God; he answers, \"Thou hast said: nevertheless I say unto you, Hereafter shall ye see the Son of man sitting on the right hand of power, and coming in the clouds of heaven.\" Ellicott reads adjuration forcing confession, Daniel Son of man and right hand of the Power; Henry reads confession owned and exaltation appealed to, Jerusalem judgment as type and general judgment beyond. Horizon of hereafter seeing is debated.",
+      "evidence": "King James text of the range; positions from Barnes, Ellicott, Henry; King James text of the related passages.",
+      "id": "clm-matthew-15-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The high priest rents his clothes, saying he has spoken blasphemy and asking what further need they have of witnesses; they answer that he is guilty of death, and they spit in his face, buffet him, smite him with the palms of their hands, and mock him, saying, Prophesy unto us, thou Christ, who is he that smote thee? Ellicott reads the rent clothes as formal condemnation and the abuse as the officers' work in the interval; Henry reads conviction on the confession and indignities after sentence.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry.",
+      "id": "clm-matthew-15-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Peter sits without in the palace, where a damsel says he was with Jesus of Galilee and he denies it, saying he knows not what she says; in the porch another maid says he was with Jesus of Nazareth, and he denies with an oath that he knows the man; the bystanders say his speech bewrayeth him, and he begins to curse and swear that he knows not the man, and immediately the cock crows. Peter remembers the word of Jesus, goes out, and weeps bitterly. Ellicott harmonises the three occasions and the Galilean speech; Henry reads escalating denial and repentance by the remembered word.",
+      "evidence": "King James text of the range; readings from Ellicott and Henry.",
+      "id": "clm-matthew-15-023"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: passion and resurrection with commission stand in Wikipedia article summary, early church mostly quoted Matthew and placed it first, Barnes defends Matthean priority. This reception does not settle authorship, dating, or dependence.",
+      "evidence": "Positions from Wikipedia and Barnes.",
+      "id": "clm-matthew-15-024"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Simon the leper's identity beyond name and Bethany house, and such a man's identity as Passover host, are not established; Ellicott calls Simon unknown and host probably secret disciple.",
+      "evidence": "King James text of the range; positions from Ellicott.",
+      "id": "clm-matthew-15-025"
+    }
+  ],
+  "connections": [
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 3,
+      "id": "conn-matthew-15-001",
+      "note": "John 12:3 reads, \"Then took Mary a pound of ointment of spikenard, very costly, and anointed the feet of Jesus\". Barnes and Ellicott identify Bethany woman in Matthew 26:7 as this Mary. Identity, head and feet, and order are debated.",
+      "startChapter": 12,
+      "startVerse": 3,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 32,
+      "id": "conn-matthew-15-002",
+      "note": "Exodus 21:32 reads, \"he shall give unto their master thirty shekels of silver\". Barnes, Ellicott, and Henry read thirty pieces in Matthew 26:15 at slave price. Valuation detail beyond number is debated.",
+      "startChapter": 21,
+      "startVerse": 32,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 41,
+      "endVerse": 9,
+      "id": "conn-matthew-15-003",
+      "note": "Psalms 41:9 reads, \"mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me\". It stands beside dipping hand and betrayal in Matthew 26:23. Quotation or echo is debated.",
+      "startChapter": 41,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 8,
+      "id": "conn-matthew-15-004",
+      "note": "Exodus 24:8 reads, \"Behold the blood of the covenant, which the LORD hath made with you\". Ellicott and Henry read cup blood in Matthew 26:28 against covenant sprinkling. The relation is one of background, and the presence is debated.",
+      "startChapter": 24,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "debated",
+      "endChapter": 31,
+      "endVerse": 31,
+      "id": "conn-matthew-15-005",
+      "note": "Jeremiah 31:31 reads, \"I will make a new covenant with the house of Israel, and with the house of Judah\". Ellicott links new testament wording in Matthew 26:28 here, noting new wanting in better manuscripts. Wording and referent are debated.",
+      "startChapter": 31,
+      "startVerse": 31,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 7,
+      "id": "conn-matthew-15-006",
+      "note": "Zechariah 13:7 reads, \"smite the shepherd, and the sheep shall be scattered\". Matthew 26:31 cites it for scattering this night. Fulfilment graded at this site; Zechariah original referent debated.",
+      "startChapter": 13,
+      "startVerse": 7,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-matthew-15-007",
+      "note": "Daniel 7:13 reads, \"one like the Son of man came with the clouds of heaven\". It stands behind coming in clouds in Matthew 26:64. Daniel referent not settled by Matthew use.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 110,
+      "endVerse": 1,
+      "id": "conn-matthew-15-008",
+      "note": "Psalms 110:1 reads, \"Sit thou at my right hand, until I make thine enemies thy footstool\". It stands beside sitting on right hand of power in Matthew 26:64. The horizon is debated.",
+      "startChapter": 110,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 10,
+      "id": "conn-matthew-15-009",
+      "note": "John 18:10 reads, \"Simon Peter having a sword drew it, and smote the high priest's servant, and cut off his right ear. The servant's name was Malchus.\" Matthew 26:51 names neither. Reticence reason debated.",
+      "startChapter": 18,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 14,
+      "endVerse": 36,
+      "id": "conn-matthew-15-010",
+      "note": "Mark 14:36 reads, \"Abba, Father, all things are possible unto thee; take away this cup from me: nevertheless not what I will, but what thou wilt\". It parallels cup prayer in Matthew 26:39. Dependence debated.",
+      "startChapter": 14,
+      "startVerse": 36,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 53,
+      "endVerse": 7,
+      "id": "conn-matthew-15-011",
+      "note": "Isaiah 53:7 reads, \"he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth\". Ellicott and Henry read silence in Matthew 26:63 beside it. Fulfilment relation debated.",
+      "startChapter": 53,
+      "startVerse": 7,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Matthew 26:1–75",
+    "note": "The text is anonymous, with traditional attribution to Matthew the apostle carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "matthew",
+  "fullRange": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 26,
+    "endVerse": 75,
+    "startChapter": 26,
+    "startVerse": 1
+  },
+  "id": "category-matthew-not-as-i-will",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Matthew",
+    "bookId": "matthew",
+    "endChapter": 26,
+    "endVerse": 75,
+    "startChapter": 26,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Category MT15 (narrativeOrder 316) built from dossier 15_not-as-i-will.md. 25 claims (2 established / 11 probable / 10 debated / 1 unknown / 1 traditional), 11 connection objects from 11 rows under exact-target splitting (3 probable, 8 debated preserved), coverage Matthew 26:1-75 (75 verses). primaryScripture Matthew 26:1-75 is the full range; fullRange 26:1-75. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (10 appendix sites) stripped with no registry citation; prose already naming John or Zechariah at 3 sites, descriptive attribution inserted at 7 sites (Exodus slave price, the psalm familiar friend, Exodus covenant blood and Jeremiah new covenant, Zechariah smite the shepherd, Mark Abba, Isaiah lamb, the psalm right hand and Daniel Son of man). Authorship, dating, and synoptic relations, the Bethany woman and anointing order, Passover timing, Judas at table, bread and cup wording, smitten shepherd, cup prayer, sword and ear, temple charge, and adjuration answer preserved debated, never settled; Simon the leper and Passover host identity held unknown, first placement and Matthew's name traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-matthew",
+    "source-barnes-notes-matthew",
+    "source-ellicott-commentary-matthew",
+    "source-henry-commentary-matthew",
+    "source-wikipedia-gospel-of-matthew"
+  ],
+  "status": "published",
+  "title": "Not As I Will",
+  "topics": []
+}

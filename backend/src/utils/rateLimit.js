@@ -39,6 +39,7 @@ const crypto = require("node:crypto");
 const pool = require("../db/db");
 const { internalErrorBody, logAuthFailure } = require("./authErrors");
 const { isStrongSecret } = require("./secretStrength");
+const { verifyClientIpAssertion, rateLimitIpKey } = require("./clientIpAssertion");
 
 // Approved policies. Windows are milliseconds; limits are counted
 // failures per window. No email-only pre-auth limit exists on purpose:
@@ -58,7 +59,31 @@ const POLICIES = {
     refresh_token: { windowMs: 60 * 1000, limit: 10 },
     login_ip_email: { windowMs: 15 * 60 * 1000, limit: 5 },
     login_ip: { windowMs: 15 * 60 * 1000, limit: 30 },
+    // PR #95: DELETE /account verifies the current password, so it is
+    // a password-guessing endpoint like login — per-IP+user 5/15 min
+    // plus a per-IP aggregate 30/15 min, mirroring login's shape.
+    delete_account_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    delete_account_ip: { windowMs: 15 * 60 * 1000, limit: 30 },
     register_ip: { windowMs: 60 * 60 * 1000, limit: 5 },
+    // Step 7 PR B: blocked eligibility attempts (country/age matrix)
+    // count per IP-HMAC so eligibility probing is bounded even though
+    // the neutral response is not an oracle. Eligible attempts never
+    // reserve here and are bounded by register_ip instead. The
+    // budget is looser than register_ip: a household or school NAT
+    // with several ineligible attempts must not lock out eligible
+    // registrations from the same address for an hour.
+    register_eligibility_ip: { windowMs: 60 * 60 * 1000, limit: 20 },
+    // Phase 3 Step 5: retention cron endpoint (Bearer-secret gated);
+    // daily job plus manual verification retries fit in 10/hour/IP.
+    retention_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
+    // Phase 5 PR 3: data-integrity cron endpoint (Bearer-secret
+    // gated); daily job plus manual verification retries fit in
+    // 10/hour/IP, mirroring retention_ip.
+    data_integrity_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
+    // Phase 7 Req 3: refresh-reuse cron endpoint (Bearer-secret
+    // gated); daily job plus manual verification retries fit in
+    // 10/hour/IP, mirroring data_integrity_ip.
+    refresh_reuse_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
     // Issue #9: resend and verify limits. Resend counts every
     // structurally valid request (unknown, verified, and unverified
     // alike) because the limiter runs before any account lookup; the
@@ -77,6 +102,121 @@ const POLICIES = {
     reset_ip: { windowMs: 15 * 60 * 1000, limit: 30 },
     // (PR #85's refresh_ip 30/15 min lived here; PR #90 replaces it with
     // the 120/min entry at the top of this table — see that comment.)
+    // TOTP MFA (roadmap T2.3): the challenge step mirrors verify
+    // per-IP (30/15 min) with a strict per-challenge bucket (5/15
+    // min) and a per-IP+user bucket (5/15 min), so guessing a 6-digit
+    // code against one challenge is bounded while a burst against
+    // many challenges still trips the IP bucket and a burst against
+    // one account trips the per-user bucket even from many IPs.
+    // Authenticated code endpoints (enroll confirm, regenerate,
+    // disable) share one per-user+IP bucket (5/15 min); enrollment
+    // start has its own per-user+IP bucket (5/15 min) so a flood of
+    // enrollment starts cannot spend the code endpoints' budget.
+    // The verify endpoint also has IP-independent buckets
+    // (mfa_verify_user, mfa_verify_challenge, 5/15 min each): the
+    // per-IP buckets alone do not bound distributed guessing, since
+    // an attacker with many source addresses can rotate IPs and
+    // request a fresh challenge per attempt. The shared per-account
+    // bucket caps one account regardless of source, and the shared
+    // per-challenge bucket caps one challenge regardless of source;
+    // a fresh challenge does not reset either.
+    mfa_verify_ip: { windowMs: 15 * 60 * 1000, limit: 30 },
+    mfa_verify_ip_challenge: { windowMs: 15 * 60 * 1000, limit: 5 },
+    mfa_verify_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    mfa_verify_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    mfa_verify_challenge: { windowMs: 15 * 60 * 1000, limit: 5 },
+    // Phase 9 new-device email-code step-up: the verify endpoint
+    // mirrors MFA verify exactly (per-IP aggregate, per-IP+challenge,
+    // per-IP+user, and the IP-independent per-account and
+    // per-challenge buckets), because the guessing problem is the
+    // same 6-digit code. The database attempts cap (5 per challenge)
+    // is the second bound. Resend is an email-sending endpoint keyed
+    // on the challenge: 3/hour per challenge and 10/hour per IP, so
+    // a stolen challenge token cannot mail-bomb the account, and a
+    // resend never resets the attempts cap (it supersedes the
+    // challenge and issues a fresh one; the per-account verify
+    // bucket still bounds total guesses).
+    step_up_verify_ip: { windowMs: 15 * 60 * 1000, limit: 30 },
+    step_up_verify_ip_challenge: { windowMs: 15 * 60 * 1000, limit: 5 },
+    step_up_verify_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    step_up_verify_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    step_up_verify_challenge: { windowMs: 15 * 60 * 1000, limit: 5 },
+    step_up_resend_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
+    step_up_resend_challenge: { windowMs: 60 * 60 * 1000, limit: 3 },
+    mfa_enroll_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    mfa_code_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    mfa_code_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    // Password re-authentication for passkey enrollment/removal is
+    // bounded per account even when attempts arrive from many IPs.
+    passkey_password_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    // Passkey management (PR #97): the three authenticated routes
+    // CodeQL flagged as un-rate-limited. All are per-user buckets —
+    // the account is known, so per-user is the precise key, and a
+    // per-IP bucket would not bound distributed attempts (see the
+    // MFA verify note above). Registration verify is bounded by the
+    // rate-limited /register/options endpoint (5/15 min per user)
+    // plus the single-use challenge, so 5/15 min can never block a
+    // legitimate enrollment. List is read-only at 30/15 min; rename
+    // is 10/15 min so a full re-label of every passkey
+    // (MAX_PASSKEYS_PER_USER is 10) fits in one window.
+    passkey_register_verify_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    passkey_list_user: { windowMs: 15 * 60 * 1000, limit: 30 },
+    passkey_rename_user: { windowMs: 15 * 60 * 1000, limit: 10 },
+    // Session management (T2.5): authenticated password change counts
+    // wrong-current-password failures per (IP + account), mirroring the
+    // login per-IP+email bucket. An authenticated caller already holds
+    // a 15-minute token, so without this the endpoint would be an
+    // unthrottled password-guessing oracle for a stolen token.
+    // Validation failures never reach the limiter, and a success
+    // releases its reservation.
+    change_password_ip_user: { windowMs: 15 * 60 * 1000, limit: 5 },
+    // Session management (T2.5, PR #94): the list and revoke routes
+    // CodeQL flagged as un-rate-limited. Both are per-user buckets —
+    // the account is known, so per-user is the precise key, and a
+    // per-IP bucket would not bound distributed attempts (see the MFA
+    // verify note above). List is read-only at 30/15 min, matching the
+    // passkey list; revoke is 30/15 min so a legitimate device sweep
+    // fits in one window while session-id probing is bounded.
+    session_list_user: { windowMs: 15 * 60 * 1000, limit: 30 },
+    // Step 7 PR D: sensitive-data consent read/grant/withdraw are
+    // authenticated per-user actions; 30/15 min bounds toggling and
+    // evidence-ledger growth while leaving ample room for Settings
+    // plus Notes-panel reads. Every request counts.
+    sensitive_consent_user: { windowMs: 15 * 60 * 1000, limit: 30 },
+    session_revoke_user: { windowMs: 15 * 60 * 1000, limit: 30 },
+    // Phase 7 operator containment: revoking another account's
+    // sessions is a rare, deliberate operator action. Per-operator
+    // 10/15 min bounds a stolen operator session's blast radius;
+    // per-IP 10/hour bounds probing of the endpoint itself. Every
+    // attempt counts, authorized or not.
+    operator_containment_user: { windowMs: 15 * 60 * 1000, limit: 10 },
+    operator_containment_ip: { windowMs: 60 * 60 * 1000, limit: 10 },
+    // Public search (Bible + commentary) is unauthenticated full-text
+    // search; one shared per-IP bucket bounds scripted FTS load across
+    // both routes. 60/min is far above human search cadence (results
+    // are also edge-cached for five minutes) while capping a single
+    // address at one search per second sustained. Every request counts.
+    search_ip: { windowMs: 60 * 1000, limit: 60 },
+    // Authenticated private-data routes (notes/bookmarks/highlights
+    // CRUD, reading state, profile, MFA status, logout-all): three
+    // aggregate per-user buckets, one reservation per request, shared
+    // across every route in the class so rotating endpoints cannot
+    // multiply the budget. Per-user only, no per-IP bucket: the
+    // account is known after authenticateToken, so the user key is
+    // the precise bound, IP rotation cannot evade it, and shared-NAT
+    // users never spend each other's quota. Every request counts,
+    // including malformed ones that reach the limiter (the handlers
+    // never finalize the reservation, so it stands). Reads allow
+    // 300/min (5/second sustained, far above page-load list/profile/
+    // status reads); mutations allow 60/min; the reading-state PUT
+    // has its own 120/min bucket so position saves neither spend
+    // nor are starved by the mutation budget. Profile reads join
+    // the read aggregate, reversing the earlier unthrottled
+    // exception. Notes consent keeps its own sensitive_consent_user
+    // bucket and is not double-counted here.
+    private_read_user: { windowMs: 60 * 1000, limit: 300 },
+    reading_state_write_user: { windowMs: 60 * 1000, limit: 120 },
+    private_mutation_user: { windowMs: 60 * 1000, limit: 60 },
 };
 
 // The longest window above. The sweep deletes rows older than this, since
@@ -329,7 +469,17 @@ function createRateLimitMiddleware(policySpecs, endpoint) {
         const reservations = [];
         try {
             const secret = getRateLimitSecret();
-            const ip = req.ip;
+            // Package B: a valid signed client-IP assertion (minted by
+            // the frontend proxy from the platform-asserted browser
+            // address) is the per-IP identity; every failure mode --
+            // forged, expired, replayed, secret unset/weak -- falls
+            // back to req.ip, never to the asserted value. The chosen
+            // address is canonicalized for bucketing (IPv4-mapped IPv6
+            // folds to IPv4; IPv6 keys on its /64), so equivalent
+            // spellings and privacy-extension rotation share one
+            // bucket. An undeterminable address still fails closed.
+            const assertedIp = verifyClientIpAssertion(req.headers);
+            const ip = rateLimitIpKey(assertedIp ?? req.ip);
             if (!ip) {
                 throw new Error("Client address is unavailable.");
             }
@@ -372,7 +522,16 @@ function createRateLimitMiddleware(policySpecs, endpoint) {
             return next();
         } catch (error) {
             await releaseReservations(pool, reservations);
-            logAuthFailure(`POST /api/auth/${endpoint}`, "rate-limit", error);
+            // The endpoint label doubles as the log route. Labels
+            // containing " /" are already a full "METHOD /path" (or
+            // aggregate) label and log verbatim; bare labels are the
+            // legacy auth endpoint names and keep their historical
+            // "POST /api/auth/<label>" form. New non-auth limiters
+            // (search, consent, private-data aggregates) pass a full
+            // label so their failures never log as an auth route.
+            logAuthFailure(
+                endpoint.includes(" /") ? endpoint : `POST /api/auth/${endpoint}`,
+                "rate-limit", error);
             return res.status(500).json(internalErrorBody(endpoint));
         }
     };

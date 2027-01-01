@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "bookNote": "Nahum 1 examines The Burden of Nineveh as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nahum-the-burden-of-nineveh",
+      "kind": "category",
+      "narrativeOrder": 281
+    },
+    {
+      "bookNote": "Nahum 2 examines Where Is the Dwelling of the Lions as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nahum-where-is-the-dwelling-of-the-lions",
+      "kind": "category",
+      "narrativeOrder": 282
+    },
+    {
+      "bookNote": "Nahum 3 examines Art Thou Better Than Populous No as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-nahum-art-thou-better-than-populous-no",
+      "kind": "category",
+      "narrativeOrder": 283
+    }
+  ],
+  "id": "nahum",
+  "introduction": "Nahum is presented as the burden of Nineveh, the book of the vision of Nahum the Elkoshite: a hymn to a God jealous and avenging yet slow to anger and a strong hold in the day of trouble, comfort for Judah, the siege and fall of Nineveh shown as spectacle, and a closing woe on the bloody city that asks whether it is better than populous No. These three studies follow the book's own movements; they do not claim three independently dated historical events. The superscription names a man and a place but no king and no date, and proposals for the book's authorship, the location of Elkosh, its date and unity, and whether its Nineveh passages were written before or after that city's fall are carried as debated and unsettled where the evidence is contested, with no date assigned. Biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Nahum"
+}

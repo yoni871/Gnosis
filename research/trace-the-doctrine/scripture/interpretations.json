@@ -1,0 +1,1168 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies III.1-4, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103301.htm",
+    "explanation": "(C) Irenaeus argues that the gospel first proclaimed publicly by the apostles was later handed down in the Scriptures, and that the rule of truth is found in the churches' apostolic tradition rather than in secret teaching. He names the four written Gospels and their apostolic connections in III.1.1. His argument pairs Scripture and apostolic tradition; it is not a later closed-canon list.",
+    "historicalContext": "c. AD 175-185",
+    "id": "scripture-fathers-irenaeus",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): acts-2-42, 2-thess-2-15, luke-1-1-4, eph-2-20.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies III.1-4, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103301.htm",
+      "language": "English",
+      "location": "Against Heresies III.1.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We have learned from none others the plan of our salvation, than from those through whom the Gospel has come down to us, which they did at one time proclaim in public, and, at a later period, by the will of God, handed down to us in the Scriptures, to be the ground and pillar of our faith.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Second-century reception: apostolic preaching handed down in writing, with the churches' rule as its guard. (D) 'Canon' as a closed-list technical term and later inspiration theories must not be projected back onto Irenaeus. Asserted passageIds: eph-2-20 (partial, distinctive treatment); candidate-only: acts-2-42, 2-thess-2-15, luke-1-1-4. Verification correction: eph-2-20 is candidate-only (thematic), not asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-2-42",
+        "2-thess-2-15",
+        "luke-1-1-4",
+        "eph-2-20"
+      ],
+      "dateLabel": "c. AD 175-185",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, The Prescription Against Heretics, chs. 19-22, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0311.htm",
+    "explanation": "(C) Tertullian's legal-style 'prescription' argues that appeal to Scripture first requires settling to whom the faith and the Scriptures belong: the churches founded by the apostles, whose doctrine agrees with what the apostles received from Christ. Heretics, on his argument, have no right to argue from writings that are not theirs.",
+    "historicalContext": "c. AD 200-203",
+    "id": "scripture-fathers-tertullian",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): acts-2-42, 2-thess-2-15, eph-2-20.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, The Prescription Against Heretics, chs. 19-22, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0311.htm",
+      "language": "English",
+      "location": "The Prescription Against Heretics, ch. 21",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We hold communion with the apostolic churches because our doctrine is in no respect different from theirs. This is our witness of truth.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Early-third-century reception: Scripture's possession and interpretation tied to apostolic churches and the rule of faith. (D) Later tradition-versus-Scripture system terms must not be read back into the prescription argument. Asserted passageIds: luke-24-25-27-44-49; candidate-only: acts-2-42, 2-thess-2-15, eph-2-20.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-2-42",
+        "2-thess-2-15",
+        "eph-2-20"
+      ],
+      "dateLabel": "c. AD 200-203",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "luke-24-25-27-44-49"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "explicit, partial (v. 27): the risen Lord expounding all the Scriptures to the disciples (Luke 24:27) cited to show the apostles were not left ignorant",
+          "evidenceLocator": "Prescription, ch. 22",
+          "linkStatus": "asserted",
+          "passageId": "luke-24-25-27-44-49",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-prescription-against-heretics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles (De Principiis) IV.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Book IV survives in Rufinus's Latin version, flagged); https://www.newadvent.org/fathers/04124.htm",
+    "explanation": "(C) Origen sets out to show that the Scriptures are divine, inspired by the Spirit of God, arguing from prophecy and fulfilment, then explains erroneous readings as failures to understand Scripture spiritually rather than by the letter alone, with a threefold (body/soul/spirit) account of meaning. Allegory flag: his senses scheme is his interpretive proposal, recorded as such. Text flag: Book IV is read here in Rufinus's Latin rendering.",
+    "historicalContext": "c. AD 220-230",
+    "id": "scripture-fathers-origen",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): scripture-2-pet-1-20-21, scripture-1-cor-2-10-13, 2-tim-3-16-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles (De Principiis) IV.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Book IV survives in Rufinus's Latin version, flagged); https://www.newadvent.org/fathers/04124.htm",
+      "language": "English",
+      "location": "On First Principles IV.1.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it seems necessary to show, in the first place, that the Scriptures themselves are divine, i.e., were inspired by the Spirit of God.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Third-century reception: inspiration argued from the writings themselves, paired with a spiritual-senses hermeneutic. (D) Later inspiration theories (verbal plenary, dictation, dynamic) and 'hermeneutics' as a system term are dated formulations, not Origen's vocabulary. Asserted passageIds: 2-tim-3-16-17 (partial, distinctive treatment); candidate-only: 2-pet-1-20-21, 1-cor-2-10-13. Verification correction: 2-tim-3-16-17 is candidate-only (thematic), not asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "scripture-2-pet-1-20-21",
+        "scripture-1-cor-2-10-13",
+        "2-tim-3-16-17"
+      ],
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, Festal Letter 39 (for AD 367), secs. 3-7, trans. from the Oxford Library of the Fathers (1854), rev. Jessie Payne Smith, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Archibald Robertson (New York: Christian Literature Co., 1892; public domain); https://www.newadvent.org/fathers/2806039.htm",
+    "explanation": "(C) Athanasius lists the books 'included in the Canon, and handed down, and accredited as Divine': twenty-two Old Testament books (with Baruch and the epistle joined to Jeremiah) and the New Testament books including Revelation, then names other books appointed to be read for instruction but not included in the Canon (including Esther, Tobit, Judith, Wisdom and Sirach), distinguishing both from apocryphal writings. Recognition-versus-conferral flag: the letter presents the list as handed down; the record does not settle that question.",
+    "historicalContext": "AD 367",
+    "id": "scripture-fathers-athanasius",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): 2-pet-3-15-16, luke-24-44.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, Festal Letter 39 (for AD 367), secs. 3-7, trans. from the Oxford Library of the Fathers (1854), rev. Jessie Payne Smith, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Archibald Robertson (New York: Christian Literature Co., 1892; public domain); https://www.newadvent.org/fathers/2806039.htm",
+      "language": "English",
+      "location": "Festal Letter 39, sec. 6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "These are fountains of salvation, that they who thirst may be satisfied with the living words they contain.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fourth-century canon recognition with a threefold sorting (canonical / read for instruction / apocryphal), stated in the letter's own terms. (D) 'Deuterocanon' as a later label and later canon theories must not be projected back. Asserted passageIds: luke-1-1-4, luke-24-44 (partial), rev-22-18-19 (partial); candidate-only: 2-pet-3-15-16. Verification correction: luke-24-44 is candidate-only (thematic), not asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "2-pet-3-15-16",
+        "luke-24-44"
+      ],
+      "dateLabel": "AD 367",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "luke-1-1-4",
+        "rev-22-18-19"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "explicit, partial (vv. 1-2): Athanasius adopts Luke's pattern, citing Luke 1:1 and the eyewitnesses-and-ministers element of Luke 1:2",
+          "evidenceLocator": "Festal Letter 39, sec. 3",
+          "linkStatus": "asserted",
+          "passageId": "luke-1-1-4",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "partial: add-nothing/take-nothing warning applied to the listed books, the element of Revelation 22:18-19 extended beyond its stated scope; extension flagged, not recorded as the passage's own claim",
+          "evidenceLocator": "Festal Letter 39, sec. 6",
+          "linkStatus": "asserted",
+          "passageId": "rev-22-18-19",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-festal-letter-39"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jerome",
+    "citation": "Jerome, Preface to the Books of Samuel and Kings (the 'Helmeted Preface', c. AD 391), trans. W. H. Fremantle with G. Lewis and W. G. Martley, in Nicene and Post-Nicene Fathers, Series II, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1893; public domain); https://sacred-texts.com/book/nicene-and-post-nicene-fathers-ser-ii-vol-vi/the-books-of-samuel-and-kings",
+    "explanation": "(C) Jerome reckons twenty-two Old Testament books in three classes (Law, Prophets, Hagiographa) by the Hebrew list and states that what is not found in that list belongs among the apocryphal writings, naming Wisdom, Sirach, Judith, Tobit and the Shepherd as not in the canon, in defence of translating from the Hebrew. His prefaces elsewhere allow church reading of some such books for edification without doctrinal authority; the distinction is recorded in his own terms.",
+    "historicalContext": "c. AD 391 (Vulgate prefaces c. 391-406)",
+    "id": "scripture-fathers-jerome",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): ezra-7-6-10, dan-9-2, luke-24-44.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jerome, Preface to the Books of Samuel and Kings (the 'Helmeted Preface', c. AD 391), trans. W. H. Fremantle with G. Lewis and W. G. Martley, in Nicene and Post-Nicene Fathers, Series II, vol. 6, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1893; public domain); https://sacred-texts.com/book/nicene-and-post-nicene-fathers-ser-ii-vol-vi/the-books-of-samuel-and-kings",
+      "language": "English",
+      "location": "Preface to the Books of Samuel and Kings, closing paragraph",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This preface to the Scriptures may serve as a “helmeted” introduction to all the books which we turn from Hebrew into Latin, so that we may be assured that what is not found in our list must be placed amongst the Apocryphal writings.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Late-fourth-century canon and translation argument from the Hebrew list. (D) 'Deuterocanon'/'apocrypha' as later confessional labels and 'Hebrew truth' as a slogan must be dated, not projected back as system terms. Asserted passageIds: luke-24-44 (partial); candidate-only: ezra-7-6-10, dan-9-2. Verification correction: luke-24-44 is candidate-only (thematic), not asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ezra-7-6-10",
+        "dan-9-2",
+        "luke-24-44"
+      ],
+      "dateLabel": "c. AD 391 (Vulgate prefaces c. 391-406)",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [],
+      "passageLinkEvidence": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-jerome-001"
+    ],
+    "workId": "jerome-preface-to-samuel-and-kings"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, On Christian Doctrine II.8 (begun AD 397, completed 426), trans. J. F. Shaw, in Nicene and Post-Nicene Fathers, Series I, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.ccel.org/ccel/augustine/doctrine.ix_1.html",
+    "explanation": "(C) Augustine directs the interpreter, in regard to the canonical Scriptures, to follow the judgment of the greater number of catholic churches, preferring books received by all, then lists forty-four Old Testament books (including Tobit, Judith, Wisdom, Sirach and the Maccabees) and the New Testament books. Elsewhere in the work (Books II-III) he treats obscure places as cleared by plainer passages and the rule of faith. His list differs from Jerome's Hebrew list; both are recorded without adjudication.",
+    "historicalContext": "AD 397-426",
+    "id": "scripture-fathers-augustine",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): 2-pet-3-15-16, heb-5-11-14, ps-119-105-130, luke-24-44.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, On Christian Doctrine II.8 (begun AD 397, completed 426), trans. J. F. Shaw, in Nicene and Post-Nicene Fathers, Series I, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.ccel.org/ccel/augustine/doctrine.ix_1.html",
+      "language": "English",
+      "location": "On Christian Doctrine II.8.12",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Now, in regard to the canonical Scriptures, he must follow the judgment of the greater number of catholic churches; and among these, of course, a high place must be given to such as have been thought worthy to be the seat of an apostle and to receive epistles.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Late-fourth/early-fifth-century canon recognition by the churches' reception, paired with clarity-through-plain-passages teaching. (D) Later deuterocanon and perspicuity formulations are dated and must not be projected back. Asserted passageIds: luke-24-44 (partial); candidate-only: 2-pet-3-15-16, heb-5-11-14, ps-119-105-130. Verification correction: luke-24-44 is candidate-only (thematic), not asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "2-pet-3-15-16",
+        "heb-5-11-14",
+        "ps-119-105-130",
+        "luke-24-44"
+      ],
+      "dateLabel": "AD 397-426",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [],
+      "passageLinkEvidence": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-augustine-001"
+    ],
+    "workId": "augustine-on-christian-doctrine"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+    "explanation": "(C) John of Damascus presents one God proclaimed by both Testaments, the law and prophets, evangelists and apostles speaking through the Holy Spirit, and searching the Scriptures as profitable training in orthodox belief and action; the chapter also enumerates the twenty-two Old Testament books and the New Testament books. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal sits chiefly in IV.16, not checked in this batch, so no tradition claim is asserted here. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected.",
+    "historicalContext": "c. AD 730-743",
+    "id": "scripture-fathers-john-of-damascus",
+    "notes": "Packet entryKind: new. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): ps-1-1-3, 2-thess-2-15.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.17",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Wherefore to search the Scriptures is a work most fair and most profitable for souls.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eighth-century Eastern synthesis of Scripture's inspiration, profit and canon enumeration. (D) Later tradition-and-Scripture system terms must not be projected back. Asserted passageIds: matt-5-17-20, john-5-39-47, heb-1-1-2, 2-tim-3-16-17 (partial, v. 16); candidate-only: ps-1-1-3, 2-thess-2-15.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-1-1-3",
+        "2-thess-2-15"
+      ],
+      "dateLabel": "c. AD 730-743",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "matt-5-17-20",
+        "john-5-39-47",
+        "heb-1-1-2",
+        "2-tim-3-16-17"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "explicit, partial (v. 17): Matthew 5:17 cited at the chapter opening on the one God of both Testaments",
+          "evidenceLocator": "Exposition IV.17",
+          "linkStatus": "asserted",
+          "passageId": "matt-5-17-20",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "explicit, partial (v. 39): John 5:39 cited for searching the Scriptures that testify of Christ",
+          "evidenceLocator": "Exposition IV.17",
+          "linkStatus": "asserted",
+          "passageId": "john-5-39-47",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "explicit: Hebrews 1:1-2 cited for God speaking by the prophets and by his Son",
+          "evidenceLocator": "Exposition IV.17",
+          "linkStatus": "asserted",
+          "passageId": "heb-1-1-2",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "explicit, partial (v. 16): 2 Timothy 3:16 cited for Scripture given by inspiration of God and profitable",
+          "evidenceLocator": "Exposition IV.17",
+          "linkStatus": "asserted",
+          "passageId": "2-tim-3-16-17",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 1, aa. 1, 8, 10 (begun AD 1265), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911-1925; second and revised edition 1920; public domain); http://www.domcentral.org/summa/letter/summa-Iq1.pdf",
+    "explanation": "(D) Aquinas treats sacred doctrine as a science proceeding from principles revealed by God, arguing from the authority of canonical Scripture (other authorities only as probable), and expounds Scripture's literal and spiritual senses with the literal sense foundational. This is a thirteenth-century scholastic formulation, recorded as such and never as what a biblical passage itself teaches.",
+    "historicalContext": "AD 1265-1274 (Summa begun 1265)",
+    "id": "scripture-fathers-thomas-aquinas",
+    "notes": "Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): heb-1-1-2, 1-cor-15-3-4.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 1, aa. 1, 8, 10 (begun AD 1265), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911-1925; second and revised edition 1920; public domain); http://www.domcentral.org/summa/letter/summa-Iq1.pdf",
+      "language": "English",
+      "location": "Summa Theologiae I, q. 1, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It was therefore necessary that besides philosophical science built up by reason, there should be a sacred science learned through revelation.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: sacred doctrine, its authority in argument and the senses of Scripture systematised in scholastic terms. (C) His citations of earlier writers are reception, attributed. Asserted passageIds: 2-tim-3-16-17 (partial, v. 16), titus-1-9, john-20-30-31 (partial, v. 31); candidate-only: heb-1-1-2, 1-cor-15-3-4.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "heb-1-1-2",
+        "1-cor-15-3-4"
+      ],
+      "dateLabel": "AD 1265-1274 (Summa begun 1265)",
+      "entryKind": "later-formulation",
+      "order": 7,
+      "passageIds": [
+        "2-tim-3-16-17",
+        "titus-1-9",
+        "john-20-30-31"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "explicit, partial (v. 16): 2 Timothy 3:16 cited for Scripture inspired of God and profitable",
+          "evidenceLocator": "Summa I, q. 1, a. 1, sed contra",
+          "linkStatus": "asserted",
+          "passageId": "2-tim-3-16-17",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "explicit: Titus 1:9 cited on holding the faithful word to exhort and convince gainsayers, grounding argument in sacred doctrine",
+          "evidenceLocator": "Summa I, q. 1, a. 8, sed contra",
+          "linkStatus": "asserted",
+          "passageId": "titus-1-9",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "explicit, partial (v. 31): John 20:31 cited (things written that you may believe) in the objection on faith and argument",
+          "evidenceLocator": "Summa I, q. 1, a. 8, objection 1",
+          "linkStatus": "asserted",
+          "passageId": "john-20-30-31",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wycliffe",
+    "citation": "John Wycliffe, De veritate sacrae scripturae (On the Truth of Holy Scripture, c. AD 1377-1378), Latin text ed. Rudolf Buddensieg, Wyclif's Latin Works vol. 18 (London: Wyclif Society / Trubner, 1905-1907; Latin text public domain); no checked pre-1929 public-domain English translation verified in this batch (the Levy translation is modern, 2001), so quote is null and the entry is own-words summary only. Bibliographic check: https://catalog.hathitrust.org/Record/007128562",
+    "explanation": "(D) Wycliffe argues that Scripture is true in all its parts and the final rule by which church teaching, tradition and papal decree are measured, a fourteenth-century formulation associated also with translation of Scripture into English. Quote-null sustained: the widely circulated one-sentence 'preeminent authority' wording is an editor's summary, not a verified Wycliffe sentence, and is not used. No passage link is asserted without a checked locus in the Latin text.",
+    "historicalContext": "c. AD 1377-1378 (English translation work 1380s)",
+    "id": "scripture-fathers-john-wycliffe",
+    "notes": "Packet entryKind: later-formulation. Quote-null: no checked PD English (packet); own-words summary only. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): john-10-34-36, john-17-17, 2-tim-3-16-17.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Later formulation: Scripture as the perfect and final rule over against church authority claims, stated in late-medieval terms. Asserted passageIds: none in this batch; candidate-only: john-10-34-36, john-17-17, 2-tim-3-16-17.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-10-34-36",
+        "john-17-17",
+        "2-tim-3-16-17"
+      ],
+      "dateLabel": "c. AD 1377-1378 (English translation work 1380s)",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [],
+      "passageLinkEvidence": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-john-wycliffe-001"
+    ],
+    "workId": "john-wycliffe-de-veritate-sacrae-scripturae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, To the Christian Nobility of the German Nation (AD 1520), trans. C. M. Jacobs, in Works of Martin Luther, vol. 2 (Philadelphia: A. J. Holman, 1915; public domain); https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nblty-03.txt",
+    "explanation": "(D) In the 'three walls' argument Luther rejects the claim that interpretation of Scripture belongs to the pope alone, urging Christians to test what is done or left undone by Scripture and to follow the better interpretation rather than office alone. This is a Reformation-era formulation of Scripture as norm against pope and council, recorded in its own terms; the famous Worms wording is a separate 1521 locus and is not quoted here.",
+    "historicalContext": "AD 1520",
+    "id": "scripture-fathers-martin-luther",
+    "notes": "Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): acts-17-11, titus-1-9, 2-tim-2-15.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, To the Christian Nobility of the German Nation (AD 1520), trans. C. M. Jacobs, in Works of Martin Luther, vol. 2 (Philadelphia: A. J. Holman, 1915; public domain); https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/nblty-03.txt",
+      "language": "English",
+      "location": "To the Christian Nobility, I. The Three Walls of the Romanists (second wall)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Who would help Christendom when the pope errs, if we were not to believe another, who had the Scriptures on his side, more than the pope?",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: Scripture as the norm by which pope and council are tested. 'Sola scriptura' as a slogan is a dated label, not read back into 1520. Asserted passageIds: none in this batch (his checked citations in the locus fall outside the frozen ranges); candidate-only: acts-17-11, titus-1-9, 2-tim-2-15.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-17-11",
+        "titus-1-9",
+        "2-tim-2-15"
+      ],
+      "dateLabel": "AD 1520",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [],
+      "passageLinkEvidence": [],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-to-the-christian-nobility"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.6-9 (final edition AD 1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.viii.html",
+    "explanation": "(D) Calvin argues that Scripture's authority is not derived from the church's judgment but sealed on believers' hearts by the inward testimony of the Holy Spirit, the same Spirit who spoke by the prophets, and that the Spirit is not to be separated from the written Word against claims of fresh revelation. This self-authenticating formulation is recorded as Calvin's, in his own terms.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "scripture-fathers-john-calvin",
+    "notes": "Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): scripture-2-pet-1-20-21, john-17-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.6-9 (final edition AD 1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.viii.html",
+      "language": "English",
+      "location": "Institutes I.7.5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Let it therefore be held as fixed, that those who are inwardly taught by the Holy Spirit acquiesce implicitly in Scripture; that Scripture, carrying its own evidence along with it, deigns not to submit to proofs and arguments, but owes the full conviction with which we ought to receive it to the testimony of the Spirit.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: authority, the Spirit's testimony and the Word-Spirit bond systematised. Asserted passageIds: isa-59-21, 2-tim-3-16-17 (partial, v. 16); candidate-only: 2-pet-1-20-21, john-17-17.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "scripture-2-pet-1-20-21",
+        "john-17-17"
+      ],
+      "dateLabel": "AD 1559 (final edition)",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [
+        "isa-59-21",
+        "2-tim-3-16-17"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "explicit: Isaiah 59:21 cited for the Spirit and the words put in the prophet's mouth, joining Spirit and Word",
+          "evidenceLocator": "Institutes I.7.4 (also I.9.1)",
+          "linkStatus": "asserted",
+          "passageId": "isa-59-21",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "explicit, partial (v. 16): 2 Timothy 3:16 cited on Scripture profitable for doctrine, reproof, correction and instruction",
+          "evidenceLocator": "Institutes I.9.1",
+          "linkStatus": "asserted",
+          "passageId": "2-tim-3-16-17",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "robert-bellarmine",
+    "citation": "Robert Bellarmine, Disputationes de controversiis Christianae fidei, De Verbo Dei IV (On the Unwritten Word / Tradition), first published Ingolstadt AD 1586-1593; Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain); no checked pre-1929 public-domain English translation verified in this batch, so quote is null and the entry is own-words summary only. Content/locator check: https://saulved.com/faith/library/bellarmine/de-verbo-dei-4-05/",
+    "explanation": "(D) Bellarmine states the controversy, in his own confession's terms, as whether the whole necessary doctrine of faith and morals is expressly contained in Scripture or whether the unwritten word of God, divine and apostolic traditions, is also required; he argues the latter, defending the deuterocanonical books and answering add-nothing and sufficiency objections. Counter-dissent to the Reformation entries, recorded without adjudication.",
+    "historicalContext": "AD 1586 (De Verbo Dei, Controversies vol. I; whole work 1586-1593)",
+    "id": "scripture-fathers-robert-bellarmine",
+    "notes": "Packet entryKind: later-formulation. Quote-null: no checked PD English (packet); own-words summary only. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): mark-7-1-13, john-20-30-31.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Later formulation: Scripture and unwritten tradition as the twofold word, argued against Reformation sufficiency claims. Asserted passageIds: 2-thess-2-15, deut-4-2, rev-22-18-19 (partial); candidate-only: mark-7-1-13, john-20-30-31.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "mark-7-1-13",
+        "john-20-30-31"
+      ],
+      "dateLabel": "AD 1586 (De Verbo Dei, Controversies vol. I; whole work 1586-1593)",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "2-thess-2-15",
+        "deut-4-2",
+        "rev-22-18-19"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "explicit: 2 Thessalonians 2:15 cited as a testimony for true traditions delivered by word or epistle",
+          "evidenceLocator": "De Verbo Dei IV.5 (also IV.2)",
+          "linkStatus": "asserted",
+          "passageId": "2-thess-2-15",
+          "verification": "content/locator web-checked 2026-12-26 in a modern rendering of the public-domain Latin; no PD English quote used"
+        },
+        {
+          "evidence": "explicit: Deuteronomy 4 (with ch. 12) add-nothing objection stated and answered",
+          "evidenceLocator": "De Verbo Dei IV.10",
+          "linkStatus": "asserted",
+          "passageId": "deut-4-2",
+          "verification": "content/locator web-checked 2026-12-26 in a modern rendering of the public-domain Latin; no PD English quote used"
+        },
+        {
+          "evidence": "explicit, partial: the closing add-nothing warning of Revelation cited among the opponents' arguments and answered",
+          "evidenceLocator": "De Verbo Dei IV.10",
+          "linkStatus": "asserted",
+          "passageId": "rev-22-18-19",
+          "verification": "content/locator web-checked 2026-12-26 in a modern rendering of the public-domain Latin; no PD English quote used"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-robert-bellarmine-001"
+    ],
+    "workId": "robert-bellarmine-controversies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "francis-turretin",
+    "citation": "Francis Turretin, Institutio theologiae elencticae (Institutes of Elenctic Theology), Topic II, 'The Holy Scriptures' (Geneva, AD 1679-1685); Latin text public domain; the standard English translation by George Musgrave Giger (ed. James T. Dennison Jr., Phillipsburg: P&R, 1992-1997) is in copyright and no checked pre-1929 public-domain English translation was verified in this batch, so quote is null and the entry is own-words summary only. Contents/locator check: https://www.academia.edu/22137458/Turretin_Contents",
+    "explanation": "(D) Turretin's second topic works through the necessity of written revelation, Scripture's authenticity and divine authority (writers so inspired as to be kept free from error), canon and apocryphal books, purity of the original-language texts, perfection/sufficiency without unwritten traditions, perspicuity, and Scripture as supreme judge of controversies, each question affirmed or denied against named opponents. A Reformed scholastic formulation, recorded in its own terms.",
+    "historicalContext": "AD 1679-1685",
+    "id": "scripture-fathers-francis-turretin",
+    "notes": "Packet entryKind: later-formulation. Quote-null: no checked PD English (packet); own-words summary only. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): deut-4-2, 1-cor-4-6, john-10-34-36.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Later formulation: the Reformed scholastic doctrine of Scripture systematised question by question. Asserted passageIds: 2-tim-3-16-17, 2-pet-1-20-21 (partial, v. 21); candidate-only: deut-4-2, 1-cor-4-6, john-10-34-36.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "deut-4-2",
+        "1-cor-4-6",
+        "john-10-34-36"
+      ],
+      "dateLabel": "AD 1679-1685",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "2-tim-3-16-17",
+        "scripture-2-pet-1-20-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "explicit, partial (v. 16): 2 Timothy 3:16 cited for the Scriptures as God-inspired in arguing a divine command to write",
+          "evidenceLocator": "Institutes II.iii (also II.iv)",
+          "linkStatus": "asserted",
+          "passageId": "2-tim-3-16-17",
+          "verification": "content/locator web-checked 2026-12-26 in a modern rendering of the public-domain Latin; no PD English quote used"
+        },
+        {
+          "evidence": "explicit, partial (v. 21): 2 Peter 1:21 cited for holy men speaking as moved by the Holy Spirit",
+          "evidenceLocator": "Institutes II.iii",
+          "linkStatus": "asserted",
+          "passageId": "scripture-2-pet-1-20-21",
+          "verification": "content/locator web-checked 2026-12-26 in a modern rendering of the public-domain Latin; no PD English quote used"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-francis-turretin-001"
+    ],
+    "workId": "francis-turretin-institutes-of-elenctic-theology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "benjamin-breckinridge-warfield",
+    "citation": "Benjamin Breckinridge Warfield, 'Inspiration', in The International Standard Bible Encyclopaedia, ed. James Orr, vol. 3 (Chicago: Howard-Severance Co., 1915), pp. 1473-1483 (public domain; author died 1921, pre-1929 publication); https://www.bible-researcher.com/warfield3.html",
+    "explanation": "(D) Warfield's encyclopaedia article surveys the terms for inspiration and argues from the biblical occurrences, chiefly 2 Timothy 3:16 and 2 Peter 1:21, that Scripture's divine origin grounds its trustworthiness and authority; the Princeton formulation on inspiration/inerrancy is recorded as a modern, dated formulation in its own terms, with dissent handled in the councils lane, not adjudicated here. Note: the quoted sentence is Warfield's statement of the usual definition, flagged as such.",
+    "historicalContext": "AD 1915 (Princeton formulation 1881-1915)",
+    "id": "scripture-fathers-benjamin-breckinridge-warfield",
+    "notes": "Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds): john-10-34-36, titus-1-2.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Benjamin Breckinridge Warfield, 'Inspiration', in The International Standard Bible Encyclopaedia, ed. James Orr, vol. 3 (Chicago: Howard-Severance Co., 1915), pp. 1473-1483 (public domain; author died 1921, pre-1929 publication); https://www.bible-researcher.com/warfield3.html",
+      "language": "English",
+      "location": "'Inspiration', sec. 1 (Meaning of Terms)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Inspiration is, therefore, usually defined as a supernatural influence exerted on the sacred writers by the Spirit of God, by virtue of which their writings are given Divine trustworthiness.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later (modern) formulation: inspiration and inerrancy as Princeton stated them. Asserted passageIds: 2-tim-3-16-17, 2-pet-1-20-21 (partial, v. 21); candidate-only: john-10-34-36, titus-1-2.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-10-34-36",
+        "titus-1-2"
+      ],
+      "dateLabel": "AD 1915 (Princeton formulation 1881-1915)",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [
+        "2-tim-3-16-17",
+        "scripture-2-pet-1-20-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "explicit, partial (v. 16): 2 Timothy 3:16 treated at length for the God-breathed character and value of Scripture",
+          "evidenceLocator": "'Inspiration', secs. 2-3",
+          "linkStatus": "asserted",
+          "passageId": "2-tim-3-16-17",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        },
+        {
+          "evidence": "explicit: 2 Peter 1:20-21 treated in sec.3(2) among the inspiration occurrences (v.21 stressed)",
+          "evidenceLocator": "Inspiration, secs. 2-3",
+          "linkStatus": "asserted",
+          "passageId": "scripture-2-pet-1-20-21",
+          "verification": "web-checked against named public-domain edition/source, 2026-12-26"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-scripture-fathers-benjamin-breckinridge-warfield-001"
+    ],
+    "workId": "benjamin-breckinridge-warfield-inspiration-isbe"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, The Prescription Against Heretics, chs. 19-22, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0311.htm",
+    "explanation": "(C) Tertullian's legal-style 'prescription' argues that appeal to Scripture first requires settling to whom the faith and the Scriptures belong: the churches founded by the apostles, whose doctrine agrees with what the apostles received from Christ. Heretics, on his argument, have no right to argue from writings that are not theirs.",
+    "historicalContext": "c. AD 200-203",
+    "id": "tertullian-luke-24-25-27-44-49-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-tertullian); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "luke-24-25-27-44-49",
+    "quotation": {
+      "edition": "Tertullian, The Prescription Against Heretics, chs. 19-22, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0311.htm",
+      "language": "English",
+      "location": "The Prescription Against Heretics, ch. 21",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We hold communion with the apostolic churches because our doctrine is in no respect different from theirs. This is our witness of truth.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Early-third-century reception: Scripture's possession and interpretation tied to apostolic churches and the rule of faith. (D) Later tradition-versus-Scripture system terms must not be read back into the prescription argument. Asserted passageIds: luke-24-25-27-44-49; candidate-only: acts-2-42, 2-thess-2-15, eph-2-20.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-luke-24-25-27-44-49-001-001"
+    ],
+    "workId": "tertullian-prescription-against-heretics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, Festal Letter 39 (for AD 367), secs. 3-7, trans. from the Oxford Library of the Fathers (1854), rev. Jessie Payne Smith, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Archibald Robertson (New York: Christian Literature Co., 1892; public domain); https://www.newadvent.org/fathers/2806039.htm",
+    "explanation": "(C) Athanasius lists the books 'included in the Canon, and handed down, and accredited as Divine': twenty-two Old Testament books (with Baruch and the epistle joined to Jeremiah) and the New Testament books including Revelation, then names other books appointed to be read for instruction but not included in the Canon (including Esther, Tobit, Judith, Wisdom and Sirach), distinguishing both from apocryphal writings. Recognition-versus-conferral flag: the letter presents the list as handed down; the record does not settle that question.",
+    "historicalContext": "AD 367",
+    "id": "athanasius-luke-1-1-4-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-athanasius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "luke-1-1-4",
+    "quotation": {
+      "edition": "Athanasius, Festal Letter 39 (for AD 367), secs. 3-7, trans. from the Oxford Library of the Fathers (1854), rev. Jessie Payne Smith, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Archibald Robertson (New York: Christian Literature Co., 1892; public domain); https://www.newadvent.org/fathers/2806039.htm",
+      "language": "English",
+      "location": "Festal Letter 39, sec. 6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "These are fountains of salvation, that they who thirst may be satisfied with the living words they contain.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fourth-century canon recognition with a threefold sorting (canonical / read for instruction / apocryphal), stated in the letter's own terms. (D) 'Deuterocanon' as a later label and later canon theories must not be projected back. Asserted passageIds: luke-1-1-4, luke-24-44 (partial), rev-22-18-19 (partial); candidate-only: 2-pet-3-15-16. Verification correction: luke-24-44 is candidate-only (thematic), not asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-luke-1-1-4-001-001"
+    ],
+    "workId": "athanasius-festal-letter-39"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, Festal Letter 39 (for AD 367), secs. 3-7, trans. from the Oxford Library of the Fathers (1854), rev. Jessie Payne Smith, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Archibald Robertson (New York: Christian Literature Co., 1892; public domain); https://www.newadvent.org/fathers/2806039.htm",
+    "explanation": "(C) Athanasius lists the books 'included in the Canon, and handed down, and accredited as Divine': twenty-two Old Testament books (with Baruch and the epistle joined to Jeremiah) and the New Testament books including Revelation, then names other books appointed to be read for instruction but not included in the Canon (including Esther, Tobit, Judith, Wisdom and Sirach), distinguishing both from apocryphal writings. Recognition-versus-conferral flag: the letter presents the list as handed down; the record does not settle that question.",
+    "historicalContext": "AD 367",
+    "id": "athanasius-rev-22-18-19-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-athanasius); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-22-18-19",
+    "quotation": {
+      "edition": "Athanasius, Festal Letter 39 (for AD 367), secs. 3-7, trans. from the Oxford Library of the Fathers (1854), rev. Jessie Payne Smith, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Archibald Robertson (New York: Christian Literature Co., 1892; public domain); https://www.newadvent.org/fathers/2806039.htm",
+      "language": "English",
+      "location": "Festal Letter 39, sec. 6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "These are fountains of salvation, that they who thirst may be satisfied with the living words they contain.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fourth-century canon recognition with a threefold sorting (canonical / read for instruction / apocryphal), stated in the letter's own terms. (D) 'Deuterocanon' as a later label and later canon theories must not be projected back. Asserted passageIds: luke-1-1-4, luke-24-44 (partial), rev-22-18-19 (partial); candidate-only: 2-pet-3-15-16. Verification correction: luke-24-44 is candidate-only (thematic), not asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-rev-22-18-19-001-001"
+    ],
+    "workId": "athanasius-festal-letter-39"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+    "explanation": "(C) John of Damascus presents one God proclaimed by both Testaments, the law and prophets, evangelists and apostles speaking through the Holy Spirit, and searching the Scriptures as profitable training in orthodox belief and action; the chapter also enumerates the twenty-two Old Testament books and the New Testament books. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal sits chiefly in IV.16, not checked in this batch, so no tradition claim is asserted here. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected.",
+    "historicalContext": "c. AD 730-743",
+    "id": "john-of-damascus-matt-5-17-20-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "matt-5-17-20",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.17",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Wherefore to search the Scriptures is a work most fair and most profitable for souls.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eighth-century Eastern synthesis of Scripture's inspiration, profit and canon enumeration. (D) Later tradition-and-Scripture system terms must not be projected back. Asserted passageIds: matt-5-17-20, john-5-39-47, heb-1-1-2, 2-tim-3-16-17 (partial, v. 16); candidate-only: ps-1-1-3, 2-thess-2-15.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-matt-5-17-20-001-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+    "explanation": "(C) John of Damascus presents one God proclaimed by both Testaments, the law and prophets, evangelists and apostles speaking through the Holy Spirit, and searching the Scriptures as profitable training in orthodox belief and action; the chapter also enumerates the twenty-two Old Testament books and the New Testament books. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal sits chiefly in IV.16, not checked in this batch, so no tradition claim is asserted here. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected.",
+    "historicalContext": "c. AD 730-743",
+    "id": "john-of-damascus-john-5-39-47-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-5-39-47",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.17",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Wherefore to search the Scriptures is a work most fair and most profitable for souls.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eighth-century Eastern synthesis of Scripture's inspiration, profit and canon enumeration. (D) Later tradition-and-Scripture system terms must not be projected back. Asserted passageIds: matt-5-17-20, john-5-39-47, heb-1-1-2, 2-tim-3-16-17 (partial, v. 16); candidate-only: ps-1-1-3, 2-thess-2-15.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-john-5-39-47-001-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+    "explanation": "(C) John of Damascus presents one God proclaimed by both Testaments, the law and prophets, evangelists and apostles speaking through the Holy Spirit, and searching the Scriptures as profitable training in orthodox belief and action; the chapter also enumerates the twenty-two Old Testament books and the New Testament books. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal sits chiefly in IV.16, not checked in this batch, so no tradition claim is asserted here. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected.",
+    "historicalContext": "c. AD 730-743",
+    "id": "john-of-damascus-heb-1-1-2-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "heb-1-1-2",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.17",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Wherefore to search the Scriptures is a work most fair and most profitable for souls.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eighth-century Eastern synthesis of Scripture's inspiration, profit and canon enumeration. (D) Later tradition-and-Scripture system terms must not be projected back. Asserted passageIds: matt-5-17-20, john-5-39-47, heb-1-1-2, 2-tim-3-16-17 (partial, v. 16); candidate-only: ps-1-1-3, 2-thess-2-15.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-heb-1-1-2-001-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+    "explanation": "(C) John of Damascus presents one God proclaimed by both Testaments, the law and prophets, evangelists and apostles speaking through the Holy Spirit, and searching the Scriptures as profitable training in orthodox belief and action; the chapter also enumerates the twenty-two Old Testament books and the New Testament books. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal sits chiefly in IV.16, not checked in this batch, so no tradition claim is asserted here. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected. Eastern-formulation flag: the unwritten-tradition material associated with this entry in the scope proposal is not in IV.17 (Concerning Scripture, verified) but in IV.16 (Concerning Images), which cites 2 Thessalonians 2:15; that link stays candidate-only here and the proposal locus stands corrected.",
+    "historicalContext": "c. AD 730-743",
+    "id": "john-of-damascus-2-tim-3-16-17-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-john-of-damascus); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "2-tim-3-16-17",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith IV.17 ('Concerning Scripture'), trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Co., 1899; public domain); https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II%2FVolume_IX%2FJohn_of_Damascus%2FAn_Exact_Exposition_of_the_Orthodox_Faith%2FBook_IV%2FChapter_17",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.17",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Wherefore to search the Scriptures is a work most fair and most profitable for souls.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Eighth-century Eastern synthesis of Scripture's inspiration, profit and canon enumeration. (D) Later tradition-and-Scripture system terms must not be projected back. Asserted passageIds: matt-5-17-20, john-5-39-47, heb-1-1-2, 2-tim-3-16-17 (partial, v. 16); candidate-only: ps-1-1-3, 2-thess-2-15.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-2-tim-3-16-17-001-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 1, aa. 1, 8, 10 (begun AD 1265), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911-1925; second and revised edition 1920; public domain); http://www.domcentral.org/summa/letter/summa-Iq1.pdf",
+    "explanation": "(D) Aquinas treats sacred doctrine as a science proceeding from principles revealed by God, arguing from the authority of canonical Scripture (other authorities only as probable), and expounds Scripture's literal and spiritual senses with the literal sense foundational. This is a thirteenth-century scholastic formulation, recorded as such and never as what a biblical passage itself teaches.",
+    "historicalContext": "AD 1265-1274 (Summa begun 1265)",
+    "id": "thomas-aquinas-2-tim-3-16-17-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "2-tim-3-16-17",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 1, aa. 1, 8, 10 (begun AD 1265), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911-1925; second and revised edition 1920; public domain); http://www.domcentral.org/summa/letter/summa-Iq1.pdf",
+      "language": "English",
+      "location": "Summa Theologiae I, q. 1, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It was therefore necessary that besides philosophical science built up by reason, there should be a sacred science learned through revelation.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: sacred doctrine, its authority in argument and the senses of Scripture systematised in scholastic terms. (C) His citations of earlier writers are reception, attributed. Asserted passageIds: 2-tim-3-16-17 (partial, v. 16), titus-1-9, john-20-30-31 (partial, v. 31); candidate-only: heb-1-1-2, 1-cor-15-3-4.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-2-tim-3-16-17-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 1, aa. 1, 8, 10 (begun AD 1265), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911-1925; second and revised edition 1920; public domain); http://www.domcentral.org/summa/letter/summa-Iq1.pdf",
+    "explanation": "(D) Aquinas treats sacred doctrine as a science proceeding from principles revealed by God, arguing from the authority of canonical Scripture (other authorities only as probable), and expounds Scripture's literal and spiritual senses with the literal sense foundational. This is a thirteenth-century scholastic formulation, recorded as such and never as what a biblical passage itself teaches.",
+    "historicalContext": "AD 1265-1274 (Summa begun 1265)",
+    "id": "thomas-aquinas-titus-1-9-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "titus-1-9",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 1, aa. 1, 8, 10 (begun AD 1265), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911-1925; second and revised edition 1920; public domain); http://www.domcentral.org/summa/letter/summa-Iq1.pdf",
+      "language": "English",
+      "location": "Summa Theologiae I, q. 1, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It was therefore necessary that besides philosophical science built up by reason, there should be a sacred science learned through revelation.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: sacred doctrine, its authority in argument and the senses of Scripture systematised in scholastic terms. (C) His citations of earlier writers are reception, attributed. Asserted passageIds: 2-tim-3-16-17 (partial, v. 16), titus-1-9, john-20-30-31 (partial, v. 31); candidate-only: heb-1-1-2, 1-cor-15-3-4.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-titus-1-9-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 1, aa. 1, 8, 10 (begun AD 1265), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911-1925; second and revised edition 1920; public domain); http://www.domcentral.org/summa/letter/summa-Iq1.pdf",
+    "explanation": "(D) Aquinas treats sacred doctrine as a science proceeding from principles revealed by God, arguing from the authority of canonical Scripture (other authorities only as probable), and expounds Scripture's literal and spiritual senses with the literal sense foundational. This is a thirteenth-century scholastic formulation, recorded as such and never as what a biblical passage itself teaches.",
+    "historicalContext": "AD 1265-1274 (Summa begun 1265)",
+    "id": "thomas-aquinas-john-20-30-31-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "john-20-30-31",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 1, aa. 1, 8, 10 (begun AD 1265), trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1911-1925; second and revised edition 1920; public domain); http://www.domcentral.org/summa/letter/summa-Iq1.pdf",
+      "language": "English",
+      "location": "Summa Theologiae I, q. 1, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It was therefore necessary that besides philosophical science built up by reason, there should be a sacred science learned through revelation.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: sacred doctrine, its authority in argument and the senses of Scripture systematised in scholastic terms. (C) His citations of earlier writers are reception, attributed. Asserted passageIds: 2-tim-3-16-17 (partial, v. 16), titus-1-9, john-20-30-31 (partial, v. 31); candidate-only: heb-1-1-2, 1-cor-15-3-4.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-john-20-30-31-001-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.6-9 (final edition AD 1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.viii.html",
+    "explanation": "(D) Calvin argues that Scripture's authority is not derived from the church's judgment but sealed on believers' hearts by the inward testimony of the Holy Spirit, the same Spirit who spoke by the prophets, and that the Spirit is not to be separated from the written Word against claims of fresh revelation. This self-authenticating formulation is recorded as Calvin's, in his own terms.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "john-calvin-isa-59-21-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "isa-59-21",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.6-9 (final edition AD 1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.viii.html",
+      "language": "English",
+      "location": "Institutes I.7.5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Let it therefore be held as fixed, that those who are inwardly taught by the Holy Spirit acquiesce implicitly in Scripture; that Scripture, carrying its own evidence along with it, deigns not to submit to proofs and arguments, but owes the full conviction with which we ought to receive it to the testimony of the Spirit.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: authority, the Spirit's testimony and the Word-Spirit bond systematised. Asserted passageIds: isa-59-21, 2-tim-3-16-17 (partial, v. 16); candidate-only: 2-pet-1-20-21, john-17-17.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-isa-59-21-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.6-9 (final edition AD 1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.viii.html",
+    "explanation": "(D) Calvin argues that Scripture's authority is not derived from the church's judgment but sealed on believers' hearts by the inward testimony of the Holy Spirit, the same Spirit who spoke by the prophets, and that the Spirit is not to be separated from the written Word against claims of fresh revelation. This self-authenticating formulation is recorded as Calvin's, in his own terms.",
+    "historicalContext": "AD 1559 (final edition)",
+    "id": "john-calvin-2-tim-3-16-17-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "2-tim-3-16-17",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.6-9 (final edition AD 1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.viii.html",
+      "language": "English",
+      "location": "Institutes I.7.5",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Let it therefore be held as fixed, that those who are inwardly taught by the Holy Spirit acquiesce implicitly in Scripture; that Scripture, carrying its own evidence along with it, deigns not to submit to proofs and arguments, but owes the full conviction with which we ought to receive it to the testimony of the Spirit.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: authority, the Spirit's testimony and the Word-Spirit bond systematised. Asserted passageIds: isa-59-21, 2-tim-3-16-17 (partial, v. 16); candidate-only: 2-pet-1-20-21, john-17-17.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-2-tim-3-16-17-001-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "robert-bellarmine",
+    "citation": "Robert Bellarmine, Disputationes de controversiis Christianae fidei, De Verbo Dei IV (On the Unwritten Word / Tradition), first published Ingolstadt AD 1586-1593; Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain); no checked pre-1929 public-domain English translation verified in this batch, so quote is null and the entry is own-words summary only. Content/locator check: https://saulved.com/faith/library/bellarmine/de-verbo-dei-4-05/",
+    "explanation": "(D) Bellarmine states the controversy, in his own confession's terms, as whether the whole necessary doctrine of faith and morals is expressly contained in Scripture or whether the unwritten word of God, divine and apostolic traditions, is also required; he argues the latter, defending the deuterocanonical books and answering add-nothing and sufficiency objections. Counter-dissent to the Reformation entries, recorded without adjudication.",
+    "historicalContext": "AD 1586 (De Verbo Dei, Controversies vol. I; whole work 1586-1593)",
+    "id": "robert-bellarmine-2-thess-2-15-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-robert-bellarmine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "2-thess-2-15",
+    "quotation": {
+      "edition": "Robert Bellarmine, Disputationes de controversiis Christianae fidei, De Verbo Dei IV (On the Unwritten Word / Tradition), first published Ingolstadt AD 1586-1593; Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain); no checked pre-1929 public-domain English translation verified in this batch, so quote is null and the entry is own-words summary only. Content/locator check: https://saulved.com/faith/library/bellarmine/de-verbo-dei-4-05/",
+      "language": null,
+      "location": "De Verbo Dei IV (On the Unwritten Word / Tradition) (summary only; no checked public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "(D) Bellarmine states the controversy, in his own confession's terms, as whether the whole necessary doctrine of faith and morals is expressly contained in Scripture or whether the unwritten word of God, divine and apostolic traditions, is also required; he argues the latter, defending the deuterocanonical books and answering add-nothing and sufficiency objections. Counter-dissent to the Reformation entries, recorded without adjudication.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: Scripture and unwritten tradition as the twofold word, argued against Reformation sufficiency claims. Asserted passageIds: 2-thess-2-15, deut-4-2, rev-22-18-19 (partial); candidate-only: mark-7-1-13, john-20-30-31.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-robert-bellarmine-2-thess-2-15-001-001"
+    ],
+    "workId": "robert-bellarmine-controversies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "robert-bellarmine",
+    "citation": "Robert Bellarmine, Disputationes de controversiis Christianae fidei, De Verbo Dei IV (On the Unwritten Word / Tradition), first published Ingolstadt AD 1586-1593; Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain); no checked pre-1929 public-domain English translation verified in this batch, so quote is null and the entry is own-words summary only. Content/locator check: https://saulved.com/faith/library/bellarmine/de-verbo-dei-4-05/",
+    "explanation": "(D) Bellarmine states the controversy, in his own confession's terms, as whether the whole necessary doctrine of faith and morals is expressly contained in Scripture or whether the unwritten word of God, divine and apostolic traditions, is also required; he argues the latter, defending the deuterocanonical books and answering add-nothing and sufficiency objections. Counter-dissent to the Reformation entries, recorded without adjudication.",
+    "historicalContext": "AD 1586 (De Verbo Dei, Controversies vol. I; whole work 1586-1593)",
+    "id": "robert-bellarmine-deut-4-2-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-robert-bellarmine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "deut-4-2",
+    "quotation": {
+      "edition": "Robert Bellarmine, Disputationes de controversiis Christianae fidei, De Verbo Dei IV (On the Unwritten Word / Tradition), first published Ingolstadt AD 1586-1593; Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain); no checked pre-1929 public-domain English translation verified in this batch, so quote is null and the entry is own-words summary only. Content/locator check: https://saulved.com/faith/library/bellarmine/de-verbo-dei-4-05/",
+      "language": null,
+      "location": "De Verbo Dei IV (On the Unwritten Word / Tradition) (summary only; no checked public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "(D) Bellarmine states the controversy, in his own confession's terms, as whether the whole necessary doctrine of faith and morals is expressly contained in Scripture or whether the unwritten word of God, divine and apostolic traditions, is also required; he argues the latter, defending the deuterocanonical books and answering add-nothing and sufficiency objections. Counter-dissent to the Reformation entries, recorded without adjudication.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: Scripture and unwritten tradition as the twofold word, argued against Reformation sufficiency claims. Asserted passageIds: 2-thess-2-15, deut-4-2, rev-22-18-19 (partial); candidate-only: mark-7-1-13, john-20-30-31.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-robert-bellarmine-deut-4-2-001-001"
+    ],
+    "workId": "robert-bellarmine-controversies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "robert-bellarmine",
+    "citation": "Robert Bellarmine, Disputationes de controversiis Christianae fidei, De Verbo Dei IV (On the Unwritten Word / Tradition), first published Ingolstadt AD 1586-1593; Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain); no checked pre-1929 public-domain English translation verified in this batch, so quote is null and the entry is own-words summary only. Content/locator check: https://saulved.com/faith/library/bellarmine/de-verbo-dei-4-05/",
+    "explanation": "(D) Bellarmine states the controversy, in his own confession's terms, as whether the whole necessary doctrine of faith and morals is expressly contained in Scripture or whether the unwritten word of God, divine and apostolic traditions, is also required; he argues the latter, defending the deuterocanonical books and answering add-nothing and sufficiency objections. Counter-dissent to the Reformation entries, recorded without adjudication.",
+    "historicalContext": "AD 1586 (De Verbo Dei, Controversies vol. I; whole work 1586-1593)",
+    "id": "robert-bellarmine-rev-22-18-19-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-robert-bellarmine); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "rev-22-18-19",
+    "quotation": {
+      "edition": "Robert Bellarmine, Disputationes de controversiis Christianae fidei, De Verbo Dei IV (On the Unwritten Word / Tradition), first published Ingolstadt AD 1586-1593; Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain); no checked pre-1929 public-domain English translation verified in this batch, so quote is null and the entry is own-words summary only. Content/locator check: https://saulved.com/faith/library/bellarmine/de-verbo-dei-4-05/",
+      "language": null,
+      "location": "De Verbo Dei IV (On the Unwritten Word / Tradition) (summary only; no checked public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "(D) Bellarmine states the controversy, in his own confession's terms, as whether the whole necessary doctrine of faith and morals is expressly contained in Scripture or whether the unwritten word of God, divine and apostolic traditions, is also required; he argues the latter, defending the deuterocanonical books and answering add-nothing and sufficiency objections. Counter-dissent to the Reformation entries, recorded without adjudication.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: Scripture and unwritten tradition as the twofold word, argued against Reformation sufficiency claims. Asserted passageIds: 2-thess-2-15, deut-4-2, rev-22-18-19 (partial); candidate-only: mark-7-1-13, john-20-30-31.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-robert-bellarmine-rev-22-18-19-001-001"
+    ],
+    "workId": "robert-bellarmine-controversies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "francis-turretin",
+    "citation": "Francis Turretin, Institutio theologiae elencticae (Institutes of Elenctic Theology), Topic II, 'The Holy Scriptures' (Geneva, AD 1679-1685); Latin text public domain; the standard English translation by George Musgrave Giger (ed. James T. Dennison Jr., Phillipsburg: P&R, 1992-1997) is in copyright and no checked pre-1929 public-domain English translation was verified in this batch, so quote is null and the entry is own-words summary only. Contents/locator check: https://www.academia.edu/22137458/Turretin_Contents",
+    "explanation": "(D) Turretin's second topic works through the necessity of written revelation, Scripture's authenticity and divine authority (writers so inspired as to be kept free from error), canon and apocryphal books, purity of the original-language texts, perfection/sufficiency without unwritten traditions, perspicuity, and Scripture as supreme judge of controversies, each question affirmed or denied against named opponents. A Reformed scholastic formulation, recorded in its own terms.",
+    "historicalContext": "AD 1679-1685",
+    "id": "francis-turretin-2-tim-3-16-17-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-francis-turretin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "2-tim-3-16-17",
+    "quotation": {
+      "edition": "Francis Turretin, Institutio theologiae elencticae (Institutes of Elenctic Theology), Topic II, 'The Holy Scriptures' (Geneva, AD 1679-1685); Latin text public domain; the standard English translation by George Musgrave Giger (ed. James T. Dennison Jr., Phillipsburg: P&R, 1992-1997) is in copyright and no checked pre-1929 public-domain English translation was verified in this batch, so quote is null and the entry is own-words summary only. Contents/locator check: https://www.academia.edu/22137458/Turretin_Contents",
+      "language": null,
+      "location": "Topic II, 'The Holy Scriptures' (summary only; no checked public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "(D) Turretin's second topic works through the necessity of written revelation, Scripture's authenticity and divine authority (writers so inspired as to be kept free from error), canon and apocryphal books, purity of the original-language texts, perfection/sufficiency without unwritten traditions, perspicuity, and Scripture as supreme judge of controversies, each question affirmed or denied against named opponents. A Reformed scholastic formulation, recorded in its own terms.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: the Reformed scholastic doctrine of Scripture systematised question by question. Asserted passageIds: 2-tim-3-16-17, 2-pet-1-20-21 (partial, v. 21); candidate-only: deut-4-2, 1-cor-4-6, john-10-34-36.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-francis-turretin-2-tim-3-16-17-001-001"
+    ],
+    "workId": "francis-turretin-institutes-of-elenctic-theology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "francis-turretin",
+    "citation": "Francis Turretin, Institutio theologiae elencticae (Institutes of Elenctic Theology), Topic II, 'The Holy Scriptures' (Geneva, AD 1679-1685); Latin text public domain; the standard English translation by George Musgrave Giger (ed. James T. Dennison Jr., Phillipsburg: P&R, 1992-1997) is in copyright and no checked pre-1929 public-domain English translation was verified in this batch, so quote is null and the entry is own-words summary only. Contents/locator check: https://www.academia.edu/22137458/Turretin_Contents",
+    "explanation": "(D) Turretin's second topic works through the necessity of written revelation, Scripture's authenticity and divine authority (writers so inspired as to be kept free from error), canon and apocryphal books, purity of the original-language texts, perfection/sufficiency without unwritten traditions, perspicuity, and Scripture as supreme judge of controversies, each question affirmed or denied against named opponents. A Reformed scholastic formulation, recorded in its own terms.",
+    "historicalContext": "AD 1679-1685",
+    "id": "francis-turretin-2-pet-1-20-21-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-francis-turretin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "scripture-2-pet-1-20-21",
+    "quotation": {
+      "edition": "Francis Turretin, Institutio theologiae elencticae (Institutes of Elenctic Theology), Topic II, 'The Holy Scriptures' (Geneva, AD 1679-1685); Latin text public domain; the standard English translation by George Musgrave Giger (ed. James T. Dennison Jr., Phillipsburg: P&R, 1992-1997) is in copyright and no checked pre-1929 public-domain English translation was verified in this batch, so quote is null and the entry is own-words summary only. Contents/locator check: https://www.academia.edu/22137458/Turretin_Contents",
+      "language": null,
+      "location": "Topic II, 'The Holy Scriptures' (summary only; no checked public-domain English quotation)",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "(D) Turretin's second topic works through the necessity of written revelation, Scripture's authenticity and divine authority (writers so inspired as to be kept free from error), canon and apocryphal books, purity of the original-language texts, perfection/sufficiency without unwritten traditions, perspicuity, and Scripture as supreme judge of controversies, each question affirmed or denied against named opponents. A Reformed scholastic formulation, recorded in its own terms.",
+      "text": null,
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later formulation: the Reformed scholastic doctrine of Scripture systematised question by question. Asserted passageIds: 2-tim-3-16-17, 2-pet-1-20-21 (partial, v. 21); candidate-only: deut-4-2, 1-cor-4-6, john-10-34-36.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-francis-turretin-2-pet-1-20-21-001-001"
+    ],
+    "workId": "francis-turretin-institutes-of-elenctic-theology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "benjamin-breckinridge-warfield",
+    "citation": "Benjamin Breckinridge Warfield, 'Inspiration', in The International Standard Bible Encyclopaedia, ed. James Orr, vol. 3 (Chicago: Howard-Severance Co., 1915), pp. 1473-1483 (public domain; author died 1921, pre-1929 publication); https://www.bible-researcher.com/warfield3.html",
+    "explanation": "(D) Warfield's encyclopaedia article surveys the terms for inspiration and argues from the biblical occurrences, chiefly 2 Timothy 3:16 and 2 Peter 1:21, that Scripture's divine origin grounds its trustworthiness and authority; the Princeton formulation on inspiration/inerrancy is recorded as a modern, dated formulation in its own terms, with dissent handled in the councils lane, not adjudicated here. Note: the quoted sentence is Warfield's statement of the usual definition, flagged as such.",
+    "historicalContext": "AD 1915 (Princeton formulation 1881-1915)",
+    "id": "benjamin-breckinridge-warfield-2-tim-3-16-17-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-benjamin-breckinridge-warfield); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "2-tim-3-16-17",
+    "quotation": {
+      "edition": "Benjamin Breckinridge Warfield, 'Inspiration', in The International Standard Bible Encyclopaedia, ed. James Orr, vol. 3 (Chicago: Howard-Severance Co., 1915), pp. 1473-1483 (public domain; author died 1921, pre-1929 publication); https://www.bible-researcher.com/warfield3.html",
+      "language": "English",
+      "location": "'Inspiration', sec. 1 (Meaning of Terms)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Inspiration is, therefore, usually defined as a supernatural influence exerted on the sacred writers by the Spirit of God, by virtue of which their writings are given Divine trustworthiness.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later (modern) formulation: inspiration and inerrancy as Princeton stated them. Asserted passageIds: 2-tim-3-16-17, 2-pet-1-20-21 (partial, v. 21); candidate-only: john-10-34-36, titus-1-2.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-benjamin-breckinridge-warfield-2-tim-3-16-17-001-001"
+    ],
+    "workId": "benjamin-breckinridge-warfield-inspiration-isbe"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "benjamin-breckinridge-warfield",
+    "citation": "Benjamin Breckinridge Warfield, 'Inspiration', in The International Standard Bible Encyclopaedia, ed. James Orr, vol. 3 (Chicago: Howard-Severance Co., 1915), pp. 1473-1483 (public domain; author died 1921, pre-1929 publication); https://www.bible-researcher.com/warfield3.html",
+    "explanation": "(D) Warfield's encyclopaedia article surveys the terms for inspiration and argues from the biblical occurrences, chiefly 2 Timothy 3:16 and 2 Peter 1:21, that Scripture's divine origin grounds its trustworthiness and authority; the Princeton formulation on inspiration/inerrancy is recorded as a modern, dated formulation in its own terms, with dissent handled in the councils lane, not adjudicated here. Note: the quoted sentence is Warfield's statement of the usual definition, flagged as such.",
+    "historicalContext": "AD 1915 (Princeton formulation 1881-1915)",
+    "id": "benjamin-breckinridge-warfield-2-pet-1-20-21-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry scripture-fathers-benjamin-breckinridge-warfield); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "scripture-2-pet-1-20-21",
+    "quotation": {
+      "edition": "Benjamin Breckinridge Warfield, 'Inspiration', in The International Standard Bible Encyclopaedia, ed. James Orr, vol. 3 (Chicago: Howard-Severance Co., 1915), pp. 1473-1483 (public domain; author died 1921, pre-1929 publication); https://www.bible-researcher.com/warfield3.html",
+      "language": "English",
+      "location": "'Inspiration', sec. 1 (Meaning of Terms)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Inspiration is, therefore, usually defined as a supernatural influence exerted on the sacred writers by the Spirit of God, by virtue of which their writings are given Divine trustworthiness.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Later (modern) formulation: inspiration and inerrancy as Princeton stated them. Asserted passageIds: 2-tim-3-16-17, 2-pet-1-20-21 (partial, v. 21); candidate-only: john-10-34-36, titus-1-2.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-benjamin-breckinridge-warfield-2-pet-1-20-21-001-001"
+    ],
+    "workId": "benjamin-breckinridge-warfield-inspiration-isbe"
+  }
+]

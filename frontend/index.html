@@ -3,30 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <script src="/theme-init.js"></script>
-    <!--
-      Preload the homepage hero image while the shell is still parsing.
-      The hero <img> is rendered by React, so without this the browser
-      only discovers it after the JavaScript bundle downloads and
-      executes — 0.9–1.8 s of LCP load delay in every mobile Lighthouse
-      run, with the request flagged "not discoverable in initial
-      document". The imagesrcset/imagesizes below must match the
-      <picture> in src/pages/LandingPage.jsx exactly, so the preloaded
-      candidate is the same file the <img> uses (no double download).
-      The shell is served for every route, so this only fires on "/" —
-      other pages must not pay for a 156 KiB image they never show.
-    -->
-    <script>
-      if (window.location.pathname === "/") {
-        var heroPreload = document.createElement("link");
-        heroPreload.rel = "preload";
-        heroPreload.as = "image";
-        heroPreload.setAttribute("imagesrcset", "/images/landing/sunset-hero-images/hero-480.webp 480w, /images/landing/sunset-hero-images/hero-800.webp 800w, /images/landing/sunset-hero-images/hero-1280.webp 1280w, /images/landing/sunset-hero-images/hero-1672.webp 1672w");
-        heroPreload.setAttribute("imagesizes", "(max-width: 1199px) max(178svh, 100vw), 100vw");
-        heroPreload.setAttribute("fetchpriority", "high");
-        document.head.appendChild(heroPreload);
-      }
-    </script>
-    <link rel="icon" type="image/svg+xml" sizes="any" href="/gnosis.svg" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -44,11 +20,9 @@
       for every route, so a static canonical would point every chapter
       URL at the wrong address. Each route sets its own canonical at
       runtime, and the homepage's canonical is its own URL by default.
-      The PNG favicon is the Google Search favicon: Google's supported
-      formats do not include SVG, so the SVG alone showed a generic
-      globe in search results. The PNG is rasterized from the same
-      /gnosis.svg logo mark at 192x192; the SVG link stays for
-      browsers, and the PNG doubles as the Apple touch icon.
+      The single PNG favicon is supported by Google Search and browsers;
+      it also serves as the Apple touch icon. The website logo remains
+      separate from this small-size icon.
     -->
     <meta
       name="description"

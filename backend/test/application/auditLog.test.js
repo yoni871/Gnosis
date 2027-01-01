@@ -92,8 +92,15 @@ async function countEvents(kind, userIdNull) {
         [kind]);
     return result.rows[0].n;
 }
-function tokenFrom(email) {
-    const items = delivered.filter(item => item.to === email);
+// Phase 2 item 8: reset email dispatches after the forgot response,
+// so delivery assertions wait for the loopback stub.
+async function tokenFrom(email) {
+    const deadline = Date.now() + 5000;
+    let items = delivered.filter(item => item.to === email);
+    while (items.length === 0 && Date.now() < deadline) {
+        await new Promise(resolve => setTimeout(resolve, 25));
+        items = delivered.filter(item => item.to === email);
+    }
     assert.ok(items.length > 0, `expected a delivered email for ${email}`);
     const match = items[items.length - 1].html.match(/#token=([A-Za-z0-9_-]{43})/);
     assert.ok(match, 'delivered email must carry a fragment reset link');
@@ -107,11 +114,13 @@ async function profileStatus(token) {
     return response.status;
 }
 
-test('security_events stores exactly kind, user_id, and created_at', async () => {
+test('security_events stores only kind, subject, time, actor, and count', async () => {
     const result = await database.pool.query(
         `SELECT column_name FROM information_schema.columns
          WHERE table_schema = 'public' AND table_name = 'security_events' ORDER BY ordinal_position`);
-    assert.deepEqual(result.rows.map(row => row.column_name), ['id', 'kind', 'user_id', 'created_at']);
+    assert.deepEqual(result.rows.map(row => row.column_name), [
+        'id', 'kind', 'user_id', 'created_at', 'actor_user_id', 'event_count',
+    ]);
 });
 
 test('successful and failed logins each write exactly one audit row', async () => {
@@ -146,7 +155,7 @@ test('password reset completion writes password_reset.completed', async () => {
     const userId = await seedUser(email);
     const requested = await post('/api/auth/forgot-password', { email });
     assert.equal(requested.status, 200);
-    const done = await post('/api/auth/reset-password', { token: tokenFrom(email), password: NEW_PASSWORD });
+    const done = await post('/api/auth/reset-password', { token: await tokenFrom(email), password: NEW_PASSWORD });
     assert.equal(done.status, 200);
     assert.deepEqual(done.json, { reset: true });
     const rows = await eventsFor(userId, 'password_reset.completed');

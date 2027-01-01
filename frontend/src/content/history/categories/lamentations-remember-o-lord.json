@@ -1,0 +1,268 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The poem opens as communal prayer: \"Remember, O LORD, what is come upon us: consider, and behold our reproach.\" The speaking voice is plural throughout the chapter (our, we, us), and no individual speaker is named in the stored text.",
+      "evidence": "Stored KJV 5:1-22 read in full; plural voice parsed across chapter. Wikipedia paraphrases communal-lament element pleading restoration; Barnes paraphrases recapitulation of sufferings 5:2-18 closing with earnest prayer; Henry paraphrases people pouring complaint before God. Presented voice established; who composed it is debated in the authorship claim below.",
+      "id": "clm-lamentations-05-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Our inheritance is turned to strangers, our houses to aliens.\" Loss of land and houses to outsiders is the first named reproach.",
+      "evidence": "Stored text; Barnes paraphrases inheritance as land and aliens as foreigners, identifying them with the conquering power in paraphrase; Henry paraphrases dispossession of promised land. Text-says established; conqueror identification is Barnes/Henry paraphrase, not named in verse.",
+      "id": "clm-lamentations-05-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"We are orphans and fatherless, our mothers are as widows.\" The community presents itself bereaved of protection and provision.",
+      "evidence": "Stored text; Barnes paraphrases the comparison particle as suggesting metaphorical distress comparable to orphans/widows; Henry paraphrases helplessness, king cut off, mothers/cities as widows. Literal-versus-figurative extent not settled beyond those paraphrases.",
+      "id": "clm-lamentations-05-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"We have drunken our water for money; our wood is sold unto us.\" Necessities once their own must now be bought.",
+      "evidence": "Stored text; Barnes paraphrases bitterness as buying own property and notes rendering/rhythm crux in paraphrase only; Henry paraphrases water/wood formerly free or fetched, now purchased under oppressors. Licensed/alternative wording nowhere quoted.",
+      "id": "clm-lamentations-05-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Our necks are under persecution: we labour, and have no rest.\" Pursuit and unresting labour are presented as present condition.",
+      "evidence": "Stored text; Barnes paraphrases pursuers leaning over necks, incessant chasing, no rest; Henry paraphrases yoke of persecution and incessant labour without night or sabbath rest. Images retained as text presents them.",
+      "id": "clm-lamentations-05-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"We have given the hand to the Egyptians, and to the Assyrians, to be satisfied with bread.\" Whether this reports actual submission/service to Egypt and Assyria for food, or a crushed readiness to submit to either former power for survival, is debated in sources read.",
+      "evidence": "Stored text names Egyptians/Assyrians and bread, no date or treaty. Henry paraphrases bargain/service/vassalage to get livelihood. Barnes paraphrases giving hand as submission but argues destroying power was Babylon and people would readily have submitted to Egypt or Assyria for preservation. Both sides sourced; no occasion dated.",
+      "id": "clm-lamentations-05-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Our fathers have sinned, and are not; and we have borne their iniquities.\" Intergenerational bearing is confessed in the prayer, and its moral framing is debated in emphasis rather than either/or: Henry stresses penitent confession by a generation that also persisted in ancestral sin, Barnes stresses suffering visited for fathers who died before punishment; the two emphases are complementary within the debated framing.",
+      "evidence": "Stored text; Henry paraphrases not peevish complaint or charge of unrighteousness (contrasting sour-grapes sayings) but penitent confession, ancestors' sins persisted in, judgment with eye to both. Barnes paraphrases fathers who began national apostasy dying before hour of punishment, children bearing iniquities. Tension with Ezekiel 18/Jeremiah 31 carried in connections, not harmonised.",
+      "id": "clm-lamentations-05-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Servants have ruled over us: there is none that doth deliver us out of their hand.\" Rule by servants/slaves and absence of a deliverer are the reproach.",
+      "evidence": "Stored text; Barnes paraphrases servants as slaves and degradation; Henry paraphrases meanest servants of conquerors abusing them unchecked. Identity of servants beyond text not supplied.",
+      "id": "clm-lamentations-05-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Bread is got \"with the peril of our lives because of the sword of the wilderness\" and \"Our skin was black like an oven because of the terrible famine.\"",
+      "evidence": "Stored text read in full; Barnes paraphrases those left in land exposed to desert incursions gathering remaining fruit, and alternative fiery/fever rendering for skin in paraphrase only; Henry paraphrases siege straits and skin dried/parched by famine storms. Crux wording paraphrase-only, stored wording quoted.",
+      "id": "clm-lamentations-05-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"They ravished the women in Zion, and the maids in the cities of Judah.\" Sexual violence in Zion and Judah's cities is named without euphemism in stored wording.",
+      "evidence": "Stored text; Barnes paraphrases humbling; Henry paraphrases abuse/dishonour even in Zion. Perpetrators are unnamed 'they' in verse; no detail supplied beyond text.",
+      "id": "clm-lamentations-05-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Princes are hanged up by their hand: the faces of elders were not honoured.\" Whether princes were hanged alive by conquerors' hands or their bodies hung after execution is debated in sources read; elders' dishonour is text-stated.",
+      "evidence": "Stored text; Barnes paraphrases bodies hung by hand after princes put to death, public contumely, old age no shield. Henry paraphrases princes hanged by conquerors' hands, while noting some think dead bodies hung after sword. Both sides sourced; manner debated, dishonour established.",
+      "id": "clm-lamentations-05-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Young men are taken to grind, children fall under wood, elders cease from gate, young men from music, joy ceases and dance turns to mourning.",
+      "evidence": "Stored text 5:13-15 read in full; Barnes paraphrases mill labour as menial slave task, lads stumbling under wood burdens, gate as public gathering place; Henry paraphrases grinding, children burdened, justice at gate stopped, feast joy extinguished.",
+      "id": "clm-lamentations-05-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The crown is fallen from our head: woe unto us, that we have sinned!\" Fallen crown and confession of own sin stand together.",
+      "evidence": "Stored text; Barnes paraphrases crown as chief ornament/dignity, national independence and rank lost; Henry paraphrases royal dignity gone, king fallen, no successor/regalia lost, and penitent acknowledgment. Referent beyond those paraphrases not settled as single object.",
+      "id": "clm-lamentations-05-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Heart faint and eyes dim \"Because of the mountain of Zion, which is desolate, the foxes walk upon it.\"",
+      "evidence": "Stored text; Barnes paraphrases foxes/jackals alternative in paraphrase only, animals of ruins showing Zion waste/deserted; Henry paraphrases concern for sanctuary/temple ruins nearer heart than secular loss. Animal rendering crux paraphrase-only.",
+      "id": "clm-lamentations-05-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Thou, O LORD, remainest for ever; thy throne from generation to generation\" stands against \"Wherefore dost thou forget us for ever, and forsake us so long time?\" Eternal throne and experienced forgetting are held in one prayer without explanation.",
+      "evidence": "Stored text; Barnes paraphrases remain/reign alternative, earthly sanctuary ruins against heavenly throne unchangeable; Henry paraphrases comfort in eternity/perpetuity of government, then expostulation over long forsaking. No answer is given in chapter.",
+      "id": "clm-lamentations-05-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Turn thou us unto thee, O LORD, and we shall be turned; renew our days as of old\" stands against \"But thou hast utterly rejected us; thou art very wroth against us.\" The ending is unresolved exactly as stored: restoration prayed for, utter rejection feared/stated, no resolution supplied.",
+      "evidence": "Stored text ends at 5:22. Barnes paraphrases alternative unless/interrogative force, virtual impossibility and indirect hope, anger temporary. Henry paraphrases margin interrogative reading and fear of rejection, pleading without concluding cast off. Wikipedia paraphrases no response/resolution and bitter possibility God finally rejected Israel. Crux paraphrase-only; neither side settled, ending not softened in claim.",
+      "id": "clm-lamentations-05-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Chapter 5 has 22 verses but is not acrostic: verses do not begin with Hebrew alphabet letters in regular order, unlike chapters 1, 2, 4 (22 each) and chapter 3 (66).",
+      "evidence": "Stored KJV count 22 verified 5:1-22; acrostic absence invisible in English, sourced: Wikipedia paraphrases fifth poem not acrostic but 22 lines; Barnes paraphrases same verse number as alphabet letters, no regular order, brief two-member verses; Henry paraphrases same number as chs.1,2,4, not alphabetical. Corroborated across sources read, established.",
+      "id": "clm-lamentations-05-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and dating are debated, including whether chapter 5 is later than other poems. Traditional reading: Jeremiah author, written after Jerusalem destruction. Reported modern reading: anonymous author(s), Jeremiah authorship doubted since mid-19th century and now prevailing consensus against, single-versus-multiple authors divided, language exilic and compilation after 586 BCE to end of 6th century, poems non-chronological and not necessarily eyewitness. No source read at stated scope argues a specific later date for chapter 5 alone, so that limb is not presented; category date unknown.",
+      "evidence": "Stored text anonymous, no superscription/heading in 5:1-22. Henry introduction paraphrases Jeremiah evident author after destruction by Chaldeans; Henry ch.5 paraphrases some ancient versions heading Prayer of Jeremiah. Wikipedia full article paraphrases traditional ascription, modern consensus anonymous, divided single/multiple, exilic dating/compilation, non-chronological sequence. Both/all sides sourced; ch.5-later limb unsourced in scope read and withheld, not retro-cleared by merging Henry concise-introduction and complete-chapter scopes.",
+      "id": "clm-lamentations-05-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reception is established as attributed liturgical use: Lamentations recited annually on Tisha B'Av (Ninth of Av) mourning First Temple destruction by Babylonians in 586 BCE and Second by Romans in 70 CE; Christian Holy Week readings, Western Tenebrae in Lent, Church of England Monday/Tuesday Holy Week and Good Friday evening; some Greek copies and Latin/Syriac/Arabic versions head chapter 5 as Prayer of Jeremiah.",
+      "evidence": "Wikipedia liturgy/summary sections paraphrased at exact scope; Henry ch.5 paraphrases ancient versions Prayer of Jeremiah heading. Reception fact established; inception dates for practices not given in sources read and not supplied; reception does not settle authorship/meaning.",
+      "id": "clm-lamentations-05-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Liturgical re-reading reception: in many manuscripts and synagogue use 5:21 is repeated after 5:22 so reading does not end with painful statement, closing with comfort; same practice reported for endings of Isaiah, Ecclesiastes, Malachi.",
+      "evidence": "Wikipedia liturgy section and Barnes note on 5:22 and Henry on 5:21 paraphrased: Barnes synagogue manuscripts repeat 5:21 for public reading; Henry paraphrases rabbinic repetition lest book conclude melancholy. Dated only as manuscript/synagogue practice in sources read, no inception year supplied; practice does not change stored ending or resolve the unresolved-ending claim above.",
+      "id": "clm-lamentations-05-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "God does not speak in the poem: chapter is plea and complaint to God with no divine response recorded, expectations of redemption minimal in book's presentation.",
+      "evidence": "Stored chapter read in full, no divine speech/response verse; Wikipedia paraphrases God does not speak, suffering overwhelming, pleas with no response/resolution. Absence parsed, not filled.",
+      "id": "clm-lamentations-05-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Chapter 5 probably lacks the well-defined qinah rhythm reported for the first four chapters.",
+      "evidence": "Wikipedia structure/qinah summary paraphrased; capped at probable on that summary source alone, as the qinah claim for chapter 3 is capped, and metre is not visible in stored KJV.",
+      "id": "clm-lamentations-05-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 79,
+      "endVerse": 1,
+      "id": "conn-lamentations-05-001",
+      "note": "Targets Psalms 79:1 (\"O God, the heathen are come into thine inheritance; thy holy temple have they defiled; they have laid Jerusalem on heaps.\"). Inheritance invaded and Jerusalem heaped beside inheritance turned to strangers and desolate Zion Lamentations 5:2, 5:18. Limits: shared communal-lament image; same occasion/dependence not settled.",
+      "startChapter": 79,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 5,
+      "id": "conn-lamentations-05-002",
+      "note": "Targets Nehemiah 5:5 (\"Yet now our flesh is as the flesh of our brethren, our children as their children: and, lo, we bring into bondage our sons and our daughters to be servants, and some of our daughters are brought unto bondage already: neither is it in our power to redeem them; for other men have our lands and vineyards.\"). Children in bondage, lands held by others, no power to redeem beside servants ruling, young taken to grind, inheritance to strangers Lamentations 5:2, 5:8, 5:13. Limits: servitude/debt parallel in different setting; Lamentations oppressors not identified with Nehemiah creditors.",
+      "startChapter": 5,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 20,
+      "id": "conn-lamentations-05-003",
+      "note": "Targets Ezekiel 18:20 (\"The soul that sinneth, it shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him.\"). Son not bearing father iniquity stands in tension beside we have borne their iniquities Lamentations 5:7. Limits: tension preserved, not harmonised; genres/settings differ and neither text is used to cancel the other.",
+      "startChapter": 18,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 31,
+      "endVerse": 29,
+      "id": "conn-lamentations-05-004",
+      "note": "Targets Jeremiah 31:29 (\"In those days they shall say no more, The fathers have eaten a sour grape, and the children's teeth are set on edge.\"). Sour-grapes proverb to cease beside fathers sinned and children bearing iniquities Lamentations 5:7. Limits: future cessation saying beside present confession; timing/relation debated, not merged.",
+      "startChapter": 31,
+      "startVerse": 29,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 102,
+      "endVerse": 12,
+      "id": "conn-lamentations-05-005",
+      "note": "Targets Psalms 102:12 (\"But thou, O LORD, shalt endure for ever; and thy remembrance unto all generations.\"). Enduring LORD and remembrance to generations beside remainest for ever, throne generation to generation, yet forget us for ever Lamentations 5:19-20. Limits: afflicted-prayer image parallel; Lamentations question is not answered by target.",
+      "startChapter": 102,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 64,
+      "endVerse": 10,
+      "id": "conn-lamentations-05-006",
+      "note": "Targets Isaiah 64:10 (\"Thy holy cities are a wilderness, Zion is a wilderness, Jerusalem a desolation.\"). Zion wilderness/desolation beside mountain of Zion desolate, foxes walking Lamentations 5:18. Limits: desolate-Zion image parallel; date/occasion of Isaiah passage not settled here.",
+      "startChapter": 64,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 38,
+      "id": "conn-lamentations-05-007",
+      "note": "Targets Matthew 23:38 (\"Behold, your house is left unto you desolate.\"). House left desolate beside desolate Zion and fallen crown Lamentations 5:16-18. Limits: later desolate-house saying/reception parallel only; it does not settle Lamentations referent, date, or unresolved ending.",
+      "startChapter": 23,
+      "startVerse": 38,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Lamentations 5:1–5:22",
+    "note": "The stored chapter names no author or date; authorship, the Jeremiah attribution, speaker identity, dating, and the 5:21–5:22 ending are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "lamentations",
+  "fullRange": {
+    "book": "Lamentations",
+    "bookId": "lamentations",
+    "endChapter": 5,
+    "endVerse": 22,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "id": "category-lamentations-remember-o-lord",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Lamentations",
+    "bookId": "lamentations",
+    "endChapter": 5,
+    "endVerse": 22,
+    "startChapter": 5,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-21",
+    "notes": "Category LM05 (narrativeOrder 238) built from dossier 05_remember-o-lord.md. 22 claims (16 established / 1 probable / 5 debated), 7 connection objects from 7 §11 rows under exact-target splitting, coverage Lamentations 5:1–5:22 (22 verses). primaryScripture and fullRange coincide at Lamentations 5:1–5:22. Sources[] 5, appendix-cited only, in first-citation order; Henry concise introduction and complete chapter 5 exposition are separate registered scopes under separate entries. Stored range text cited as the registered Mechon Mamre Lamentations entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; authorship, Jeremiah attribution, dating, speaker identity, and the 5:21–5:22 ending preserved debated and unresolved, never settled; repeated turn-us verse carried as reception only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-lamentations-masoretic-text",
+    "source-barnes-notes-lamentations",
+    "source-henry-commentary-lamentations",
+    "source-wikipedia-book-of-lamentations",
+    "source-henry-concise-commentary-lamentations"
+  ],
+  "status": "published",
+  "title": "Turn Thou Us Unto Thee",
+  "topics": []
+}

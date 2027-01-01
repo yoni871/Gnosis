@@ -1,0 +1,80 @@
+{
+  "entries": [
+    {
+      "bookNote": "Jeremiah 1:1–3:25 examines The Call and the Forsaken Fountain as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-the-call-and-the-forsaken-fountain",
+      "kind": "category",
+      "narrativeOrder": 222
+    },
+    {
+      "bookNote": "Jeremiah 4:1–6:30 examines A Lion from the North as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-a-lion-from-the-north",
+      "kind": "category",
+      "narrativeOrder": 223
+    },
+    {
+      "bookNote": "Jeremiah 7:1–10:25 examines The Temple Sermon and the Lying Pen as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-the-temple-sermon-and-the-lying-pen",
+      "kind": "category",
+      "narrativeOrder": 224
+    },
+    {
+      "bookNote": "Jeremiah 11:1–15:21 examines The Broken Covenant and the Confessions as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-the-broken-covenant-and-the-confessions",
+      "kind": "category",
+      "narrativeOrder": 225
+    },
+    {
+      "bookNote": "Jeremiah 16:1–20:18 examines The Potter's House and the Broken Bottle as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-the-potters-house-and-the-broken-bottle",
+      "kind": "category",
+      "narrativeOrder": 226
+    },
+    {
+      "bookNote": "Jeremiah 21:1–25:38 examines Shepherds, Figs, and the Cup as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-shepherds-figs-and-the-cup",
+      "kind": "category",
+      "narrativeOrder": 227
+    },
+    {
+      "bookNote": "Jeremiah 26:1–29:32 examines The Yoke and the Letter to the Exiles as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-the-yoke-and-the-letter-to-the-exiles",
+      "kind": "category",
+      "narrativeOrder": 228
+    },
+    {
+      "bookNote": "Jeremiah 30:1–33:26 examines The Book of Consolation and the New Covenant as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-the-book-of-consolation-and-the-new-covenant",
+      "kind": "category",
+      "narrativeOrder": 229
+    },
+    {
+      "bookNote": "Jeremiah 34:1–38:28 examines The Scroll, the Cistern, and the Burning City as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-the-scroll-the-cistern-and-the-burning-city",
+      "kind": "category",
+      "narrativeOrder": 230
+    },
+    {
+      "bookNote": "Jeremiah 39:1–45:5 examines The Fall, Gedaliah, and the Flight to Egypt as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-the-fall-gedaliah-and-the-flight-to-egypt",
+      "kind": "category",
+      "narrativeOrder": 231
+    },
+    {
+      "bookNote": "Jeremiah 46:1–49:39 examines Oracles Against the Nations: Egypt to Elam as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-oracles-against-the-nations-egypt-to-elam",
+      "kind": "category",
+      "narrativeOrder": 232
+    },
+    {
+      "bookNote": "Jeremiah 50:1–52:34 examines Babylon Fallen and the Appendix as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-jeremiah-babylon-fallen-and-the-appendix",
+      "kind": "category",
+      "narrativeOrder": 233
+    }
+  ],
+  "id": "jeremiah",
+  "introduction": "Jeremiah follows the book's movements across twelve studies: the call and the forsaken fountain, a lion from the north, the temple sermon and the lying pen, the broken covenant and the confessions, and the potter's house and the broken bottle; then shepherds, figs, and the cup, the yoke and the letter to the exiles, the book of consolation and the new covenant, the scroll, the cistern, and the burning city, the fall, Gedaliah, and the flight to Egypt, the oracles against the nations from Egypt to Elam, and Babylon fallen and the appendix. These studies follow the book's presented sequence, which is not chronological; narrative order is canonical sequence, not a composition chronology, and the material is not re-sequenced. The superscription at Jeremiah 1:1–3 names Jeremiah son of Hilkiah and dates the word from Josiah's thirteenth year to the captivity of Jerusalem, and chapter 36 narrates Baruch son of Neriah writing the scroll at Jeremiah's mouth, with a word to Baruch in chapter 45. How the book reached its present form is debated and unsettled here: authorship, Baruch's role, and redaction are carried on both sides — readings centred on Jeremiah's own oracles and Baruch's scroll or memoir alongside accounts of later editing, expansion, and prose composition — with neither side presented as settled. The book's textual form is likewise debated: the ancient Greek form is substantially shorter and places the oracles against the nations differently from the Masoretic-order text these studies follow, and which form is earlier, and how the two relate, remain unsettled; neither form by itself settles authorship or meaning. Reception is dated and attributed rather than treated as the text's settled meaning, including the later citation of the new covenant in Hebrews, the tradition attributing Lamentations to Jeremiah, and the later weeping-prophet image in preaching and art.",
+  "testament": "OT",
+  "title": "Jeremiah"
+}

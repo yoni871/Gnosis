@@ -1,0 +1,5 @@
+# Universalism Controversy (1770–1831)
+
+Status: editorially-approved. Integrated from the verified Salvation content packet (2026-12-25/26).
+
+(D) American Universalists formulated the dissent that all people will finally be restored to holiness and happiness, denying eternal punishment: restorationists (Winchester and later the 1831 seceders) held to limited, corrective punishment after death followed by universal restoration, while Hosea Ballou's ultra-universalism held that sin's punishment is confined to this life with no punishment after death, joined in his Treatise on Atonement to a denial that Christ's death satisfied divine justice. The Winchester Profession (1803) deliberately phrased the common belief in general terms. It did not settle the internal restorationist/ultra-universalist dispute, which split the movement in 1831, nor the Trinity and atonement questions Ballou raised. Dissenting party: the Universalists dissent from the received doctrine of eternal punishment held by the Calvinist, Arminian, and Catholic churches of the day; restorationists in turn dissented from Ballou. Modern/dissent node: summary-only by design.

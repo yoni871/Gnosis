@@ -1,0 +1,322 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and the speeches are unsettled. These chapters name no author; they open with an address to Theophilus and a recall of a former treatise. Wikipedia's article reports the traditional identification of the writer as Luke the Evangelist, a physician who travelled with Paul, beside critical opinion roughly evenly divided on that attribution, most scholars still regarding the author of Luke–Acts as a companion of Paul and others noting tensions with the Pauline letters; it reports the book usually dated to 80–90, most scholars dating the work to 70–90 on grounds including use of Mark and looking back on the destruction of Jerusalem, beside arguments against a late dating from silence about that destruction, the burning of Rome, and Paul's trial, and a growing number preferring about 110–120; and it treats the work as historiography with a theological agenda, speeches answering Jewish concerns while Roman officials arbitrate disputes. Barnes's introduction and Henry's introduction, by contrast, read the book straightforwardly as Luke's authentic record, Barnes taking Luke as Paul's companion and eyewitness of no small part and dating the book about 63 from its ending with Paul at Rome, Henry taking Luke as present at many of the events, attending Paul to Rome, and the discourses as largely the substance of what was delivered. Whether the speeches are summary, reconstruction, or composition in the manner of ancient historiography therefore remains debated, and no date is assigned.",
+      "evidence": "The authorship, date, and speech positions reported in the Wikipedia article, with Barnes's introduction on authorship and date and Henry's introduction on the discourses.",
+      "id": "clm-acts-01-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The former treatise to Theophilus told of all that Jesus began both to do and teach until he was taken up, having through the Holy Ghost given commandments to the chosen apostles; to them he shewed himself alive after his passion by many infallible proofs, seen forty days, speaking of the kingdom of God: \"The former treatise have I made, O Theophilus, of all that Jesus began both to do and teach,\" \"Until the day in which he was taken up, after that he through the Holy Ghost had given commandments unto the apostles whom he had chosen:\" \"To whom also he shewed himself alive after his passion by many infallible proofs, being seen of them forty days, and speaking of the things pertaining to the kingdom of God:\" Former treatise probably names a first book or discourse, and forty days probably appearances at intervals rather than continuous presence: Barnes takes the former book as Luke's gospel, written to the same Theophilus to furnish an authentic narrative, and the proofs as evidence that could not deceive; Ellicott glosses former as strictly first, infallible as carrying certainty of conviction, and being seen as a word implying the presence was not continuous, the forty days answering the forty days of temptation; Henry takes Luke as present at many of the events he records and as attending Paul to Rome. Whether the forty days and the former treatise carry the further weight sometimes placed on them for authorship and date remains debated.",
+      "evidence": "The King James wording of Acts 1:1-3. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-acts-01-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Assembled together, they are commanded not to depart from Jerusalem but wait for the promise of the Father heard from him; John truly baptized with water, but ye shall be baptized with the Holy Ghost not many days hence: \"And, being assembled together with them, commanded them that they should not depart from Jerusalem, but wait for the promise of the Father, which, saith he, ye have heard of me.\" \"For John truly baptized with water; but ye shall be baptized with the Holy Ghost not many days hence.\" Wait probably names expectant staying for a gift not yet given, against John's water baptism: Barnes takes the promise as the descent of the Holy Spirit, already in some measure imparted before the ascension; Ellicott glosses assembled with a manuscript form meaning dwelling together, the verse in substance repeating the gospel's closing charge, and the undefined not many days as discipline to faith and patience; Henry reads a baptism by the Holy Ghost giving power to work miracles and enlightening and sanctifying souls.",
+      "evidence": "The King James wording of Acts 1:4-5. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-acts-01-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They ask, Lord, wilt thou at this time restore again the kingdom to Israel; it is not for you to know the times or the seasons the Father has put in his own power; but ye shall receive power after the Holy Ghost is come upon you, and ye shall be witnesses in Jerusalem, Judaea, Samaria, and unto the uttermost part of the earth: \"When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?\" \"And he said unto them, It is not for you to know the times or the seasons, which the Father hath put in his own power.\" \"But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judaea, and in Samaria, and unto the uttermost part of the earth.\" What restoring the kingdom means, and whether the answer refuses or remoulds it, remains debated: Barnes takes the apostles as entertaining common expectations of a temporal dominion freeing Israel from Rome, revived by the resurrection; Ellicott takes the hope as still predominantly national, a sovereignty restored to Israel, the answer touching the season rather than the nature of fulfilment and leaving the Spirit and time to remould expectation, witnesses striking the keynote of the whole book in its widening circles; Henry takes a gentle rebuke and caution against desire of forbidden knowledge. Kingdom and programme remain debated.",
+      "evidence": "The King James wording of Acts 1:6-8. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-acts-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] While they behold he is taken up and a cloud receives him out of their sight; looking stedfastly toward heaven, two men in white apparel say, ye men of Galilee, why stand ye gazing up into heaven, this same Jesus shall so come in like manner as ye have seen him go: \"And when he had spoken these things, while they beheld, he was taken up; and a cloud received him out of their sight.\" \"And while they looked stedfastly toward heaven as he went up, behold, two men stood by them in white apparel;\" \"Which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.\" How the taking up stands beside the other gospel endings remains debated: Ellicott notes neither John nor Matthew records it and Mark barely, taking the silence as a fact taught to every catechumen rather than embellished, the cloud as token of the glory of the Eternal Presence; Barnes takes taken up as ascended to heaven, borne into a cloud; Henry takes the gazing rebuked, the Spirit's teaching soon ending such expectations; Wikipedia sets the ascension at the opening of a story continuing from the gospel into mission from Jerusalem, with the timing of the ascension among apparent differences between Luke and Acts debated. Scene and relation remain debated.",
+      "evidence": "The King James wording of Acts 1:9-11. Commentary gloss from Wikipedia, Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-acts-01-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They return to Jerusalem from Olivet, a sabbath day's journey, go up into an upper room where the eleven abide, named, and continue with one accord in prayer and supplication with the women, Mary the mother of Jesus, and his brethren: \"Then returned they unto Jerusalem from the mount called Olivet, which is from Jerusalem a sabbath day's journey.\" \"And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James the son of Alphaeus, and Simon Zelotes, and Judas the brother of James.\" \"These all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren.\" Upper room and sabbath journey probably carry remembered lodging and distance, their identification remaining gloss: Ellicott glosses into the upper room where they were abiding, perhaps the room of the Paschal supper or a loft for retirement and prayer, the sabbath journey reckoned at two thousand paces, and days spent largely in the temple; Barnes takes the assembled company at Jerusalem awaiting the promise; Henry reads a little company united in love and fervent in prayer, likely to increase rapidly.",
+      "evidence": "The King James wording of Acts 1:12-14. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-acts-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, in those days Peter stands in the midst of the disciples, about an hundred and twenty names together, and says this scripture must needs have been fulfilled, which the Holy Ghost by David's mouth spake before concerning Judas, guide to them that took Jesus, numbered with us and having obtained part of this ministry: \"And in those days Peter stood up in the midst of the disciples, and said, (the number of names together were about an hundred and twenty,)\" \"Men and brethren, this scripture must needs have been fulfilled, which the Holy Ghost by the mouth of David spake before concerning Judas, which was guide to them that took Jesus.\" \"For he was numbered with us, and had obtained part of this ministry.\"",
+      "evidence": "The King James wording of Acts 1:15-17.",
+      "id": "clm-acts-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, this man purchased a field with the reward of iniquity, falling headlong burst asunder and his bowels gushed out; known to all dwellers at Jerusalem, the field is called Aceldama, the field of blood; it is written in Psalms, let his habitation be desolate and his bishoprick let another take: \"Now this man purchased a field with the reward of iniquity; and falling headlong, he burst asunder in the midst, and all his bowels gushed out.\" \"And it was known unto all the dwellers at Jerusalem; insomuch as that field is called in their proper tongue, Aceldama, that is to say, The field of blood.\" \"For it is written in the book of Psalms, Let his habitation be desolate, and let no man dwell therein: and his bishoprick let another take.\" The account is presented in these terms; how it stands beside the differing Judas tradition, in which the silver is cast down in the temple and Judas hangs himself, remains debated.",
+      "evidence": "The King James wording of Acts 1:18-20. The related King James wording cited for comparison.",
+      "id": "clm-acts-01-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Of these men who companied with us all the time the Lord Jesus went in and out among us, from John's baptism to the day he was taken up, one must be ordained a witness with us of his resurrection; they appoint Joseph Barsabas Justus and Matthias: \"Wherefore of these men which have companied with us all the time that the Lord Jesus went in and out among us,\" \"Beginning from the baptism of John, unto that same day that he was taken up from us, must one be ordained to be a witness with us of his resurrection.\" \"And they appointed two, Joseph called Barsabas, who was surnamed Justus, and Matthias.\" Witness of his resurrection probably names the office's defining attestation rather than rank: Henry takes the great thing the apostles were to attest as Christ's resurrection, proof of his being Messiah and foundation of hope, ordained not to worldly dignity but to preach Christ; Barnes takes the candidates as companions of Jesus from John's baptism, from whom one was to be designated a witness of the resurrection, two being nominated.",
+      "evidence": "The King James wording of Acts 1:21-23. Commentary gloss from Barnes and Henry on these verses.",
+      "id": "clm-acts-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, they pray, thou Lord which knowest the hearts of all men, shew whether of these two thou hast chosen to take part of this ministry and apostleship from which Judas by transgression fell; lots are given, the lot falls on Matthias, and he is numbered with the eleven apostles: \"And they prayed, and said, Thou, Lord, which knowest the hearts of all men, shew whether of these two thou hast chosen,\" \"That he may take part of this ministry and apostleship, from which Judas by transgression fell, that he might go to his own place.\" \"And they gave forth their lots; and the lot fell upon Matthias; and he was numbered with the eleven apostles.\"",
+      "evidence": "The King James wording of Acts 1:24-26.",
+      "id": "clm-acts-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Pentecost fully come, all with one accord in one place; suddenly a sound from heaven as of a rushing mighty wind fills all the house; cloven tongues like as of fire sit on each; all filled with the Holy Ghost begin to speak with other tongues as the Spirit gives utterance: \"And when the day of Pentecost was fully come, they were all with one accord in one place.\" \"And suddenly there came a sound from heaven as of a rushing mighty wind, and it filled all the house where they were sitting.\" \"And there appeared unto them cloven tongues like as of fire, and it sat upon each of them.\" \"And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance.\" What the tongues were remains debated: Barnes takes other tongues as other languages than their native tongue, a faculty of speaking languages not before learned, distributed among them, and the sound as of wind without affirming wind itself; Ellicott takes tongues in Paul's usage as ecstatic utterance rather than unlearned language, yet here exceptionally either speaking the named languages or being heard in each hearer's tongue, the first more natural, with no evidence the power was permanent; Henry takes wind and fire as signs of the Spirit melting, burning dross, and kindling devotion, utterance not from previous meditation. Tongues and sound remain debated.",
+      "evidence": "The King James wording of Acts 2:1-4. Commentary gloss from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-acts-01-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Dwelling at Jerusalem are Jews, devout men out of every nation under heaven; the multitude comes together confounded, every man hearing them speak in his own language; amazed, they ask, are not all these Galilaeans, and how hear we every man in our own tongue wherein we were born: \"And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.\" \"Now when this was noised abroad, the multitude came together, and were confounded, because that every man heard them speak in his own language.\" \"And they were all amazed and marvelled, saying one to another, Behold, are not all these which speak Galilaeans?\" \"And how hear we every man in our own tongue, wherein we were born?\" Devout probably includes proselytes as well as Jews by birth, and dwelling probably settled residence wide enough for feast worshippers: Ellicott glosses both so, every nation reducing the inclusion to certainty; Barnes takes all at Pentecost as probably not only apostles but the hundred and twenty, the place itself unknown and commentators divided between upper room, temple room, synagogue, and courts. Who exactly spoke, and where the company was gathered, remain debated.",
+      "evidence": "The King James wording of Acts 2:5-8. Commentary gloss from Barnes and Ellicott on these verses.",
+      "id": "clm-acts-01-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Parthians, Medes, Elamites, dwellers in Mesopotamia, Judaea, Cappadocia, Pontus and Asia, Phrygia, Pamphylia, Egypt, Libya about Cyrene, strangers of Rome, Jews and proselytes, Cretes and Arabians hear in their tongues the wonderful works of God; amazed and in doubt, what meaneth this, others mocking say these men are full of new wine: \"Parthians, and Medes, and Elamites, and the dwellers in Mesopotamia, and in Judaea, and Cappadocia, in Pontus, and Asia,\" \"Phrygia, and Pamphylia, in Egypt, and in the parts of Libya about Cyrene, and strangers of Rome, Jews and proselytes,\" \"Cretes and Arabians, we do hear them speak in our tongues the wonderful works of God.\" \"And they were all amazed, and were in doubt, saying one to another, What meaneth this?\" \"Others mocking said, These men are full of new wine.\" The list probably maps the feast's pilgrim world rather than a census, and mocking probably the outsider's reading of ecstasy: Henry takes the language difference from Babel as hindered knowledge now met by a gift proving authority from God; Ellicott takes the scoffers' new wine beside Paul's warning that tongue-speakers will be thought mad, intensity of devotion finding relief in poetry and song. Whether the mockery reflects ecstatic speech or speech in known languages remains debated.",
+      "evidence": "The King James wording of Acts 2:9-13. Commentary gloss from Ellicott and Henry on these verses.",
+      "id": "clm-acts-01-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Peter standing with the eleven lifts his voice: ye men of Judaea and dwellers at Jerusalem, be this known and hearken; these are not drunken, it is but the third hour; this is that spoken by the prophet Joel: \"But Peter, standing up with the eleven, lifted up his voice, and said unto them, Ye men of Judaea, and all ye that dwell at Jerusalem, be this known unto you, and hearken to my words:\" \"For these are not drunken, as ye suppose, seeing it is but the third hour of the day.\" \"But this is that which was spoken by the prophet Joel;\" Third hour probably answers drunkenness by morning time, and this is that probably claims fulfilment rather than resemblance: Henry takes Peter recovered from his fall and boldly confessing, the account designed to awaken hearers, fulfilling scripture and fruit of resurrection and ascension, the Spirit not doing away the scriptures but enabling understanding. How much of Joel's prophecy is fulfilled in the event, rather than pointed toward, remains debated.",
+      "evidence": "The King James wording of Acts 2:14-16. Commentary gloss from Henry on these verses.",
+      "id": "clm-acts-01-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] In the last days, saith God, I will pour out of my Spirit upon all flesh, sons and daughters prophesying, young men seeing visions, old men dreaming dreams, on servants and handmaidens; wonders in heaven and signs in earth, blood, fire, vapour of smoke, sun to darkness and moon to blood before the great and notable day of the Lord; whosoever calls on the name of the Lord shall be saved: \"And it shall come to pass in the last days, saith God, I will pour out of my Spirit upon all flesh: and your sons and your daughters shall prophesy, and your young men shall see visions, and your old men shall dream dreams:\" \"And on my servants and on my handmaidens I will pour out in those days of my Spirit; and they shall prophesy:\" \"And I will shew wonders in heaven above, and signs in the earth beneath; blood, and fire, and vapour of smoke:\" \"The sun shall be turned into darkness, and the moon into blood, before that great and notable day of the Lord come:\" \"And it shall come to pass, that whosoever shall call on the name of the Lord shall be saved.\" How much of Joel is fulfilled at Pentecost remains debated: Henry takes the pouring as fulfilling scripture, proof of resurrection and ascension, none escaping condemnation except those calling on the Lord's name; Wikipedia takes the Spirit as driving force at the beginning of the eschatological era, this book alone describing the coming at Pentecost as a major event in salvation history; the wonders, darkened sun, and blood moon are not narrated as seen that morning. Fulfilment and remainder remain debated.",
+      "evidence": "The King James wording of Acts 2:17-21. Commentary gloss from Wikipedia and Henry on these verses.",
+      "id": "clm-acts-01-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Ye men of Israel, Jesus of Nazareth, a man approved of God by miracles, wonders, and signs in your midst as ye know, delivered by determinate counsel and foreknowledge of God, ye have taken and by wicked hands crucified and slain; God raised him, loosing death's pains, not possible to be holden of it: \"Ye men of Israel, hear these words; Jesus of Nazareth, a man approved of God among you by miracles and wonders and signs, which God did by him in the midst of you, as ye yourselves also know:\" \"Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain:\" \"Whom God hath raised up, having loosed the pains of death: because it was not possible that he should be holden of it.\" Determinate counsel and wicked hands probably hold divine purpose and human guilt together without cancelling either: Henry glosses the death as God's act of wonderful grace and wisdom and as the people's act of awful sin and folly, resurrection doing away the reproach of the death.",
+      "evidence": "The King James wording of Acts 2:22-24. Commentary gloss from Henry on these verses.",
+      "id": "clm-acts-01-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] David speaketh concerning him, I foresaw the Lord always before my face, he is on my right hand that I should not be moved; heart rejoiced, tongue glad, flesh resting in hope; thou wilt not leave my soul in hell nor suffer thine Holy One to see corruption; thou hast made known the ways of life, full of joy with thy countenance: \"For David speaketh concerning him, I foresaw the Lord always before my face, for he is on my right hand, that I should not be moved:\" \"Therefore did my heart rejoice, and my tongue was glad; moreover also my flesh shall rest in hope:\" \"Because thou wilt not leave my soul in hell, neither wilt thou suffer thine Holy One to see corruption.\" \"Thou hast made known to me the ways of life; thou shalt make me full of joy with thy countenance.\" Whose soul and corruption the psalm first names remains debated: Henry takes Christ as God's Holy One set apart for redemption, death and sufferings entrance to blessed life, the event foretold; the sermon itself argues from David dead and buried to a speaker beyond David, while the psalm's own voice remains David's in the quotation. Referent remains debated.",
+      "evidence": "The King James wording of Acts 2:25-28. Commentary gloss from Henry on these verses.",
+      "id": "clm-acts-01-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Let me freely speak of patriarch David, dead and buried, his sepulchre with us to this day; being a prophet and knowing God swore of his loins' fruit to raise up Christ to sit on his throne, seeing before he spake of Christ's resurrection, soul not left in hell nor flesh seeing corruption; this Jesus God raised, we all are witnesses: \"Men and brethren, let me freely speak unto you of the patriarch David, that he is both dead and buried, and his sepulchre is with us unto this day.\" \"Therefore being a prophet, and knowing that God had sworn with an oath to him, that of the fruit of his loins, according to the flesh, he would raise up Christ to sit on his throne;\" \"He seeing this before spake of the resurrection of Christ, that his soul was not left in hell, neither his flesh did see corruption.\" \"This Jesus hath God raised up, whereof we all are witnesses.\" Sepulchre with us probably anchors the argument in a known tomb, and witnesses probably the apostles' attestation: Henry takes the resurrection as foretold and witnessed, not resting on testimony alone since the exalted Christ poured out gifts whose effects they witnessed.",
+      "evidence": "The King James wording of Acts 2:29-32. Commentary gloss from Henry on these verses.",
+      "id": "clm-acts-01-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] By God's right hand exalted, having received the Father's promise of the Holy Ghost, he has shed forth this which ye now see and hear; David not ascended, but saith, the LORD said unto my Lord, sit thou on my right hand until I make thy foes thy footstool; let Israel know assuredly God has made this Jesus, whom ye crucified, both Lord and Christ: \"Therefore being by the right hand of God exalted, and having received of the Father the promise of the Holy Ghost, he hath shed forth this, which ye now see and hear.\" \"For David is not ascended into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand,\" \"Until I make thy foes thy footstool.\" \"Therefore let all the house of Israel know assuredly, that God hath made that same Jesus, whom ye have crucified, both Lord and Christ.\" What Lord and Christ claim together remains debated: Henry takes all springing from assured belief that Jesus is Lord and anointed Saviour, ways of life made known through him; Wikipedia takes Jesus in this work as eschatological judge with divine authority as messiah, lordship language carrying a challenge beside its use for the emperor elsewhere in the book. Titles remain debated.",
+      "evidence": "The King James wording of Acts 2:33-36. Commentary gloss from Wikipedia and Henry on these verses.",
+      "id": "clm-acts-01-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Pricked in heart they say to Peter and the rest, men and brethren, what shall we do; Peter says repent and be baptized every one in the name of Jesus Christ for remission of sins, and ye shall receive the gift of the Holy Ghost; the promise is to you, your children, and all afar off, as many as the LORD our God shall call: \"Now when they heard this, they were pricked in their heart, and said unto Peter and to the rest of the apostles, Men and brethren, what shall we do?\" \"Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost.\" \"For the promise is unto you, and to your children, and to all that are afar off, even as many as the LORD our God shall call.\" Repent, be baptized, and receive probably order response, rite, and gift without separating them: Henry glosses repentance and open avowal by baptism, remission and the Spirit's gifts partaken, the gift as converting and sanctifying grace bestowed on the family of the heavenly Father, promise still to children and those afar off.",
+      "evidence": "The King James wording of Acts 2:37-39. Commentary gloss from Henry on these verses.",
+      "id": "clm-acts-01-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, with many other words he testifies and exhorts, save yourselves from this untoward generation; they that gladly receive his word are baptized, and the same day about three thousand souls are added: \"And with many other words did he testify and exhort, saying, Save yourselves from this untoward generation.\" \"Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls.\"",
+      "evidence": "The King James wording of Acts 2:40-41.",
+      "id": "clm-acts-01-021"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They continue stedfastly in the apostles' doctrine and fellowship, breaking of bread, and prayers; fear on every soul, many wonders and signs by the apostles; all that believed are together and have all things common: \"And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.\" \"And fear came upon every soul: and many wonders and signs were done by the apostles.\" \"And all that believed were together, and had all things common;\" Doctrine, fellowship, breaking of bread, and prayers probably name a shared pattern rather than four institutions: Henry takes the primitive church keeping close to ordinances, abounding in piety and devotion, love making every one to another as to himself.",
+      "evidence": "The King James wording of Acts 2:42-44. Commentary gloss from Henry on these verses.",
+      "id": "clm-acts-01-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] They sell possessions and goods and part them to all as every man has need; daily with one accord in the temple, breaking bread house to house, eating with gladness and singleness of heart, praising God, favour with all the people, the Lord adding daily such as should be saved: \"And sold their possessions and goods, and parted them to all men, as every man had need.\" \"And they, continuing daily with one accord in the temple, and breaking bread from house to house, did eat their meat with gladness and singleness of heart,\" \"Praising God, and having favour with all the people. And the Lord added to the church daily such as should be saved.\" How far all things common went remains debated: Henry takes all common not by destroying property but doing away selfishness and causing charity, God knowing they would quickly be driven from possessions in Judaea; Wikipedia summarises the first believers as collectively sharing property and worshipping together. Extent and duration remain debated.",
+      "evidence": "The King James wording of Acts 2:45-47. Commentary gloss from Wikipedia and Henry on these verses.",
+      "id": "clm-acts-01-023"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-acts-01-001",
+      "note": "Targets Luke 1:3 (\"It seemed good to me also, having had perfect understanding of all things from the very first, to write unto thee in order, most excellent Theophilus,\"). Most excellent Theophilus addressed in order, beside O Theophilus and the former treatise in Acts 1:1. Limits: parallel address only; whether the preface marks a unified two-volume work or a sequel, and who wrote either, are debated.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 49,
+      "id": "conn-acts-01-002",
+      "note": "Targets Luke 24:49 (\"And, behold, I send the promise of my Father upon you: but tarry ye in the city of Jerusalem, until ye be endued with power from on high.\"). Promise of the Father and power from on high with tarrying in Jerusalem, beside wait for the promise and ye shall receive power in Acts 1:4–8. Limits: parallel charge only, placed at the gospel's close and retold here; wording and timing are not harmonised.",
+      "startChapter": 24,
+      "startVerse": 49,
+      "type": "direct-account"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 51,
+      "id": "conn-acts-01-003",
+      "note": "Targets Luke 24:51 (\"And it came to pass, while he blessed them, he was parted from them, and carried up into heaven.\"). Parted and carried up into heaven while blessing, beside taken up and a cloud receiving him in Acts 1:9. Limits: parallel account only; the forty days and two men here have no counterpart there, and ascension timing is debated.",
+      "startChapter": 24,
+      "startVerse": 51,
+      "type": "direct-account"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 27,
+      "endVerse": 5,
+      "id": "conn-acts-01-004",
+      "note": "Targets Matthew 27:5 (\"And he cast down the pieces of silver in the temple, and departed, and went and hanged himself.\"). Silver cast down and Judas hanged, beside a field purchased with the reward of iniquity and falling headlong in Acts 1:18. Limits: parallel Judas traditions only; purchaser, manner of death, and field naming differ and are not harmonised.",
+      "startChapter": 27,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 69,
+      "endVerse": 25,
+      "id": "conn-acts-01-005",
+      "note": "Targets Psalms 69:25 (\"Let their habitation be desolate; and let none dwell in their tents.\"). Habitation desolate and none dwelling in tents, beside let his habitation be desolate in Acts 1:20. Limits: the target speaks of tents in the plural where Acts has no man dwell therein, and the psalm's original referent remains debated.",
+      "startChapter": 69,
+      "startVerse": 25,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 109,
+      "endVerse": 8,
+      "id": "conn-acts-01-006",
+      "note": "Targets Psalms 109:8 (\"Let his days be few; and let another take his office.\"). Another taking his office, beside his bishoprick let another take in Acts 1:20. Limits: office and bishoprick differ in wording, the target continues a curse against an enemy, and original referent remains debated.",
+      "startChapter": 109,
+      "startVerse": 8,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 28,
+      "id": "conn-acts-01-007",
+      "note": "Targets Joel 2:28 (\"And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:\"). Spirit poured on all flesh with sons and daughters prophesying, beside the last-days pouring in Acts 2:17. Limits: afterward there becomes in the last days here, and how much is fulfilled at Pentecost is debated.",
+      "startChapter": 2,
+      "startVerse": 28,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 16,
+      "endVerse": 10,
+      "id": "conn-acts-01-008",
+      "note": "Targets Psalms 16:10 (\"For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.\"). Soul not left in hell and Holy One not seeing corruption, beside the same words in Acts 2:27. Limits: quotation as presented only; whether the psalm first speaks of David or beyond him is debated.",
+      "startChapter": 16,
+      "startVerse": 10,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 110,
+      "endVerse": 1,
+      "id": "conn-acts-01-009",
+      "note": "Targets Psalms 110:1 (\"The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.\"). Sit at my right hand until enemies are a footstool, beside sit thou on my right hand in Acts 2:34–35. Limits: enemies and foes differ in wording, and the psalm's original royal referent remains debated.",
+      "startChapter": 110,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 7,
+      "id": "conn-acts-01-010",
+      "note": "Targets Genesis 11:7 (\"Go to, let us go down, and there confound their language, that they may not understand one another's speech.\"). Language confounded so speech is not understood, beside every man hearing in his own tongue in Acts 2:6–8. Limits: thematic reversal only; the target scatters by confounding, Pentecost gathers hearers, and no quotation is claimed.",
+      "startChapter": 11,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-acts-01-011",
+      "note": "Targets Exodus 19:18 (\"And mount Sinai was altogether on a smoke, because the LORD descended upon it in fire: and the smoke thereof ascended as the smoke of a furnace, and the whole mount quaked greatly.\"). Sinai on smoke with the LORD descending in fire, beside tongues like as of fire sitting on each in Acts 2:3. Limits: thematic fire background only; mountain theophany and house at Pentecost differ, and a Sinai link for the feast is debated.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Acts 1:1–2:47",
+    "note": "The text names no author; traditional attribution to Luke the physician and Paul's companion is carried as reception, and dating, the speeches, the we-passages, and the ending are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "acts",
+  "fullRange": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 2,
+    "endVerse": 47,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-acts-ye-shall-receive-power",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 2,
+    "endVerse": 47,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Acts category 01 (narrativeOrder 358) built from the approved research after source registration. 23 claims ({'debated': 8, 'probable': 11, 'established': 4}), 11 connection objects from 11 connection rows (exact-target), coverage Acts 1:1–2:47. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (7) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-acts",
+    "source-ellicott-commentary-acts",
+    "source-henry-commentary-acts",
+    "source-king-james-version-acts",
+    "source-wikipedia-acts-of-the-apostles"
+  ],
+  "status": "published",
+  "title": "Ye Shall Receive Power",
+  "topics": []
+}

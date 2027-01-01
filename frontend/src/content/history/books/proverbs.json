@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "bookNote": "Proverbs 1–9 examines The Prologue: Wisdom Calls as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-proverbs-the-prologue-wisdom-calls",
+      "kind": "category",
+      "narrativeOrder": 191
+    },
+    {
+      "bookNote": "Proverbs 10–15 examines The Righteous and the Wicked as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-proverbs-the-righteous-and-the-wicked",
+      "kind": "category",
+      "narrativeOrder": 192
+    },
+    {
+      "bookNote": "Proverbs 16–22 examines The King and the Heart as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-proverbs-the-king-and-the-heart",
+      "kind": "category",
+      "narrativeOrder": 193
+    },
+    {
+      "bookNote": "Proverbs 22–24 examines Words of the Wise as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-proverbs-words-of-the-wise",
+      "kind": "category",
+      "narrativeOrder": 194
+    },
+    {
+      "bookNote": "Proverbs 25–29 examines The Hezekiah Collection as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-proverbs-the-hezekiah-collection",
+      "kind": "category",
+      "narrativeOrder": 195
+    },
+    {
+      "bookNote": "Proverbs 30 examines The Words of Agur as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-proverbs-the-words-of-agur",
+      "kind": "category",
+      "narrativeOrder": 196
+    },
+    {
+      "bookNote": "Proverbs 31 examines Lemuel and the Virtuous Woman as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-proverbs-lemuel-and-the-virtuous-woman",
+      "kind": "category",
+      "narrativeOrder": 197
+    }
+  ],
+  "id": "proverbs",
+  "introduction": "Proverbs gathers Israel's wisdom sayings across its collections: the prologue where Wisdom calls, the righteous and the wicked, the king and the heart; words of the wise, the Hezekiah collection, the words of Agur, and Lemuel and the virtuous woman. These seven studies follow the book's literary divisions; they do not claim seven independently dated historical events. Authorship, dating, and later interpretation are distinguished from biblical testimony, and debated points are carried as debated.",
+  "testament": "OT",
+  "title": "Proverbs"
+}

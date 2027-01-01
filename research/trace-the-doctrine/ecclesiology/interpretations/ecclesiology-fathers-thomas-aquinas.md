@@ -1,0 +1,7 @@
+# ecclesiology-fathers-thomas-aquinas
+
+Status: editorially-approved. Fathers & Interpretations timeline entry, AD 1272-1273 (Part III; later formulation).
+
+In the third part of the Summa Aquinas systematises the sacraments as the church's sanctifying signs: a sacrament properly so called is the sign of a holy thing so far as it makes men holy, signifying the cause of sanctification, its form, and its end; the questions that follow treat necessity, effects and character, cause and minister, then baptism, confirmation, and the Eucharist, with penance following at qq. 84-90 (outside this entry's qq. 60-83 range) and orders, matrimony, and extreme unction falling in the supplement compiled after his death. This is expressly a later formulation: thirteenth-century scholastic vocabulary - matter and form, character, ex opere operato in its technical development - ordering earlier practice, and it is labelled and dated as such rather than described as what the institution texts state. Candidate passage references for later asserted linking only: Matthew 28:19, Matthew 26:26-29, 1 Corinthians 11:23-26, Ephesians 5:26.
+
+Citation: Thomas Aquinas, Summa Theologiae, Part III, qq. 60-83 (subset of the treatise on the sacraments, qq. 60-90: sacraments in general, baptism, confirmation, Eucharist; penance, qq. 84-90, is outside this entry's range), q. 60, a. 2, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1911-1925; second and revised edition, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/TP/TP060.html

@@ -1,0 +1,7 @@
+# Pneumatomachi Controversy (c. 360–381) — Is the Spirit a Creature?
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) The Pneumatomachi, 'Spirit-fighters' in opponents' naming, accepted the Son's divinity while denying the Spirit's, ranking the Spirit a creature and ministering spirit differing from angels in degree. Athanasius answered that a creature cannot sanctify or deify; Basil argued from baptism in the triune name (Matt 28:19, by reference) that the Spirit is ranked with Father and Son, not beneath them; Gregory confessed the Spirit God and consubstantial. The 381 settlement (next node) confessed the Spirit as Lord and Giver of Life worshipped with Father and Son, without using the words God or homoousios of the Spirit — that restraint is part of the record. Dissent fairly: the party's own writings barely survive, and its caution about unscriptural language for the Spirit was a stated motive, not mere denial. Boundary: primary home here for the Spirit's personhood/deity element (P4); intra-Trinitarian relations as such are Trinity's pneumatomachi-controversy node — shared-node candidate, flagged in notes.
+
+Citation: Constantinople (381) Canon I, trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), displayed text; Athanasius, Letters to Serapion I (position report; English provenance unstated, not displayed); Basil of Caesarea, On the Holy Spirit 10.24 (Matt 28:19 by reference); Gregory of Nazianzus, Oration 31 (Fifth Theological Oration).

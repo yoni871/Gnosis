@@ -1,64 +1,145 @@
-/* Shared public navigation: transparent on the hero, warm and opaque on About. */
+/* Shared Gnosis public header: the single source of truth for the header's
+   appearance on every route that renders <LandingHeader>. Pages choose only
+   overlay vs. normal flow (the hero/solid props), ivory ink over a dark hero
+   (onDark), the study-page separation (separated) and, for a header pinned
+   over scrolling content, a fill via --landing-header-bg — they never
+   restyle the header itself. The fonts live here because the
+   header is the one component every public page carries; the landing hero,
+   showcase and footer reuse them. */
+@font-face {
+    font-family: "Gnosis Hero Cormorant";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("/fonts/hero/cormorant-garamond-latin-600.woff2") format("woff2");
+}
+/* Match fallback word widths so loading the display face does not rewrap
+   the hero headline or shift the header logo. */
+@font-face {
+    font-family: "Gnosis Hero Georgia Fallback";
+    src: local("Georgia Bold"), local("Georgia");
+    font-weight: 600;
+    size-adjust: 76.87%;
+}
+@font-face {
+    font-family: "Gnosis Hero Inter";
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url("/fonts/hero/inter-latin-variable.woff2") format("woff2");
+}
+
+.landing-skip { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.landing-skip:focus { position: fixed; top: 12px; left: 12px; z-index: 100; width: auto; height: auto; padding: 10px 16px; clip-path: none; background: var(--palette-warm-white); color: var(--palette-ink); border-radius: 6px; }
+[data-theme="dark"] .landing-skip:focus { background: var(--bg-panel); color: var(--text-primary); }
+
+.landing-header { position: relative; z-index: 5; border-bottom: 1px solid var(--public-border); background: var(--public-panel); }
+.landing-header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: min(100%, var(--public-width)); min-height: 96px; padding: 20px var(--public-gutter); margin: auto; }
+.landing-logo { display: inline-flex; align-items: center; gap: 11px; min-height: 44px; text-decoration: none; }
+.landing-logo-img { display: block; width: 40px; height: 40px; border-radius: var(--public-radius); }
+.landing-logo-word { font-family: var(--public-font-ui); font-size: 26px; font-weight: 700; letter-spacing: -.02em; }
+.landing-nav-desktop { display: none; align-items: center; gap: 30px; }
+.landing-link { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; font-weight: 600; text-decoration: none; }
+.landing-link:hover { text-decoration: underline; text-underline-offset: 5px; }
+.landing-menu-button { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 8px; border: 1px solid var(--public-border); background: var(--public-panel); color: var(--public-ink); cursor: pointer; }
+.landing-nav-mobile { display: flex; flex-direction: column; gap: 6px; padding: 16px 24px 24px; background: var(--public-panel); color: var(--public-ink); border-block: 1px solid var(--public-border); }
+.landing-nav-mobile > a { display: flex; align-items: center; min-height: 48px; font-size: 1rem; font-weight: 600; text-decoration: none; }
+.landing-account { position: relative; }
+.landing-account-chip { display: inline-flex; align-items: center; gap: 10px; min-height: 46px; max-width: 260px; padding: 5px 12px 5px 5px; border: 1px solid var(--public-border); border-radius: 9px; background: var(--public-panel); color: var(--public-ink); font-size: .9rem; cursor: pointer; }
+.landing-account-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.landing-account-initials { display: grid; place-items: center; flex: 0 0 32px; height: 32px; border-radius: 6px; background: var(--public-sand); font-size: .8rem; font-weight: 700; }
+@media (min-width: 860px) {
+    .landing-nav-desktop { display: flex; }
+    .landing-menu-button, .landing-nav-mobile { display: none; }
+}
+
+/* Shared public navigation bar. */
 .public-page .landing-header-hero {
-    --nav-ivory: #fff9ed;
-    --nav-gold: #e4c990;
-    --nav-ink: #382b28;
-    --nav-muted: #71625b;
-    --nav-warm: #342725;
-    --nav-burgundy: #783540;
+    position: absolute;
+    inset: 0 0 auto;
     z-index: 40;
     padding-bottom: 0;
-    background: transparent;
-    border: 0;
-    color: var(--nav-ivory);
+    background: var(--landing-header-bg, var(--public-bg));
+    border-bottom: 1px solid var(--public-border);
+    box-shadow: none;
+    color: var(--nav-ink);
     font-family: "Gnosis Hero Inter", var(--public-font-ui);
 }
-.public-page .landing-header-hero .landing-header-inner { position: relative; min-height: 72px; padding-block: 10px; gap: 24px; }
-.public-page .landing-header-hero .landing-logo-img { width: 34px; height: 34px; }
-.public-page .landing-header-hero .landing-logo-word { font-family: "Gnosis Hero Cormorant", "Gnosis Hero Georgia Fallback", Georgia, serif; font-size: 30px; font-weight: 600; line-height: 1; letter-spacing: -.025em; }
-.public-page .landing-header-hero .landing-logo,
-.public-page .landing-header-hero .landing-link,
-.public-page .landing-header-hero .landing-explore-trigger { text-shadow: 0 1px 6px #21171399; }
-.public-page .landing-header-hero .landing-link,
-.landing-explore-trigger { font-family: inherit; font-size: .83rem; font-weight: 500; letter-spacing: .015em; color: var(--nav-ivory); transition: color 160ms ease; }
-.public-page .landing-header-hero .landing-link:hover { color: var(--nav-gold); text-decoration: none; }
-.public-page .landing-header-hero .landing-nav-center { position: absolute; left: 50%; transform: translateX(-50%); gap: 28px; }
-.public-page .landing-header-hero .landing-nav-actions { margin-left: auto; gap: 16px; min-height: 44px; }
-.public-page .landing-header-hero .landing-btn-primary { color: var(--nav-ink); background: var(--nav-ivory); border: 1px solid transparent; border-radius: 6px; min-height: 44px; padding: 8px 16px; font-size: .8rem; font-weight: 600; text-shadow: none; transition: background-color 160ms ease, box-shadow 160ms ease; }
-.public-page .landing-header-hero .landing-btn-primary:hover { background: #f0e3c9; box-shadow: 0 3px 12px #2117131a; }
-.public-page .landing-header-hero .landing-menu-button { background: transparent; border: 0; color: var(--nav-ivory); }
-/* Dark mode: the dropdowns (Explore options, account menu) are ivory in
-   light mode; on a dark page they become warm panels. The hero header
-   itself stays ivory-on-dark in both themes (it sits over the photo). */
-[data-theme="dark"] .public-page .landing-nav-popover {
-    background: #29221d; color: #f0e7d9;
-    border-color: #473b31;
-    box-shadow: 0 4px 10px #0000001f, 0 14px 32px #00000059;
+/* Nearly full width with one gutter on every route, and a balanced three-column
+   bar: logo left, Explore/About in the true centre, account actions right. */
+.public-page .landing-header-hero .landing-header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    width: min(100%, 1760px);
+    min-height: 72px;
+    padding: 10px clamp(24px, 3.2vw, 56px);
 }
-[data-theme="dark"] .public-page .landing-nav-popover a:hover,
-[data-theme="dark"] .public-page .landing-nav-popover button:hover { background: #e4c9901f; }
-[data-theme="dark"] .landing-explore-description { color: #b8aa99; }
-[data-theme="dark"] .public-page .landing-account-signout button { color: #c96a72; }
-[data-theme="dark"] .public-page .landing-header-hero .landing-nav-popover :focus-visible { outline-color: #c45a64; }
+.public-page .landing-header-hero .landing-logo { grid-column: 1; justify-self: start; }
+.public-page .landing-header-hero .landing-logo-img { width: 34px; height: 34px; filter: drop-shadow(0 2px 3px color-mix(in srgb, var(--palette-ink) 20%, transparent)); }
+.public-page .landing-header-hero .landing-logo-word { font-family: "Gnosis Hero Cormorant", "Gnosis Hero Georgia Fallback", Georgia, serif; font-size: 30px; font-weight: 600; line-height: 1; letter-spacing: -.025em; }
+.public-page .landing-header-hero .landing-logo { color: var(--nav-burgundy); text-shadow: 0 1px 2px color-mix(in srgb, var(--palette-white) 72%, transparent); }
+.public-page .landing-header-hero .landing-link,
+.landing-explore-trigger { font-family: inherit; font-size: .83rem; font-weight: 600; letter-spacing: .015em; color: var(--nav-ink); transition: color 160ms ease; }
+.public-page .landing-header-hero .landing-link:hover { color: var(--nav-burgundy); text-decoration: none; }
+.public-page .landing-header-hero .landing-nav-desktop .landing-link,
+.public-page .landing-header-hero .landing-nav-desktop .landing-explore-trigger { position: relative; text-decoration: none; }
+.public-page .landing-header-hero .landing-nav-desktop .landing-link:not(.landing-sign-in):hover { color: var(--nav-burgundy); }
+.public-page .landing-header-hero .landing-nav-center { grid-column: 2; gap: 32px; }
+.public-page .landing-header-hero .landing-nav-actions { grid-column: 3; justify-self: end; gap: 16px; min-height: 44px; }
+.public-page .landing-header-hero .landing-btn-primary { color: var(--nav-burgundy); background: transparent; border: 1px solid var(--nav-burgundy); border-radius: 6px; min-height: 44px; padding: 8px 16px; font-size: .8rem; font-weight: 600; text-shadow: none; transition: background-color 160ms ease, box-shadow 160ms ease; }
+.public-page .landing-header-hero .landing-btn-primary:hover { background: color-mix(in srgb, var(--nav-burgundy) 7%, transparent); box-shadow: none; }
+.public-page .landing-header-hero .landing-nav-desktop .landing-btn-primary { border-color: var(--nav-burgundy); }
+/* Explore and About share type and baseline; Explore carries the stone surface. */
+.public-page .landing-header-hero .landing-explore-trigger {
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: var(--nav-stone);
+    color: var(--nav-ink);
+    transition: background-color 160ms ease, color 160ms ease;
+}
+.public-page .landing-header-hero .landing-explore-trigger:hover,
+.public-page .landing-header-hero .landing-explore-trigger[aria-expanded="true"] { background: var(--nav-stone-hover); color: var(--nav-burgundy); }
+.public-page .landing-header-hero .landing-nav-center > .landing-link { min-height: 44px; }
+/* The login action retains its route and click behavior. */
+.public-page .landing-header-hero .landing-sign-in {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 6px;
+    background: var(--palette-burgundy);
+    color: var(--palette-ivory);
+    text-decoration: none;
+    transition: background-color 160ms ease;
+}
+.public-page .landing-header-hero .landing-sign-in:hover { background: var(--nav-sign-in-hover); color: var(--palette-ivory); }
+.public-page .landing-header-hero .landing-menu-button { grid-column: 3; justify-self: end; background: transparent; border: 0; color: var(--nav-burgundy); }
+[data-theme="dark"] .public-page .landing-nav-popover { box-shadow: 0 4px 10px color-mix(in srgb, var(--bg-page) 12%, transparent), 0 14px 32px color-mix(in srgb, var(--bg-page) 35%, transparent); }
 .public-page .landing-header-hero .landing-account { width: max-content; max-width: 100%; flex-shrink: 0; }
 .public-page .landing-header-hero .landing-account-chip { display: inline-grid; grid-template-columns: 28px minmax(0, 1fr) 13px; width: max-content; max-width: 224px; min-height: 44px; gap: 8px; padding: 6px 10px 6px 6px; font-family: inherit; font-size: .8125rem; background: var(--nav-ivory); color: var(--nav-ink); }
-.public-page .landing-header-hero .landing-account-initials { flex-basis: 28px; height: 28px; background: #eee1cc; }
+.public-page .landing-header-hero .landing-account-initials { flex-basis: 28px; height: 28px; background: var(--nav-initials); }
 .landing-account-name { min-width: 0; }
 .landing-account-chevron { flex-shrink: 0; opacity: .7; }
-.public-page .landing-header-hero :focus-visible { outline: 2px solid var(--nav-gold); outline-offset: 3px; box-shadow: none; }
+.public-page .landing-header-hero :focus-visible { outline: 2px solid var(--nav-burgundy); outline-offset: 3px; box-shadow: none; }
 .public-page .landing-header-hero .landing-skip:focus-visible { outline-color: var(--nav-burgundy); }
 .landing-explore-dropdown { position: relative; }
 .landing-explore-trigger { display: inline-flex; align-items: center; gap: 8px; padding: 0; min-height: 44px; border: 0; background: transparent; cursor: pointer; }
-.landing-explore-trigger:hover { color: var(--nav-gold); }
+.landing-explore-trigger:hover { color: var(--nav-burgundy); }
 .landing-explore-trigger svg { transition: transform 160ms ease; }
 .landing-explore-trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
 .public-page .landing-nav-popover {
     position: absolute; top: calc(100% + 8px); z-index: 12;
     max-width: calc(100vw - 2 * var(--public-gutter));
     margin: 0; padding: 6px; list-style: none;
-    background: var(--nav-ivory); color: var(--nav-ink);
-    border: 1px solid #d8c9b9; border-radius: 8px;
-    box-shadow: 0 4px 10px #2117130a, 0 14px 32px #21171324;
+    background: var(--nav-panel); color: var(--nav-ink);
+    border: 1px solid var(--nav-popover-border); border-radius: 8px;
+    box-shadow: 0 4px 10px color-mix(in srgb, var(--shadow-umber) 4%, transparent), 0 14px 32px color-mix(in srgb, var(--shadow-umber) 14%, transparent);
     font-family: "Gnosis Hero Inter", var(--public-font-ui); text-shadow: none;
     animation: landing-popover-reveal 140ms ease-out;
 }
@@ -68,7 +149,7 @@
 .public-page .landing-nav-popover button { display: flex; align-items: center; width: 100%; min-height: 44px; padding: 10px 12px; border: 0; border-radius: 4px; background: transparent; color: inherit; font: inherit; font-size: .8125rem; line-height: 1.5; text-align: left; text-decoration: none; overflow-wrap: anywhere; cursor: pointer; transition: background-color 140ms ease; }
 .public-page .landing-explore-options a { flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px; }
 .public-page .landing-nav-popover a:hover,
-.public-page .landing-nav-popover button:hover { background: #e4c99033; }
+.public-page .landing-nav-popover button:hover { background: var(--nav-item-hover); }
 .public-page .landing-header-hero .landing-nav-popover :focus-visible { outline: 2px solid var(--nav-burgundy); outline-offset: -2px; box-shadow: none; }
 .landing-explore-title { font-size: .875rem; font-weight: 600; line-height: 1.5; }
 .landing-explore-description { font-size: .78125rem; font-weight: 400; line-height: 1.55; color: var(--nav-muted); }
@@ -77,13 +158,13 @@
    buttons. The mobile-menu theme row is the logged-out equivalent. */
 .public-page .landing-nav-popover .landing-theme-row { gap: 10px; }
 .landing-mobile-theme { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--public-ink); font: inherit; font-size: .85rem; cursor: pointer; text-align: left; }
-.public-page .landing-header-hero .landing-nav-mobile .landing-mobile-theme { color: var(--nav-ivory); }
-.public-page .landing-header-hero .landing-nav-mobile .landing-mobile-theme:hover { color: var(--nav-gold); }
+.public-page .landing-header-hero .landing-nav-mobile .landing-mobile-theme { color: var(--nav-ink); }
+.public-page .landing-header-hero .landing-nav-mobile .landing-mobile-theme:hover { color: var(--nav-burgundy); }
 @keyframes landing-popover-reveal { from { opacity: 0; margin-top: -4px; } to { opacity: 1; margin-top: 0; } }
 @media (prefers-reduced-motion: reduce) {
     .public-page .landing-nav-popover { animation: none; }
     .public-page .landing-nav-popover a, .public-page .landing-nav-popover button,
-    .landing-explore-trigger svg { transition: none; }
+    .landing-explore-trigger svg, .public-page .landing-header-hero .landing-explore-trigger, .public-page .landing-header-hero .landing-sign-in { transition: none; }
 }
 @media (max-width: 1099px) {
     .public-page .landing-header-hero .landing-nav-desktop { display: none; }
@@ -95,12 +176,13 @@
         position: absolute; top: calc(100% + 8px); right: var(--public-gutter);
         display: flex; gap: 4px; width: min(340px, calc(100vw - 2 * var(--public-gutter)));
         max-height: calc(100dvh - 80px); overflow-y: auto;
-        margin: 0; padding: 12px; background: var(--nav-warm); color: var(--nav-ivory);
-        border: 1px solid #e4c99040; border-radius: 10px; box-shadow: 0 12px 28px #21171333;
+        margin: 0; padding: 12px; background: var(--nav-panel); color: var(--nav-ink);
+        border: 1px solid var(--nav-panel-border); border-radius: 10px; box-shadow: 0 12px 28px color-mix(in srgb, var(--shadow-umber) 20%, transparent);
     }
     .public-page .landing-header-hero .landing-nav-mobile > a,
     .public-page .landing-header-hero .landing-nav-mobile .landing-explore-trigger { font-size: .85rem; min-height: 44px; text-shadow: none; }
-    .public-page .landing-header-hero .landing-nav-mobile > a:not(.landing-btn):hover { color: var(--nav-gold); }
+    .public-page .landing-header-hero .landing-nav-mobile > a:not(.landing-btn):not(.landing-sign-in):hover { color: var(--nav-burgundy); }
+    .public-page .landing-header-hero .landing-nav-mobile .landing-sign-in { width: 100%; justify-content: space-between; margin-block: 4px; }
     .public-page .landing-header-hero .landing-nav-mobile .landing-btn { display: flex; margin-block: 4px; }
     .landing-nav-mobile .landing-explore-trigger { width: 100%; justify-content: space-between; }
     .public-page .landing-nav-mobile .landing-nav-popover { position: static; width: 100%; max-width: 100%; margin: 6px 0; }
@@ -112,4 +194,34 @@
     .public-page .landing-header-hero .landing-nav-desktop { display: flex; }
     .public-page .landing-header-hero .landing-menu-button, .public-page .landing-header-hero .landing-nav-mobile { display: none; }
 }
-.public-page .landing-header-hero.landing-header-solid { position: relative; inset: auto; background: var(--nav-warm); }
+.public-page .landing-header-hero.landing-header-solid { position: relative; inset: auto; }
+[data-theme="dark"] .public-page .landing-header-hero .landing-logo { color: var(--nav-ink); text-shadow: none; }
+[data-theme="dark"] .public-page .landing-header-hero .landing-explore-trigger:hover,
+[data-theme="dark"] .public-page .landing-header-hero .landing-explore-trigger[aria-expanded="true"],
+[data-theme="dark"] .public-page .landing-header-hero .landing-menu-button { color: var(--nav-ink); }
+[data-theme="dark"] .public-page .landing-header-hero .landing-btn-primary { color: var(--nav-ink); }
+[data-theme="dark"] .public-page .landing-header-hero .landing-btn-primary:hover { background: color-mix(in srgb, var(--nav-burgundy) 11%, transparent); }
+
+/* Over a dark hero (Biblical History home) the transparent bar needs ivory
+   ink in both themes. Only the bar's own items change; the dropdown and
+   mobile panels keep their warm surfaces and dark ink. */
+.public-page .landing-header-on-dark { --nav-on-dark-ink: var(--palette-cream); --nav-on-dark-accent: var(--palette-rose); }
+.public-page .landing-header-on-dark .landing-logo { color: var(--nav-on-dark-ink); text-shadow: 0 1px 3px color-mix(in srgb, var(--palette-black) 30%, transparent); }
+.public-page .landing-header-on-dark .landing-nav-desktop > .landing-link:not(.landing-sign-in),
+.public-page .landing-header-on-dark .landing-header-inner .landing-explore-trigger,
+.public-page .landing-header-on-dark .landing-menu-button { color: var(--nav-on-dark-ink); }
+.public-page .landing-header-on-dark .landing-nav-desktop > .landing-link:not(.landing-sign-in):hover,
+.public-page .landing-header-on-dark .landing-header-inner .landing-explore-trigger:hover { color: var(--nav-on-dark-accent); }
+.public-page .landing-header-on-dark .landing-nav-desktop .landing-link::after,
+.public-page .landing-header-on-dark .landing-nav-desktop .landing-explore-trigger::after { background: var(--nav-on-dark-accent); }
+.public-page .landing-header-on-dark .landing-header-inner > :focus-visible,
+.public-page .landing-header-on-dark .landing-nav-desktop > :focus-visible,
+.public-page .landing-header-on-dark .landing-header-inner .landing-explore-trigger:focus-visible { outline-color: var(--nav-on-dark-accent); }
+
+/* Study pages (a Biblical History event, every Doctrine study): a thin
+   warm-stone rule and a soft shadow set the header apart from the study
+   interface. Home and the feature landing pages stay seamless. */
+.public-page .landing-header-separated {
+    border-bottom: 1px solid var(--nav-rule);
+    box-shadow: none;
+}

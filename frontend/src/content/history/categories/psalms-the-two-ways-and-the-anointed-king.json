@@ -1,0 +1,295 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful. But his delight is in the law of the LORD; and in his law doth he meditate day and night.\" The blessed man refuses the three postures — walk, stand, sit — and delights in the law, meditating day and night.",
+      "evidence": "Stored KJV text, Psalms 1:1–2, read in full. The three postures (walk, stand, sit) mark progressive entanglement; the positive is delight in the law and continual meditation. The psalm's claim is about the man's way, not about his status.",
+      "id": "clm-psalms-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The blessed man \"shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper.\"",
+      "evidence": "Stored KJV text, Psalms 1:3, read in full. \"Planted\" by rivers: the prosperity follows placement, not effort. The image is the psalm's own; do not turn \"whatsoever he doeth shall prosper\" into a guarantee about every undertaking.",
+      "id": "clm-psalms-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The ungodly are not so: but are like the chaff which the wind driveth away. Therefore the ungodly shall not stand in the judgment, nor sinners in the congregation of the righteous. For the LORD knoweth the way of the righteous: but the way of the ungodly shall perish.\"",
+      "evidence": "Stored KJV text, Psalms 1:4–6, read in full. Chaff has no root or weight; the two ways end in standing or perishing. \"Knoweth\" is covenantal attention to the righteous way.",
+      "id": "clm-psalms-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Why do the heathen rage, and the people imagine a vain thing? The kings of the earth set themselves, and the rulers take counsel together, against the LORD, and against his anointed, saying, Let us break their bands asunder, and cast away their cords from us.\" The heathen rage and the kings take counsel together against the LORD and against his anointed, aiming to break their bonds.",
+      "evidence": "Stored KJV text, Psalms 2:1–3, read in full. The rebellion is against the LORD *and* his anointed together, and its aim is to break bonds. No historical king or battle is named.",
+      "id": "clm-psalms-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"He that sitteth in the heavens shall laugh: the LORD shall have them in derision. Then shall he speak unto them in his wrath, and vex them in his sore displeasure. Yet have I set my king upon my holy hill of Zion.\"",
+      "evidence": "Stored KJV text, Psalms 2:4–6, read in full. Laughter, then wrath, then the settled fact: the king is already set on Zion. The divine response is the psalm's own assertion.",
+      "id": "clm-psalms-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king declares the decree: \"I will declare the decree: the LORD hath said unto me, Thou art my Son; this day have I begotten thee. Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession. Thou shalt break them with a rod of iron; thou shalt dash them in pieces like a potter's vessel.\"",
+      "evidence": "Stored KJV text, Psalms 2:7–9, read in full. The decree, the worldwide inheritance, and the iron rod are the psalm's own words. The New Testament application of v. 7 is a connection, not part of this claim.",
+      "id": "clm-psalms-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "The kings are warned: \"Be wise now therefore, O ye kings: be instructed, ye judges of the earth. Serve the LORD with fear, and rejoice with trembling. … Blessed are all they that put their trust in him.\"",
+      "evidence": "Stored KJV text, Psalms 2:10–12, read in full. The warning ends in blessing for those who trust. \"rejoice with trembling\" is the psalm's paradox, not a contradiction to resolve. The \"Kiss the Son\" phrase in v. 12 is treated separately as the debated claim on 2:12.",
+      "id": "clm-psalms-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Kiss the Son, lest he be angry, and ye perish from the way, when his wrath is kindled but a little.\" The KJV rendering \"Kiss the Son\" is disputed: the Hebrew *bar* is the Aramaic word for \"son\", and others read it as \"pure\", i.e. sincere homage.",
+      "evidence": "[D] Stored KJV text, Psalms 2:12, read in full; the wording is verified verbatim. The dispute is genuine: the NET notes record *bar* as Aramaic for \"son\" and the \"pure\" reading fitting Psalms 24:4 and 73:1, at excerpt level. The stored KJV is quoted as-is and the dispute flagged; neither rendering is adopted as the text's own.",
+      "id": "clm-psalms-01-008"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "[N] Psalms 1 and 2 carry no superscription; the text names no author for either psalm.",
+      "evidence": "[N] Established by full-scope read: the stored KJV extract carries psalm-proper verses only, with no headings and no \":0\" references, and the KJV heading listings for Psalms 3 onward list no heading for Psalms 1 or 2. The gateway psalms are anonymous in the received text.",
+      "id": "clm-psalms-01-009"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Joshua",
+      "bookId": "joshua",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 8,
+      "id": "conn-psalms-01-001",
+      "note": "Targets Joshua 1:8 (\"This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success\"). Same meditation-day-and-night language, same prosperity outcome. Limits: Joshua's is a command to a leader entering the land; Psalm 1's is the blessed man's delight. Shared wording, different settings.",
+      "startChapter": 1,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 8,
+      "id": "conn-psalms-01-002",
+      "note": "Targets Jeremiah 17:7–8 (\"Blessed is the man that trusteth in the LORD, and whose hope the LORD is. For he shall be as a tree planted by the waters, and that spreadeth out her roots by the river, and shall not see when heat cometh, but her leaf shall be green; and shall not be careful in the year of drought, neither shall cease from yielding fruit\"). The closest parallel: same blessed-man opening, same planted tree, same unfailing leaf and fruit. Limits: Jeremiah's tree is the trusting man in drought; the psalm's is the law-meditating man. Same image, developed independently.",
+      "startChapter": 17,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 30,
+      "id": "conn-psalms-01-003",
+      "note": "Targets Proverbs 11:30 (\"The fruit of the righteous is a tree of life; and he that winneth souls is wise\"). Same righteous-as-tree imagery in wisdom literature. Limits: Proverbs makes the fruit a tree of life for others; Psalm 1's tree prospers in its own season. Shared image, not shared argument.",
+      "startChapter": 11,
+      "startVerse": 30,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 3,
+      "id": "conn-psalms-01-004",
+      "note": "Targets Matthew 5:3 (\"Blessed are the poor in spirit: for theirs is the kingdom of heaven\"), 5:5 (\"Blessed are the meek: for they shall inherit the earth\"), and 5:8 (\"Blessed are the pure in heart: for they shall see God\"). Same beatitude form (\"Blessed…\"). Limits: the Beatitudes bless the poor in spirit, the meek, and the pure in heart; Psalm 1 blesses the man who avoids the ungodly's counsel and delights in the law. The form is shared; the content must not be collapsed.",
+      "startChapter": 5,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 5,
+      "id": "conn-psalms-01-005",
+      "note": "Targets Matthew 5:3 (\"Blessed are the poor in spirit: for theirs is the kingdom of heaven\"), 5:5 (\"Blessed are the meek: for they shall inherit the earth\"), and 5:8 (\"Blessed are the pure in heart: for they shall see God\"). Same beatitude form (\"Blessed…\"). Limits: the Beatitudes bless the poor in spirit, the meek, and the pure in heart; Psalm 1 blesses the man who avoids the ungodly's counsel and delights in the law. The form is shared; the content must not be collapsed.",
+      "startChapter": 5,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 8,
+      "id": "conn-psalms-01-006",
+      "note": "Targets Matthew 5:3 (\"Blessed are the poor in spirit: for theirs is the kingdom of heaven\"), 5:5 (\"Blessed are the meek: for they shall inherit the earth\"), and 5:8 (\"Blessed are the pure in heart: for they shall see God\"). Same beatitude form (\"Blessed…\"). Limits: the Beatitudes bless the poor in spirit, the meek, and the pure in heart; Psalm 1 blesses the man who avoids the ungodly's counsel and delights in the law. The form is shared; the content must not be collapsed.",
+      "startChapter": 5,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "established",
+      "endChapter": 4,
+      "endVerse": 26,
+      "id": "conn-psalms-01-007",
+      "note": "Targets Acts 4:25–26 (\"Who by the mouth of thy servant David hast said, Why did the heathen rage, and the people imagine vain things? The kings of the earth stood up, and the rulers were gathered together against the Lord, and against his Christ\"). The early church prays Psalm 2:1–2 and attributes it to David, applying the rage of the heathen to the opposition against Christ. Limits: the quotation is the church's application; the psalm itself names no historical occasion.",
+      "startChapter": 4,
+      "startVerse": 25,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "established",
+      "endChapter": 13,
+      "endVerse": 33,
+      "id": "conn-psalms-01-008",
+      "note": "Targets Acts 13:33 (\"God hath fulfilled the same unto us their children, in that he hath raised up Jesus again; as it is also written in the second psalm, Thou art my Son, this day have I begotten thee\"), Hebrews 1:5 (\"For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee?\"), and Hebrews 5:5 (\"So also Christ glorified not himself to be made an high priest; but he that said unto him, Thou art my Son, to day have I begotten thee\"). Paul at Antioch applies the decree to the resurrection; Hebrews applies it to the Son's superiority to angels and to his priesthood. Limits: the psalm's own \"begotten\" is a royal decree over the king on Zion; the New Testament readings are applications, not the psalm's own claim about its referent.",
+      "startChapter": 13,
+      "startVerse": 33,
+      "type": "direct-account"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "established",
+      "endChapter": 1,
+      "endVerse": 5,
+      "id": "conn-psalms-01-009",
+      "note": "Targets Acts 13:33 (\"God hath fulfilled the same unto us their children, in that he hath raised up Jesus again; as it is also written in the second psalm, Thou art my Son, this day have I begotten thee\"), Hebrews 1:5 (\"For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee?\"), and Hebrews 5:5 (\"So also Christ glorified not himself to be made an high priest; but he that said unto him, Thou art my Son, to day have I begotten thee\"). Paul at Antioch applies the decree to the resurrection; Hebrews applies it to the Son's superiority to angels and to his priesthood. Limits: the psalm's own \"begotten\" is a royal decree over the king on Zion; the New Testament readings are applications, not the psalm's own claim about its referent.",
+      "startChapter": 1,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "established",
+      "endChapter": 5,
+      "endVerse": 5,
+      "id": "conn-psalms-01-010",
+      "note": "Targets Acts 13:33 (\"God hath fulfilled the same unto us their children, in that he hath raised up Jesus again; as it is also written in the second psalm, Thou art my Son, this day have I begotten thee\"), Hebrews 1:5 (\"For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee?\"), and Hebrews 5:5 (\"So also Christ glorified not himself to be made an high priest; but he that said unto him, Thou art my Son, to day have I begotten thee\"). Paul at Antioch applies the decree to the resurrection; Hebrews applies it to the Son's superiority to angels and to his priesthood. Limits: the psalm's own \"begotten\" is a royal decree over the king on Zion; the New Testament readings are applications, not the psalm's own claim about its referent.",
+      "startChapter": 5,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 12,
+      "id": "conn-psalms-01-011",
+      "note": "Targets 2 Samuel 7:12 (\"…I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom…\") and 7:16 (\"And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever\"). The dynastic promise behind the psalm's decree: seed established, kingdom and throne for ever. Limits: 2 Samuel 7 speaks of David's seed and house; Psalm 2 speaks of the anointed king's worldwide inheritance. The promise is the psalm's background, not its quotation.",
+      "startChapter": 7,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 16,
+      "id": "conn-psalms-01-012",
+      "note": "Targets 2 Samuel 7:12 (\"…I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom…\") and 7:16 (\"And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever\"). The dynastic promise behind the psalm's decree: seed established, kingdom and throne for ever. Limits: 2 Samuel 7 speaks of David's seed and house; Psalm 2 speaks of the anointed king's worldwide inheritance. The promise is the psalm's background, not its quotation.",
+      "startChapter": 7,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 15,
+      "id": "conn-psalms-01-013",
+      "note": "Targets Revelation 19:15 (\"And out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron…\") and Daniel 7:13–14 (\"…behold, one like the Son of man came with the clouds of heaven… And there was given him dominion, and glory, and a kingdom, that all people, nations, and languages, should serve him: his dominion is an everlasting dominion…\"). The iron rod and the worldwide rule recur in the New Testament and in Daniel's Son of man. Limits: Revelation's rod belongs to the rider on the white horse; Daniel's dominion is given to one like a Son of man. Shared imagery of universal rule; do not present the psalm as quoting either.",
+      "startChapter": 19,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 14,
+      "id": "conn-psalms-01-014",
+      "note": "Targets Revelation 19:15 (\"And out of his mouth goeth a sharp sword, that with it he should smite the nations: and he shall rule them with a rod of iron…\") and Daniel 7:13–14 (\"…behold, one like the Son of man came with the clouds of heaven… And there was given him dominion, and glory, and a kingdom, that all people, nations, and languages, should serve him: his dominion is an everlasting dominion…\"). The iron rod and the worldwide rule recur in the New Testament and in Daniel's Son of man. Limits: Revelation's rod belongs to the rider on the white horse; Daniel's dominion is given to one like a Son of man. Shared imagery of universal rule; do not present the psalm as quoting either.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 1,
+      "id": "conn-psalms-01-015",
+      "note": "Targets 1 Samuel 10:1 (\"Then Samuel took a vial of oil, and poured it upon his head, and kissed him, and said, Is it not because the LORD hath anointed thee to be captain over his inheritance?\") and Hosea 13:2 (\"…they say of them, Let the men that sacrifice kiss the calves\"). A kiss as homage to the anointed (Samuel kisses Saul at his anointing) — and, in Hosea, the same gesture perverted toward idols (\"kiss the calves\"). Limits: the Hosea kiss is idolatrous, the opposite of Psalm 2's homage; the parallel is the gesture, not the object. The reading of 2:12 is itself disputed.",
+      "startChapter": 10,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 2,
+      "id": "conn-psalms-01-016",
+      "note": "Targets 1 Samuel 10:1 (\"Then Samuel took a vial of oil, and poured it upon his head, and kissed him, and said, Is it not because the LORD hath anointed thee to be captain over his inheritance?\") and Hosea 13:2 (\"…they say of them, Let the men that sacrifice kiss the calves\"). A kiss as homage to the anointed (Samuel kisses Saul at his anointing) — and, in Hosea, the same gesture perverted toward idols (\"kiss the calves\"). Limits: the Hosea kiss is idolatrous, the opposite of Psalm 2's homage; the parallel is the gesture, not the object. The reading of 2:12 is itself disputed.",
+      "startChapter": 13,
+      "startVerse": 2,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Psalms 1–2",
+    "note": "Neither psalm is dated by the text, and the research made no attempt to date either; no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "psalms",
+  "fullRange": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 2,
+    "endVerse": 12,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-psalms-the-two-ways-and-the-anointed-king",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 2,
+    "endVerse": 12,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-15",
+    "notes": "Category P01 (narrativeOrder 179) built from dossier 01_the-two-ways-and-the-anointed-king.md post-F5-16. 9 claims (7 established / 1 debated / 1 unknown), 16 connection objects from 9 §11 rows, coverage Psalms 1:1–2:12 (18 verses). Sources[] 2, in §12 order. Excluded stored-text keys PNN-S01-01 and PNN-S01-02 (no registry entry; footnote keys stripped in MD). S01-03 cited for the NET Ps 2:12 note only; [D] stands and the specialist Hebrew check remains open. S01-04 BibleFacts-only; Biblia excluded. No editorial override.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-net-bible-notes-psalms",
+    "source-biblefacts-psalm-titles"
+  ],
+  "status": "published",
+  "title": "The Two Ways and the Anointed King",
+  "topics": []
+}

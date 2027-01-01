@@ -1,0 +1,220 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] In the first year of Darius son of Ahasuerus, of the seed of the Medes, made king over the Chaldeans, Daniel understood by books Jeremiah's seventy years for Jerusalem's desolations. Who Darius the Mede was is debated.",
+      "evidence": "Stored KJV 9:1–2. Barnes: Cyaxares II; critical consensus reported: no such ruler known.",
+      "id": "clm-daniel-05-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Daniel set his face to seek God with fasting, sackcloth, and ashes, confessing: \"We have sinned, and have committed iniquity, and have done wickedly, and have rebelled, even by departing from thy precepts and from thy judgments:\"",
+      "evidence": "Stored KJV 9:3–6 read in full.",
+      "id": "clm-daniel-05-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Righteousness belongs to God, confusion of faces to Israel; mercies and forgivenesses belong to God; the curse in the law of Moses is poured out and God's words against Jerusalem confirmed.",
+      "evidence": "Stored KJV 9:7–14.",
+      "id": "clm-daniel-05-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The plea asks anger turned from Jerusalem and God's face to shine on the desolate sanctuary, not for Israel's righteousnesses but for God's great mercies: \"O Lord, hear; O Lord, forgive; O Lord, hearken and do; defer not, for thine own sake, O my God: for thy city and thy people are called by thy name.\"",
+      "evidence": "Stored KJV 9:15–19.",
+      "id": "clm-daniel-05-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "While Daniel prayed, Gabriel, seen in the earlier vision, flew swiftly and touched him about the evening oblation to give skill and understanding; Daniel is greatly beloved.",
+      "evidence": "Stored KJV 9:20–23.",
+      "id": "clm-daniel-05-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Seventy weeks are determined upon thy people and upon thy holy city, to finish the transgression, and to make an end of sins, and to make reconciliation for iniquity, and to bring in everlasting righteousness, and to seal up the vision and prophecy, and to anoint the most Holy.\" What the weeks measure and when they end is debated.",
+      "evidence": "Stored KJV 9:24. Barnes: 490 years to Messiah; critical: reinterpreted Jeremiah for Antiochene crisis.",
+      "id": "clm-daniel-05-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] From the commandment to restore and build Jerusalem to Messiah the Prince: seven weeks and threescore and two weeks, street and wall built in troublous times. The starting commandment and the anointed prince's identity are debated.",
+      "evidence": "Stored KJV 9:25; competing readings in paraphrase.",
+      "id": "clm-daniel-05-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] After the sixty-two weeks Messiah is cut off, not for himself; the people of the prince that shall come destroy city and sanctuary; end with flood, war, desolations. Identities and dates debated.",
+      "evidence": "Stored KJV 9:26; Barnes vs critical readings.",
+      "id": "clm-daniel-05-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He confirms the covenant with many for one week; mid-week sacrifice and oblation cease; abominations make desolate until the consummation. Who \"he\" is and which week this is are debated.",
+      "evidence": "Stored KJV 9:27; Maccabean/Roman/eschatological placements open.",
+      "id": "clm-daniel-05-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "In Cyrus's third year a true thing with long appointed time is revealed; Daniel mourns three full weeks without pleasant bread, flesh, wine, or anointing, and is by the Hiddekel on the first month's twenty-fourth day.",
+      "evidence": "Stored KJV 10:1–4.",
+      "id": "clm-daniel-05-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A man clothed in linen, loins girded with fine gold of Uphaz, body like beryl, face as lightning, eyes as lamps of fire, voice like a multitude; Daniel alone sees, companions flee, strength leaves him. The figure's identity is debated.",
+      "evidence": "Stored KJV 10:5–9; Ellicott: distinct from Michael and Gabriel, Angel of God/Logos; Wikipedia final-vision article: angelic partner probably Gabriel, never identified.",
+      "id": "clm-daniel-05-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A hand sets Daniel on knees and palms; greatly beloved, words heard from the first day; the prince of Persia withstood the messenger twenty-one days until Michael, one of the chief princes, helped. The princes' nature is debated.",
+      "evidence": "Stored KJV 10:10–14; Ellicott: invisible national powers, Michael charged with Israel; Wikipedia: Michael angelic patron of Israel against Persia/Greece patrons.",
+      "id": "clm-daniel-05-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Lips touched, speech restored, strengthened: \"O man greatly beloved, fear not: peace be unto thee, be strong, yea, be strong.\"",
+      "evidence": "Stored KJV 10:15–19.",
+      "id": "clm-daniel-05-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "The messenger returns to fight the prince of Persia; the prince of Grecia shall come; he shows what is noted in the scripture of truth; none holds with him but Michael, Daniel's prince",
+      "evidence": "Stored KJV 10:20–21.",
+      "id": "clm-daniel-05-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 29,
+      "endVerse": 10,
+      "id": "conn-daniel-05-001",
+      "note": "Targets Jeremiah 29:10, the seventy years at Babylon accomplished before return. Daniel reads Jeremiah's number in Daniel 9:2 and receives seventy weeks in answer. Limits: the relation between seventy years and seventy weeks is debated and must not be stated as a settled equation.",
+      "startChapter": 29,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 11,
+      "id": "conn-daniel-05-002",
+      "note": "Targets Jeremiah 25:11, nations serving Babylon seventy years. Beside Daniel's reading of the desolations' number. Limits: starting point and reckoning of the seventy are themselves debated.",
+      "startChapter": 25,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 16,
+      "id": "conn-daniel-05-003",
+      "note": "Targets Daniel 8:16, Gabriel commanded to make Daniel understand the vision. The same Gabriel comes in Daniel 9:21. Limits: shared messenger does not settle either vision's referents.",
+      "startChapter": 8,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 1,
+      "id": "conn-daniel-05-004",
+      "note": "Targets Daniel 12:1, Michael the great prince standing up. Michael helps in Daniel 10:13 and holds with the messenger in 10:21. Limits: role stated; nature debated.",
+      "startChapter": 12,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 31,
+      "id": "conn-daniel-05-005",
+      "note": "Targets Daniel 11:31, arms polluting the sanctuary, daily sacrifice taken away, abomination set up. Beside sacrifice ceasing and abominations in Daniel 9:27. Limits: identification of the actor is debated in both places.",
+      "startChapter": 11,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-daniel-05-006",
+      "note": "Targets Ezra 1:1, Cyrus's proclamation in his first year. Beside the commandment to restore and build Jerusalem in Daniel 9:25 and Cyrus's third year in 10:1. Limits: which commandment starts the weeks is debated; Ezra's decree is one candidate, not a settled start.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 15,
+      "id": "conn-daniel-05-007",
+      "note": "Targets Matthew 24:15, the abomination of desolation spoken of by Daniel. Beside Daniel 9:27's abominations making desolate. Limits: later reception; it does not settle Daniel's original referent or date.",
+      "startChapter": 24,
+      "startVerse": 15,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Daniel 9:1–10:21)",
+    "note": "The book presents Daniel as a sixth-century exile; authorship and dating are debated, with second-century final-form arguments also made. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "daniel",
+  "fullRange": {
+    "book": "Daniel",
+    "bookId": "daniel",
+    "endChapter": 10,
+    "endVerse": 21,
+    "startChapter": 9,
+    "startVerse": 1
+  },
+  "id": "category-daniel-the-seventy-weeks-and-the-man-clothed-in-linen",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Daniel",
+    "bookId": "daniel",
+    "endChapter": 10,
+    "endVerse": 21,
+    "startChapter": 9,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Daniel category 05 (narrativeOrder 258) built from the approved research after source registration. 14 claims ({'debated': 7, 'established': 7}), 7 connection objects from 7 connection rows (exact-target), coverage Daniel 9:1–10:21. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-daniel",
+    "source-ellicott-commentary-daniel",
+    "source-mechon-mamre-daniel-masoretic-text",
+    "source-wikipedia-daniels-final-vision",
+    "source-wikipedia-prophecy-of-seventy-weeks"
+  ],
+  "status": "published",
+  "title": "The Seventy Weeks and the Man Clothed in Linen",
+  "topics": []
+}

@@ -1,0 +1,7 @@
+# ecclesiology-fathers-augustine
+
+Status: editorially-approved. Fathers & Interpretations timeline entry, c. AD 400-426.
+
+Against the Donatists - who held, in their own terms, that the true church must be pure, that sacraments administered by traditores who had surrendered the Scriptures in persecution or by their successors were invalid, and that converts from the Catholic communion must be rebaptized - Augustine argues the sacrament is Christ's, not the minister's: baptism and ordination are not lost by departure into schism, are not repeated on return, yet profit nothing while unity and charity are refused. In City of God the church on pilgrimage is mixed, wheat and weeds together until the harvest, its citizens intermingled with the earthly city. The Donatist dissent is recorded fairly, including their appeal to Cyprian, which Augustine answers from Cyprian's own letters and his refusal to break communion over the rebaptism dispute. Candidate passage references for later asserted linking only: Matthew 13:24-30, Ephesians 4:4-6, 1 Corinthians 1:12-17, John 17:20-23.
+
+Citation: Augustine of Hippo, On Baptism, Against the Donatists, Book I, ch. 1, section 1, trans. J. R. King, revised by Chester D. Hartranft, in Nicene and Post-Nicene Fathers, First Series, vol. 4, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain), read with City of God (AD 413-426) on the two cities and the mixed church; https://ccel.org/ccel/schaff/npnf104/npnf104.v.iv.iii.i.html

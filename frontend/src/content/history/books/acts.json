@@ -1,0 +1,92 @@
+{
+  "entries": [
+    {
+      "bookNote": "Acts 1:1-2:47 examines Ye Shall Receive Power as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-ye-shall-receive-power",
+      "kind": "category",
+      "narrativeOrder": 358
+    },
+    {
+      "bookNote": "Acts 3:1-4:37 examines Silver and Gold Have I None as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-silver-and-gold-have-i-none",
+      "kind": "category",
+      "narrativeOrder": 359
+    },
+    {
+      "bookNote": "Acts 5:1-6:15 examines We Ought to Obey God Rather Than Men as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-we-ought-to-obey-god-rather-than-men",
+      "kind": "category",
+      "narrativeOrder": 360
+    },
+    {
+      "bookNote": "Acts 7:1-7:60 examines Lord, Lay Not This Sin to Their Charge as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-lord-lay-not-this-sin-to-their-charge",
+      "kind": "category",
+      "narrativeOrder": 361
+    },
+    {
+      "bookNote": "Acts 8:1-9:43 examines Saul, Saul, Why Persecutest Thou Me as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-saul-saul-why-persecutest-thou-me",
+      "kind": "category",
+      "narrativeOrder": 362
+    },
+    {
+      "bookNote": "Acts 10:1-11:30 examines God Is No Respecter of Persons as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-god-is-no-respecter-of-persons",
+      "kind": "category",
+      "narrativeOrder": 363
+    },
+    {
+      "bookNote": "Acts 12:1-13:52 examines Separate Me Barnabas and Saul as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-separate-me-barnabas-and-saul",
+      "kind": "category",
+      "narrativeOrder": 364
+    },
+    {
+      "bookNote": "Acts 14:1-15:41 examines No Greater Burden Than These Necessary Things as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-no-greater-burden-than-these-necessary-things",
+      "kind": "category",
+      "narrativeOrder": 365
+    },
+    {
+      "bookNote": "Acts 16:1-17:34 examines Come Over Into Macedonia, and Help Us as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-come-over-into-macedonia-and-help-us",
+      "kind": "category",
+      "narrativeOrder": 366
+    },
+    {
+      "bookNote": "Acts 18:1-19:41 examines I Have Much People in This City as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-i-have-much-people-in-this-city",
+      "kind": "category",
+      "narrativeOrder": 367
+    },
+    {
+      "bookNote": "Acts 20:1-21:40 examines Take Heed Therefore Unto Yourselves as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-take-heed-therefore-unto-yourselves",
+      "kind": "category",
+      "narrativeOrder": 368
+    },
+    {
+      "bookNote": "Acts 22:1-23:35 examines Be of Good Cheer, Paul as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-be-of-good-cheer-paul",
+      "kind": "category",
+      "narrativeOrder": 369
+    },
+    {
+      "bookNote": "Acts 24:1-26:32 examines Almost Thou Persuadest Me to Be a Christian as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-almost-thou-persuadest-me-to-be-a-christian",
+      "kind": "category",
+      "narrativeOrder": 370
+    },
+    {
+      "bookNote": "Acts 27:1-28:31 examines No Man Forbidding Him as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-acts-no-man-forbidding-him",
+      "kind": "category",
+      "narrativeOrder": 371
+    }
+  ],
+  "id": "acts",
+  "introduction": "Acts presents the risen Jesus' charge to wait in Jerusalem and the witness that moves outward from Pentecost through the temple courts and council hearings, Stephen's speech and death, the scattering into Samaria, Saul's conversion, Cornelius and the church at Antioch, the sending of Barnabas and Saul, the Jerusalem council, the journeys through Macedonia, Greece, and Ephesus, the farewell at Miletus and arrest in Jerusalem, the hearings before Felix, Festus, and Agrippa, and the voyage and shipwreck that end with Paul preaching in Rome with no man forbidding him. These fourteen studies follow the book's narrative movement; they do not claim fourteen independently dated historical events. Proposals for the book's authorship and its unity with Luke, its date, the composition of the speeches, the first-person we-passages, the council beside Paul's letters, textual variants, and the abrupt ending are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "NT",
+  "title": "Acts"
+}

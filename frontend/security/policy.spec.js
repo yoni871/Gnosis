@@ -60,37 +60,36 @@ test('the browser refuses cross-origin framing of the application', async ({ pag
     expect(page.frames().filter(frame => frame !== page.mainFrame()).length).toBeGreaterThan(0);
     expect(await page.frameLocator('iframe').locator('#root').count()).toBe(0);
 });
-// Proxy trust and body cap, verified as they exist in main (not #72's
-// approach). The frontend proxy forwards X-Forwarded-For unchanged by
-// design (PR #39, so rate limiting sees the real client IP) — it does
-// NOT strip headers. The spoof protection is #117's TRUST_PROXY=1: the
-// backend trusts exactly one hop and takes the last XFF entry (the real
-// client IP, appended by the trusted Vercel edge — simulated in the
-// fixture) as the client IP, ignoring spoofed earlier entries. The body
-// cap is #85's backend express.json({ limit: '100kb' }): the proxy
-// forwards the body and the backend rejects it before the auth route
-// handler runs. Neither test requires #72's header-stripping or proxy
-// body cap, and neither weakens any protection.
+// Proxy trust and body cap. Package B: the frontend proxy strips raw
+// IP headers and client-supplied assertion headers on every prefix
+// and mints a signed client-IP assertion from the platform-asserted
+// browser address (the fixture simulates the Vercel edge overwriting
+// the forwarding headers with the real client IP). #117's
+// TRUST_PROXY=1 still governs direct requests. The body cap is #85's
+// backend express.json({ limit: '100kb' }): the proxy forwards the
+// body and the backend rejects it before the auth route handler runs.
 test('real frontend-to-API HTTP forwarding rejects spoofed IP and Host inputs', async ({ request }) => {
     const response = await request.get(fixture.origin + '/api/auth/profile', { headers: {
         Host: 'attacker.invalid', Forwarded: 'for=198.51.100.66', 'X-Forwarded-For': '198.51.100.66, 203.0.113.10',
         'X-Forwarded-Host': 'attacker.invalid', 'X-Real-IP': '198.51.100.66', 'X-Vercel-Forwarded-For': '198.51.100.66',
-        'CF-Connecting-IP': '198.51.100.66', 'True-Client-IP': '198.51.100.66' } });
+        'CF-Connecting-IP': '198.51.100.66', 'True-Client-IP': '198.51.100.66',
+        'X-Gnosis-Client-IP': '198.51.100.66', 'X-Gnosis-Client-Timestamp': '1',
+        'X-Gnosis-Client-Signature': '0'.repeat(64) } });
     expect(response.status()).toBe(200);
     const data = await response.json();
-    // The backend uses the trusted last hop — the real client IP appended
-    // by the simulated edge — not any spoofed value.
+    // No spoofed value becomes the backend's client IP.
     expect(data.ip).toBe('127.0.0.1');
     expect(data.ip).not.toBe('198.51.100.66'); expect(data.ip).not.toBe('203.0.113.10');
     expect(data.host).toBe(new URL(fixture.target).host);
     expect(data.host).not.toBe('attacker.invalid');
-    // The spoofed headers ARE forwarded (PR #39 — the proxy does not
-    // strip, so rate limiting can see them), but they are not trusted:
-    // the forwarded XFF still carries the spoofed values alongside the
-    // appended real IP, yet data.ip is the real IP only.
-    expect(data.forwarded['x-forwarded-for']).toContain('198.51.100.66');
-    expect(data.forwarded['x-forwarded-for']).toContain('203.0.113.10');
-    expect(data.forwarded['x-forwarded-for']).toContain('127.0.0.1');
+    // Raw IP headers are stripped, never forwarded; identity travels
+    // only in the proxy-minted signed assertion for the real client.
+    for (const name of ['forwarded', 'x-forwarded-for', 'x-real-ip',
+        'x-vercel-forwarded-for', 'cf-connecting-ip', 'true-client-ip']) {
+        expect(data.forwarded[name], name).toBeNull();
+    }
+    expect(data.forwarded['x-gnosis-client-ip']).toBe('127.0.0.1');
+    expect(data.forwarded['x-gnosis-client-signature']).toMatch(/^[a-f0-9]{64}$/);
     expect(data.forwarded['x-forwarded-host']).toBe('attacker.invalid');
     expect(response.headers()['x-powered-by']).toBeUndefined();
     // The API carries the same uniform CSP as the app (PR #79):
@@ -106,7 +105,7 @@ test('an oversized body is rejected with 413 before any auth processing', async 
     const response = await request.post(fixture.origin + '/api/auth/login', {
         headers: { 'Content-Type': 'application/json' }, data: 'x'.repeat(102401),
     });
-    expect(response.status()).toBe(413); expect(response.headers()['cache-control']).toBe('no-store');
+    expect(response.status()).toBe(413); expect(response.headers()['cache-control']).toBe('private, no-store');
     // The 413 body carries the machine-readable code too (PR #85 /
     // backend/src/utils/authErrors.js errorBody).
     expect(await response.json()).toEqual({ error: 'Request body too large.', code: 'BODY_TOO_LARGE' });

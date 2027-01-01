@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "bookNote": "Amos 1–2 examines For Three Transgressions and for Four as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-amos-for-three-transgressions-and-for-four",
+      "kind": "category",
+      "narrativeOrder": 269
+    },
+    {
+      "bookNote": "Amos 3–4 examines You Only Have I Known as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-amos-you-only-have-i-known",
+      "kind": "category",
+      "narrativeOrder": 270
+    },
+    {
+      "bookNote": "Amos 5–6 examines Let Judgment Run Down as Waters as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-amos-let-judgment-run-down-as-waters",
+      "kind": "category",
+      "narrativeOrder": 271
+    },
+    {
+      "bookNote": "Amos 7–9 examines The Plumbline and the Tabernacle of David as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-amos-the-plumbline-and-the-tabernacle-of-david",
+      "kind": "category",
+      "narrativeOrder": 272
+    }
+  ],
+  "id": "amos",
+  "introduction": "Amos opens with oracles against the surrounding nations that close in on Israel itself, moves through addresses that join election to accountability — 'you only have I known' — and the demand that judgment run down as waters, and ends with visions, the confrontation at Bethel, and the promise that David's fallen tabernacle will be raised. These four studies follow the book's own movements; they do not claim four independently dated historical events. The superscription frames the words in the days of Uzziah and Jeroboam, two years before the earthquake, while proposals for the book's editing and for the closing restoration's origin are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Amos"
+}

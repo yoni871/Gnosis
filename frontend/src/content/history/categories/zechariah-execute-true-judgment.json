@@ -1,0 +1,340 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating and unity are unsettled. The block opens with a presented date, the fourth year of king Darius (7:1), two regnal years after the second-year date of the visions at Zechariah 1:7, and chapter 8 carries no fresh date. The Wikipedia *Book of Zechariah* article reports chapters 1–8 as contemporary with Haggai under Darius the Great, chapters 7–8 as coming two years after the initial visions, and most modern scholars as holding the book was written by at least two people, chapters 9–14 being later. Barnes and Ellicott convert the fourth year of Darius to 518 BC; Henry's section headings give 520 BC for 7:8–14 and 517 BC for chapter 8. The conversions disagree, the superscription is presented rather than harmonised, and the date remains unknown.",
+      "evidence": "King James text of the range; positions and conversions from Wikipedia, Barnes, Ellicott, and Henry.",
+      "id": "clm-zechariah-04-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "A delegation asks whether the fifth-month weeping should continue: \"And it came to pass in the fourth year of king Darius, that the word of the LORD came unto Zechariah in the fourth day of the ninth month, even in Chisleu;\" \"When they had sent unto the house of God Sherezer and Regemmelech, and their men, to pray before the LORD,\" \"Should I weep in the fifth month, separating myself, as I have done these so many years?\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Who sent the delegation, and from where, is debated. As presented, they had sent unto the house of God Sherezer and Regemmelech and their men. Barnes and Ellicott take the senders as inhabitants of Bethel, returned exiles, and the house of God as the temple, Ellicott arguing the phrase cannot mean a Bethel temple and that a sending to Bethel does not suit the context. Henry leaves the querists uncertain between Jews remaining in Babylon and returned country people. Mechon Mamre presents the opening names as a single personal name sending with Regem-melech to entreat the LORD, with no house-of-God destination in that verse. Bethel townspeople, Babylon remainers, and the parsing of the names remain in play.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, Henry, and Mechon Mamre.",
+      "id": "clm-zechariah-04-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The answer rebukes the fasts as self-directed and points back to the former prophets: \"When ye fasted and mourned in the fifth and seventh month, even those seventy years, did ye at all fast unto me, even to me?\" \"did not ye eat for yourselves, and drink for yourselves?\" \"Should ye not hear the words which the LORD hath cried by the former prophets, when Jerusalem was inhabited and in prosperity, and the cities thereof round about her, when men inhabited the south and the plain?\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The occasions and reckoning of the fasts are debated. Barnes and Ellicott connect the fifth month with the burning of Jerusalem and the temple, the flames spreading over days in the seventh to tenth of the month, and the seventh month with the murder of Gedaliah; Ellicott reckons the seventy years from the seventh month of 587 BC to the ninth month of 518 BC, while Henry reckons seventy years from the last captivity and gives his own month and day equivalents for the four fasts of 8:19. Whether the question is asked in the ninth month about the fifth because the temple's rebuilding has overtaken its destruction, as Ellicott argues, and the exact days and endpoints, remain attributed proposals, not settled dates.",
+      "evidence": "Readings from Barnes, Ellicott, and Henry.",
+      "id": "clm-zechariah-04-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The former prophets' demand is restated as the category's title charge: \"Thus speaketh the LORD of hosts, saying, Execute true judgment, and shew mercy and compassions every man to his brother:\" \"And oppress not the widow, nor the fatherless, the stranger, nor the poor; and let none of you imagine evil against his brother in your heart.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The demand of 7:9–10 probably restates the former prophets' ethic rather than introducing a new one. The text itself frames it so, between the former prophets of 7:7 and the law and former prophets of 7:12. Barnes hears the wording of Ezekiel retained in the charge to execute true judgment; Henry reads the duties as binding by the law of nature even had no prophets insisted on them, magistrates judging impartially and neighbours showing mercy; Ellicott reads true fasting as implied in loosening oppression. Which earlier wording, if any single one, is being quoted is not settled by the resemblance.",
+      "evidence": "King James text of the range; readings from Barnes, Henry, and Ellicott.",
+      "id": "clm-zechariah-04-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Refusal, adamant hearts, reciprocal not-hearing, scattering, and desolation follow: \"But they refused to hearken, and pulled away the shoulder, and stopped their ears, that they should not hear.\" \"Yea, they made their hearts as an adamant stone, lest they should hear the law, and the words which the LORD of hosts hath sent in his spirit by the former prophets: therefore came a great wrath from the LORD of hosts.\" \"But I scattered them with a whirlwind among all the nations whom they knew not. Thus the land was desolate after them, that no man passed through nor returned: for they laid the pleasant land desolate.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Jealousy for Zion turns to return and a renamed city: \"Thus saith the LORD of hosts; I was jealous for Zion with great jealousy, and I was jealous for her with great fury.\" \"I am returned unto Zion, and will dwell in the midst of Jerusalem: and Jerusalem shall be called a city of truth; and the mountain of the LORD of hosts the holy mountain.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Old and young fill the streets, marvellous to the remnant: \"There shall yet old men and old women dwell in the streets of Jerusalem, and every man with his staff in his hand for very age.\" \"And the streets of the city shall be full of boys and girls playing in the streets thereof.\" \"If it be marvellous in the eyes of the remnant of this people in these days, should it also be marvellous in mine eyes? saith the LORD of hosts.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether and when the old-and-young promise was fulfilled is debated. Ellicott suggests it may have been fulfilled to the letter in the days of Simon Maccabee. Barnes reads long peace and natural length of life, marvellous to the remnant and awaiting future fulfilment while the people remained under Persian rule. Henry reads a flourishing between the captivity and Christ's time, with further accomplishment beyond it. A Maccabean fulfilment, a Persian-period beginning, and a still-future completion remain in play; none is adopted.",
+      "evidence": "Readings from Ellicott, Barnes, and Henry.",
+      "id": "clm-zechariah-04-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The people are saved from east and west to dwell in Jerusalem: \"Behold, I will save my people from the east country, and from the west country;\" \"And I will bring them, and they shall dwell in the midst of Jerusalem: and they shall be my people, and I will be their God, in truth and in righteousness.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The scope of the east-and-west gathering is debated. Henry reads scattered Israelites brought back from Babylon, Egypt, or wherever driven, to dwell in Jerusalem. Ellicott notes Jews were exiled westward as well as eastward and reads a general dispersion on the pattern of Isaiah. Barnes reads a future dispersion and gathering beyond a literal return to Jerusalem, a new people in a new relation to God in truth and righteousness. Return of the then-scattered, a wider ingathering, and a future new-people reading remain in play.",
+      "evidence": "Readings from Henry, Ellicott, and Barnes.",
+      "id": "clm-zechariah-04-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hands are to be strong, against a former time of no hire and no peace: \"Let your hands be strong, ye that hear in these days these words by the mouth of the prophets, which were in the day that the foundation of the house of the LORD of hosts was laid, that the temple might be built.\" \"For before these days there was no hire for man, nor any hire for beast; neither was there any peace to him that went out or came in because of the affliction: for I set all men every one against his neighbour.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Which foundation day 8:9 means, and who the prophets are, is debated. Ellicott weighs the resumption of building under Darius against the first foundation laid under Cyrus, after which work was suspended for years, and notes prophets in the plural besides Haggai and Zechariah seem to be in view. Barnes places the encouragement in the fourth year of Darius with Haggai now silent and the former prophets reaching back to the foundation. Henry addresses those already busy at the building in obedience to the prophets' call. First laying, resumption, and the identity of the prophets remain open.",
+      "evidence": "Readings from Ellicott, Barnes, and Henry.",
+      "id": "clm-zechariah-04-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "The former days are reversed into seed, vine, dew, and blessing: \"But now I will not be unto the residue of this people as in the former days, saith the LORD of hosts.\" \"For the seed shall be prosperous; the vine shall give her fruit, and the ground shall give her increase, and the heavens shall give their dew; and I will cause the remnant of this people to possess all these things.\" \"as ye were a curse among the heathen, O house of Judah, and house of Israel; so will I save you, and ye shall be a blessing: fear not, but let your hands be strong.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How the house of Israel shares the curse turned to blessing is debated. Barnes argues Israel had not returned temporally, so the blessing must be spiritual or future, and records a Jewish commentator reading the promise as conditional on the second-temple generation or else awaiting the Messiah. Henry holds that many of the ten tribes returned with the two tribes and more flocked in afterwards. Ellicott treats the converse of the curse as a reversal formula without settling the northern share. Returned northerners, a conditional second-temple blessing, and a future fulfilment remain in play.",
+      "evidence": "Readings from Barnes and Henry, with Ellicott,.",
+      "id": "clm-zechariah-04-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Purposed punishment gives way to purposed good, conditioned on truth and peace in the gates: \"As I thought to punish you, when your fathers provoked me to wrath, saith the LORD of hosts, and I repented not:\" \"So again have I thought in these days to do well unto Jerusalem and to the house of Judah: fear ye not.\" \"Speak ye every man the truth to his neighbour; execute the judgment of truth and peace in your gates:\" \"And let none of you imagine evil in your hearts against his neighbour; and love no false oath: for all these are things that I hate, saith the LORD.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "The four fasts are promised as joy and cheerful feasts: \"And the word of the LORD of hosts came unto me, saying,\" \"The fast of the fourth month, and the fast of the fifth, and the fast of the seventh, and the fast of the tenth, shall be to the house of Judah joy and gladness, and cheerful feasts; therefore love the truth and peace.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether 8:19 directly abolishes the fasts is debated. Henry reads a direct answer to the inquiry of 7:3, the fasts superseded by returning mercy and converted into thanksgiving days. Barnes reads the answer on the fasts arriving at last, sorrow turned to joy on condition of loving truth and peace. Ellicott stresses there is no express command abolishing them, and records Jewish tradition that the fasts fell into abeyance in times of peace, resumed in trouble, and were kept again after the Roman destruction. The occasions assigned to the fourth-month and tenth-month fasts, the breach of the walls and the beginning of the siege, also carry differing days in Barnes, Ellicott, and Henry. Direct supersession, conditional transformation, and abeyance without abolition remain in play.",
+      "evidence": "Readings from Henry, Barnes, and Ellicott.",
+      "id": "clm-zechariah-04-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Peoples and strong nations seek the LORD in Jerusalem, and ten men take hold of a Jew's skirt: \"there shall come people, and the inhabitants of many cities:\" \"Let us go speedily to pray before the LORD, and to seek the LORD of hosts: I will go also.\" \"Yea, many people and strong nations shall come to seek the LORD of hosts in Jerusalem, and to pray before the LORD.\" \"ten men shall take hold out of all languages of the nations, even shall take hold of the skirt of him that is a Jew, saying, We will go with you: for we have heard that God is with you.\"",
+      "evidence": "King James text of the range.",
+      "id": "clm-zechariah-04-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] How the coming of the nations is to be taken, and whether ten is literal, is debated. Ellicott reads the language as borrowed from Micah and Isaiah, a figurative festival coming rather than a literal fulfilment, ten as an indefinite large number, and notes an ancient version reading five cities by borrowing from Isaiah. Barnes reads ten as a symbol of wholeness or perfection and the promise as the spread of the Gospel. Henry reads a partial fulfilment in proselytes coming yearly to Jerusalem and a fuller one in the conversion of the Gentiles. Figurative, proselyte, and Gospel-spread readings, and literal or indefinite ten, remain in play; the dated Christian forms stand as later reception.",
+      "evidence": "Readings from Ellicott, Barnes, and Henry.",
+      "id": "clm-zechariah-04-022"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Christian reception of these chapters in Barnes, Ellicott, Henry, and the Wikipedia article is dated and attributed, and settles nothing in the preceding claims. The Wikipedia article reports most Christian commentators reading chapters 7–14 as messianic directly or indirectly. Henry (1706) reads the promises as fulfilled in the flourishing Jewish church between captivity and Christ, more fully in the gospel church, and fullest in the future state, the nations' coming as Gentile conversion, and notes an apostolic quotation of the truth-speaking precept of 8:16. Barnes (1834) reads the east-and-west gathering, the curse turned blessing, and the nations seeking the LORD as future and Gospel fulfilments. Ellicott reads the nations' coming as virtually fulfilled through the spread of Christianity, with a future ingathering still to come. These are reception readings of their dates, standing as tradition only.",
+      "evidence": "Reception from Wikipedia, Henry, Barnes, and Ellicott.",
+      "id": "clm-zechariah-04-023"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether any New Testament writer quotes Zechariah 7–8 directly is unknown. Henry notes an apostolic quotation of the truth-speaking precept, but none of Barnes, Ellicott, Henry, or the Wikipedia *Book of Zechariah* article states a direct quotation of these chapters as such or its absence. The question remains open.",
+      "evidence": "Barnes, Ellicott, Henry, and Wikipedia.",
+      "id": "clm-zechariah-04-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 5,
+      "id": "conn-zechariah-04-001",
+      "note": "Jeremiah 7:5 reads, \"For if ye throughly amend your ways and your doings; if ye throughly execute judgment between a man and his neighbour;\". Executing judgment between neighbours stands beside execute true judgment in Zechariah 7:9. Shared judgment language does not prove quotation or date either passage.",
+      "startChapter": 7,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 6,
+      "id": "conn-zechariah-04-002",
+      "note": "Jeremiah 7:6 reads, \"If ye oppress not the stranger, the fatherless, and the widow, and shed not innocent blood in this place, neither walk after other gods to your hurt:\". The stranger, fatherless, and widow stand in Zechariah 7:10 with the poor added. The shared protected list does not settle which wording came first.",
+      "startChapter": 7,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 58,
+      "endVerse": 6,
+      "id": "conn-zechariah-04-003",
+      "note": "Isaiah 58:6 reads, \"Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke?\". A chosen fast defined by loosing oppression stands beside the rebuke of self-directed fasting in Zechariah 7:5–10, as Ellicott's reading implies. The parallel does not prove Zechariah quotes Isaiah.",
+      "startChapter": 58,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 58,
+      "endVerse": 7,
+      "id": "conn-zechariah-04-004",
+      "note": "Isaiah 58:7 reads, \"Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house? when thou seest the naked, that thou cover him; and that thou hide not thyself from thine own flesh?\". Feeding the hungry and housing the poor stand beside mercy and compassions and not oppressing the poor in Zechariah 7:9–10. Shared fasting-and-mercy teaching settles no borrowing direction.",
+      "startChapter": 58,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-zechariah-04-005",
+      "note": "Micah 6:8 reads, \"He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?\". Doing justly and loving mercy stand beside true judgment, mercy, and compassions in Zechariah 7:9. The summary resemblance does not amount to a quotation.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 21,
+      "id": "conn-zechariah-04-006",
+      "note": "Isaiah 1:21 reads, \"How is the faithful city become an harlot! it was full of judgment; righteousness lodged in it; but now murderers.\". The faithful city fallen stands behind Jerusalem called a city of truth in Zechariah 8:3, as Barnes and Henry both observe. The reversal does not date Zechariah.",
+      "startChapter": 1,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 26,
+      "id": "conn-zechariah-04-007",
+      "note": "Isaiah 1:26 reads, \"And I will restore thy judges as at the first, and thy counsellors as at the beginning: afterward thou shalt be called, The city of righteousness, the faithful city.\". A city renamed for righteousness and faithfulness stands beside the city of truth and the judgment of truth and peace in Zechariah 8:3 and 8:16. Shared renaming language settles no fulfilment claim.",
+      "startChapter": 1,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 2,
+      "id": "conn-zechariah-04-008",
+      "note": "Isaiah 2:2 reads, \"And it shall come to pass in the last days, that the mountain of the LORD's house shall be established in the top of the mountains, and shall be exalted above the hills; and all nations shall flow unto it.\". All nations flowing to the mountain stands beside the holy mountain of Zechariah 8:3 and the nations seeking the LORD in Jerusalem in 8:22. Ellicott reads Zechariah's language as borrowed from Isaiah and Micah; the direction and date of the borrowing are debated and are not settled by the shared words.",
+      "startChapter": 2,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 3,
+      "id": "conn-zechariah-04-009",
+      "note": "Isaiah 2:3 reads, \"And many people shall go and say, Come ye, and let us go up to the mountain of the LORD, to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths: for out of Zion shall go forth the law, and the word of the LORD from Jerusalem.\". Many people urging one another to go up stands beside city urging city in Zechariah 8:21. Which passage lends and which borrows remains debated.",
+      "startChapter": 2,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 2,
+      "id": "conn-zechariah-04-010",
+      "note": "Micah 4:2 reads, \"And many nations shall come, and say, Come, and let us go up to the mountain of the LORD, and to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths: for the law shall go forth of Zion, and the word of the LORD from Jerusalem.\". Many nations coming and speaking together stand beside the peoples and strong nations of Zechariah 8:20–22. Ellicott treats the Zechariah wording as borrowed; the borrowing direction is not settled.",
+      "startChapter": 4,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Haggai",
+      "bookId": "haggai",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 6,
+      "id": "conn-zechariah-04-011",
+      "note": "Haggai 1:6 reads, \"Ye have sown much, and bring in little; ye eat, but ye have not enough; ye drink, but ye are not filled with drink; ye clothe you, but there is none warm; and he that earneth wages earneth wages to put it into a bag with holes.\". Wages that do not satisfy stand behind the no hire for man or beast of Zechariah 8:10. The shared hardship does not by itself fix the year of either word.",
+      "startChapter": 1,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Haggai",
+      "bookId": "haggai",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 19,
+      "id": "conn-zechariah-04-012",
+      "note": "Haggai 2:19 reads, \"Is the seed yet in the barn? yea, as yet the vine, and the fig tree, and the pomegranate, and the olive tree, hath not brought forth: from this day will I bless you.\". Vine not yet fruitful and blessing from this day stand beside the vine giving her fruit and the dew of Zechariah 8:12, as Henry observes. The parallel does not settle which foundation day Zechariah 8:9 means.",
+      "startChapter": 2,
+      "startVerse": 19,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Zechariah 7:1–8:23",
+    "note": "The fourth year of Darius is presented at 7:1, carried as presented; whole-book unity and dating are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "zechariah",
+  "fullRange": {
+    "book": "Zechariah",
+    "bookId": "zechariah",
+    "endChapter": 8,
+    "endVerse": 23,
+    "startChapter": 7,
+    "startVerse": 1
+  },
+  "id": "category-zechariah-execute-true-judgment",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Zechariah",
+    "bookId": "zechariah",
+    "endChapter": 8,
+    "endVerse": 23,
+    "startChapter": 7,
+    "startVerse": 8
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Category ZA04 (narrativeOrder 295) built from dossier 04_execute-true-judgment.md. 24 claims (12 established / 1 probable / 9 debated / 1 unknown / 1 traditional), 12 connection objects from 12 rows under exact-target splitting (9 probable, 3 debated preserved), coverage Zechariah 7:1-8:23 (37 verses). primaryScripture Zechariah 7:8-8:23 is the disclosed representative span; fullRange 7:1-8:23. Sources 5, appendix-cited only, in first-citation order. Range text and Mechon Mamre numbering cited as the registered Mechon Mamre Zechariah entry; the other-book King James key (8 appendix sites) stripped with no registry citation, prose already naming Isaiah, Jeremiah, Micah, Haggai, or Zechariah itself at 6 sites and a descriptive Haggai attribution inserted at the 2 temple-rebuilding sites. Dating and unity, who sent the delegation and from where, the fasts' occasions and reckoning, fulfilment of the old-and-young promise, the scope of the east-and-west gathering, which foundation day 8:9 means, Israel's share in the blessing, whether 8:19 abolishes the fasts, and how the nations' coming and the ten men are to be taken preserved debated, never settled; direct New Testament quotation held unknown. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-zechariah-masoretic-text",
+    "source-barnes-notes-zechariah",
+    "source-ellicott-commentary-zechariah",
+    "source-wikipedia-book-of-zechariah",
+    "source-henry-commentary-zechariah"
+  ],
+  "status": "published",
+  "title": "Execute True Judgment",
+  "topics": []
+}

@@ -1,0 +1,1097 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "lev-16-15-22",
+      "lev-17-10-14",
+      "exod-12-1-13",
+      "isa-53-4-6",
+      "gen-22-1-14"
+    ],
+    "citation": "2 Maccabees, Wisdom, Sirach, and Qumran writings cited by locus only; temple-cult practice described from the traditions and sources that receive them. No English wording displayed; modern translations copyrighted or unpinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 70,
+      "note": "Packet date label: c. 200 BC-AD 70 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-atonement-traditions-c200bc-ad70",
+    "notes": "BACKGROUND/DISSENT only per scope sections 2 and 6.2 node 1. Summary-only by task/scope. AuthorIds []: diffuse/accreted texts. Verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Background/dissent only; receiving traditions described from own sources; Accreted/composite texts flagged; no single author date asserted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): lev-16-15-22, lev-17-10-14, exod-12-1-13, isa-53-4-6, gen-22-1-14.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Day of Atonement blood and scapegoat element in temple-cult background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Leviticus 16:15-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-16-15-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: life-in-the-blood element in sacrificial background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Leviticus 17:10-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lev-17-10-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Passover lamb element in Second Temple observance background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Exodus 12:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-12-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: servant bearing element in Second Temple reception background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 53:4-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-53-4-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: ram-provided element in Second Temple retelling background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 22:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-22-1-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "2 Maccabees, Wisdom, Sirach, and Qumran writings cited by locus only. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "2 Maccabees, Wisdom, Sirach, and Qumran writings cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern translations are copyrighted or unpinned in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Second Temple martyrdom, Qumran, and temple-cult atonement traditions stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background/dissent only, never passage records. In their own surviving sources, Second Temple traditions variously joined the temple's sin and guilt offerings and Day of Atonement rite to Israel's cleansing, spoke in 2 Maccabees of martyrs' deaths in language later readers received as atoning for the nation, and in Qumran texts ordered community purity, sacrifice, and eschatological expectation in their own terms; Jewish traditions receiving these writings, and Roman Catholic and Orthodox traditions receiving 2 Maccabees and Wisdom as Scripture, are described from their own sources, never as a foil. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves. The 66-book inventory records none of these writings as passage records, and no account here settles how any later doctrine must read them.",
+    "timelineSet": "councils",
+    "title": "Second Temple Atonement Traditions (c. 200 BC-AD 70) - Martyrs, Qumran, Temple Cult",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-atonement-traditions-c200bc-ad70-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-3-14-17",
+      "atonement-1-cor-15-3-4",
+      "rom-5-6-8",
+      "heb-2-14-15"
+    ],
+    "citation": "Creed of Nicaea (325 form), trans. Henry R. Percival, NPNF Second Series vol. 14 (1900); Constantinople (381) form cited by locus only, not displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 325,
+      "latest": null,
+      "note": "Packet date label: 325/381 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "nicaea-constantinople-creedal-confession-325-381",
+    "notes": "Displayed text is the 325 form reused version-exact from the Christology packet (Percival 1900, pinned/proofread basis stated there); the 381 form is summarised, never displayed as the 325 text. Shared-node dedupe candidate: Trinity/Christology. Verification-pending. Primary-text flags: 325 form: short Spirit clause + anathemas, both changed in 381 — never display as the 381 creed; Parenthetical Greek in edition omitted; brackets are Percival's, retained; Same displayed text as the Trinity packet's council-of-nicaea-325 primary text; coordinator dedupe decision needed; Structural honesty: creed confesses for-us/for-our-salvation without defining an atonement mechanism Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-3-14-17, atonement-1-cor-15-3-4, rom-5-6-8, heb-2-14-15.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: God giving the Son, world loved element behind the creedal confession; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 3:14-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-3-14-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Christ died for sins element confessed without mechanism; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 15:3-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-1-cor-15-3-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Christ dying for the ungodly element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 5:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-5-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: death and deliverance element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 2:14-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-2-14-15"
+      }
+    ],
+    "primaryText": {
+      "citation": "Creed of Nicaea (325 form), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham https://sourcebooks.web.fordham.edu/basis/nicea1.txt (exact reuse of the Christology packet text; 325 form only, never displayed as the 381 creed).",
+      "displayMode": "quote",
+      "edition": "Creed of Nicaea (325 form), trans. Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), via Fordham https://sourcebooks.web.fordham.edu/basis/nicea1.txt (exact reuse of the Christology packet text; 325 form only, never displayed as the 381 creed).",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1900 Percival translation public domain by publication date; displayed text verified character-identical to the Christology packet. The 381 form is summarised in the milestone, not displayed.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Quote: Creed of Nicaea (325 form), Percival 1900, reused version-exact from the Christology packet; the 381 form is summarised in the milestone, not displayed.",
+      "text": "We believe in one God, the Father Almighty, maker of all things visible and invisible; and in one Lord Jesus Christ, the Son of God, the only-begotten of his Father, of the substance of the Father, God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father. By whom all things were made, both which be in heaven and in earth. Who for us men and for our salvation came down [from heaven] and was incarnate and was made man. He suffered and the third day he rose again, and ascended into heaven. And he shall come again to judge both the quick and the dead. And [we believe] in the Holy Ghost. And whosoever shall say that there was a time when the Son of God was not, or that before he was begotten he was not, or that he was made of things that were not, or that he is of a different substance or essence [from the Father] or that he is a creature, or subject to change or conversion — all that so say, the Catholic and Apostolic Church anathematizes them."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Nicaea (325) and Constantinople (381) confessed the Son who came down for us and for our salvation, was incarnate, suffered, rose, and will judge, in the creeds' own words; the 381 form adds, in its own terms, crucifixion under Pontius Pilate and burial. The councils' defined business was the Son's deity and the Spirit, not a theory of the death: ransom, satisfaction, victory, and example accounts all later appealed to the same creedal confession. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Creedal Confession: Nicaea-Constantinople (325/381) - For Us, For Our Salvation",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-nicaea-constantinople-creedal-confession-325-381-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "rom-5-6-8",
+      "atonement-rom-3-21-26",
+      "atonement-eph-2-11-22",
+      "gal-3-10-14",
+      "atonement-1-cor-15-3-4"
+    ],
+    "citation": "Pelagius and Caelestius as reported and in fragments; Augustine anti-Pelagian works; Canons of Carthage (418) and Orange (529), all cited by locus only. No excerpt pinned or proofread for display in this batch.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 411,
+      "latest": null,
+      "note": "Packet date label: 411-529 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "pelagian-controversy-carthage-orange-411-529",
+    "notes": "Paraphrase only: no canon excerpt pinned/proofread in this batch, so no verbatim text. Hostile-report flag for Pelagian positions known through opponents. Shared-node dedupe candidates: Salvation, Sin. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Hostile-report flag for Pelagian positions; Paired dissent own terms; no referee; Shared-node dedupe candidates: Salvation, Sin Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rom-5-6-8, atonement-rom-3-21-26, atonement-eph-2-11-22, gal-3-10-14, atonement-1-cor-15-3-4.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Christ dying for the ungodly, enemies reconciled element in grace argument; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 5:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-5-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: righteousness and justification element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 3:21-26; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-rom-3-21-26"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: grace, nearness, and access element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Ephesians 2:11-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-eph-2-11-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: curse and blessing element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Galatians 3:10-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-10-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: died-for-sins element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 15:3-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-1-cor-15-3-4"
+      }
+    ],
+    "primaryText": {
+      "citation": "Pelagius/Caelestius fragments and reports, Augustine anti-Pelagian works, Canons of Carthage (418) and Orange (529), cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Pelagius/Caelestius fragments and reports, Augustine anti-Pelagian works, Canons of Carthage (418) and Orange (529), cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread for display in this batch; paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Pelagian teaching as reported holds that instructed free will can obey and Adam harmed by example, so Christ's death and teaching aid a capable will; Augustine answers that grace heals the will inwardly and Christ did not die in vain; Carthage and Orange confess inherited sin and grace preceding merit, including the beginning of faith as gift.",
+      "text": "[Paraphrase in own words, not a quotation] Pelagian teaching as reported holds that instructed free will can obey and Adam harmed by example, so Christ's death and teaching aid a capable will; Augustine answers that grace heals the will inwardly and Christ did not die in vain; Carthage and Orange confess inherited sin and grace preceding merit, including the beginning of faith as gift."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the controversy as each side stated it, Pelagian teaching held that instructed free will can obey and that Adam harmed descendants by example, so Christ's death and teaching aid a will able to respond; Augustine answered, in his own terms, that grace inwardly heals the will and that Christ did not die in vain, and the councils of Carthage (418) and Orange (529) confessed, in their own canons, inherited sin, grace preceding merit, and the beginning of faith itself as gift. The death's benefit was argued through grace and merit, not defined as a mechanism. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves. Shared-node element with Salvation/Sin; extent and application systems stay fenced there.",
+    "timelineSet": "councils",
+    "title": "Pelagian Controversy, Carthage and Orange (411-529) - Grace, Merit, Benefit of the Death",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-pelagian-controversy-carthage-orange-411-529-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-53-10-12",
+      "heb-9-11-14",
+      "atonement-rom-3-21-26",
+      "ps-49-7-15",
+      "john-15-9-14"
+    ],
+    "citation": "Anselm, Cur Deus Homo (1098); Peter Abelard, commentary on Romans (c. 1130s); Thomas Aquinas, Summa theologiae III (c. 1270s), cited by locus only. No excerpt pinned or proofread for display in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1098,
+      "latest": 1273,
+      "note": "Packet date label: 1098-1273 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "medieval-satisfaction-merit-formulations-1098-1270s",
+    "notes": "SortYear 1098 anchors Cur Deus Homo. Paraphrase only: Anselm/Aquinas PD excerpts are upgrade candidates, Abelard PD partial; none pinned/proofread here, and the Anselm fathers node is deduped, not duplicated (scope 6.3). Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired formulations own literature; no referee; Anselm fathers-node dedupe; Abelard PD partial upgrade path flagged Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-53-10-12, heb-9-11-14, atonement-rom-3-21-26, ps-49-7-15, john-15-9-14.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: guilt-offering and justified-many element in medieval reading; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 53:10-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-53-10-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: own-blood and conscience-cleansed element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 9:11-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-9-11-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: righteousness shown element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 3:21-26; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-rom-3-21-26"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: no human ransom element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 49:7-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-49-7-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: greater-love element in example strand; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 15:9-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-15-9-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Anselm, Cur Deus Homo (1098); Abelard on Romans (c. 1130s); Aquinas, Summa theologiae III (c. 1270s), cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Anselm, Cur Deus Homo (1098); Abelard on Romans (c. 1130s); Aquinas, Summa theologiae III (c. 1270s), cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread for display in this batch; paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Anselm holds that sin dishonours God and the God-man's satisfaction restores honour fittingly and, in his argument, necessarily; Abelard stresses the death as divine love manifested and awakening answering love; Aquinas holds satisfaction, merit, sacrifice, redemption, and example together in his own distinctions.",
+      "text": "[Paraphrase in own words, not a quotation] Anselm holds that sin dishonours God and the God-man's satisfaction restores honour fittingly and, in his argument, necessarily; Abelard stresses the death as divine love manifested and awakening answering love; Aquinas holds satisfaction, merit, sacrifice, redemption, and example together in his own distinctions."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Anselm argued, in his own terms, that sin dishonours God and that satisfaction by the God-man restores honour in a way fitting, and in his argument necessary, given God's purpose; Abelard, in his own literature, stressed Christ's death as the supreme manifestation of divine love awakening answering love, a strand his contemporaries contested and later readers labelled moral influence; Aquinas, in his own distinctions, held satisfaction, merit, sacrifice, redemption, and exemplary causality together rather than choosing one image. Each account is stated from its own literature, paired, with no referee. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Medieval Satisfaction and Merit Formulations (11th-13th c.) - Anselm, Abelard, Aquinas",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-medieval-satisfaction-merit-formulations-1098-1270s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "rom-5-9-11",
+      "gal-3-10-14",
+      "heb-10-11-14"
+    ],
+    "citation": "Augsburg Confession, Article IV, trans. Bente and Dau, Triglot Concordia (1921), displayed; Heidelberg Catechism (1563) and Thirty-nine Articles (agreed 1563; authorised 1571) cited by locus only.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1530,
+      "latest": null,
+      "note": "Packet date label: 1530-1563 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-1530-1563",
+    "notes": "Displayed Augsburg IV reused version-exact from the Salvation packet (Triglot 1921, pinned basis stated there). Shared-node dedupe candidates: Ecclesiology, Salvation. Verification-pending. Primary-text flags: Full Article IV as printed in the Triglot (Latin-based; no bracketed German additions in this article); Romans references are the article's own; no Bible wording quoted; Paired with Trent node 6 own-confession description; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rom-5-9-11, gal-3-10-14, heb-10-11-14.",
+    "passageIds": [
+      "atonement-rom-3-21-26"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augsburg Confession Article IV, closing reference to Romans 3 and 4",
+        "note": "article itself cites Romans 3 for justification, forgiveness, and satisfaction by Christ's death; locator: Augsburg Confession Article IV, closing reference to Romans 3 and 4 [packet reference: Romans 3:21-26; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "atonement-rom-3-21-26"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: justified by blood, saved from wrath element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 5:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-5-9-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: redeemed from curse element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Galatians 3:10-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-10-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: single offering element in once-made confession; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 10:11-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-10-11-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession, Article IV, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921), https://bookofconcord.org/augsburg-confession/of-justification/ (exact reuse of the Salvation packet text).",
+      "displayMode": "quote",
+      "edition": "Augsburg Confession, Article IV, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921), https://bookofconcord.org/augsburg-confession/of-justification/ (exact reuse of the Salvation packet text).",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1921 Triglot translation public domain by publication date; displayed text verified character-identical to the Salvation packet. The closing Romans reference is the article's own; no Bible wording is quoted.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Quote: Augsburg Confession Article IV, Triglot Concordia 1921, reused version-exact from the Salvation packet; Heidelberg and Thirty-nine Articles summarised, not displayed.",
+      "text": "Also they teach that men cannot be justified before God by their own strength, merits, or works, but are freely justified for Christ's sake, through faith, when they believe that they are received into favor, and that their sins are forgiven for Christ's sake, who, by His death, has made satisfaction for our sins. This faith God imputes for righteousness in His sight. Rom. 3 and 4."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Lutheran, Reformed, and Anglican confessions each stated, in their own articles, that sinners are forgiven and justified for Christ's sake through faith, that Christ by his death made satisfaction for sins, and that human merit does not justify; Heidelberg ordered comfort and gratitude in its own catechetical terms, and the Thirty-nine Articles confessed Christ's offering once made as the perfect redemption and satisfaction in their own wording (summarised, not displayed), while rejecting repeated propitiatory sacrifice of the Mass in their own terms. Roman Catholic teaching is stated at the Trent node from its own decree, paired, with no referee. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions (1530-1563) - Satisfaction Confessed, Merit and the Mass Contested",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-1530-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "atonement-heb-7-23-28",
+      "heb-10-11-14",
+      "matt-26-26-29",
+      "atonement-luke-22-19-20",
+      "atonement-rom-3-21-26"
+    ],
+    "citation": "Council of Trent, Session VI Decree on Justification ch. VII (1547), trans. J. Waterworth (1848), displayed; Session XXII on the sacrifice of the Mass (1562) cited by locus only.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1547,
+      "latest": null,
+      "note": "Packet date label: 1547-1563 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "council-of-trent-1547-1563",
+    "notes": "Displayed excerpt reused version-exact from the Salvation packet (Waterworth 1848, pinned basis stated there); ellipsis flag travels. Shared-node dedupe candidates: Ecclesiology, Salvation, Prayer/Worship. Verification-pending. Primary-text flags: PD English verified (Waterworth 1848); ellipsis marks omission of the final/efficient/meritorious/instrumental causes between the two excerpts; Excerpt avoids the decree's embedded scriptural quotations; Paired with Reformation node 5 own-confession description; no referee; Western council defining justification/Mass for its communion, not an ecumenical atonement-mechanism definition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): atonement-heb-7-23-28, heb-10-11-14, matt-26-26-29, atonement-luke-22-19-20, atonement-rom-3-21-26.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: permanent priesthood and once-for-all self-offering element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 7:23-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-heb-7-23-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: single offering and no-more-offering element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 10:11-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-10-11-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: covenant-blood element in Mass controversy; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 26:26-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-26-26-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: cup of the new covenant element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Luke 22:19-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-luke-22-19-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: justification and righteousness element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 3:21-26; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-rom-3-21-26"
+      }
+    ],
+    "primaryText": {
+      "citation": "Council of Trent, Session VI (13 January 1547), Decree on Justification, ch. VII, trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848), pp. 34-35, Hanover Historical Texts Project, https://history.hanover.edu/texts/trent/ct06.html (exact reuse of the Salvation packet text).",
+      "displayMode": "quote",
+      "edition": "Council of Trent, Session VI (13 January 1547), Decree on Justification, ch. VII, trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848), pp. 34-35, Hanover Historical Texts Project, https://history.hanover.edu/texts/trent/ct06.html (exact reuse of the Salvation packet text).",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1848 Waterworth translation public domain; displayed text verified character-identical to the Salvation packet. Ellipsis omits the causes (merit element summarised in-node, flagged); excerpt avoids the decree's embedded scriptural quotations.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Quote: Trent Session VI ch. VII, Waterworth 1848, reused version-exact from the Salvation packet; merit and Session XXII Mass doctrine summarised in the milestone, not displayed.",
+      "text": "This disposition, or preparation, is followed by Justification itself, which is not remission of sins merely, but also the sanctification and renewal of the inward man, through the voluntary reception of the grace, and of the gifts, whereby man of unjust becomes just, and of an enemy a friend, that so he may be an heir according to hope of life everlasting. … lastly, the alone formal cause is the justice of God, not that whereby He Himself is just, but that whereby He maketh us just, that, to wit, with which we being endowed by Him, are renewed in the spirit of our mind, and we are not only reputed, but are truly called, and are, just, receiving justice within us, each one according to his own measure, which the Holy Ghost distributes to every one as He wills, and according to each one's proper disposition and co-operation."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Trent taught, in its own decree, that justification is not remission only but sanctification and renewal of the inward person, that Christ's passion is its meritorious cause (element summarised; the displayed excerpt's ellipsis omits the causes), that the justified truly grow in righteousness and merit in Trent's own terms, and in Session XXII that the Mass is a true and proper sacrifice in the council's own terms, re-presenting the once-offered cross without repeating it, as Roman Catholic confession states it. Reformation confessions rejecting merit-justification and repeated propitiatory sacrifice are stated at node 5 from their own articles, paired, with no referee. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves. Trent was a Western council defining justification and the Mass for its communion, not an ecumenical definition of an atonement mechanism.",
+    "timelineSet": "councils",
+    "title": "Council of Trent (1547-1563) - Justification, Merit, Sacrifice of the Mass",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-trent-1547-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1-pet-2-21-25",
+      "john-15-9-14",
+      "atonement-rom-3-21-26",
+      "atonement-heb-10-19-25",
+      "1-john-1-5-10"
+    ],
+    "citation": "The Racovian Catechism (first published in Polish, Rakow 1605; Latin 1609), Section V ch. 8, as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (1818), p. 305, displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1605,
+      "latest": null,
+      "note": "Packet date label: 1605 (wording 1680) (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "socinian-racovian-dissent-1605-1680",
+    "notes": "RACOVIAN DISCIPLINE: sortYear 1605 is first Polish publication only; displayed wording is the revised Amsterdam Latin text of 1680 in Rees's 1818 English and must never be dated or quoted as 1605 wording. Reused version-exact from the Salvation packet. Verification-pending. Primary-text flags: Version-exact to Rees 1818, translating the revised and enlarged Amsterdam Latin text of 1680 — not the 1605 Polish original and not the 1609 Latin; label must read 'Racovian Catechism (1605), Section V, ch. 8, as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (1818)' wherever shown; Milestone sort date is 1605 (first Polish publication), placing the node before the Remonstrance (1610) and Dort (1618-1619); the displayed wording itself dates to 1680/1818 and must never be dated 1605; Rees translated the latest authorized edition and did not catalogue all alterations from the first edition, so the excerpt cannot be attributed to the 1605 wording without separate collation; Sort 1605 / wording 1680 / Rees 1818 discipline: never date displayed wording 1605 Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1-pet-2-21-25, john-15-9-14, atonement-rom-3-21-26, atonement-heb-10-19-25, 1-john-1-5-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: example and sins-borne element contested between readings; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Peter 2:21-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-pet-2-21-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: greater-love element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 15:9-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-15-9-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: righteousness and forgiveness element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 3:21-26; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-rom-3-21-26"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: access and hold-fast element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 10:19-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-heb-10-19-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: cleansing and confession element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 1:5-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-john-1-5-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "The Racovian Catechism (first published in Polish, Rakow 1605; Latin 1609), Section V, ch. 8 (Of the Death of Christ), as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (London: Longman, Hurst, Rees, Orme and Brown, 1818), p. 305 (exact reuse of the Salvation packet text).",
+      "displayMode": "quote",
+      "edition": "The Racovian Catechism (first published in Polish, Rakow 1605; Latin 1609), Section V, ch. 8 (Of the Death of Christ), as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (London: Longman, Hurst, Rees, Orme and Brown, 1818), p. 305 (exact reuse of the Salvation packet text).",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1818 Rees translation public domain, translating the revised Amsterdam Latin text of 1680. Sort 1605 / wording 1680 / Rees 1818 discipline: the displayed wording must never be dated or quoted as 1605 wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Quote: Racovian Catechism Section V ch. 8 as revised 1680, trans. Rees 1818, reused version-exact from the Salvation packet.",
+      "text": "But to a free forgiveness nothing is more opposite than such a satisfaction as they contend for, and the payment of an equivalent price. For where a creditor is satisfied, either by the debtor himself, or by another person on the debtor's behalf, it cannot with truth be said of him that he freely forgives the debt."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Racovian Catechism, in its own confession, denied that Christ's death was a satisfaction or payment of an equivalent price, arguing in its own terms that free forgiveness and satisfied debt exclude each other, and confessed Christ's death instead within obedience, example, and confirmation of his teaching and resurrection hope, as Socinian literature states it. Satisfaction and substitution accounts answering it are stated at nodes 5, 6, and 9 from their own confessions, paired, with no referee. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Socinian / Racovian Dissent (1605; wording 1680) - Satisfaction Denied, Obedience and Example",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-socinian-racovian-dissent-1605-1680-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-3-14-17",
+      "1-john-2-1-2",
+      "atonement-mark-10-45",
+      "atonement-acts-20-28",
+      "atonement-titus-2-11-14",
+      "2-cor-5-14-21"
+    ],
+    "citation": "Remonstrance (1610), article 2; Canons of Dort (1618-1619), Second Head, cited by locus only. No excerpt pinned or proofread for display in this batch.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1610,
+      "latest": null,
+      "note": "Packet date label: 1610-1619 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "dort-remonstrance-extent-1610-1619",
+    "notes": "Paraphrase only: Dort/Remonstrance PD excerpts are upgrade candidates, none pinned/proofread here; the Salvation packet's Dort quote is First Head election, not extent, and is not reused as extent evidence. Shared-node dedupe candidate: Salvation. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Both extent accounts own texts, paired; no referee; Extent systems are C/D, never projected back onto passages Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-3-14-17, 1-john-2-1-2, atonement-mark-10-45, atonement-acts-20-28, atonement-titus-2-11-14, 2-cor-5-14-21.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: world loved, Son given element in extent argument; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 3:14-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-3-14-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: propitiation and whole-world element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 2:1-2; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-john-2-1-2"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: ransom for many element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Mark 10:45; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-mark-10-45"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: church obtained with his own blood element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 20:28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-acts-20-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: gave himself, purified people element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Titus 2:11-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-titus-2-11-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: one died for all, reconciliation element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 2 Corinthians 5:14-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "2-cor-5-14-21"
+      }
+    ],
+    "primaryText": {
+      "citation": "Remonstrance (1610) art. 2 and Canons of Dort (1618-1619) Second Head, cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Remonstrance (1610) art. 2 and Canons of Dort (1618-1619) Second Head, cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread for display in this batch; paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The Remonstrants confess Christ died for all, obtaining reconciliation and forgiveness for all, enjoyed by believers; Dort confesses the death's infinite worth and sufficiency for the whole world, with saving efficacy intended for and securing the elect.",
+      "text": "[Paraphrase in own words, not a quotation] The Remonstrants confess Christ died for all, obtaining reconciliation and forgiveness for all, enjoyed by believers; Dort confesses the death's infinite worth and sufficiency for the whole world, with saving efficacy intended for and securing the elect."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Remonstrants confessed, in their own article, that Christ died for all and every person, obtaining reconciliation and forgiveness for all, enjoyed in their terms by those who believe; the Synod of Dort answered, in its own canons, that Christ's death is of infinite worth and abundantly sufficient for the whole world, and that its saving efficacy was intended for and infallibly secures the elect in Dort's own terms. Both extent accounts are stated from their own texts, paired, with no referee, and neither is projected back as a passage's own claim. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Dort and the Remonstrance (1610-1619) - Extent: Definite Intent and Universal Provision",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-dort-remonstrance-extent-1610-1619-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "2-cor-5-21",
+      "atonement-rom-8-1-4",
+      "gal-3-10-14",
+      "isa-53-4-6",
+      "atonement-rom-8-31-39"
+    ],
+    "citation": "Westminster Confession of Faith, Chapter XI (full), CCEL text, displayed; Chapter VIII cited by locus only.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Packet date label: 1646 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "atonement-westminster-confession-1646",
+    "notes": "Displayed Chapter XI reused version-exact from the Salvation packet (CCEL text only; Schaff variant flag travels). Scripture proof-text apparatus is not part of the Confession and grounds no passage links. Shared-node dedupe candidate: Salvation. Verification-pending. Primary-text flags: Full Chapter XI, sections 1-6; section numbers retained; Edition disposition: displayed text is the CCEL text exactly and must be cited as that edition only; Schaff, Creeds of Christendom vol. III (1877), differs at XI.1 ('nor by imputing faith itself' for CCEL's 'not by imputing faith itself') and in capitalization and punctuation, and modern editions print 'anything' for 'any thing'; before publication either keep CCEL text with CCEL-only citation or re-transcribe from Schaff (1647 Edinburgh second edition, spelling and punctuation modernized) — do not mix editions, and do not assert the unverified 'all the elect' / 'the elect' variant; Scripture proof texts are not part of the confession and are not displayed; they ground no passage links; Proof-text apparatus grounds no passage links; Justification-as-applied fenced to Salvation Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 2-cor-5-21, atonement-rom-8-1-4, gal-3-10-14, isa-53-4-6, atonement-rom-8-31-39.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: made sin, righteousness element in imputation confession; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 2 Corinthians 5:21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "2-cor-5-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: no condemnation, sin condemned element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 8:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-rom-8-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: curse borne element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Galatians 3:10-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-10-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wounded, iniquity laid on him element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 53:4-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-53-4-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Son given, no separation element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 8:31-39; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-rom-8-31-39"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith, Chapter XI (full, sections 1-6), CCEL text, https://www.ccel.org/creeds/westminster.htm (exact reuse of the Salvation packet text; CCEL edition only, Schaff variant flag travels, editions never mixed).",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith, Chapter XI (full, sections 1-6), CCEL text, https://www.ccel.org/creeds/westminster.htm (exact reuse of the Salvation packet text; CCEL edition only, Schaff variant flag travels, editions never mixed).",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1646 confession text public domain; displayed text is version-exact to CCEL and verified character-identical to the Salvation packet, not letter-exact to every early printing. Scripture proof-text apparatus is not part of the Confession and grounds no passage links.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Quote: Westminster Confession Chapter XI full, CCEL text, reused version-exact from the Salvation packet; Chapter VIII summarised, not displayed.",
+      "text": "1. Those whom God effectually calleth, he also freely justifieth: not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous; not for any thing wrought in them, or done by them, but for Christ's sake alone; not by imputing faith itself, the act of believing, or any other evangelical obedience to them, as their righteousness, but by imputing the obedience and satisfaction of Christ unto them, they receiving and resting on him and his righteousness by faith; which faith they have not of themselves: it is the gift of God. 2. Faith, thus receiving and resting on Christ and his righteousness, is the alone instrument of justification; yet is it not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but worketh by love. 3. Christ, by his obedience and death, did fully discharge the debt of all those that are thus justified, and did make a proper, real, and full satisfaction to his Father's justice in their behalf. Yet, inasmuch as he was given by the Father for them, and his obedience and satisfaction accepted in their stead; and both freely, not for any thing in them, their justification is only of free grace; that both the exact justice and rich grace of God might be glorified in the justification of sinners. 4. God did, from all eternity, decree to justify all the elect; and Christ did, in the fullness of time, die for their sins, and rise again for their justification; nevertheless they are not justified until the Holy Spirit doth, in due time, actually apply Christ unto them. 5. God doth continue to forgive the sins of those that are justified: and, although they can never fall from the state of justification, yet they may by their sins fall under God's Fatherly displeasure, and not have the light of his countenance restored unto them until they humble themselves, confess their sins, beg pardon, and renew their faith and repentance. 6. The justification of believers under the Old Testament was, in all these respects, one and the same with the justification of believers under the New Testament."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Westminster confessed, in its own chapter, that the justified are pardoned and accounted righteous by imputing Christ's obedience and satisfaction to them, that Christ by his obedience and death fully discharged the debt of those justified and made proper, real, and full satisfaction to his Father's justice in the Confession's own terms, and that this is only of free grace; Chapter VIII ordered the mediator's offices in its own terms (summarised). Arminian, Socinian, and Roman Catholic accounts are stated at nodes 6, 7, and 10 from their own literature, paired, with no referee. Justification-as-applied stays fenced to Salvation. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession (1646) - Satisfaction, Imputation, Justification",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-atonement-westminster-confession-1646-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-3-14-17",
+      "1-john-2-1-2",
+      "rom-5-6-8",
+      "1-john-4-9-10",
+      "atonement-heb-10-19-25"
+    ],
+    "citation": "John Wesley, Free Grace (1740) and standard sermons; Arminian Articles of Religion cited by locus only. No excerpt pinned or proofread for display in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1740,
+      "latest": 1791,
+      "note": "Packet date label: 1740-1791 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "wesleyan-arminian-formulation-1738-1791",
+    "notes": "SortYear 1740 anchors Free Grace (preached at Bristol 1740 per the Jackson heading) and the standard sermons; latest 1791 is Wesley's death. Paraphrase only: Wesley PD excerpts are upgrade candidates, none pinned/proofread here. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; SortYear 1738 is Aldersgate sort anchor only, preceding Free Grace (1740); Paired with Dort/Westminster own texts; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-3-14-17, 1-john-2-1-2, rom-5-6-8, 1-john-4-9-10, atonement-heb-10-19-25.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: world loved element in universal-provision preaching; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 3:14-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-3-14-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: whole-world propitiation element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 2:1-2; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-john-2-1-2"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Christ dying for the ungodly element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 5:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-5-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Son sent, love shown element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 John 4:9-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-john-4-9-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: bold access element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 10:19-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-heb-10-19-25"
+      }
+    ],
+    "primaryText": {
+      "citation": "Wesley, Free Grace (1740) and standard sermons; Arminian articles cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Wesley, Free Grace (1740) and standard sermons; Arminian articles cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread for display in this batch; paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Wesley preaches universal provision in Christ's death, prevenient grace enabling response, and justification by faith without merit; Arminian confessions state universal provision and conditional election in their own articles.",
+      "text": "[Paraphrase in own words, not a quotation] Wesley preaches universal provision in Christ's death, prevenient grace enabling response, and justification by faith without merit; Arminian confessions state universal provision and conditional election in their own articles."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Wesley preached, in his own sermons, a universal provision in Christ's death for all, prevenient grace enabling response, and justification by faith without merit, in his own terms, against particular-redemption preaching as he understood it; Arminian confessions likewise stated universal provision and conditional election in their own articles. Dort and Westminster accounts are stated at nodes 8 and 9 from their own texts, paired, with no referee. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Wesleyan / Arminian Formulation (18th c.) - Universal Provision, Prevenient Grace",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-wesleyan-arminian-formulation-1738-1791-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "atonement-rom-3-21-26",
+      "1-pet-2-21-25",
+      "john-15-9-14",
+      "2-cor-5-14-21",
+      "isa-53-10-12"
+    ],
+    "citation": "Nathaniel William Taylor, Concio ad Clerum (1828); Charles Finney, Lectures on Systematic Theology (1846-1847); Horace Bushnell, The Vicarious Sacrifice (1866), cited by locus only. No excerpt pinned or proofread for display in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1828,
+      "latest": 1899,
+      "note": "Packet date label: 1828-1899 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "nineteenth-century-governmental-example-revivals-1828-1899",
+    "notes": "SortYear 1828 anchors Taylor's Concio ad Clerum as the earliest named formulation in the node; scope label remains 1800s. Paraphrase only: PD excerpts are upgrade candidates, none pinned/proofread here. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Governmental/example labels are dated C/D formulations; Paired with satisfaction/penal own literature; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): atonement-rom-3-21-26, 1-pet-2-21-25, john-15-9-14, 2-cor-5-14-21, isa-53-10-12.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: righteousness shown, just and justifier element in governmental argument; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 3:21-26; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-rom-3-21-26"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: example element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Peter 2:21-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-pet-2-21-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: greater-love element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 15:9-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-15-9-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: love constraining, reconciliation element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 2 Corinthians 5:14-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "2-cor-5-14-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: guilt-offering element contested between accounts; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 53:10-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-53-10-12"
+      }
+    ],
+    "primaryText": {
+      "citation": "Taylor (1828), Finney (1846-1847), Bushnell (1866), cited by locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Taylor (1828), Finney (1846-1847), Bushnell (1866), cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread for display in this batch; paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Governmental writers hold Christ's suffering upholds God's moral government so pardon can be offered without exact penal equivalence in their terms; example writers hold the cross chiefly manifests divine love transforming beholders.",
+      "text": "[Paraphrase in own words, not a quotation] Governmental writers hold Christ's suffering upholds God's moral government so pardon can be offered without exact penal equivalence in their terms; example writers hold the cross chiefly manifests divine love transforming beholders."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) New Haven and Finneyite writers argued, in their own literature, a governmental account in which Christ's suffering upholds God's moral government and rectoral justice so pardon can be offered without, in their terms, exact penal equivalence; Bushnell and liberal example writers argued, in their own literature, that the cross chiefly manifests divine love and moral power transforming beholders. Penal and satisfaction accounts answering both are stated at nodes 5 and 9 and in their own later literature, paired, with no referee; governmental and example labels are dated formulations, never projected back. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Nineteenth-Century Moral-Government and Example Revivals (1800s)",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-nineteenth-century-governmental-example-revivals-1828-1899-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-53-4-6",
+      "gal-3-10-14",
+      "atonement-1-cor-15-3-4",
+      "1-pet-3-18",
+      "atonement-john-1-29"
+    ],
+    "citation": "The Fundamentals (1910-1915); J. Gresham Machen, Christianity and Liberalism (1923), cited by locus only. Summary-only: no excerpt pinned/proofread for display; wider literature diffuse and in part in copyright.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1910,
+      "latest": 1939,
+      "note": "Packet date label: 1910s-1930s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-controversy-1910-1939",
+    "notes": "Summary-only: pre-1929 items are public domain but no excerpt was pinned/proofread in this batch, and the wider fundamentalist, modernist, and mediating literature is diffuse and in part in copyright. SortYear 1910 anchors The Fundamentals. Shared-node dedupe candidate: Scripture. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Pre-1929 items public domain but no excerpt pinned; wider literature summary-only; Paired dissent own-literature terms; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-53-4-6, gal-3-10-14, atonement-1-cor-15-3-4, 1-pet-3-18, atonement-john-1-29.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wounded and iniquity element in substitution argument; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 53:4-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-53-4-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: curse element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Galatians 3:10-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-3-10-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: died for sins element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 15:3-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-1-cor-15-3-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: righteous for unrighteous element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Peter 3:18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-pet-3-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Lamb taking away sin element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 1:29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-john-1-29"
+      }
+    ],
+    "primaryText": {
+      "citation": "The Fundamentals (1910-1915) and Machen, Christianity and Liberalism (1923), cited by locus only. No edition pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "The Fundamentals (1910-1915) and Machen, Christianity and Liberalism (1923), cited by locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: The Fundamentals and Machen (1923) are public domain by publication date, but no excerpt was pinned and proofread in this batch, and the wider fundamentalist, modernist, and mediating literature is diffuse and in part in copyright; summary-only in own-literature terms, paired and never adjudicated.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: substitution as boundary marker and modernist example accounts stated in the milestone summary from each side's own literature, with opponents' labels reported, never adopted.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In their own literature, fundamentalist writers made substitutionary death a boundary marker of historic Christianity against modernist accounts they described as reducing the cross to example or moral influence; modernist and liberal writers, in their own literature, described their accounts as recovering the cross's moral and spiritual power from what they called crude transactional theories; Machen argued, in his own terms, that liberalism was a different religion from historic Christianity. Each side's labels for the other are reported, never adopted, paired, with no referee. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist Controversy (1910s-1930s) - Substitution as Boundary",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-controversy-1910-1939-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "col-2-13-15",
+      "heb-2-14-15",
+      "1-cor-15-54-57",
+      "atonement-matt-12-28-29",
+      "gen-3-14-15",
+      "atonement-rev-5-6-10"
+    ],
+    "citation": "Gustaf Aulén, Christus Victor (Swedish 1930; English 1931), cited by locus only. Summary-only: in copyright, no text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1931,
+      "latest": 2026,
+      "note": "Packet date label: 1931- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "aulen-christus-victor-revival-1931",
+    "notes": "Summary-only by task/scope. Latest 2026 is as-of-writing reception, not an end date. Fathers-node dedupe: Aulén fathers entry and this node are one formulation, doctrine-specific elements. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Christus Victor as named theory is a modern formulation, never a patristic label; Paired with satisfaction/penal readings; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): col-2-13-15, heb-2-14-15, 1-cor-15-54-57, atonement-matt-12-28-29, gen-3-14-15, atonement-rev-5-6-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: rulers disarmed, triumph element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Colossians 2:13-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-2-13-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: death's holder destroyed element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Hebrews 2:14-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-2-14-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: death swallowed, victory element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 15:54-57; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-54-57"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: strong man bound element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 12:28-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-matt-12-28-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: serpent and offspring element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Genesis 3:14-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-14-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lamb slain, people ransomed element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Revelation 5:6-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-rev-5-6-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Aulen, Christus Victor (Swedish 1930; English 1931), cited by locus only.",
+      "displayMode": "summary-only",
+      "edition": "Aulen, Christus Victor (Swedish 1930; English 1931), cited by locus only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: work in copyright.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Aulen's Christus Victor classification and its critics stated in the milestone summary from own literature, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Aulen argued, in his own literature, that the classic or dramatic view of the atonement as Christ's victory over sin, death, and the devil was the dominant patristic account, displaced in the West by satisfaction and later subjective accounts in his classification; critics in their own literature contested the classification, the patristic dominance claim, and the separation of victory from substitution, while satisfaction and penal writers stated their accounts from their own literature. Christus Victor as a named theory is a modern formulation, never a patristic label, paired with no referee. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Aulén and the Christus Victor Revival (1931- ) - Victory Model Named, Patristic Claim Contested",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-aulen-christus-victor-revival-1931-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "atonement-eph-2-11-22",
+      "col-1-19-22",
+      "rom-5-9-11",
+      "matt-27-45-54",
+      "isa-53-4-6",
+      "1-pet-2-21-25",
+      "exod-12-1-13"
+    ],
+    "citation": "Liberation, feminist, and penal-substitution literature from the 1960s onward, cited by tradition and locus only in the summary. Summary-only: in copyright, no text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1960,
+      "latest": 2026,
+      "note": "Packet date label: 1960s- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-contested-classifications-1960s",
+    "notes": "Summary-only by task/scope. Split ruling flagged: liberation/feminist and penal-debate as separate nodes only on coordinator/Yonatan ruling; held as one node per scope default. Latest 2026 is as-of-writing reception. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Own-literature descriptions only; no referee; Split ruling flagged for coordinator: liberation/feminist vs penal-debate separate nodes only if ruled Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): atonement-eph-2-11-22, col-1-19-22, rom-5-9-11, matt-27-45-54, isa-53-4-6, 1-pet-2-21-25, exod-12-1-13.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dividing wall broken, peace element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Ephesians 2:11-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "atonement-eph-2-11-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: peace by blood of cross element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Colossians 1:19-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-1-19-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wrath and reconciliation element in penal debate; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 5:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-5-9-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: forsakeness element in suffering debates; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 27:45-54; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-27-45-54"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wounded servant element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 53:4-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-53-4-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: suffering example element contested in feminist literature; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Peter 2:21-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-pet-2-21-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Passover deliverance element in liberation reading; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Exodus 12:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-12-1-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern liberation, feminist, and penal-substitution literature cited by tradition/locus only.",
+      "displayMode": "summary-only",
+      "edition": "Modern liberation, feminist, and penal-substitution literature cited by tradition/locus only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: works in copyright.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: liberation, feminist, and penal-substitution debates stated in the milestone summary, each from its own literature, never adjudicated.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Liberation theologians argued, in their own literature, that the cross must be read with God's solidarity with the oppressed and liberation from structural sin, contesting accounts they described as purely individual and otherworldly; feminist theologians argued, in their own literature, that some sacrificial and submission language has functioned to sanctify suffering and, in divine-abuse critiques, to portray a Father requiring a Son's suffering, while other feminist and evangelical writers answered in their own literature distinguishing the cross from abuse and defending substitution; penal-substitution defenders and critics likewise stated, in their own literature, whether wrath, justice, and love cohere in a penal account or require its revision or rejection. Every position is described from its own literature, paired, never adjudicated, and no classification here reclassifies a passage. Structural honesty: no ecumenical council defined an atonement mechanism or canonised one model; this node records confession, controversy, or formulation, not a conciliar definition of how Christ's death saves.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications (1960s- ) - Liberation, Feminist, and Penal Debates",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-contested-classifications-1960s-001"
+    ]
+  }
+]

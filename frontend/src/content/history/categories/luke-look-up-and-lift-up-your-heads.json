@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, Luke-Acts unity, and synoptic relations are not settled. The text does not name its author; tradition identifies the writer as Luke the Evangelist, a doctor who travelled with Paul, and the same author is presented for Luke and Acts as a two-volume work. The Wikipedia article reports most critical scholars maintaining the author was a travelling companion of Paul, others citing differences with the Pauline epistles, Luke using Mark with the two-source hypothesis also positing Q, a growing number contending Luke used Matthew instead, and the most common dating around AD 80-90, with a number of recent scholars supporting a second-century date and arguments against late dating also reported. Whether the Jerusalem-destruction sayings in this range were written before or after 70 CE is part of that dating debate and is not settled here. No author, calendar date, unity conclusion, or direction of dependence is asserted; the date remains unknown.",
+      "evidence": "The King James text of this passage and the related King James wordings quoted alongside this passage; Wikipedia's positions are attributed in the claim.",
+      "id": "clm-luke-15-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Teaching the people in the temple and preaching the gospel, Jesus is confronted by chief priests, scribes, and elders asking by what authority he does these things and who gave it; his counter-question, whether John's baptism was from heaven or of men, leaves them reasoning about belief and stoning until they answer that they cannot tell, and he refuses to tell his authority. Ellicott notes the gospel verb as characteristic of Luke and Paul and the stoning fear as vivid Jerusalem colour; Henry reads reputation and secular interest silencing plain knowledge. What authority is claimed, and how the refusal relates to the temple action before it, are debated and not settled.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses.",
+      "id": "clm-luke-15-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A man plants a vineyard, lets it to husbandmen, and goes into a far country for a long time; three servants are beaten, shamefully treated, and wounded and cast out, the beloved son is sent with \"it may be they will reverence him\", the husbandmen kill the heir outside the vineyard to seize the inheritance, and the lord will come, destroy the husbandmen, and give the vineyard to others, to which hearers answer, \"God forbid.\" Ellicott states the better manuscripts omit \"when they see him\" in 20:13, reads the doubt and the long time as peculiar to Luke, and takes the form as an orally repeated version rather than derivation from Matthew or Mark; Henry reads the Jewish nation persecuting prophets and Christ, with privileges taken and ruin following. Who husbandmen, servants, son, and others denote, and how the parable maps beyond its telling, are debated; Isaiah's vineyard song does not settle the mapping.",
+      "evidence": "The King James text of this passage; variant site and readings from Ellicott and Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-15-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Beholding them, Jesus asks what is written: \"The stone which the builders rejected, the same is become the head of the corner\"; whoever falls on that stone is broken, and on whomsoever it falls it grinds him to powder; chief priests and scribes seek to lay hands on him that hour, fearing the people, perceiving the parable was spoken against them. Ellicott states the stone verse stands in all manuscripts of Luke though omitted by many of the best in Matthew, and reads beholding as a fixed gaze; Henry reads the stone exalted as corner and persecutors ground under sorer condemnation. The psalm's original referent and the stone saying's scope are debated and not settled by the citation.",
+      "evidence": "The King James text of this passage; variant site and readings from Ellicott and Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-15-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Spies feigning themselves just men watch to take hold of his words and deliver him to the power and authority of the governor; flattering him as teaching the way of God truly without accepting persons, they ask whether it is lawful to give tribute unto Caesar, and on the penny's image and superscription hear, \"Render therefore unto Caesar the things which be Caesar's, and unto God the things which be God's\", so they cannot take hold of his words, marvel, and hold their peace. Ellicott notes Luke's less definite parties and more explicit aim of accusation before Pilate, with Herodians unnamed; Henry reads civil submission to Caesar's coin and sacred things reserved to God alone. What belongs to each side of the rendering, and how far the saying governs later tax and allegiance questions, are debated and not settled.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-15-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Certain Sadducees, who deny any resurrection, cite Moses on a brother raising seed to a childless dead brother, set seven brethren who each take the wife and die childless, the woman last dying also, and ask whose wife she is in the resurrection, for seven had her to wife. Ellicott notes the three reports are almost identical; Henry reads corrupt denial of resurrection, future state, and recompense perplexing itself with difficulties. The case is carried as presented.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses.",
+      "id": "clm-luke-15-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The children of this world marry and are given in marriage, but those accounted worthy to obtain that world and the resurrection from the dead neither marry nor are given in marriage, neither can they die any more, for they are equal unto the angels and are children of God, being children of the resurrection; Moses at the bush calls the Lord the God of Abraham, Isaac, and Jacob, for he is not a God of the dead but of the living, for all live unto him. Ellicott reads this world and that world as age rather than place, the neither-marry-nor-die pairing and equal-unto-angels wording as peculiar to Luke, and all live unto him as Luke's addition; Henry reads no marriage, no death, and angelic equality as the blessed resurrection state, with Abraham living to God though his body lay in Machpelah. How the argument from the bush proves resurrection, and what equal unto the angels claims, are debated and not settled; Exodus does not settle its own referent by this use.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-15-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Certain scribes answer, \"Master, thou hast well said\", and after that they dare not ask any question; Jesus then asks how they say Christ is David's son when David in the Psalms says, \"The LORD said unto my Lord, Sit thou on my right hand\" and \"Till I make thine enemies thy footstool\", so David calls him Lord, how is he then his son? Ellicott reads the commendation from better Pharisees welcoming the resurrection defence, notes the absence here of the great-commandment question found in Matthew and Mark, and takes the David question without their preliminary form; Henry resolves sonship and lordship by manhood and Godhead. The psalm's original referent, and how son and Lord relate, are debated and not settled.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-15-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the audience of all the people Jesus tells his disciples to beware of scribes who desire long robes, greetings in markets, highest seats in synagogues, and chief rooms at feasts, who devour widows' houses and for a shew make long prayers, and who shall receive greater damnation. Ellicott notes the warning follows Mark almost verbatim; Henry reads pride, covetousness toward widows, and prayer as pretence drawing more abundant judgment.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses.",
+      "id": "clm-luke-15-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Looking up, Jesus sees rich men casting gifts into the treasury and a poor widow casting in two mites, and says she has cast in more than they all, for they gave of abundance and she of penury cast in all the living she had. Ellicott notes that Luke's word for the widow's poverty differs from Mark's and presents her as needy and working for a scanty living rather than a beggar, and that the better manuscripts omit the closing words about the offerings of God; Henry reads charity weighed by proportion and manner, the widow unblamed for liberality and dependence, set against scribes who devoured widows' houses; Mark's widow with two mites making a farthing stands beside the telling. The manuscript omission at the close and the precise force of Luke's word for the widow's poverty remain debated rather than settled.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-15-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As some speak of the temple adorned with goodly stones and gifts, Jesus says days will come when there shall not be left one stone upon another that shall not be thrown down, and they ask when these things shall be and what sign there will be when they shall come to pass. Henry reads contempt for external glory, desolation shortly with some living to see it, and a spiritual temple flourishing as the stones fall; Matthew's not one stone upon another and Luke's own earlier stone saying over the city stand beside it. How the saying relates to Jerusalem's destruction in 70 CE, and whether it was spoken before or written after that event, are debated and not settled; no date is asserted from it.",
+      "evidence": "The King James text of this passage; reading from Henry on these verses; the related King James wordings are quoted alongside this passage.",
+      "id": "clm-luke-15-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Take heed not to be deceived by many coming in his name saying \"I am Christ\" and \"the time draweth near\"; wars and commotions must first come but the end is not by and by; nation rises against nation and kingdom against kingdom, with great earthquakes in divers places, famines, pestilences, fearful sights, and great signs from heaven. Ellicott notes that the saying is literally a bare claim to be he, with the season said to have come near, and that the better manuscripts omit the closing words of the warning not to follow; Barnes reads commotions as insurrections and refers readers for fearful sights to his notes on the parallel accounts; Henry reads false Christs as would-be deliverers from Rome, wars of factions and Romans, and earthquakes, famines, and pestilences as war's effects, with worse behind. Which events, if any, each sign maps to, and over what horizon, are debated and not settled.",
+      "evidence": "The King James text of this passage; readings from Ellicott, Barnes, and Henry on these verses.",
+      "id": "clm-luke-15-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Before all these, hands will be laid on the disciples, delivering them to synagogues and prisons and before kings and rulers for his name's sake, turning to a testimony; they are to settle in their hearts not to meditate beforehand what to answer, for a mouth and wisdom will be given that adversaries cannot gainsay or resist; betrayal by parents, brethren, kinsfolks, and friends follows, some put to death, hatred of all men for his name's sake, yet not a hair of the head shall perish, and in patience they possess their souls. Barnes reads the hair saying as proverbial, no essential injury, strikingly fulfilled in Christians escaping the Jerusalem calamities to Pella in his account, and patience as perseverance preserving life; Henry reads persecution as first sign of ruin, testimony before rulers, and hair numbered under God's cognizance with recompense beyond death. How some put to death and no hair perishing stand together, and how far the Pella flight explains the saying, are debated and not settled.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses.",
+      "id": "clm-luke-15-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When Jerusalem is seen compassed with armies, its desolation is nigh; those in Judaea flee to the mountains, those in the midst depart out, those in the countries do not enter; these are days of vengeance, that all things written may be fulfilled, woe to those with child and giving suck, great distress in the land and wrath upon this people; they fall by the edge of the sword, are led captive into all nations, and Jerusalem is trodden down of the Gentiles until the times of the Gentiles are fulfilled. Barnes attributes siege numbers of 1,100,000 perished and above 90,000 captive, reads Daniel as particularly foretelling the destruction, and canvasses times of the Gentiles as Roman dominion, end of the world, millennium, and return, settling on complete destruction by Roman Gentiles with desolation continuing for an unspecified allotted time; Henry reads Roman armies, flight, vengeance fulfilling prophets, above 1,100,000 computed fallen, captivity into all nations, and reports Hammond's and Whitby's differing times-of-the-Gentiles schemes. Where Matthew and Mark place the abomination of desolation spoken of by Daniel, Luke places armies compassing Jerusalem; Ellicott reads Luke's wording as possibly a more intelligible equivalent for Gentile readers that may still not exhaust the darker phrase in the other accounts. Identification, numbers, horizon, and the times' terminus are debated; Daniel's original referent is not settled, and the relation to 70 CE does not settle the gospel's date.",
+      "evidence": "The King James text of this passage; readings and attributed numbers from Ellicott, Barnes, and Henry on these verses; the related King James wordings are quoted alongside this passage.",
+      "id": "clm-luke-15-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Signs in sun, moon, and stars follow, distress of nations with perplexity, sea and waves roaring, men's hearts failing for fear of things coming on the earth, powers of heaven shaken; then the Son of man is seen coming in a cloud with power and great glory, and when these things begin, look up and lift up your heads, for redemption draws nigh. Barnes reads earth perhaps as the land, sea and waves as image of distress rather than literal sea, hearts failing under terror, and redemption nigh as the kingdom signally built up as Jewish policy ends; Henry reads prodigies and storms beyond nature, Jewish policy dissolved, cosmic language figurative now and literal at the end in his scheme, the coming in cloud as Christ's judgment act in Jerusalem's destruction and earnest of a second coming, and lifted heads as besieged faith looking heavenward. Horizon, imagery, and redemption's referent are debated; Daniel's Son of man and Isaiah's darkened sun and moon do not settle their original referents here.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses; the related King James wordings are quoted alongside this passage.",
+      "id": "clm-luke-15-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The fig tree and all trees shooting forth show summer nigh, and likewise these things coming to pass show the kingdom of God nigh at hand; \"Verily I say unto you, This generation shall not pass away, till all be fulfilled\"; heaven and earth shall pass away, but the words shall not pass away. Henry reads signs in chain like seasons, the generation as some then alive who would see the destruction, and the words as sure and irreversible; Matthew's this generation saying stands beside it. What generation and all denote, and over what horizon all is fulfilled, are debated and not settled.",
+      "evidence": "The King James text of this passage; reading from Henry on these verses; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-15-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Take heed lest hearts be overcharged with surfeiting, drunkenness, and cares of this life, so that day comes unawares as a snare on all dwelling on the face of the whole earth; watch and pray always to be accounted worthy to escape all these things and to stand before the Son of man. Barnes reads overcharged hearts under continual expectation, surfeiting as excessive eating and drinking, the snare as sudden calamity in Judaea, and standing before the Son of man as approbation when calamities represent his coming to judge Jerusalem, perhaps with the day of judgment also in view; Henry reads security and sensuality warned, worthiness by grace, and watching and praying as guard and communion.",
+      "evidence": "The King James text of this passage; readings from Barnes and Henry on these verses.",
+      "id": "clm-luke-15-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the daytime Jesus teaches in the temple, at night he goes out and abides in the mount called Olives, and all the people come early in the morning to him in the temple to hear him. Henry reads indefatigable temple teaching, nights on Olives at a friend's house or in private devotion, and early hearers forward to hear; Ellicott reads the night word as lodging rather than residing in a room and conjectures nights spent in the open. The presented pattern is carried with those commentators' glosses, not as settled detail about where each night was spent.",
+      "evidence": "The King James text of this passage; readings from Ellicott and Henry on these verses.",
+      "id": "clm-luke-15-018"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: a church tradition first recorded by Irenaeus identifies the author with the Luke named as Paul's companion, early attestation is reported as possible in Ignatius and as argued for the Didache, the Second Epistle of Clement, and the Gospel of Thomas, and Marcion in the second century used a gospel very similar to but shorter than canonical Luke. This reception does not settle authorship, dating, Luke-Acts unity, or synoptic dependence.",
+      "evidence": "Positions from Wikipedia's Gospel of Luke article are attributed in the claim.",
+      "id": "clm-luke-15-019"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The exact identity of the some who spoke of the temple's goodly stones and gifts, and of the they who asked when and what sign, is not established here; speakers and questioners are carried as presented.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-15-020"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 1,
+      "id": "conn-luke-15-001",
+      "note": "Isaiah 5:1 reads, \"Now will I sing to my wellbeloved a song of my beloved touching his vineyard\". A beloved's vineyard song stands behind the husbandmen parable in Luke 20:9-16; direct invocation and Isaiah's referent are debated, not settled here.",
+      "startChapter": 5,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 118,
+      "endVerse": 22,
+      "id": "conn-luke-15-002",
+      "note": "Psalms 118:22 reads, \"The stone which the builders refused is become the head stone of the corner\". Luke 20:17 cites the rejected stone become head of the corner against the leaders; the psalm's original referent is not settled by the citation.",
+      "startChapter": 118,
+      "startVerse": 22,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 17,
+      "id": "conn-luke-15-003",
+      "note": "Mark 12:17 reads, \"Render to Caesar the things that are Caesar's, and to God the things that are God's\". The tribute answer parallels Luke 20:25 closely; dependence is not settled.",
+      "startChapter": 12,
+      "startVerse": 17,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 6,
+      "id": "conn-luke-15-004",
+      "note": "Exodus 3:6 reads, \"I am the God of thy father, the God of Abraham, the God of Isaac, and the God of Jacob\". Luke 20:37 argues resurrection from Moses at the bush; how the naming proves the dead raised is debated.",
+      "startChapter": 3,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 110,
+      "endVerse": 1,
+      "id": "conn-luke-15-005",
+      "note": "Psalms 110:1 reads, \"The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool\". Luke 20:42-44 asks how David's son is David's Lord; the psalm's original referent is not settled here.",
+      "startChapter": 110,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 42,
+      "id": "conn-luke-15-006",
+      "note": "Mark 12:42 reads, \"there came a certain poor widow, and she threw in two mites, which make a farthing\". The widow's two mites parallel Luke 21:2; dependence is not settled.",
+      "startChapter": 12,
+      "startVerse": 42,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 2,
+      "id": "conn-luke-15-007",
+      "note": "Matthew 24:2 reads, \"There shall not be left here one stone upon another, that shall not be thrown down\". The temple-stones saying parallels Luke 21:6; horizon and relation to 70 CE are debated.",
+      "startChapter": 24,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 44,
+      "id": "conn-luke-15-008",
+      "note": "Luke 19:44 reads, \"they shall not leave in thee one stone upon another; because thou knewest not the time of thy visitation\". The earlier lament over the city and the temple saying in Luke 21:6 share stone-upon-stone wording; how the two sayings relate is debated.",
+      "startChapter": 19,
+      "startVerse": 44,
+      "type": "thematic"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 14,
+      "id": "conn-luke-15-009",
+      "note": "Mark 13:14 reads, \"when ye shall see the abomination of desolation, spoken of by Daniel the prophet, standing where it ought not\". Where Mark places the abomination, Luke 21:20 places Jerusalem compassed with armies; identification is debated, not merged.",
+      "startChapter": 13,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 15,
+      "id": "conn-luke-15-010",
+      "note": "Matthew 24:15 reads, \"When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place\". Luke 21:20-21 answers with armies and flight without the abomination phrase; relation is debated.",
+      "startChapter": 24,
+      "startVerse": 15,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 10,
+      "id": "conn-luke-15-011",
+      "note": "Isaiah 13:10 reads, \"the sun shall be darkened in his going forth, and the moon shall not cause her light to shine\". Darkened sun and moon stand beside signs in sun, moon, and stars in Luke 21:25; figurative or final horizon is debated.",
+      "startChapter": 13,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 13,
+      "id": "conn-luke-15-012",
+      "note": "Daniel 7:13 reads, \"one like the Son of man came with the clouds of heaven, and came to the Ancient of days\". Luke 21:27 sees the Son of man coming in a cloud with power and great glory; Daniel's original referent is not settled here.",
+      "startChapter": 7,
+      "startVerse": 13,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 34,
+      "id": "conn-luke-15-013",
+      "note": "Matthew 24:34 reads, \"This generation shall not pass, till all these things be fulfilled\". The generation saying parallels Luke 21:32; what generation and all denote is debated.",
+      "startChapter": 24,
+      "startVerse": 34,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 20:1–21:38",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 21,
+    "endVerse": 38,
+    "startChapter": 20,
+    "startVerse": 1
+  },
+  "id": "category-luke-look-up-and-lift-up-your-heads",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 21,
+    "endVerse": 38,
+    "startChapter": 20,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK15 (narrativeOrder 342) built from dossier 15_look-up-and-lift-up-your-heads.md. 20 claims (0 established / 4 probable / 14 debated / 1 unknown / 1 traditional), 13 connection objects from 13 rows under exact-target splitting (2 probable, 11 debated preserved), coverage Luke 20:1-21:38 (85 verses). primaryScripture Luke 20:1-21:38 is the full range; fullRange 20:1-21:38. Sources 5, appendix-cited only, in first-citation order; Barnes, Ellicott, and Henry chapter keys for Luke 20 and Luke 21 each fold to the one registry entry per commentator. The other-book King James key (19 appendix sites) stripped with no registry citation; prose already naming Isaiah, the psalm, Mark, Daniel, or Matthew, or Luke-only (including the earlier lament in Luke 19), at 18 sites, descriptive attribution inserted at 1 site (Moses at the bush in Exodus). Authorship, dating, Luke–Acts unity, and synoptic relations, authority and John's baptism, the husbandmen and rejected stone, tribute to Caesar, resurrection and Moses at the bush, David's son and David's Lord, the widow's two mites and closing words, temple stones, wars and commotions, persecution before kings, Jerusalem compassed with armies and times of the Gentiles, signs in sun, moon, and stars, and fig tree, generation, and words not passing away preserved debated, never settled; the identity of the some who spoke of the temple stones held unknown, author reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-ellicott-commentary-luke",
+    "source-henry-commentary-luke",
+    "source-barnes-notes-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "published",
+  "title": "Look Up, and Lift Up Your Heads",
+  "topics": []
+}

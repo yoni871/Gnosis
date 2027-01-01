@@ -1,5 +1,6 @@
 const path = require('node:path');
 const { isIP } = require('node:net');
+const { secureConnectionConfig } = require('../../src/db/tlsOptions');
 
 function safeError(message) {
     const error = new Error(message);
@@ -68,8 +69,24 @@ function connectionFor(target, env = process.env, project) {
             !/^gnosis_migration_test_[a-f0-9]{16}$/.test(url.pathname.slice(1))) {
             throw safeError('Tests require an isolated loopback database with a generated test name and no URL options.');
         }
-    } else if (host.includes('-pooler') || url.searchParams.get('sslmode') !== 'verify-full') {
-        throw safeError('Production migrations require a direct connection and sslmode=verify-full.');
+    } else {
+        if (host.includes('-pooler')) {
+            throw safeError('Production migrations require a direct connection and sslmode=verify-full.');
+        }
+        // Shared TLS policy: duplicate/override/trust-anchor
+        // parameters are refused (a first-value sslmode check is a
+        // bypass — pg acts on the last duplicate), and the runner
+        // receives explicit fields, never the original string.
+        let config;
+        try {
+            config = secureConnectionConfig(value);
+        } catch {
+            throw safeError('Production migrations require a direct connection and sslmode=verify-full with no duplicate or override connection parameters.');
+        }
+        if (url.searchParams.get('sslmode') !== 'verify-full') {
+            throw safeError('Production migrations require a direct connection and sslmode=verify-full.');
+        }
+        return config;
     }
     return { connectionString: value };
 }

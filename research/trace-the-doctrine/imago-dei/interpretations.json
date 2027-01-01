@@ -1,0 +1,1210 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies V.6, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103506.htm",
+    "explanation": "(C) Irenaeus distinguishes image and similitude: the whole human being, soul receiving the Spirit united to flesh moulded after God's image, is the perfect human made in image and likeness; without the Spirit a person retains the image in formation but lacks the similitude. Salvation/recapitulation is of the whole nature, body and soul together.",
+    "historicalContext": "c. AD 180-200",
+    "id": "imago-dei-fathers-irenaeus",
+    "notes": "FLAG: Greek original largely lost; ANF English from Latin version — transmission flag. Bracketed words are the edition's. Date circa. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-26-28, rom-8-29.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies V.6, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103506.htm",
+      "language": "English",
+      "location": "Against Heresies V.6.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "possessing indeed the image [of God] in his formation (in plasmate), but not receiving the similitude through the Spirit",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Image retained in formation, likeness received through the Spirit (I1/I5/I8). (D) Later image/likeness systems and model taxonomies must not be projected back. Checked locus cites no frozen-80 verse explicitly; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-26-28",
+        "rom-8-29"
+      ],
+      "dateLabel": "c. AD 180-200",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image/likeness formation element, no verse citation in checked locus",
+          "evidenceLocator": "AH V.6.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "conformed to the Son element thematic",
+          "evidenceLocator": "AH V.6.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-8-29",
+          "reference": "Romans 8:29"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": "Clement of Alexandria, Stromata II.22, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/02102.htm",
+    "explanation": "(C) Discussing Plato on assimilation to God, Clement reports that some Christian writers understood the image as received at creation and the likeness as received afterwards at perfection, likeness being justice and holiness with wisdom; the end is assimilation to God as far as possible and restoration to adoption through the Son.",
+    "historicalContext": "c. AD 190-215",
+    "id": "imago-dei-fathers-clement-of-alexandria",
+    "notes": "FLAG: quote is Clement reporting 'some of our writers' — attribution inside the locus, not a bare Clement assertion. Stromata dating circa; Book VIII fragmentary (not used). Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-26-28, 2-pet-1-3-4.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Clement of Alexandria, Stromata II.22, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/02102.htm",
+      "language": "English",
+      "location": "Stromata II.22",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "man straightway on his creation received what is “according to the image,” but that what is according “to the likeness” he will receive afterwards on his perfection",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Image at creation, likeness at perfection, assimilation element (I1/I8/I10). (D) Deification/assimilation systems in later form must not be projected back. Checked locus gives no explicit frozen-80 verse citation for the image element; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-26-28",
+        "2-pet-1-3-4"
+      ],
+      "dateLabel": "c. AD 190-215",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image/likeness at creation element, no explicit verse citation in checked locus",
+          "evidenceLocator": "Strom. II.22",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "assimilation/partaking element thematic",
+          "evidenceLocator": "Strom. II.22",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "2-pet-1-3-4",
+          "reference": "2 Peter 1:3-4"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-clement-of-alexandria-001"
+    ],
+    "workId": "clement-of-alexandria-stromata"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen treats the Son as the invisible image of the invisible God who shares himself with rational creatures according to their free-will attachment; the soul of Jesus, cleaving wholly to the Word, mediates incarnation. Elsewhere in the work the mind is God's intellectual image, restored through purification.",
+    "historicalContext": "c. AD 220-230",
+    "id": "imago-dei-fathers-origen",
+    "notes": "FLAG (mandatory): Rufinus-mediated Latin; Rufinus admittedly edited Origen — quote flagged, never presented as unmediated Greek. Date circa. Packet entryKind: father. Citation (no URL in packet; recorded null): Origen, On First Principles II.6, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from Rufinus's Latin version Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-26-28, 1-cor-15-42-49.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles II.6, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from Rufinus's Latin version",
+      "language": "English",
+      "location": "On First Principles II.6.3 (Rufinus Latin)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "since He is Himself the invisible image of the invisible God, He conveyed invisibly a share in Himself to all His rational creatures",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Christ the image, rational creatures sharing in him (I7/I8). (D) Pre-existence/restoration systems are Origen's C-layer speculation, never layer A. Explicit Colossians citation inside frozen range asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-26-28",
+        "1-cor-15-42-49"
+      ],
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "col-1-15-20"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "image of the invisible God / firstborn element cited by reference",
+          "evidenceLocator": "De Princ. II.6.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "col-1-15-20",
+          "reference": "Colossians 1:15-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "mind as intellectual image element thematic",
+          "evidenceLocator": "De Princ. I.1.7; II.6.3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "restoration element thematic",
+          "evidenceLocator": "De Princ. II.6",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-15-42-49",
+          "reference": "1 Corinthians 15:42-49"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-origen-001"
+    ],
+    "workId": "origen-on-first-principles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": "Athanasius, On the Incarnation section 3, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://www.ccel.org/ccel/schaff/npnf204.vii.ii.iii.html",
+    "explanation": "(C) Athanasius argues humanity was made after God's image with a share in the Word's power, rational and able to abide in blessedness; fallen into corruption, the image is renewed only by the coming of the Image himself, the Word, who recreates humanity made after the image (sections 11-14 in the same genuine work).",
+    "historicalContext": "c. AD 318-335 (scope c. 318-360; traditional c. 318-323, later dating proposed)",
+    "id": "imago-dei-fathers-athanasius",
+    "notes": "FLAG: genuine loci only (On the Incarnation 3, 11-14); spurious Discourse IV unused. Robertson NPNF wording only — the widely circulated Lawson translation is in copyright and was not used. Date debated. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-26-28, col-1-15-20, gen-3-1-13.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation section 3, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Series II, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain); https://www.ccel.org/ccel/schaff/npnf204.vii.ii.iii.html",
+      "language": "English",
+      "location": "On the Incarnation 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "made them after His own image, giving them a portion even of the power of His own Word; so that having as it were a kind of reflexion of the Word, and being made rational, they might be able to abide ever in blessedness",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Image given, corruption, renewal by the Image himself (I1/I5/I7/I8). (D) Later deification/image systems must not be projected back. Checked locus gives no explicit frozen-80 verse citation; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-26-28",
+        "col-1-15-20",
+        "gen-3-1-13"
+      ],
+      "dateLabel": "c. AD 318-335 (scope c. 318-360; traditional c. 318-323, later dating proposed)",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "made after his image element, no explicit verse citation in checked locus",
+          "evidenceLocator": "De Inc. 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "the Image himself element thematic",
+          "evidenceLocator": "De Inc. 13",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-1-15-20",
+          "reference": "Colossians 1:15-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "transgression/corruption element thematic",
+          "evidenceLocator": "De Inc. 3-4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-1-13",
+          "reference": "Genesis 3:1-13"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": null,
+    "explanation": "(C) Gregory reads the image as royal: human nature, soul and upright body together, was created to rule; the image belongs to universal humanity, while the male/female distinction is a later, providential addition in view of the fall, since sexual distinction does not exist in the divine nature (XVI).",
+    "historicalContext": "c. AD 375-390",
+    "id": "imago-dei-fathers-gregory-of-nyssa",
+    "notes": "FLAG: work-record gap in scope noted — stub created here, not invented as pre-existing. Double-creation reading is Gregory's C layer, paired with dissent elsewhere, no referee. Packet entryKind: father. Citation (no URL in packet; recorded null): Gregory of Nyssa, On the Making of Man IV and XVI, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-27, ps-8-3-5.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory of Nyssa, On the Making of Man IV and XVI, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain)",
+      "language": "English",
+      "location": "On the Making of Man IV.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the fact that it is the image of that Nature which rules over all means nothing else than this, that our nature was created to be royal from the first",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Image as royalty/dominion, male/female element distinguished (I1/I2/I3). (D) Later dominion programmes and sex/gender systems must not be projected back. Explicit Genesis citation in XVI asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-27",
+        "ps-8-3-5"
+      ],
+      "dateLabel": "c. AD 375-390",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "gen-1-26-28"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "image/likeness and male/female element cited by reference; scripture wording not reproduced",
+          "evidenceLocator": "De hom. opif. XVI.1 (Genesis 1:26) and XVI.4 (Genesis 1:27)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "male/female distinction element thematic beyond the XVI.3 citation",
+          "evidenceLocator": "De hom. opif. XVI.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-27",
+          "reference": "Genesis 1:27"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "crowned/royal element thematic",
+          "evidenceLocator": "De hom. opif. IV.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-8-3-5",
+          "reference": "Psalm 8:3-5"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-gregory-of-nyssa-001"
+    ],
+    "workId": "gregory-of-nyssa-on-the-making-of-man"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, On the Trinity XIV.8, trans. Arthur West Haddan, rev. W. G. T. Shedd, in Nicene and Post-Nicene Fathers, Series I, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/130114.htm",
+    "explanation": "(C) Augustine locates the image in the mind: memory, understanding, and love of God. Even worn out and defaced by losing participation in God, the image remains, because the mind is capable of God and can partake of him; renewal in knowledge perfects it.",
+    "historicalContext": "AD 399-426 (scope c. 400-430)",
+    "id": "imago-dei-fathers-augustine",
+    "notes": "FLAG: Haddan/Shedd NPNF wording only. Long composition range; Book XIV not separately dated here. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-26-28, col-3-9-10, eph-4-22-24.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, On the Trinity XIV.8, trans. Arthur West Haddan, rev. W. G. T. Shedd, in Nicene and Post-Nicene Fathers, Series I, vol. 3, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/130114.htm",
+      "language": "English",
+      "location": "On the Trinity XIV.8.11",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "although worn out and defaced by losing the participation of God, yet the image of God still remains",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Image in the mind, defaced yet remaining, renewed (I1/I5/I8). (D) The psychological-trinity scheme is Augustine's C/D formulation, never layer A. Checked locus cites no frozen-80 verse explicitly; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-26-28",
+        "col-3-9-10",
+        "eph-4-22-24"
+      ],
+      "dateLabel": "AD 399-426 (scope c. 400-430)",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image of God element, no explicit verse citation in checked locus",
+          "evidenceLocator": "De Trin. XIV.8.11",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "renewed in knowledge element thematic",
+          "evidenceLocator": "De Trin. XIV (argument)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-3-9-10",
+          "reference": "Colossians 3:9-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "renewal element thematic",
+          "evidenceLocator": "De Trin. XIV (argument)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eph-4-22-24",
+          "reference": "Ephesians 4:22-24"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-augustine-001"
+    ],
+    "workId": "augustine-on-the-trinity"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "maximus-the-confessor",
+    "citation": null,
+    "explanation": "(C) Summary only: Maximus treats humanity as mediating the divisions of creation — including male and female — and, by grace and virtue, being deified and united to God in Christ without confusion of natures, so that the image is brought to its end in likeness to God.",
+    "historicalContext": "c. AD 626-662 (Ambigua ad Joannem c. 628-630)",
+    "id": "imago-dei-fathers-maximus-the-confessor",
+    "notes": "QUOTE-NULL SUSTAINED: no PD English Ambigua verified via web (Louth and later translations in copyright; Eriugena Latin is not a checked English basis). Future verifier with Greek/Latin scan could add a basis quote or own-translation ruling. Packet entryKind: father. Citation (no URL in packet; recorded null): Maximus the Confessor, Ambigua ad Joannem (esp. Ambiguum 7 on deification; Ambiguum 41 on the divisions of nature and male/female), Greek text in J.-P. Migne, Patrologia Graeca, vol. 91 (Paris, 1865). No public-domain English translation verified in this batch — circulating English renditions are modern copyright translations, so quote is null and the entry is summary-only. Quote-null sustained per packet (see flag above): own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-27, imago-dei-gal-3-26-29, 2-pet-1-3-4.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Image, mediation, deification element (I2/I8/I9). (D) Later hesychast/Palamite systems must not be projected back. Primary text not checked in a PD English edition; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-27",
+        "imago-dei-gal-3-26-29",
+        "2-pet-1-3-4"
+      ],
+      "dateLabel": "c. AD 626-662 (Ambigua ad Joannem c. 628-630)",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "male/female division element thematic, summary-only",
+          "evidenceLocator": "Ambiguum 41 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-27",
+          "reference": "Genesis 1:27"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "male/female in Christ element thematic, summary-only",
+          "evidenceLocator": "Ambiguum 41 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "imago-dei-gal-3-26-29",
+          "reference": "Galatians 3:26-29"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "deification/partaking element thematic, summary-only",
+          "evidenceLocator": "Ambiguum 7 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "2-pet-1-3-4",
+          "reference": "2 Peter 1:3-4"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-maximus-the-confessor-001"
+    ],
+    "workId": "maximus-the-confessor-ambigua"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": null,
+    "explanation": "(C) John distinguishes image and likeness: image refers to mind and free will, likeness to virtue as far as possible. Humanity, body formed of earth and reasoning soul given by God's inbreathing, is a microcosm, king over earthly things yet subject to a higher king, made sinless by nature and endowed with free will.",
+    "historicalContext": "c. AD 730-749",
+    "id": "imago-dei-fathers-john-of-damascus",
+    "notes": "FLAG: translator credit Salmond (NPNF IX) — confirm against New Advent credit line. Curly quotes in quote are the edition's punctuation for the phrases under discussion. Packet entryKind: father. Citation (no URL in packet; recorded null): John of Damascus, Exposition of the Orthodox Faith II.12, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-26-28, gen-2-7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, Exposition of the Orthodox Faith II.12, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Series II, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain)",
+      "language": "English",
+      "location": "Exposition II.12",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For the phrase “after His image” clearly refers to the side of his nature which consists of mind and free will, whereas “after His likeness” means likeness in virtue so far as that is possible",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Image as mind/free will, likeness as virtue (I1/I2/I3). (D) The settled image/likeness distinction is C/D with dated holders, paired with writers who do not distinguish. Checked locus cites no frozen-80 verse explicitly; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-26-28",
+        "gen-2-7"
+      ],
+      "dateLabel": "c. AD 730-749",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image/likeness element, no explicit verse citation in checked locus",
+          "evidenceLocator": "Exp. II.12",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "body of earth / inbreathing element thematic",
+          "evidenceLocator": "Exp. II.12",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-7",
+          "reference": "Genesis 2:7"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 93, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1093.htm",
+    "explanation": "(D) Later formulation: Aquinas systematizes the image as an imperfect likeness copied from God as exemplar, chiefly in the intellectual nature; the Son alone is the perfect Image, humanity is to the image. Angels image God more perfectly in intellect, humanity in certain accidental imitations.",
+    "historicalContext": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+    "id": "imago-dei-fathers-thomas-aquinas",
+    "notes": "FLAG: Dominican 1920 wording only; Benziger 1947 reprint derives from it. Scripture wording inside objections/sed contra not reproduced in quote or evidence. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1-cor-11-7-12.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 93, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1093.htm",
+      "language": "English",
+      "location": "Summa Theologiae I q.93 a.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Now it is manifest that in man there is some likeness to God, copied from God as from an exemplar; yet this likeness is not one of equality, for such an exemplar infinitely excels its copy",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Rational-creature image system, dated 13th century, never projected back (I1/I7). Explicit Genesis and Colossians citations in q.93 a.1 asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-cor-11-7-12"
+      ],
+      "dateLabel": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [
+        "gen-1-26-28",
+        "col-1-15-20"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "image/likeness element cited by reference",
+          "evidenceLocator": "ST I q.93 a.1 sed contra",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "image of the invisible God element cited by reference",
+          "evidenceLocator": "ST I q.93 a.1 obj. 2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "col-1-15-20",
+          "reference": "Colossians 1:15-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image/glory element thematic in checked article",
+          "evidenceLocator": "ST I q.93 (question)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-11-7-12",
+          "reference": "1 Corinthians 11:7-12"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(D) Later formulation: Luther identifies the image with original righteousness — knowing God, living godly, without fear of death — lost by Adam in paradise and only beginning to be restored through the Gospel in this life, perfected in the kingdom. Dominion's fullness is likewise lost; a shadow remains.",
+    "historicalContext": "AD 1535-1545",
+    "id": "imago-dei-fathers-martin-luther",
+    "notes": "FLAG: lectures survive through student notes edited by Dietrich/Cruciger/Besold — not every sentence is Luther's verbatim wording. Lenker 1904 PD wording only; American Edition (Schick 1958) in copyright, unused. Quote-null risk in scope resolved via Lenker, subject to verifier confirming Lenker against Cole/Latin. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Martin Luther, Lectures on Genesis on Genesis 1:26, in Commentary on Genesis, Vol. 1: Luther on the Creation, trans. John Nicholas Lenker (Minneapolis: Lutherans in All Lands Co., 1904; public domain), based on Henry Cole's translation from the Latin Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-3-1-13, gen-9-6.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, Lectures on Genesis on Genesis 1:26, in Commentary on Genesis, Vol. 1: Luther on the Creation, trans. John Nicholas Lenker (Minneapolis: Lutherans in All Lands Co., 1904; public domain), based on Henry Cole's translation from the Latin",
+      "language": "English",
+      "location": "Lectures on Genesis, on Gen 1:26a (Lenker)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "we shall never be able fully to understand what that image of God was, which was lost by Adam in paradise",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Image-lost system, dated 16th century, paired with image-retained readings, no referee (I1/I3/I5/I8). Lecture is distinctive treatment of Genesis 1:26 inside frozen range; asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-3-1-13",
+        "gen-9-6"
+      ],
+      "dateLabel": "AD 1535-1545",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [
+        "gen-1-26-28"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "image lost / dominion element treated verse by verse",
+          "evidenceLocator": "Lectures on Genesis on Gen 1:26a-26b",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fall/loss element thematic",
+          "evidenceLocator": "Lectures on Genesis on Gen 1:26a",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-1-13",
+          "reference": "Genesis 3:1-13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "retained-image counter-text not treated in checked locus; candidate-only",
+          "evidenceLocator": "Lectures on Genesis (argument)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-9-6",
+          "reference": "Genesis 9:6"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-lectures-on-genesis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.15, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+    "explanation": "(D) Later formulation: Calvin places the image's proper seat in the soul, conspicuous in the whole person, known from its renewal by Christ in knowledge, purity, righteousness, and true holiness; against Osiander he rejects extending the image indiscriminately to bodily form, and reads the man/woman image text as referring to civil order.",
+    "historicalContext": "AD 1559 (final Latin edition)",
+    "id": "imago-dei-fathers-john-calvin",
+    "notes": "FLAG: Beveridge CCEL wording; modernised online variants differ. Scope summary 'marred yet retained' — retained-element wording is in II.2, not quoted from I.15 locus. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 2-cor-3-18, eph-4-22-24, col-3-9-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.15, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+      "language": "English",
+      "location": "Institutes I.15.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We now see how Christ is the most perfect image of God, into which we are so renewed as to bear the image of God in knowledge, purity, righteousness, and true holiness",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Image marred yet renewed system, dated 1559, paired with image-lost readings, no referee (I1/I2/I7/I8). Explicit Genesis and 1 Corinthians citations asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "2-cor-3-18",
+        "eph-4-22-24",
+        "col-3-9-10"
+      ],
+      "dateLabel": "AD 1559 (final Latin edition)",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [
+        "gen-1-26-28",
+        "1-cor-11-7-12"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "created in the image of God element cited/discussed by reference",
+          "evidenceLocator": "Institutes I.15.3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "man as image and glory element cited by reference (11:7)",
+          "evidenceLocator": "Institutes I.15.4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-cor-11-7-12",
+          "reference": "1 Corinthians 11:7-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "transformed into the same image element, reference not named in checked locus",
+          "evidenceLocator": "Institutes I.15.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "2-cor-3-18",
+          "reference": "2 Corinthians 3:18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "knowledge/righteousness/holiness renewal element thematic",
+          "evidenceLocator": "Institutes I.15.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eph-4-22-24",
+          "reference": "Ephesians 4:22-24"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "renewal in knowledge element thematic",
+          "evidenceLocator": "Institutes I.15.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-3-9-10",
+          "reference": "Colossians 3:9-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(D) Later formulation: Wesley distinguishes natural image (immortality, understanding, freedom of will), political image (governor of this lower world), and chiefly moral image (righteousness and true holiness); fallen humanity is void of the moral image and must be born again, renewed in the image.",
+    "historicalContext": "AD 1760 (first published Sermons on Several Occasions IV; scope 1740s-1780s)",
+    "id": "imago-dei-fathers-john-wesley",
+    "notes": "FLAG: Jackson Works wording discipline (Angels precedent) — 1872 Jackson text only; modern Bicentennial edition wording not used. Natural/political/moral terms partly borrowed from Isaac Watts (1740). Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): John Wesley, Sermon 45, The New Birth, section I.1, in The Works of the Rev. John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872; public domain), CCEL text of the 1872 edition Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-3-1-13.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, Sermon 45, The New Birth, section I.1, in The Works of the Rev. John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872; public domain), CCEL text of the 1872 edition",
+      "language": "English",
+      "location": "The New Birth I.1 (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Not barely in his natural image, a picture of his own immortality; a spiritual being, endued with understanding, freedom of will, and various affections; — nor merely in his political image, the governor of this lower world",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Threefold-image system, dated 18th century, never projected back (I1/I3/I5/I8). Explicit Genesis, Ephesians, and John citations asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-3-1-13"
+      ],
+      "dateLabel": "AD 1760 (first published Sermons on Several Occasions IV; scope 1740s-1780s)",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "gen-1-26-28",
+        "eph-4-22-24",
+        "imago-dei-john-3-3-8"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "image/likeness creation element cited by reference (1:26-27); scripture wording not reproduced",
+          "evidenceLocator": "The New Birth I.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "righteousness and true holiness element cited by reference (4:24)",
+          "evidenceLocator": "The New Birth I.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "eph-4-22-24",
+          "reference": "Ephesians 4:22-24"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "born again element, sermon text inside frozen range",
+          "evidenceLocator": "The New Birth (sermon text John 3:7)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "imago-dei-john-3-3-8",
+          "reference": "John 3:3-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fall/corruption element thematic",
+          "evidenceLocator": "The New Birth I",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-1-13",
+          "reference": "Genesis 3:1-13"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-the-new-birth"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(D) Summary only, own-literature terms: Barth reads the image not as a possessed quality or analogy of being but as analogy of relation — humanity created as God's covenant partner, male and female in differentiated relationship corresponding to God's own relational life, known from Jesus Christ the true image.",
+    "historicalContext": "AD 1932-1967 (III/1 German 1945)",
+    "id": "imago-dei-fathers-karl-barth",
+    "notes": "QUOTE-NULL: in copyright — summary-only per scope. Relational model label is D, paired with substantive/functional readings elsewhere, no referee. Packet entryKind: modern. Mapped to schema entryKind later-formulation (schema enum is father/later-formulation); modern label kept here. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics III/1, section 41 (creation, covenant, and the image; German 1945; English translation in copyright). Summary-only modern node; no quotation. Quote-null sustained per packet (see flag above): own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-26-28, gen-1-27, col-1-15-20.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Relational-image formulation, dated 20th century, never projected back (I1/I2/I7/I9). Copyright summary-only; primary text not checked verbatim, honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-26-28",
+        "gen-1-27",
+        "col-1-15-20"
+      ],
+      "dateLabel": "AD 1932-1967 (III/1 German 1945)",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image/male-female element, summary-only, candidate",
+          "evidenceLocator": "CD III/1 section 41 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "male and female element, summary-only, candidate",
+          "evidenceLocator": "CD III/1 section 41 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-27",
+          "reference": "Genesis 1:27"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Christ the true image element thematic",
+          "evidenceLocator": "CD III/1 section 41 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-1-15-20",
+          "reference": "Colossians 1:15-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-karl-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-paul-ii",
+    "citation": null,
+    "explanation": "(D) Summary only, own-confession terms: John Paul II reads the image through original solitude and communion of persons — man and woman in mutual self-gift image the divine communion, the body expressing the person and its nuptial meaning, read across creation, fall/redemption, and destiny.",
+    "historicalContext": "AD 1979-1984",
+    "id": "imago-dei-fathers-john-paul-ii",
+    "notes": "QUOTE-NULL: in copyright — summary-only per scope. Described in the tradition's own terms; paired readings recorded elsewhere, no referee. Packet entryKind: modern. Mapped to schema entryKind later-formulation (schema enum is father/later-formulation); modern label kept here. Citation (no URL in packet; recorded null): John Paul II, General Audiences on the theology of the body, 5 September 1979 - 28 November 1984 (129 audiences; esp. 14 November 1979 on communion of persons), texts in copyright. Summary-only modern node; no quotation. Quote-null sustained per packet (see flag above): own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-1-26-28, gen-2-18-25, imago-dei-matt-22-29-32.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Theology-of-the-body formulation, dated 1979-1984, never projected back (I1/I2/I9). Copyright summary-only; primary text not checked verbatim, honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-1-26-28",
+        "gen-2-18-25",
+        "imago-dei-matt-22-29-32"
+      ],
+      "dateLabel": "AD 1979-1984",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "image/male-female element, summary-only, candidate",
+          "evidenceLocator": "Audiences 1979 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-1-26-28",
+          "reference": "Genesis 1:26-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "one flesh / communion element, summary-only, candidate",
+          "evidenceLocator": "Audiences 1979 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-18-25",
+          "reference": "Genesis 2:18-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "destiny element thematic",
+          "evidenceLocator": "Audiences (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "imago-dei-matt-22-29-32",
+          "reference": "Matthew 22:29-32"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-imago-dei-fathers-john-paul-ii-001"
+    ],
+    "workId": "john-paul-ii-theology-of-the-body"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "image of the invisible God / firstborn element cited by reference",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-col-1-15-20-005",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-origen); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "col-1-15-20",
+    "quotation": {
+      "edition": "Origen, On First Principles II.6, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from Rufinus's Latin version",
+      "language": "English",
+      "location": "On First Principles II.6.3 (Rufinus Latin)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "since He is Himself the invisible image of the invisible God, He conveyed invisibly a share in Himself to all His rational creatures",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Christ the image, rational creatures sharing in him (I7/I8). (D) Pre-existence/restoration systems are Origen's C-layer speculation, never layer A. Explicit Colossians citation inside frozen range asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-col-1-15-20-005-001"
+    ],
+    "workId": "origen-on-first-principles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": null,
+    "explanation": "image/likeness and male/female element cited by reference; scripture wording not reproduced",
+    "historicalContext": "c. AD 375-390",
+    "id": "gregory-of-nyssa-gen-1-26-28-011",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-gregory-of-nyssa); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "gen-1-26-28",
+    "quotation": {
+      "edition": "Gregory of Nyssa, On the Making of Man IV and XVI, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Series II, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain)",
+      "language": "English",
+      "location": "On the Making of Man IV.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the fact that it is the image of that Nature which rules over all means nothing else than this, that our nature was created to be royal from the first",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Image as royalty/dominion, male/female element distinguished (I1/I2/I3). (D) Later dominion programmes and sex/gender systems must not be projected back. Explicit Genesis citation in XVI asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-gregory-of-nyssa-gen-1-26-28-011-001"
+    ],
+    "workId": "gregory-of-nyssa-on-the-making-of-man"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 93, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1093.htm",
+    "explanation": "image/likeness element cited by reference",
+    "historicalContext": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+    "id": "thomas-aquinas-gen-1-26-28-022",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "gen-1-26-28",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 93, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1093.htm",
+      "language": "English",
+      "location": "Summa Theologiae I q.93 a.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Now it is manifest that in man there is some likeness to God, copied from God as from an exemplar; yet this likeness is not one of equality, for such an exemplar infinitely excels its copy",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Rational-creature image system, dated 13th century, never projected back (I1/I7). Explicit Genesis and Colossians citations in q.93 a.1 asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-gen-1-26-28-022-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I, q. 93, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1093.htm",
+    "explanation": "image of the invisible God element cited by reference",
+    "historicalContext": "AD 1265-1274 (Prima Pars c. 1265-1268)",
+    "id": "thomas-aquinas-col-1-15-20-023",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-thomas-aquinas); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "col-1-15-20",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I, q. 93, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/1093.htm",
+      "language": "English",
+      "location": "Summa Theologiae I q.93 a.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Now it is manifest that in man there is some likeness to God, copied from God as from an exemplar; yet this likeness is not one of equality, for such an exemplar infinitely excels its copy",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Rational-creature image system, dated 13th century, never projected back (I1/I7). Explicit Genesis and Colossians citations in q.93 a.1 asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-col-1-15-20-023-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "image lost / dominion element treated verse by verse",
+    "historicalContext": "AD 1535-1545",
+    "id": "martin-luther-gen-1-26-28-025",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-martin-luther); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "gen-1-26-28",
+    "quotation": {
+      "edition": "Martin Luther, Lectures on Genesis on Genesis 1:26, in Commentary on Genesis, Vol. 1: Luther on the Creation, trans. John Nicholas Lenker (Minneapolis: Lutherans in All Lands Co., 1904; public domain), based on Henry Cole's translation from the Latin",
+      "language": "English",
+      "location": "Lectures on Genesis, on Gen 1:26a (Lenker)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "we shall never be able fully to understand what that image of God was, which was lost by Adam in paradise",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Image-lost system, dated 16th century, paired with image-retained readings, no referee (I1/I3/I5/I8). Lecture is distinctive treatment of Genesis 1:26 inside frozen range; asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-gen-1-26-28-025-001"
+    ],
+    "workId": "martin-luther-lectures-on-genesis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.15, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+    "explanation": "created in the image of God element cited/discussed by reference",
+    "historicalContext": "AD 1559 (final Latin edition)",
+    "id": "john-calvin-gen-1-26-28-028",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "gen-1-26-28",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.15, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+      "language": "English",
+      "location": "Institutes I.15.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We now see how Christ is the most perfect image of God, into which we are so renewed as to bear the image of God in knowledge, purity, righteousness, and true holiness",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Image marred yet renewed system, dated 1559, paired with image-lost readings, no referee (I1/I2/I7/I8). Explicit Genesis and 1 Corinthians citations asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-gen-1-26-28-028-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion I.15, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+    "explanation": "man as image and glory element cited by reference (11:7)",
+    "historicalContext": "AD 1559 (final Latin edition)",
+    "id": "john-calvin-1-cor-11-7-12-029",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-john-calvin); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel.",
+    "passageId": "1-cor-11-7-12",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion I.15, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iii.xvi.html",
+      "language": "English",
+      "location": "Institutes I.15.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We now see how Christ is the most perfect image of God, into which we are so renewed as to bear the image of God in knowledge, purity, righteousness, and true holiness",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Image marred yet renewed system, dated 1559, paired with image-lost readings, no referee (I1/I2/I7/I8). Explicit Genesis and 1 Corinthians citations asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-1-cor-11-7-12-029-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "image/likeness creation element cited by reference (1:26-27); scripture wording not reproduced",
+    "historicalContext": "AD 1760 (first published Sermons on Several Occasions IV; scope 1740s-1780s)",
+    "id": "john-wesley-gen-1-26-28-033",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-john-wesley); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "gen-1-26-28",
+    "quotation": {
+      "edition": "John Wesley, Sermon 45, The New Birth, section I.1, in The Works of the Rev. John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872; public domain), CCEL text of the 1872 edition",
+      "language": "English",
+      "location": "The New Birth I.1 (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Not barely in his natural image, a picture of his own immortality; a spiritual being, endued with understanding, freedom of will, and various affections; — nor merely in his political image, the governor of this lower world",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Threefold-image system, dated 18th century, never projected back (I1/I3/I5/I8). Explicit Genesis, Ephesians, and John citations asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-gen-1-26-28-033-001"
+    ],
+    "workId": "john-wesley-the-new-birth"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "righteousness and true holiness element cited by reference (4:24)",
+    "historicalContext": "AD 1760 (first published Sermons on Several Occasions IV; scope 1740s-1780s)",
+    "id": "john-wesley-eph-4-22-24-034",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-john-wesley); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "eph-4-22-24",
+    "quotation": {
+      "edition": "John Wesley, Sermon 45, The New Birth, section I.1, in The Works of the Rev. John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872; public domain), CCEL text of the 1872 edition",
+      "language": "English",
+      "location": "The New Birth I.1 (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Not barely in his natural image, a picture of his own immortality; a spiritual being, endued with understanding, freedom of will, and various affections; — nor merely in his political image, the governor of this lower world",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Threefold-image system, dated 18th century, never projected back (I1/I3/I5/I8). Explicit Genesis, Ephesians, and John citations asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-eph-4-22-24-034-001"
+    ],
+    "workId": "john-wesley-the-new-birth"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "born again element, sermon text inside frozen range",
+    "historicalContext": "AD 1760 (first published Sermons on Several Occasions IV; scope 1740s-1780s)",
+    "id": "john-wesley-john-3-3-8-035",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry imago-dei-fathers-john-wesley); citation/historicalContext filled at integration from quotation.edition and the father's dateLabel. Citation recorded null: packet edition has no URL.",
+    "passageId": "imago-dei-john-3-3-8",
+    "quotation": {
+      "edition": "John Wesley, Sermon 45, The New Birth, section I.1, in The Works of the Rev. John Wesley, ed. Thomas Jackson, 3rd ed. (London: Wesleyan Methodist Book Room, 1872; public domain), CCEL text of the 1872 edition",
+      "language": "English",
+      "location": "The New Birth I.1 (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Not barely in his natural image, a picture of his own immortality; a spiritual being, endued with understanding, freedom of will, and various affections; — nor merely in his political image, the governor of this lower world",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Threefold-image system, dated 18th century, never projected back (I1/I3/I5/I8). Explicit Genesis, Ephesians, and John citations asserted.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-john-3-3-8-035-001"
+    ],
+    "workId": "john-wesley-the-new-birth"
+  }
+]

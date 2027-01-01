@@ -1,0 +1,606 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "\"As the hart panteth after the water brooks, so panteth my soul after thee, O God. My soul thirsteth for God, for the living God: when shall I come and appear before God?\"",
+      "evidence": "Stored KJV text, Psalms 42:1–2, read in full. The thirst is for God's presence at the sanctuary, not for an idea of God. The psalmist's own phrase is \"the living God\"; the question is when, not whether, he shall appear before God.",
+      "id": "clm-psalms-05-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The psalmist's tears are his meat day and night while his enemies say continually, \"Where is thy God?\"; he remembers going with the multitude to the house of God \"with the voice of joy and praise, with a multitude that kept holyday.\"",
+      "evidence": "Stored KJV text, Psalms 42:3–4, read in full. The taunt reads God's absence as God's non-existence. The memory is of festal procession, not private devotion; the loss is communal worship as well as personal nearness.",
+      "id": "clm-psalms-05-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The psalmist addresses his own soul: \"Why art thou cast down, O my soul? and why art thou disquieted in me? hope thou in God: for I shall yet praise him for the help of his countenance.\" He remembers God \"from the land of Jordan, and of the Hermonites, from the hill Mizar\" and says \"Deep calleth unto deep at the noise of thy waterspouts: all thy waves and thy billows are gone over me.\"",
+      "evidence": "Stored KJV text, Psalms 42:5–7, read in full. Hope is commanded before it is felt. The geography is the far north (Jordan headwaters, Hermon); \"hill Mizar\" is named nowhere else in Scripture and its location is unknown. The overwhelming waters are called *thy* waters — God's own floods.",
+      "id": "clm-psalms-05-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Yet the LORD will command his lovingkindness in the day time, and in the night his song shall be with me, and my prayer unto the God of my life.\" The psalmist still asks God his rock, \"Why hast thou forgotten me? why go I mourning because of the oppression of the enemy?\" and his enemies reproach him \"As with a sword in my bones\", saying daily, \"Where is thy God?\"",
+      "evidence": "Stored KJV text, Psalms 42:8–11, read in full. \"Yet\" holds confidence and complaint together. The question \"Why hast thou forgotten me?\" is the psalmist's, not the book's verdict on God.",
+      "id": "clm-psalms-05-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The refrain, quoted here in its 42:11 form, \"Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God\" sounds three times, twice in Ps 42 and once closing Ps 43.",
+      "evidence": "Stored KJV text, Psalms 42:5, 42:11, 43:5, read in full. The wording differs in small points across the three places (42:5 and 42:11 read \"hope thou in God\"; 43:5 reads \"hope in God\"; 42:5 reads \"for the help of his countenance\" where 42:11 and 43:5 read \"who is the health of my countenance\"). The shared refrain is the main evidence that Ps 42–43 were one psalm — the question is recorded, not settled, and the extract presents them as two psalms.",
+      "id": "clm-psalms-05-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Judge me, O God, and plead my cause against an ungodly nation: O deliver me from the deceitful and unjust man.\" The psalmist calls God \"the God of my strength\" yet asks, \"why dost thou cast me off? why go I mourning because of the oppression of the enemy?\"",
+      "evidence": "Stored KJV text, Psalms 43:1–2, read in full. The prayer is for vindication and deliverance from a deceitful man, not for escape from a place. The tension — God of my strength, yet casting off — is the psalmist's own.",
+      "id": "clm-psalms-05-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O send out thy light and thy truth: let them lead me; let them bring me unto thy holy hill, and to thy tabernacles. Then will I go unto the altar of God, unto God my exceeding joy: yea, upon the harp will I praise thee, O God my God.\"",
+      "evidence": "Stored KJV text, Psalms 43:3–4, read in full. Light and truth are personified as guides; the destination is the altar, and the end of the journey is praise with the harp. \"God my exceeding joy\" is the psalm's own phrase for God as the object of worship, not a means to it.",
+      "id": "clm-psalms-05-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"We have heard with our ears, O God, our fathers have told us, what work thou didst in their days, in the times of old\": God drove out the heathen with his hand and planted Israel; \"they got not the land in possession by their own sword, neither did their own arm save them: but thy right hand, and thine arm, and the light of thy countenance, because thou hadst a favour unto them.\"",
+      "evidence": "Stored KJV text, Psalms 44:1–3, read in full. The conquest is remembered as God's work alone; the land was gift, not conquest. The psalm's theology of history is explicit and is the ground of the complaint that follows.",
+      "id": "clm-psalms-05-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Thou art my King, O God: command deliverances for Jacob. Through thee will we push down our enemies… For I will not trust in my bow, neither shall my sword save me. But thou hast saved us from our enemies, and hast put them to shame that hated us. In God we boast all the day long, and praise thy name for ever. Selah.\"",
+      "evidence": "Stored KJV text, Psalms 44:4–8, read in full. The \"I\" of v. 6 speaks for the \"we\" of the psalm. Trust in weapons is renounced in favour of trust in God's name; past deliverance is the ground of present confidence.",
+      "id": "clm-psalms-05-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But thou hast cast off, and put us to shame; and goest not forth with our armies.\" God makes Israel turn back, gives them \"like sheep appointed for meat\", scatters them among the heathen, sells them \"for nought,\" and makes them \"a reproach to our neighbours, a scorn and a derision\", \"a byword among the heathen, a shaking of the head among the people.\"",
+      "evidence": "Stored KJV text, Psalms 44:9–16, read in full. Every verb has God as subject: the defeat is attributed to God, not to chance or enemy strength. The shame is public (neighbours, heathen) and inward (\"My confusion is continually before me\"). The attribution is the people's, in their complaint.",
+      "id": "clm-psalms-05-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"All this is come upon us; yet have we not forgotten thee, neither have we dealt falsely in thy covenant. Our heart is not turned back, neither have our steps declined from thy way;\" The psalm tests its own claim: \"If we have forgotten the name of our God, or stretched out our hands to a strange god; Shall not God search this out? for he knoweth the secrets of the heart.\" It closes: \"Yea, for thy sake are we killed all the day long; we are counted as sheep for the slaughter.\"",
+      "evidence": "Stored KJV text, Psalms 44:17–22, read in full. The claim is corporate covenant fidelity, not sinlessness. Suffering is \"for thy sake\" — because they belong to God, not because they abandoned him. The ground offered is God's omniscience, not the people's record.",
+      "id": "clm-psalms-05-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Awake, why sleepest thou, O Lord? arise, cast us not off for ever. Wherefore hidest thou thy face, and forgettest our affliction and our oppression? For our soul is bowed down to the dust: our belly cleaveth unto the earth. Arise for our help, and redeem us for thy mercies' sake.\"",
+      "evidence": "Stored KJV text, Psalms 44:23–26, read in full. The final ground of appeal is not the people's innocence but God's mercies — \"for thy mercies' sake.\" \"Awake, why sleepest thou\" is the psalmist's address, not a claim that God sleeps.",
+      "id": "clm-psalms-05-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"My heart is inditing a good matter: I speak of the things which I have made touching the king: my tongue is the pen of a ready writer. Thou art fairer than the children of men: grace is poured into thy lips: therefore God hath blessed thee for ever.\"",
+      "evidence": "Stored KJV text, Psalms 45:1–2, read in full. The psalm announces itself as a composed piece for the king. No king is named in the verses; the blessing is on the king's beauty and gracious speech.",
+      "id": "clm-psalms-05-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Gird thy sword upon thy thigh, O most mighty, with thy glory and thy majesty. And in thy majesty ride prosperously because of truth and meekness and righteousness; and thy right hand shall teach thee terrible things. Thine arrows are sharp in the heart of the king's enemies; whereby the people fall under thee.\"",
+      "evidence": "Stored KJV text, Psalms 45:3–5, read in full. Kingship is militant and moral at once: the king rides out \"because of truth and meekness and righteousness\". The warfare is the king's; the cause is righteousness.",
+      "id": "clm-psalms-05-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Thy throne, O God, is for ever and ever: the sceptre of thy kingdom is a right sceptre. Thou lovest righteousness, and hatest wickedness: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows.\"",
+      "evidence": "Stored KJV text, Psalms 45:6–7, read in full; the wording is verified verbatim. [D] Whether \"O God\" addresses the king, or God, or the throne itself is genuinely debated (Cambridge Bible, BibleHub commentaries, NET notes): the king is addressed in the verses before and after, yet addressing an earthly king as Elohim is without clear parallel; \"God is thy throne\" and \"thy throne is God's\" are also proposed. Hebrews 1:8–9 applies the verses to the Son; that application is the NT's and does not settle the psalm's own sense. Do not present any reading as the text's own.",
+      "id": "clm-psalms-05-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"All thy garments smell of myrrh, and aloes, and cassia, out of the ivory palaces, whereby they have made thee glad. Kings' daughters were among thy honourable women: upon thy right hand did stand the queen in gold of Ophir.\"",
+      "evidence": "Stored KJV text, Psalms 45:8–9, read in full. Royal splendour is described in scent, ivory, and gold; the queen stands at the king's right hand. \"gold of Ophir\" is the psalm's own phrase for the queen's splendour.",
+      "id": "clm-psalms-05-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "The psalm addresses the bride: \"Hearken, O daughter, and consider, and incline thine ear; forget also thine own people, and thy father's house; So shall the king greatly desire thy beauty: for he is thy Lord; and worship thou him.\" Tyre brings a gift; \"The king's daughter is all glorious within: her clothing is of wrought gold. She shall be brought unto the king in raiment of needlework: the virgins her companions that follow her shall be brought unto thee. With gladness and rejoicing shall they be brought: they shall enter into the king's palace.\"",
+      "evidence": "Stored KJV text, Psalms 45:10–15, read in full. The bride is foreign — she must leave her people and her father's house. The procession is described in detail (needlework, virgin companions, gladness); the psalm does not name the bride or her father.",
+      "id": "clm-psalms-05-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Instead of thy fathers shall be thy children, whom thou mayest make princes in all the earth. I will make thy name to be remembered in all generations: therefore shall the people praise thee for ever and ever.\"",
+      "evidence": "Stored KJV text, Psalms 45:16–17, read in full. The wedding's end is succession: children as princes \"in all the earth.\" A name is remembered in all generations. The psalm closes on the king's enduring name, not on the wedding day.",
+      "id": "clm-psalms-05-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"God is our refuge and strength, a very present help in trouble. Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea; Though the waters thereof roar and be troubled, though the mountains shake with the swelling thereof. Selah.\"",
+      "evidence": "Stored KJV text, Psalms 46:1–3, read in full. Confidence is stated before its grounds, and the grounds are cosmic: the earth removed, mountains in the sea. \"a very present help\" is the psalm's own claim about God's nearness in trouble.",
+      "id": "clm-psalms-05-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"There is a river, the streams whereof shall make glad the city of God, the holy place of the tabernacles of the most High. God is in the midst of her; she shall not be moved: God shall help her, and that right early. The heathen raged, the kingdoms were moved: he uttered his voice, the earth melted. The LORD of hosts is with us; the God of Jacob is our refuge. Selah.\"",
+      "evidence": "Stored KJV text, Psalms 46:4–7, read in full. The city is unnamed in the verses; \"the city of God\" and \"the God of Jacob\" are its only identifiers. The river gladdens the city while the waters of vv. 2–3 threaten it; the same God is in her midst.",
+      "id": "clm-psalms-05-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Come, behold the works of the LORD, what desolations he hath made in the earth. He maketh wars to cease unto the end of the earth; he breaketh the bow, and cutteth the spear in sunder; he burneth the chariot in the fire. Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.\" The refrain \"The LORD of hosts is with us; the God of Jacob is our refuge. Selah.\" closes the psalm.",
+      "evidence": "Stored KJV text, Psalms 46:8–11, read in full. God's \"desolations\" are the undoing of war. \"Be still, and know that I am God\" is God's own word in the psalm, not the psalmist's advice. The refrain frames the second half (46:7, 11).",
+      "id": "clm-psalms-05-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"O clap your hands, all ye people; shout unto God with the voice of triumph. For the LORD most high is terrible; he is a great King over all the earth. He shall subdue the people under us, and the nations under our feet. He shall choose our inheritance for us, the excellency of Jacob whom he loved. Selah.\"",
+      "evidence": "Stored KJV text, Psalms 47:1–4, read in full. The summons (\"all ye people\") and the kingship (\"over all the earth\") are universal; the inheritance is particular — \"the excellency of Jacob whom he loved.\" Both are held together in the psalm.",
+      "id": "clm-psalms-05-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"God is gone up with a shout, the LORD with the sound of a trumpet. Sing praises to God, sing praises: sing praises unto our King, sing praises. For God is the King of all the earth: sing ye praises with understanding. God reigneth over the heathen: God sitteth upon the throne of his holiness. The princes of the people are gathered together, even the people of the God of Abraham: for the shields of the earth belong unto God: he is greatly exalted.\"",
+      "evidence": "Stored KJV text, Psalms 47:5–9, read in full. The occasion of God's going up is unnamed in the verses. \"sing ye praises with understanding\" is the psalm's own instruction for the singing. The nations' princes gather with Abraham's people; the \"shields of the earth\" belong to God.",
+      "id": "clm-psalms-05-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Great is the LORD, and greatly to be praised in the city of our God, in the mountain of his holiness. Beautiful for situation, the joy of the whole earth, is mount Zion, on the sides of the north, the city of the great King. God is known in her palaces for a refuge.\"",
+      "evidence": "Stored KJV text, Psalms 48:1–3, read in full. Zion's beauty is theological before it is topographical: \"the joy of the whole earth\". The psalm does not describe the city's fortifications here, only that God is known in her palaces as a refuge.",
+      "id": "clm-psalms-05-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For, lo, the kings were assembled, they passed by together. They saw it, and so they marvelled; they were troubled, and hasted away. Fear took hold upon them there, and pain, as of a woman in travail. Thou breakest the ships of Tarshish with an east wind. As we have heard, so have we seen in the city of the LORD of hosts, in the city of our God: God will establish it for ever. Selah.\"",
+      "evidence": "Stored KJV text, Psalms 48:4–8, read in full. The kings are unnamed, the siege undescribed: they see, marvel, and flee. \"As we have heard, so have we seen\" claims the testimony as shared and confirmed. The ships of Tarshish are broken by an east wind — God's act, not a battle.",
+      "id": "clm-psalms-05-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"We have thought of thy lovingkindness, O God, in the midst of thy temple. According to thy name, O God, so is thy praise unto the ends of the earth: thy right hand is full of righteousness. Let mount Zion rejoice, let the daughters of Judah be glad, because of thy judgments.\"",
+      "evidence": "Stored KJV text, Psalms 48:9–11, read in full. Lovingkindness is remembered in the temple; praise matches God's name \"unto the ends of the earth.\" Zion's rejoicing is \"because of thy judgments\" — the same judgments that scattered the kings.",
+      "id": "clm-psalms-05-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Walk about Zion, and go round about her: tell the towers thereof. Mark ye well her bulwarks, consider her palaces; that ye may tell it to the generation following. For this God is our God for ever and ever: he will be our guide even unto death.\"",
+      "evidence": "Stored KJV text, Psalms 48:12–14, read in full. The psalm ends as a walking tour and a commission: count the towers and bulwarks so the next generation can be told. \"he will be our guide even unto death\" is the psalm's closing claim about God's guidance.",
+      "id": "clm-psalms-05-027"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Hear this, all ye people; give ear, all ye inhabitants of the world: Both low and high, rich and poor, together. My mouth shall speak of wisdom; and the meditation of my heart shall be of understanding. I will incline mine ear to a parable: I will open my dark saying upon the harp.\"",
+      "evidence": "Stored KJV text, Psalms 49:1–4, read in full. The summons is universal — low and high, rich and poor together. The psalm announces itself as wisdom, a parable, a \"dark saying\" to be opened on the harp.",
+      "id": "clm-psalms-05-028"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Wherefore should I fear in the days of evil, when the iniquity of my heels shall compass me about? They that trust in their wealth, and boast themselves in the multitude of their riches; None of them can by any means redeem his brother, nor give to God a ransom for him: (For the redemption of their soul is precious, and it ceaseth for ever:) That he should still live for ever, and not see corruption.\"",
+      "evidence": "Stored KJV text, Psalms 49:5–9, read in full. No sum buys a brother out of death; the ransom price is beyond reach (\"it ceaseth for ever\"). The question is why the psalmist should fear — the answer is that wealth cannot do what is feared.",
+      "id": "clm-psalms-05-029"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For he seeth that wise men die, likewise the fool and the brutish person perish, and leave their wealth to others. Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names. Nevertheless man being in honour abideth not: he is like the beasts that perish. This their way is their folly: yet their posterity approve their sayings. Selah.\"",
+      "evidence": "Stored KJV text, Psalms 49:10–13, read in full. Death levels wise, fool, and brutish alike, and wealth passes to others. Naming lands after oneself is the psalm's image of the false hope of permanence. The refrain sounds here (49:12) and again at 49:20.",
+      "id": "clm-psalms-05-030"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Like sheep they are laid in the grave; death shall feed on them; and the upright shall have dominion over them in the morning; and their beauty shall consume in the grave from their dwelling. But God will redeem my soul from the power of the grave: for he shall receive me. Selah.\"",
+      "evidence": "Stored KJV text, Psalms 49:14–15, read in full. The grave is figured as a shepherd (death feeds on them) and the upright have dominion \"in the morning.\" The psalm's one hope is personal and unargued: \"God will redeem my soul… for he shall receive me.\" Do not expand this into a developed doctrine of resurrection.",
+      "id": "clm-psalms-05-031"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Be not thou afraid when one is made rich, when the glory of his house is increased; For when he dieth he shall carry nothing away: his glory shall not descend after him. Though while he lived he blessed his soul: and men will praise thee, when thou doest well to thyself. He shall go to the generation of his fathers; they shall never see light. Man that is in honour, and understandeth not, is like the beasts that perish.\"",
+      "evidence": "Stored KJV text, Psalms 49:16–20, read in full. The close is pastoral counsel: do not fear another's riches, for he carries nothing away. The refrain's second sounding adds \"and understandeth not\" — the lack of understanding is the point.",
+      "id": "clm-psalms-05-032"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The mighty God, even the LORD, hath spoken, and called the earth from the rising of the sun unto the going down thereof. Out of Zion, the perfection of beauty, God hath shined. Our God shall come, and shall not keep silence: a fire shall devour before him, and it shall be very tempestuous round about him. He shall call to the heavens from above, and to the earth, that he may judge his people. Gather my saints together unto me; those that have made a covenant with me by sacrifice. And the heavens shall declare his righteousness: for God is judge himself. Selah.\"",
+      "evidence": "Stored KJV text, Psalms 50:1–6, read in full. The scene is theophany and courtroom: God summons heaven and earth as witnesses, gathers his covenant people, and judges them himself. The gathering is of those who \"have made a covenant with me by sacrifice.\"",
+      "id": "clm-psalms-05-033"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Hear, O my people, and I will speak; O Israel, and I will testify against thee: I am God, even thy God. I will not reprove thee for thy sacrifices or thy burnt offerings, to have been continually before me. I will take no bullock out of thy house, nor he goats out of thy folds. For every beast of the forest is mine, and the cattle upon a thousand hills… If I were hungry, I would not tell thee: for the world is mine, and the fulness thereof. Will I eat the flesh of bulls, or drink the blood of goats?\"",
+      "evidence": "Stored KJV text, Psalms 50:7–13, read in full. The charge is not neglected sacrifice but a misunderstanding of it: God needs nothing, and everything offered is already his. The rhetorical question \"Will I eat the flesh of bulls, or drink the blood of goats?\" is God's own in the psalm. The ellipsis marks the omitted v. 11 (\"I know all the fowls of the mountains: and the wild beasts of the field are mine\").",
+      "id": "clm-psalms-05-034"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Offer unto God thanksgiving; and pay thy vows unto the most High: And call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.\"",
+      "evidence": "Stored KJV text, Psalms 50:14–15, read in full. What God asks instead of more sacrifice: thanksgiving, paid vows, and prayer in trouble — with the promise \"I will deliver thee, and thou shalt glorify me.\"",
+      "id": "clm-psalms-05-035"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth? Seeing thou hatest instruction, and casteth my words behind thee. When thou sawest a thief, then thou consentedst with him, and hast been partaker with adulterers… Thou sittest and speakest against thy brother; thou slanderest thine own mother's son. These things hast thou done, and I kept silence; thou thoughtest that I was altogether such an one as thyself: but I will reprove thee, and set them in order before thine eyes.\"",
+      "evidence": "Stored KJV text, Psalms 50:16–21, read in full. The wicked take the covenant in their mouth while hating instruction and joining thieves and adulterers. God's past silence was misread as likeness (\"thou thoughtest that I was altogether such an one as thyself\"); judgment will set the record in order. The ellipsis marks the omitted v. 19 (\"Thou givest thy mouth to evil, and thy tongue frameth deceit\").",
+      "id": "clm-psalms-05-036"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Now consider this, ye that forget God, lest I tear you in pieces, and there be none to deliver. Whoso offereth praise glorifieth me: and to him that ordereth his conversation aright will I shew the salvation of God.\"",
+      "evidence": "Stored KJV text, Psalms 50:22–23, read in full. Warning and promise together: those who forget God face being torn in pieces with none to deliver; the one who offers praise glorifies God and will be shown God's salvation.",
+      "id": "clm-psalms-05-037"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions. Wash me throughly from mine iniquity, and cleanse me from my sin. For I acknowledge my transgressions: and my sin is ever before me. Against thee, thee only, have I sinned, and done this evil in thy sight: that thou mightest be justified when thou speakest, and be clear when thou judgest.\"",
+      "evidence": "Stored KJV text, Psalms 51:1–4, read in full. Three words for sin (transgressions, iniquity, sin) and three images of removal (blot out, wash, cleanse). \"Against thee, thee only\" is not a denial that others were wronged; it confesses that every sin is first against God, and that God's judgment of it will be just.",
+      "id": "clm-psalms-05-038"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Behold, I was shapen in iniquity; and in sin did my mother conceive me. Behold, thou desirest truth in the inward parts: and in the hidden part thou shalt make me to know wisdom.\"",
+      "evidence": "Stored KJV text, Psalms 51:5–6, read in full. The confession reaches back before the act to the psalmist's nature. [D in the reading] How far it reaches — the doctrine of original sin, the later-rabbinic suggestion, or the community-personification reading — is debated; the verse does not name the psalmist's mother as a sinner in any particular act. God desires truth in the inward parts: the remedy must go as deep as the disease. The claim states the verses' wording; the reading is recorded, not settled.",
+      "id": "clm-psalms-05-039"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow. Make me to hear joy and gladness; that the bones which thou hast broken may rejoice. Hide thy face from my sins, and blot out all mine iniquities.\"",
+      "evidence": "Stored KJV text, Psalms 51:7–9, read in full. Hyssop is the cleansing agent of the Levitical rites (Lev 14:6–7, checked against the stored workbook). \"whiter than snow\" and \"the bones which thou hast broken may rejoice\" hold cleansing and joy together; the bones broken are God's own doing in the psalm's wording.",
+      "id": "clm-psalms-05-040"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Create in me a clean heart, O God; and renew a right spirit within me. Cast me not away from thy presence; and take not thy holy spirit from me. Restore unto me the joy of thy salvation; and uphold me with thy free spirit. Then will I teach transgressors thy ways; and sinners shall be converted unto thee.\"",
+      "evidence": "Stored KJV text, Psalms 51:10–13, read in full. \"Create\" is the verb of Genesis: a new heart must be made, not mended. The psalmist fears the loss of God's presence and Spirit. Forgiveness issues in mission: the restored sinner teaches transgressors.",
+      "id": "clm-psalms-05-041"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Deliver me from bloodguiltiness, O God, thou God of my salvation: and my tongue shall sing aloud of thy righteousness. O Lord, open thou my lips; and my mouth shall shew forth thy praise. For thou desirest not sacrifice; else would I give it: thou delightest not in burnt offering. The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise.\"",
+      "evidence": "Stored KJV text, Psalms 51:14–17, read in full. \"bloodguiltiness\" is the psalm's own word for the guilt confessed; the verses name no deed. Sacrifice is not refused in principle (see 51:18–19), but it cannot substitute for a broken spirit and contrite heart.",
+      "id": "clm-psalms-05-042"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Do good in thy good pleasure unto Zion: build thou the walls of Jerusalem. Then shalt thou be pleased with the sacrifices of righteousness, with burnt offering and whole burnt offering: then shall they offer bullocks upon thine altar.\"",
+      "evidence": "Stored KJV text, Psalms 51:18–19, read in full. The psalm closes by praying for Zion's walls and future sacrifices. [D in the origin] These verses assume Jerusalem's walls ruined and sacrifice suspended, and are regarded as probably a later addition from the exile (NET notes) — which sits uneasily with a Davidic Bathsheba setting. The claim states what the verses say, not when they were written.",
+      "id": "clm-psalms-05-043"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The heading of Ps 51 reads, in the KJV's printed form, \"To the chief Musician, A Psalm of David, when Nathan the prophet came unto him, after he had gone in to Bathsheba,\" tying the psalm to Nathan's confrontation of David after Bathsheba (2 Sam 11–12).",
+      "evidence": "Excerpt-level only: the heading is not in the stored extract and no claim here rests on it. [D] The NET notes confirm the Hebrew heading ties the psalm to Nathan's confrontation of David after Bathsheba, and that the heading is preserved in the Masoretic Text, Septuagint, and Dead Sea Scroll fragments. The psalm's own verses name no occasion; 51:14 speaks of \"bloodguiltiness\" but names no deed. The Bathsheba occasion must be presented as the heading's ascription, not as established by the verses.",
+      "id": "clm-psalms-05-044"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Why boastest thou thyself in mischief, O mighty man? the goodness of God endureth continually. Thy tongue deviseth mischiefs; like a sharp razor, working deceitfully. Thou lovest evil more than good; and lying rather than to speak righteousness. Selah. Thou lovest all devouring words, O thou deceitful tongue.\"",
+      "evidence": "Stored KJV text, Psalms 52:1–4, read in full. The psalm addresses a type — the \"mighty man\" whose weapon is his tongue. \"the goodness of God endureth continually\" is set against the man's boasting as the psalm's first answer.",
+      "id": "clm-psalms-05-045"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"God shall likewise destroy thee for ever, he shall take thee away, and pluck thee out of thy dwelling place, and root thee out of the land of the living. Selah. The righteous also shall see, and fear, and shall laugh at him: Lo, this is the man that made not God his strength; but trusted in the abundance of his riches, and strengthened himself in his wickedness.\"",
+      "evidence": "Stored KJV text, Psalms 52:5–7, read in full. The rooting-out answers the man's rootedness in riches. The righteous respond with fear and laughter; the verdict names the fault: he \"made not God his strength\" but trusted in riches.",
+      "id": "clm-psalms-05-046"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"But I am like a green olive tree in the house of God: I trust in the mercy of God for ever and ever. I will praise thee for ever, because thou hast done it: and I will wait on thy name; for it is good before thy saints.\"",
+      "evidence": "Stored KJV text, Psalms 52:8–9, read in full. The olive tree — planted, fruitful, enduring — is the opposite of the uprooted mighty man. Trust is in God's mercy \"for ever and ever\"; praise is \"because thou hast done it…\".",
+      "id": "clm-psalms-05-047"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The headings of Pss 42, 44–49 as printed carry \"for the sons of Korah.\" The sons of Korah are a Levitical clan descended from Korah the Levite (Exod 6:24; Num 26:11, \"the children of Korah died not\"), whose descendants served as gatekeepers and singers at the sanctuary (1 Chr 9:19; 1 Chr 25).",
+      "evidence": "Excerpt-level only (BiblicalTraining Library, \"Sons of Korah\"/\"Korahites\"; ISBE, \"Korahites; Sons of Korah\"): eleven psalms carry the Korah heading (42; 44–49; 84–85; 87–88). [D] Whether the heading means authorship by the clan, performance by them, or dedication to them is not settled by the verses, which never name Korah. The Korah psalms must not be presented as written by Korah himself — Korah died in the rebellion (Num 16) — nor as certainly written by his descendants.",
+      "id": "clm-psalms-05-048"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The heading of Ps 50 as printed reads \"A Psalm of Asaph.\" Asaph was a Levite of Gershon, son of Berachiah (1 Chr 6:39), one of David's three chief musicians (1 Chr 15:17–19; 16:4–5), set over the singers who prophesied with harps, psalteries, and cymbals (1 Chr 25:1–2), and remembered as a seer (2 Chr 29:30, \"with the words of David, and of Asaph the seer\").",
+      "evidence": "Excerpt-level only (BiblicalTraining Library, \"Asaph\"; ISBE via BibleHub): twelve psalms carry Asaph's name (50; 73–83). [D] Whether \"of Asaph\" means authorship, or a guild singing in his manner, is not settled — the ATS Bible Dictionary entry notes it is unknown whether the psalms \"were written by him, or for him or his family to sing.\" Ps 50 must not be presented as certainly Asaph's own composition.",
+      "id": "clm-psalms-05-049"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "No cause for the defeat is stated anywhere in the psalm: the psalm attributes the defeat to God (44:9–12), protests covenant fidelity (44:17–22), and appeals to God's mercies (44:26), but gives no reason why God cast Israel off.",
+      "evidence": "Stored KJV text, Psalms 44:1–26, read in full. Established by full-psalm read. The psalm's silence on the cause is itself the point: the people suffer without a stated reason, and none must be supplied from elsewhere (e.g. from a specific historical defeat or from a doctrine of chastisement).",
+      "id": "clm-psalms-05-050"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 9,
+      "id": "conn-psalms-05-001",
+      "note": "Targets Deuteronomy 3:8 (\"And we took at that time out of the hand of the two kings of the Amorites the land that was on this side Jordan, from the river of Arnon unto mount Hermon;\") and 3:9 (\"(Which Hermon the Sidonians call Sirion; and the Amorites call it Shenir;)\"). The psalmist's exile is placed in the far north, at the Jordan's headwaters under Hermon. Limits: Deuteronomy names Hermon as the northern boundary of the conquered land; \"hill Mizar\" is named nowhere else in Scripture, so the psalm's exact location cannot be fixed from this parallel.",
+      "startChapter": 3,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 63,
+      "endVerse": 1,
+      "id": "conn-psalms-05-002",
+      "note": "Targets Psalms 63:1 (\"O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee in a dry and thirsty land, where no water is;\"). Same thirst image: the soul thirsting for God, in Ps 42 for the sanctuary, in Ps 63 in a dry land. Limits: within-Psalms parallel; Ps 63's thirst is in the wilderness, Ps 42's at the water brooks — the settings differ, the thirst is the same.",
+      "startChapter": 63,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 17,
+      "id": "conn-psalms-05-003",
+      "note": "Targets Exodus 15:17 (\"Thou shalt bring them in, and plant them in the mountain of thine inheritance, in the place, O LORD, which thou hast made for thee to dwell in, in the Sanctuary, O LORD, which thy hands have established\"). The conquest as God's planting: the Song of the Sea already pictures the entry as God planting his people in his mountain. Limits: Exodus 15:17 looks forward to the planting; Ps 44:1–3 looks back on it as the fathers' report.",
+      "startChapter": 15,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "established",
+      "endChapter": 8,
+      "endVerse": 36,
+      "id": "conn-psalms-05-004",
+      "note": "Targets Romans 8:36 (\"As it is written, For thy sake we are killed all the day long; we are accounted as sheep for the slaughter\"). Direct New Testament quotation, introduced \"As it is written\". Paul cites the psalm in the context of suffering that cannot separate from the love of God — the psalm's own point, that the killing is \"for thy sake.\" Limits: the psalm's setting is national defeat; Paul's is the Christian's suffering. The quotation is the New Testament's use of the verse, not proof of what the psalmist meant by it.",
+      "startChapter": 8,
+      "startVerse": 36,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "established",
+      "endChapter": 1,
+      "endVerse": 9,
+      "id": "conn-psalms-05-005",
+      "note": "Targets Hebrews 1:8 (\"But unto the Son he saith, Thy throne, O God, is for ever and ever: a sceptre of righteousness is the sceptre of thy kingdom\") and 1:9 (\"Thou hast loved righteousness, and hated iniquity; therefore God, even thy God, hath anointed thee with the oil of gladness above thy fellows\"). Direct New Testament quotation, applied \"unto the Son\". Hebrews takes the psalm's address to the king and reads it as the Father's word to the Son. Limits: the application is Hebrews', and the psalm's own referent (which king, and in what sense \"O God\") is debated. Do not read the Hebrews application back as the psalm's settled sense.",
+      "startChapter": 1,
+      "startVerse": 8,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Nahum",
+      "bookId": "nahum",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 7,
+      "id": "conn-psalms-05-006",
+      "note": "Targets Nahum 1:7 (\"The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him\"). Same refuge language: God as stronghold in the day of trouble, known by those who trust in him. Limits: Nahum's context is judgment on Nineveh; Ps 46's is cosmic upheaval and the city of God. Shared image, different settings.",
+      "startChapter": 1,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 4,
+      "id": "conn-psalms-05-007",
+      "note": "Targets Isaiah 2:4 (\"And he shall judge among the nations, and shall rebuke many people: and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up sword against nation, neither shall they learn war any more\"). Same vision: war's instruments broken and turned to peace. Limits: in Isaiah the nations themselves beat swords into plowshares; in Ps 46 God breaks bow and spear himself. The agent differs; the end — war ceasing — is the same.",
+      "startChapter": 2,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 35,
+      "id": "conn-psalms-05-008",
+      "note": "Targets Matthew 5:35 (\"Nor by the earth; for it is his footstool: neither by Jerusalem; for it is the city of the great King\"). Jesus' words in the Sermon on the Mount echo the psalm's title for Jerusalem exactly: \"the city of the great King.\" Limits: Matthew 5:35 is about oath-taking (swear not by Jerusalem), not about Zion's beauty or deliverance; the shared phrase is a title, not a shared argument.",
+      "startChapter": 5,
+      "startVerse": 35,
+      "type": "thematic"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 45,
+      "id": "conn-psalms-05-009",
+      "note": "Targets Mark 10:45 (\"For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many\"). Contrast: what no man can do for his brother — give God a ransom for a soul — the Son of man does, giving his life a ransom for many. Limits: the psalm states the impossibility for men; Mark states the Son of man's mission. The connection is by contrast, not by quotation.",
+      "startChapter": 10,
+      "startVerse": 45,
+      "type": "thematic"
+    },
+    {
+      "book": "Hosea",
+      "bookId": "hosea",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 14,
+      "id": "conn-psalms-05-010",
+      "note": "Targets Hosea 13:14 (\"I will ransom them from the power of the grave; I will redeem them from death: O death, I will be thy plagues; O grave, I will be thy destruction: repentance shall be hid from mine eyes\"). Same redemption language: God ransoming/redeeming from \"the power of the grave\". Limits: Hosea's is a promise to Israel (in a context of judgment); Ps 49:15 is the psalmist's personal hope. Neither passage develops a doctrine of resurrection; do not over-read either.",
+      "startChapter": 13,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 11,
+      "id": "conn-psalms-05-011",
+      "note": "Targets Isaiah 1:11, 15 (\"To what purpose is the multitude of your sacrifices unto me? saith the LORD: I am full of the burnt offerings of rams, and the fat of fed beasts; and I delight not in the blood of bullocks, or of lambs, or of he goats\"). Same prophetic challenge to sacrifice without obedience: God is full of burnt offerings and delights not in their blood. Limits: Isaiah 1:11 is addressed to a Judah whose hands are full of blood (Isa 1:15); Ps 50's charge is the misunderstanding of sacrifice itself. Shared critique, different indictments.",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 15,
+      "id": "conn-psalms-05-012",
+      "note": "Targets Isaiah 1:11, 15 (\"To what purpose is the multitude of your sacrifices unto me? saith the LORD: I am full of the burnt offerings of rams, and the fat of fed beasts; and I delight not in the blood of bullocks, or of lambs, or of he goats\"). Same prophetic challenge to sacrifice without obedience: God is full of burnt offerings and delights not in their blood. Limits: Isaiah 1:11 is addressed to a Judah whose hands are full of blood (Isa 1:15); Ps 50's charge is the misunderstanding of sacrifice itself. Shared critique, different indictments.",
+      "startChapter": 1,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 15,
+      "id": "conn-psalms-05-013",
+      "note": "Targets Hebrews 13:15 (\"By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name\"). Same replacement: thanksgiving/praise as the sacrifice God wants, offered continually. Limits: Hebrews' \"sacrifice of praise\" is offered \"by him\" (through Jesus); Ps 50's thanksgiving is offered directly to God. The New Testament phrase echoes the psalm's theology of sacrifice.",
+      "startChapter": 13,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "established",
+      "endChapter": 3,
+      "endVerse": 4,
+      "id": "conn-psalms-05-014",
+      "note": "Targets Romans 3:4 (\"God forbid: yea, let God be true, but every man a liar; as it is written, That thou mightest be justified in thy sayings, and mightest overcome when thou art judged\"). Direct New Testament quotation, introduced \"as it is written.\" Paul cites the psalm's second half — God's justification in his speaking and judging — in his argument that God is true and every man a liar. Limits: Paul quotes the clause about God's vindication, not the confession of sin that precedes it; the psalm's \"Against thee, thee only\" is not carried into Romans 3:4.",
+      "startChapter": 3,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 4,
+      "id": "conn-psalms-05-015",
+      "note": "Targets Job 14:4 (\"Who can bring a clean thing out of an unclean? not one\"). Same question of human uncleanness from birth: nothing clean comes from the unclean. Limits: Job 14:4 is Job's question in a lament about man's brief life; Ps 51:5 is David's confession. The parallel supports the reading of 51:5 as a claim about the psalmist's own nature, not about his mother's deed.",
+      "startChapter": 14,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 7,
+      "id": "conn-psalms-05-016",
+      "note": "Targets Leviticus 14:6 (\"As for the living bird, he shall take it, and the cedar wood, and the scarlet, and the hyssop, and shall dip them and the living bird in the blood of the bird that was killed over the running water:\") and 14:7 (\"And he shall sprinkle upon him that is to be cleansed from the leprosy seven times, and shall pronounce him clean, and shall let the living bird loose into the open field\"). Hyssop is the cleansing agent of the Levitical rite: dipped in blood, sprinkled seven times, the unclean is pronounced clean. Limits: Leviticus 14 concerns cleansing from leprosy, a ritual impurity; Ps 51:7 applies the rite's language to moral cleansing from sin. The psalm borrows the ritual's vocabulary, not its procedure.",
+      "startChapter": 14,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 36,
+      "endVerse": 26,
+      "id": "conn-psalms-05-017",
+      "note": "Targets Ezekiel 36:26 (\"A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh\"). Same promise in reverse: the psalmist prays for what Ezekiel promises — a new heart and a new spirit given by God. Limits: Ezekiel 36:26 is God's promise to Israel in exile; Ps 51:10 is one man's prayer. The psalm's \"create\" and Ezekiel's \"I will give\" agree that the new heart is God's work.",
+      "startChapter": 36,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 63,
+      "endVerse": 11,
+      "id": "conn-psalms-05-018",
+      "note": "Targets Isaiah 63:10 (\"But they rebelled, and vexed his holy Spirit: therefore he was turned to be their enemy, and he fought against them\") and 63:11 (\"Then he remembered the days of old, Moses, and his people, saying, Where is he that brought them up out of the sea with the shepherd of his flock? where is he that put his holy Spirit within him?\"). Same language of God's holy Spirit given to and vexed by his people: Isaiah remembers the Spirit put within Israel and grieved by rebellion; the psalmist fears its removal. Limits: Isaiah 63 is corporate and retrospective; Ps 51:11 is personal and prospective. The shared phrase is \"his holy Spirit\" (Isaiah's two occurrences; Ps 51:11 reads \"thy holy spirit\").",
+      "startChapter": 63,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 57,
+      "endVerse": 15,
+      "id": "conn-psalms-05-019",
+      "note": "Targets Isaiah 57:15 (\"I dwell in the high and holy place, with him also that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones\") and Isaiah 66:2 (\"but to this man will I look, even to him that is poor and of a contrite spirit, and trembleth at my word\"). Same theology: God dwells with and looks to the contrite, not to the sacrificer. Limits: Isaiah 57:15 and 66:2 are God's promises to the contrite; Ps 51:17 is the psalmist's offering of his own broken spirit. The psalm and the prophets agree on what God wants; neither says sacrifice is abolished (cf. Ps 51:19).",
+      "startChapter": 57,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 66,
+      "endVerse": 2,
+      "id": "conn-psalms-05-020",
+      "note": "Targets Isaiah 57:15 (\"I dwell in the high and holy place, with him also that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones\") and Isaiah 66:2 (\"but to this man will I look, even to him that is poor and of a contrite spirit, and trembleth at my word\"). Same theology: God dwells with and looks to the contrite, not to the sacrificer. Limits: Isaiah 57:15 and 66:2 are God's promises to the contrite; Ps 51:17 is the psalmist's offering of his own broken spirit. The psalm and the prophets agree on what God wants; neither says sacrifice is abolished (cf. Ps 51:19).",
+      "startChapter": 66,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 11,
+      "endVerse": 16,
+      "id": "conn-psalms-05-021",
+      "note": "Targets Jeremiah 11:16 (\"The LORD called thy name, A green olive tree, fair, and of goodly fruit: with the noise of a great tumult he hath kindled fire upon it, and the branches of it are broken\"). Same image: the green olive tree. Limits: the outcomes are opposite — in Ps 52 the olive tree stands in the house of God, trusting in mercy; in Jeremiah 11 the green olive tree is set on fire and its branches broken, because of Israel's evil. The shared image does not imply a shared fate; the contrast is the point.",
+      "startChapter": 11,
+      "startVerse": 16,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated psalms (Psalms 42–52)",
+    "note": "No psalm in this range is dated by its verse text; no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "psalms",
+  "fullRange": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 52,
+    "endVerse": 9,
+    "startChapter": 42,
+    "startVerse": 1
+  },
+  "id": "category-psalms-worship-judgment-and-repentance",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Psalms",
+    "bookId": "psalms",
+    "endChapter": 43,
+    "endVerse": 5,
+    "startChapter": 42,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-15",
+    "notes": "Category P05 (narrativeOrder 183) built from dossier 05_worship-judgment-and-repentance.md post-Step-5/F5-16 clearance. 50 claims ({'established': 45, 'debated': 4, 'unknown': 1}), 21 connection objects from 19 §11 rows (multi-target rows split, notes verbatim), coverage Psalms 42:1–52:9. Sources[] 7 verified registry entries at exact packet scope; stored-text footnote keys stripped (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-cambridge-bible-psalms",
+    "source-biblehub-commentaries-psalms-45-6",
+    "source-net-bible-notes-psalms",
+    "source-sermon-academy-born-sinners-psalm-51-5",
+    "source-wikipedia-psalm-45",
+    "source-isbe-asaph",
+    "source-ats-bible-dictionary-asaph"
+  ],
+  "status": "published",
+  "title": "Worship, Judgment, and Repentance",
+  "topics": []
+}

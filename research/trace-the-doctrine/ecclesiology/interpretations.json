@@ -1,0 +1,1900 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "didache-anonymous",
+    "citation": "Anonymous, Didache (The Teaching of the Twelve Apostles), ch. 7, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm",
+    "explanation": "Authorship claim: the Didache is anonymous. Its title presents it as the teaching of the twelve apostles, but no author is named in the work and apostolic authorship is not asserted here; it is a composite church manual, commonly dated around AD 100 with proposals ranging across the late first and second centuries, surviving complete in a single medieval manuscript rediscovered in the nineteenth century. It orders baptism in the triune name in living water, with pouring permitted where immersion water is lacking, fasting before baptism, thanksgiving prayers over cup and broken bread restricted to the baptized, gathering on the Lord's day to break bread and give thanks after confession, testing of travelling prophets and apostles, and appointing bishops and deacons who are to be honoured alongside prophets and teachers. Candidate passage references for later asserted linking only: Matthew 28:19 (baptizing in the name), Acts 2:42, 1 Corinthians 11:23-29, Acts 20:7, Philippians 1:1.",
+    "historicalContext": "c. AD 100 (date disputed)",
+    "id": "ecclesiology-fathers-didache",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Anonymous, Didache (The Teaching of the Twelve Apostles), ch. 7, trans. M. B. Riddle, in Ante-Nicene Fathers, vol. 7, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://www.newadvent.org/fathers/0714.htm",
+      "language": "English",
+      "location": "Didache, ch. 7, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "And concerning baptism, thus baptize ye: Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, in living water.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) The Didache is early historical practice and reception, not Scripture and not a statement of any single biblical text (A); its baptismal formula echoes Matthew 28:19 in this public-domain translation. (D) Later labels such as sacrament versus ordinance, immersionist versus affusionist, and paedobaptist versus believer's baptism are dated formulations and must not be projected back: the manual states a preferred mode with an allowed alternative and is silent on the age of baptismal subjects, and neither side of the later subjects dispute may claim its silence as a statement. No passageId is asserted; candidate references are named by reference text only pending inventory freeze and explicit-link verification.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-cor-10-16-22",
+        "1-cor-11-23-34",
+        "eph-4-11-16",
+        "titus-3-10-11",
+        "heb-10-19-25"
+      ],
+      "dateLabel": "c. AD 100 (date disputed)",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "matt-18-15-20",
+        "matt-28-18-20",
+        "acts-4-32-37",
+        "acts-20-7-12",
+        "1-tim-3-1-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Elements Matt 18:15-17: reprove a brother 'as you have it in the Gospel'; do not speak to one who wrongs a neighbour until he repents.",
+          "evidenceLocator": "Didache ch. 15 (cf. ch. 14)",
+          "linkStatus": "asserted",
+          "passageId": "matt-18-15-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Matt 28:19: baptism in the name of Father, Son and Holy Spirit, in living water if possible, otherwise pouring.",
+          "evidenceLocator": "Didache ch. 7",
+          "linkStatus": "asserted",
+          "passageId": "matt-28-18-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Acts 4:32: share all things with your brother and do not call them your own.",
+          "evidenceLocator": "Didache ch. 4",
+          "linkStatus": "asserted",
+          "passageId": "acts-4-32-37",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Acts 20:7: on the Lord's Day gather, break bread and give thanks, after confessing transgressions. No Troas/Eutychus narrative.",
+          "evidenceLocator": "Didache ch. 14",
+          "linkStatus": "asserted",
+          "passageId": "acts-20-7-12",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Tim 3 qualifications: appoint bishops and deacons worthy of the Lord, meek, not lovers of money, truthful and proven.",
+          "evidenceLocator": "Didache ch. 15",
+          "linkStatus": "asserted",
+          "passageId": "1-tim-3-1-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Guard against food sacrificed to idols; thematic.",
+          "evidenceLocator": "Didache ch. 6",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-10-16-22",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Cup/broken-bread thanksgiving, baptized-only participation, confession before gathering; no institution words. Thematic only.",
+          "evidenceLocator": "Didache chs. 9-10, 14",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-11-23-34",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Apostles, prophets, teachers, bishops, deacons; office/gift relation is thematic.",
+          "evidenceLocator": "Didache chs. 11, 13, 15",
+          "linkStatus": "candidate-only",
+          "passageId": "eph-4-11-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Testing false prophets/teachers; thematic.",
+          "evidenceLocator": "Didache ch. 11",
+          "linkStatus": "candidate-only",
+          "passageId": "titus-3-10-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Gather and confess; come together often; thematic.",
+          "evidenceLocator": "Didache chs. 14, 16",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-10-19-25",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-didache-001",
+      "ver-ecclesiology-father-links-didache-anonymous-001"
+    ],
+    "workId": "didache"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "ignatius-of-antioch",
+    "citation": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 8 (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0109.htm",
+    "explanation": "Writing to churches on his way to martyrdom, Ignatius urges unity around a single bishop with presbytery and deacons: nothing connected with the church is to be done without the bishop, the eucharist deemed proper is the bishop's or his delegate's, and baptism and the love-feast likewise require him. His Smyrnaeans letter contains the earliest surviving use of the phrase rendered catholic Church, tied to where Jesus Christ is as the multitude is tied to the bishop's appearing. The dissenting context is stated fairly: docetic teachers who abstained from the eucharist, and assemblies meeting apart from the bishop, are his stated counter-positions, recorded in his terms and not adjudicated here. Candidate passage references for later asserted linking only: Philippians 1:1, Acts 20:17-28, 1 Timothy 3:1-13, 1 Corinthians 11:17-34.",
+    "historicalContext": "c. AD 107-110",
+    "id": "ecclesiology-fathers-ignatius-of-antioch",
+    "notes": "Packet entryKind: shared-author-new-record.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Ignatius of Antioch, Epistle to the Smyrnaeans, ch. 8 (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0109.htm",
+      "language": "English",
+      "location": "Epistle to the Smyrnaeans, ch. 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Wherever the bishop shall appear, there let the multitude [of the people] also be; even as, wherever Jesus Christ is, there is the catholic church.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Ignatius's threefold bishop-presbytery-deacons pattern is his early second-century historical exhortation, not a statement of any single biblical text (A), and the scope and dating of the letters and recensions remain verification items. (D) Later polity labels - episcopal, presbyterian, congregational - and later doctrines of apostolic succession and of catholicity are dated formulations; Ignatius must not be described as teaching a later episcopal system in its developed form, nor may his catholic be read as a later denominational name. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-6-48-58",
+        "acts-20-17-35",
+        "1-cor-11-23-34",
+        "1-cor-12-12-27",
+        "eph-4-1-6",
+        "1-tim-3-1-13",
+        "titus-3-10-11"
+      ],
+      "dateLabel": "c. AD 107-110",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "matt-3-13-17"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Element Matt 3:15: Christ baptized by John so that all righteousness might be fulfilled.",
+          "evidenceLocator": "Smyrnaeans ch. 1",
+          "linkStatus": "asserted",
+          "passageId": "matt-3-13-17",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Opponents abstain from the Eucharist, not confessing it the flesh of the Saviour; no John 6 exposition.",
+          "evidenceLocator": "Smyrnaeans ch. 7",
+          "linkStatus": "candidate-only",
+          "passageId": "john-6-48-58",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Office/unity material; thematic. Magnesians 9 (Lord's Day) is another letter and is not used.",
+          "evidenceLocator": "Smyrnaeans ch. 8",
+          "linkStatus": "candidate-only",
+          "passageId": "acts-20-17-35",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Eucharist under bishop/delegate, with baptism and love-feast; institutional, no 1 Cor 11 citation.",
+          "evidenceLocator": "Smyrnaeans chs. 7-8",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-11-23-34",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Jews and Gentiles in one body of the Church; thematic element.",
+          "evidenceLocator": "Smyrnaeans ch. 1",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-12-12-27",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Unity around bishop, presbytery and deacons; thematic.",
+          "evidenceLocator": "Smyrnaeans ch. 8",
+          "linkStatus": "candidate-only",
+          "passageId": "eph-4-1-6",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Bishop/presbytery/deacons named; no qualifications list.",
+          "evidenceLocator": "Smyrnaeans ch. 8",
+          "linkStatus": "candidate-only",
+          "passageId": "1-tim-3-1-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Avoid heretics and divisions; thematic.",
+          "evidenceLocator": "Smyrnaeans chs. 4-7",
+          "linkStatus": "candidate-only",
+          "passageId": "titus-3-10-11",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-ignatius-of-antioch-001",
+      "ver-ecclesiology-father-links-ignatius-of-antioch-001"
+    ],
+    "workId": "ignatius-of-antioch-epistle-to-the-smyrnaeans"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies, Book III, ch. 3, section 1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103303.htm",
+    "explanation": "Against Gnostic teachers who claimed secret tradition handed down apart from the churches, Irenaeus argues from public continuity: the apostles' tradition is manifested throughout the whole world, bishops instituted by the apostles can be reckoned up in succession to his own times, and the faith preached to men has come down through those successions, with Rome's list from Linus through Eleutherius given as the fullest example. The rule of faith received in baptism and confessed across dispersed churches is his companion test. The dissenting position is recorded in its own terms as he reports it: hidden mysteries imparted privately to the perfect, which he answers by pointing to the public, checkable succession of teaching. Candidate passage references for later asserted linking only: Ephesians 2:19-22, Acts 20:28-31, 2 Timothy 2:2, Jude 3.",
+    "historicalContext": "c. AD 180",
+    "id": "ecclesiology-fathers-irenaeus",
+    "notes": "Packet entryKind: shared-author-new-record.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book III, ch. 3, section 1, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103303.htm",
+      "language": "English",
+      "location": "Against Heresies, Book III, ch. 3, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It is within the power of all, therefore, in every Church, who may wish to see the truth, to contemplate clearly the tradition of the apostles manifested throughout the whole world; and we are in a position to reckon up those who were by the apostles instituted bishops in the Churches, and [to demonstrate] the succession of these men to our own times …",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Irenaeus's succession argument is historical reception and controversy, not a statement of any single biblical text (A); his difficult clause on every church agreeing with Rome is translation-sensitive and must not carry more than the verifier confirms. (D) Apostolic succession as a developed later doctrine, and later Roman primacy and infallibility formulations, are dated developments; Irenaeus's second-century argument from public tradition against secret teaching must not be renamed as those later systems without dating, and Protestant and Orthodox readings of his lists are likewise later readings, attributed as such. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-20-17-35",
+        "ecclesiology-acts-20-28",
+        "1-cor-12-4-11",
+        "eph-2-11-22",
+        "eph-4-11-16",
+        "1-tim-3-1-13"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "matt-28-18-20",
+        "acts-2-1-21",
+        "ecclesiology-acts-2-37-41",
+        "rom-11-11-32",
+        "1-cor-10-16-22",
+        "eph-5-25-32",
+        "rev-21-1-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Element Matt 28:19: teach the nations, baptizing in the triune name.",
+          "evidenceLocator": "Against Heresies III.17.1",
+          "linkStatus": "asserted",
+          "passageId": "matt-28-18-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Acts 2:1-21: Spirit descends, tongues/prophecy, mockery as drunken, third hour, Joel promise. Quotation continuing into 2:22-27 is outside the frozen range and not claimed.",
+          "evidenceLocator": "Against Heresies III.12.1-2",
+          "linkStatus": "asserted",
+          "passageId": "acts-2-1-21",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Acts 2:37-38: crowd asks what to do; Peter calls for repentance and baptism for remission and the gift of the Spirit.",
+          "evidenceLocator": "Against Heresies III.12.2",
+          "linkStatus": "asserted",
+          "passageId": "ecclesiology-acts-2-37-41",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Rom 11:17: wild olive grafted into the good olive, partaker of its fatness.",
+          "evidenceLocator": "Against Heresies V.10.1",
+          "linkStatus": "asserted",
+          "passageId": "rom-11-11-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 10:16: cup and bread as communion of Christ's blood and body.",
+          "evidenceLocator": "Against Heresies V.2.2",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-10-16-22",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Eph 5:30: members of Christ's body, flesh and bones.",
+          "evidenceLocator": "Against Heresies V.2.3",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Rev 21:1-2: new heaven and earth; new Jerusalem descending. Adjacent Rev 20 material not claimed.",
+          "evidenceLocator": "Against Heresies V.35.2",
+          "linkStatus": "asserted",
+          "passageId": "rev-21-1-14",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Presbyters and succession from the apostles; thematic.",
+          "evidenceLocator": "Against Heresies IV.26.2",
+          "linkStatus": "candidate-only",
+          "passageId": "acts-20-17-35",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Succession/oversight theme; explicit Acts 20:28 citation not verified.",
+          "evidenceLocator": "Against Heresies III.3; IV.26.2",
+          "linkStatus": "candidate-only",
+          "passageId": "ecclesiology-acts-20-28",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Diversities of gifts / same Spirit reproduced in search; exact section unverified, so candidate only.",
+          "evidenceLocator": "Against Heresies IV.20 (section not pinned)",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-12-4-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Entry candidate reference; explicit Eph 2:19-22 treatment not verified in this pass.",
+          "evidenceLocator": "Against Heresies (unverified)",
+          "linkStatus": "candidate-only",
+          "passageId": "eph-2-11-22",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Cites 1 Cor 12:28 (apostles/prophets/teachers), outside frozen ranges; thematic for Eph 4.",
+          "evidenceLocator": "Against Heresies III.24.1; IV.26.5",
+          "linkStatus": "candidate-only",
+          "passageId": "eph-4-11-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Bishops in succession; no qualifications exposition verified. III.3.2 Rome clause is translation-sensitive and not relied on.",
+          "evidenceLocator": "Against Heresies III.3",
+          "linkStatus": "candidate-only",
+          "passageId": "1-tim-3-1-13",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-irenaeus-001",
+      "ver-ecclesiology-father-links-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "cyprian",
+    "citation": "Cyprian of Carthage, Treatise I, On the Unity of the Church, ch. 6, trans. Robert Ernest Wallis, in Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://ccel.org/ccel/schaff/anf05.iv.v.i.html",
+    "explanation": "Written in the aftermath of the Decian persecution and the Novatianist schism over readmitting the lapsed, Cyprian argues the church is one as Christ's uncorrupted spouse: whoever is separated from the church and joined to an adulteress is separated from the church's promises, and unity is held through the bishops, each bishop's portion being held in the whole. The same Cyprian later insisted, against Stephen of Rome, that baptism administered outside the church by heretics was no baptism and converts must be baptized - the rebaptism element later Donatists claimed from his authority. Both elements are recorded: his unity claim and his rebaptism practice, the second of which Augustine later argued told against the Donatists. Candidate passage references for later asserted linking only: John 17:20-23, Ephesians 4:1-6, 1 Corinthians 1:10-17, Matthew 16:18-19.",
+    "historicalContext": "AD 251",
+    "id": "ecclesiology-fathers-cyprian-of-carthage",
+    "notes": "Packet entryKind: shared-author-new-record.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Cyprian of Carthage, Treatise I, On the Unity of the Church, ch. 6, trans. Robert Ernest Wallis, in Ante-Nicene Fathers, vol. 5, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1886; public domain); https://ccel.org/ccel/schaff/anf05.iv.v.i.html",
+      "language": "English",
+      "location": "On the Unity of the Church, ch. 6",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "He can no longer have God for his Father, who has not the Church for his mother.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Cyprian's mother-church and episcopal-unity claims are third-century historical formulation in a schism controversy, not a statement of any single biblical text (A); the treatise's chapter 4 exists in differing recensions on Peter's chair, a textual point for the verifier. (D) Later claims built on Cyprian - Roman primacy readings, Donatist rebaptism, and later extra ecclesiam formulations - are dated developments and rival receptions, each attributed and dated, not Cyprian's own system renamed. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-17-20-23",
+        "eph-5-25-32",
+        "heb-10-19-25"
+      ],
+      "dateLabel": "AD 251",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "matt-5-13-16",
+        "matt-16-13-20",
+        "matt-18-15-20",
+        "acts-4-32-37",
+        "1-cor-1-10-17",
+        "1-cor-11-23-34",
+        "eph-4-1-6"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Elements Matt 5:13 (salt of the earth, ch. 1) and 5:16 (light shining / good works, ch. 27).",
+          "evidenceLocator": "On the Unity of the Church chs. 1, 27",
+          "linkStatus": "asserted",
+          "passageId": "matt-5-13-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Matt 16:18-19: rock, church built, gates, keys, bind/loose. FLAG: ch. 4 recensions/interpolations affect Peter's-chair/primacy sentences; only the Matthew quotation/treatment is asserted, not the interpolated gloss.",
+          "evidenceLocator": "On the Unity of the Church ch. 4",
+          "linkStatus": "asserted",
+          "passageId": "matt-16-13-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Matt 18:19-20: agreement in prayer; two or three gathered. Cyprian argues against schismatic use of v. 20; still explicit treatment.",
+          "evidenceLocator": "On the Unity of the Church ch. 12",
+          "linkStatus": "asserted",
+          "passageId": "matt-18-15-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Acts 4:32 (one heart and soul) and 4:34-35 (selling houses/estates, price presented to apostles for the poor).",
+          "evidenceLocator": "On the Unity of the Church chs. 25-26",
+          "linkStatus": "asserted",
+          "passageId": "acts-4-32-37",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 1:10: same speech, no schisms, same mind and judgment.",
+          "evidenceLocator": "On the Unity of the Church ch. 8",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-1-10-17",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 11:19 only: heresies so the approved may be manifest. Not institution/Supper exposition.",
+          "evidenceLocator": "On the Unity of the Church ch. 10",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-11-23-34",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 4:4-6 (one body/Spirit/hope/Lord/faith/baptism/God, ch. 4) and 4:3 (unity of the Spirit in the bond of peace, ch. 8).",
+          "evidenceLocator": "On the Unity of the Church chs. 4, 8",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-1-6",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Unity theme throughout; no explicit John 17 citation found.",
+          "evidenceLocator": "On the Unity of the Church (whole treatise)",
+          "linkStatus": "candidate-only",
+          "passageId": "john-17-20-23",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Spouse of Christ uncorrupted and pure; distinctive but no explicit Ephesians citation in the text read.",
+          "evidenceLocator": "On the Unity of the Church ch. 6",
+          "linkStatus": "candidate-only",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Assembly/unity framework; not explicit treatment.",
+          "evidenceLocator": "On the Unity of the Church (framework)",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-10-19-25",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-cyprian-of-carthage-001",
+      "ver-ecclesiology-father-links-cyprian-001"
+    ],
+    "workId": "cyprian-on-the-unity-of-the-church"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine of Hippo, On Baptism, Against the Donatists, Book I, ch. 1, section 1, trans. J. R. King, revised by Chester D. Hartranft, in Nicene and Post-Nicene Fathers, First Series, vol. 4, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain), read with City of God (AD 413-426) on the two cities and the mixed church; https://ccel.org/ccel/schaff/npnf104/npnf104.v.iv.iii.i.html",
+    "explanation": "Against the Donatists - who held, in their own terms, that the true church must be pure, that sacraments administered by traditores who had surrendered the Scriptures in persecution or by their successors were invalid, and that converts from the Catholic communion must be rebaptized - Augustine argues the sacrament is Christ's, not the minister's: baptism and ordination are not lost by departure into schism, are not repeated on return, yet profit nothing while unity and charity are refused. In City of God the church on pilgrimage is mixed, wheat and weeds together until the harvest, its citizens intermingled with the earthly city. The Donatist dissent is recorded fairly, including their appeal to Cyprian, which Augustine answers from Cyprian's own letters and his refusal to break communion over the rebaptism dispute. Candidate passage references for later asserted linking only: Matthew 13:24-30, Ephesians 4:4-6, 1 Corinthians 1:12-17, John 17:20-23.",
+    "historicalContext": "c. AD 400-426",
+    "id": "ecclesiology-fathers-augustine",
+    "notes": "Packet entryKind: shared-author-new-record.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine of Hippo, On Baptism, Against the Donatists, Book I, ch. 1, section 1, trans. J. R. King, revised by Chester D. Hartranft, in Nicene and Post-Nicene Fathers, First Series, vol. 4, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain), read with City of God (AD 413-426) on the two cities and the mixed church; https://ccel.org/ccel/schaff/npnf104/npnf104.v.iv.iii.i.html",
+      "language": "English",
+      "location": "On Baptism, Against the Donatists, Book I, ch. 1, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For the sacrament of baptism is what the person possesses who is baptized; and the sacrament of conferring baptism is what he possesses who is ordained. And as the baptized person, if he depart from the unity of the Church, does not thereby lose the sacrament of baptism, so also he who is ordained, if he depart from the unity of the Church, does not lose the sacrament of conferring baptism.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Augustine's anti-Donatist settlement and two-cities scheme are historical interpretation in controversy, not a statement of any single biblical text (A), and his later support for imperial coercion of Donatists is part of the record, not edited out. (D) Ex opere operato as a technical term, visible/invisible church as a later system, and medieval and Reformation appropriations of Augustine on both sides are dated formulations; none may be projected back onto Augustine or onto the passages he treats. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-122-1-9",
+        "matt-13-24-30-36-43",
+        "john-17-20-23",
+        "acts-10-44-48",
+        "heb-11-8-16",
+        "rev-21-1-14"
+      ],
+      "dateLabel": "c. AD 400-426",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "matt-16-13-20",
+        "rom-14-1-15-7",
+        "1-cor-1-10-17",
+        "eph-4-1-6",
+        "eph-5-25-32",
+        "1-pet-3-18-22"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Elements Matt 16:18-19: church founded on the rock; keys of binding and loosing.",
+          "evidenceLocator": "On Baptism IV.1.1",
+          "linkStatus": "asserted",
+          "passageId": "matt-16-13-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Rom 14:6 only: regarding the day unto the Lord. Not whole-range exposition.",
+          "evidenceLocator": "On Baptism IV.3.5",
+          "linkStatus": "asserted",
+          "passageId": "rom-14-1-15-7",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 1:13: were you baptized in the name of Paul?",
+          "evidenceLocator": "On Baptism V (section 37)",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-1-10-17",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 4:4-6: one God/Christ/hope/faith/church/baptism, argued against rebaptism.",
+          "evidenceLocator": "On Baptism V (section 37)",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-1-6",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 5:26-27: washing of water; glorious church without spot or wrinkle.",
+          "evidenceLocator": "On Baptism IV.3.5",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Pet 3:21: baptism saves, answer of a good conscience.",
+          "evidenceLocator": "On Baptism IV.2.3",
+          "linkStatus": "asserted",
+          "passageId": "1-pet-3-18-22",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Other-work treatment; candidate only for the On Baptism entry.",
+          "evidenceLocator": "Expositions of the Psalms on Ps 122 (other work)",
+          "linkStatus": "candidate-only",
+          "passageId": "ps-122-1-9",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Wheat/tares element (Matt 13:29) reproduced from Book IV area but exact section not pinned; mixed-church argument also in companion City of God. Candidate pending exact locator.",
+          "evidenceLocator": "On Baptism IV.3 area; City of God (companion)",
+          "linkStatus": "candidate-only",
+          "passageId": "matt-13-24-30-36-43",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Anti-Donatist unity; explicit John 17 locator not verified.",
+          "evidenceLocator": "On Baptism (unity theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "john-17-20-23",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Cornelius receives the Spirit before baptism (Acts 10:44) yet must be baptized; exact book/chapter/section not verified, so candidate.",
+          "evidenceLocator": "On Baptism (Cornelius discussion, locator unpinned)",
+          "linkStatus": "candidate-only",
+          "passageId": "acts-10-44-48",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Pilgrim-city theme; companion-work candidate, not asserted from On Baptism.",
+          "evidenceLocator": "City of God (companion work)",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-11-8-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Glorified city; companion-work candidate, not asserted from On Baptism.",
+          "evidenceLocator": "City of God XX-XXII (companion work)",
+          "linkStatus": "candidate-only",
+          "passageId": "rev-21-1-14",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-augustine-001",
+      "ver-ecclesiology-father-links-augustine-001"
+    ],
+    "workId": "augustine-on-baptism-against-the-donatists"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "leo-i",
+    "citation": "Leo I (Leo the Great), Sermon 3, On His Birthday III, section 3, trans. Charles Lett Feltoe, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain), read with Letter 28, the Tome to Flavian (AD 449); https://www.newadvent.org/fathers/360303.htm",
+    "explanation": "Leo's Tome of 449, received at Chalcedon in 451, is carried in the Christology timeline for its two-natures confession; this record carries the ecclesiological element of his pontificate: in his anniversary sermons Leo presents Peter's work as still carried out by his successors, Peter persevering in the strength of the rock and not abandoning the helm of the church, the care of all the shepherds abiding in the Roman bishop as Peter's heir, so that what is rightly decreed is of Peter's work and merits. Eastern reception is recorded fairly: Chalcedon received the Tome while also passing canon 28 on Constantinople's rank, which Leo rejected, and later Orthodox readings of Petrine primacy differ from Leo's. The quoted anniversary sermon (Sermon 3) is dated AD 443; the Tome read with it is AD 449, and Leo died in 461. Candidate passage references for later asserted linking only: Matthew 16:13-20, Luke 22:31-32, John 21:15-19.",
+    "historicalContext": "AD 443 (Sermon 3; Tome AD 449 read with it)",
+    "id": "ecclesiology-fathers-leo-i",
+    "notes": "Packet entryKind: shared-author-new-record.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Leo I (Leo the Great), Sermon 3, On His Birthday III, section 3, trans. Charles Lett Feltoe, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain), read with Letter 28, the Tome to Flavian (AD 449); https://www.newadvent.org/fathers/360303.htm",
+      "language": "English",
+      "location": "Sermon 3, section 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The dispensation of Truth therefore abides, and the blessed Peter persevering in the strength of the Rock, which he has received, has not abandoned the helm of the Church, which he undertook.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Leo's Petrine-succession preaching is fifth-century historical formulation, cross-referenced to the Christology record for the Tome's Christological element, not a statement of Matthew 16 or any single text in this record's own voice (A); the three readings of the rock in Matthew 16 remain attributed readings. (D) Papal primacy and infallibility as defined at Vatican I (1870), and later Orthodox and Protestant counter-formulations, are dated developments and must not be read back into Leo as his own terms. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-19-5-6",
+        "matt-28-18-20",
+        "1-pet-2-9-10"
+      ],
+      "dateLabel": "AD 443 (Sermon 3; Tome AD 449 read with it)",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "matt-16-13-20",
+        "acts-2-1-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Elements Matt 16:16-19: Peter's confession, rock, church, gates, keys, bind/loose; section 3 continues to Peter's successors.",
+          "evidenceLocator": "Sermons, Sermon 3, sections 2-3",
+          "linkStatus": "asserted",
+          "passageId": "matt-16-13-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Acts 2:1-4 quoted: days of Pentecost fulfilled, sound/wind, divided tongues as of fire, filled with the Spirit, speaking in tongues.",
+          "evidenceLocator": "Sermons, Sermon 75 (On Pentecost I), section 2",
+          "linkStatus": "asserted",
+          "passageId": "acts-2-1-21",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Same priestly/royal-people element; overlaps 1 Pet 2:9, candidate for Exodus.",
+          "evidenceLocator": "Sermon 3, section 1",
+          "linkStatus": "candidate-only",
+          "passageId": "exod-19-5-6",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Companion-work candidate; asserted links are from the Sermons, the registered work.",
+          "evidenceLocator": "Letter 28 / Tome (companion work)",
+          "linkStatus": "candidate-only",
+          "passageId": "matt-28-18-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Whole people of God's adoption called priestly and royal; distinctive element but no explicit citation shown.",
+          "evidenceLocator": "Sermon 3, section 1",
+          "linkStatus": "candidate-only",
+          "passageId": "1-pet-2-9-10",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-leo-i-001",
+      "ver-ecclesiology-father-links-leo-i-001"
+    ],
+    "workId": "leo-i-sermons"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-the-great",
+    "citation": "Gregory I (Gregory the Great), The Book of Pastoral Rule, Part I, ch. 1, trans. James Barmby, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2223",
+    "explanation": "Written at the start of his pontificate and addressed to John of Ravenna, Gregory's Pastoral Rule treats who should and should not seek pastoral authority, the life the pastor ought to live, how the same exhortation must be varied for different hearers - the proud and the humble, the rich and the poor, the joyful and the sad - and the pastor's return to self-examination lest pride undo the work. Government of souls is the art of arts, more occult in its sores than the bowels, and the unskilful who assume it for outward distinction are rebuked. It became the medieval West's standard pastoral handbook, shaping expectations of episcopal and priestly office for centuries. Candidate passage references for later asserted linking only: 1 Timothy 3:1-13, Acts 20:28, 1 Peter 5:1-5, John 21:15-19.",
+    "historicalContext": "c. AD 590",
+    "id": "ecclesiology-fathers-gregory-the-great",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory I (Gregory the Great), The Book of Pastoral Rule, Part I, ch. 1, trans. James Barmby, in Nicene and Post-Nicene Fathers, Second Series, vol. 12, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1895; public domain); https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2223",
+      "language": "English",
+      "location": "The Book of Pastoral Rule, Part I, ch. 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "No one presumes to teach an art till he has first, with intent meditation, learnt it. What rashness is it, then, for the unskilful to assume pastoral authority, since the government of souls is the art of arts!",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Gregory's pastoral office is late sixth-century historical formulation and practice, not a statement of the Pastorals or any single biblical text (A). (D) Later medieval, Tridentine, and modern pastoral-theology systems that received the Rule are dated developments; Gregory's own protest against the title of universal bishop, in his letters, belongs in the record beside later primacy claims and must not be harmonised away. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ecclesiology-acts-20-28",
+        "gal-6-1-5",
+        "1-pet-5-1-5"
+      ],
+      "dateLabel": "c. AD 590",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "acts-2-1-21",
+        "1-tim-3-1-13",
+        "titus-1-5-9",
+        "1-pet-2-9-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Element Acts 2:3 only: Holy Spirit sat upon the first pastors under the appearance of tongues.",
+          "evidenceLocator": "Pastoral Rule II.4",
+          "linkStatus": "asserted",
+          "passageId": "acts-2-1-21",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 1 Tim 3:1-2: desiring the bishop's office is desiring a good work; a bishop must be blameless, with the ensuing virtues enumerated.",
+          "evidenceLocator": "Pastoral Rule I.8",
+          "linkStatus": "asserted",
+          "passageId": "1-tim-3-1-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Titus 1:9: able by sound doctrine to convince gainsayers.",
+          "evidenceLocator": "Pastoral Rule II.4",
+          "linkStatus": "asserted",
+          "passageId": "titus-1-5-9",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Pet 2:9: chosen generation, royal priesthood, cited through Peter.",
+          "evidenceLocator": "Pastoral Rule II.3",
+          "linkStatus": "asserted",
+          "passageId": "1-pet-2-9-10",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Pastoral oversight theme; explicit Acts 20:28 locator not verified in this pass.",
+          "evidenceLocator": "Pastoral Rule (oversight theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "ecclesiology-acts-20-28",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Restoring/admonishing theme; explicit Gal 6 locator not verified.",
+          "evidenceLocator": "Pastoral Rule III (admonition theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "gal-6-1-5",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Entry candidate; explicit 1 Pet 5 locator not verified in this pass.",
+          "evidenceLocator": "Pastoral Rule (pastor/flock theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "1-pet-5-1-5",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-gregory-the-great-001",
+      "ver-ecclesiology-father-links-gregory-the-great-001"
+    ],
+    "workId": "gregory-the-great-pastoral-rule"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae, Part III, qq. 60-83 (subset of the treatise on the sacraments, qq. 60-90: sacraments in general, baptism, confirmation, Eucharist; penance, qq. 84-90, is outside this entry's range), q. 60, a. 2, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1911-1925; second and revised edition, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/TP/TP060.html",
+    "explanation": "In the third part of the Summa Aquinas systematises the sacraments as the church's sanctifying signs: a sacrament properly so called is the sign of a holy thing so far as it makes men holy, signifying the cause of sanctification, its form, and its end; the questions that follow treat necessity, effects and character, cause and minister, then baptism, confirmation, and the Eucharist, with penance following at qq. 84-90 (outside this entry's qq. 60-83 range) and orders, matrimony, and extreme unction falling in the supplement compiled after his death. This is expressly a later formulation: thirteenth-century scholastic vocabulary - matter and form, character, ex opere operato in its technical development - ordering earlier practice, and it is labelled and dated as such rather than described as what the institution texts state. Candidate passage references for later asserted linking only: Matthew 28:19, Matthew 26:26-29, 1 Corinthians 11:23-26, Ephesians 5:26.",
+    "historicalContext": "AD 1272-1273 (Part III; later formulation)",
+    "id": "ecclesiology-fathers-thomas-aquinas",
+    "notes": "Packet entryKind: shared-author-new-record.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Part III, qq. 60-83 (subset of the treatise on the sacraments, qq. 60-90: sacraments in general, baptism, confirmation, Eucharist; penance, qq. 84-90, is outside this entry's range), q. 60, a. 2, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1911-1925; second and revised edition, 1920; public domain); https://www.ccel.org/ccel/aquinas/summa/TP/TP060.html",
+      "language": "English",
+      "location": "Summa Theologiae, Part III, q. 60, a. 2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Consequently a sacrament properly so called is that which is the sign of some sacred thing pertaining to man; so that properly speaking a sacrament, as considered by us now, is defined as being the \"sign of a holy thing so far as it makes men holy.\"",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Aquinas's sacramental system is historical interpretation, and (D) explicitly a later formulation relative to the biblical texts and the early fathers: seven sacraments as a fixed enumeration, transubstantiation as a term (Lateran IV, 1215, before Aquinas), and his sign-cause analysis are dated medieval developments and must never be described as what the passages themselves teach (A) or projected back onto the Didache, Cyprian, or Augustine. Reformation dissent from the enumeration and the analysis is recorded at the Luther and Calvin entries in its own terms. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-15-1-35",
+        "1-cor-10-16-22",
+        "ecclesiology-1-cor-12-13",
+        "titus-3-5-7"
+      ],
+      "dateLabel": "AD 1272-1273 (Part III; later formulation)",
+      "entryKind": "later-formulation",
+      "order": 7,
+      "passageIds": [
+        "matt-28-18-20",
+        "luke-22-14-20",
+        "john-6-48-58",
+        "rom-6-3-11",
+        "1-cor-11-23-34",
+        "eph-5-25-32",
+        "col-2-11-12",
+        "1-pet-3-18-22"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Element Matt 28:19: baptismal form/name of Father, Son and Holy Spirit; baptism instituted after the Passion per Matt 28:19. Within entry range qq. 60-83.",
+          "evidenceLocator": "Summa Theologiae III, q. 66, a. 5-6; q. 73, a. 5, Obj. 4",
+          "linkStatus": "asserted",
+          "passageId": "matt-28-18-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Luke 22:19: do this in commemoration; institution at the Supper. Objection locus flagged.",
+          "evidenceLocator": "Summa Theologiae III, q. 73, a. 5, Obj. 3",
+          "linkStatus": "asserted",
+          "passageId": "luke-22-14-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element John 6:54: eating flesh/drinking blood and life. Objection/reply locus flagged.",
+          "evidenceLocator": "Summa Theologiae III, q. 73, a. 3, Obj. 1 and Reply 1",
+          "linkStatus": "asserted",
+          "passageId": "john-6-48-58",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Rom 6:3-4: baptized into Christ's death; buried by baptism.",
+          "evidenceLocator": "Summa Theologiae III, q. 68, a. 5",
+          "linkStatus": "asserted",
+          "passageId": "rom-6-3-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 11:26: eating bread/drinking chalice shows the Lord's death. Objection locus flagged.",
+          "evidenceLocator": "Summa Theologiae III, q. 73, a. 3, Obj. 3",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-11-23-34",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Eph 5:26: cleansing by the laver of water in the word.",
+          "evidenceLocator": "Summa Theologiae III, q. 66, a. 5",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Col 2:11-12 (sed contra): circumcision not made by hand; buried with Christ in baptism; circumcision as preparation/figure.",
+          "evidenceLocator": "Summa Theologiae III, q. 70, a. 1",
+          "linkStatus": "asserted",
+          "passageId": "col-2-11-12",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 1 Pet 3:20-21: ark/Church/baptism.",
+          "evidenceLocator": "Summa Theologiae III, q. 73, a. 3, respondeo",
+          "linkStatus": "asserted",
+          "passageId": "1-pet-3-18-22",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Circumcision-controversy element thematic; no Acts 15 exposition asserted.",
+          "evidenceLocator": "Summa Theologiae III, q. 70 (circumcision)",
+          "linkStatus": "candidate-only",
+          "passageId": "acts-15-1-35",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Communion/body treatment expected; exact article for 1 Cor 10:16 not pinned in this pass.",
+          "evidenceLocator": "Summa Theologiae III, qq. 73-80 (unpinned)",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-10-16-22",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "One Spirit/body baptism theme; exact article not pinned. Supplement orders material is outside qq. 60-83 and not used.",
+          "evidenceLocator": "Summa Theologiae III, qq. 63/69 (unpinned)",
+          "linkStatus": "candidate-only",
+          "passageId": "ecclesiology-1-cor-12-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Washing/regeneration theme; exact article not pinned.",
+          "evidenceLocator": "Summa Theologiae III, qq. 66/69 (unpinned)",
+          "linkStatus": "candidate-only",
+          "passageId": "titus-3-5-7",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-thomas-aquinas-001",
+      "ver-ecclesiology-father-links-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wycliffe",
+    "citation": "John Wycliffe, De Ecclesia (On the Church), ch. 1 (written c. 1378-1379, within his 1370s-1384 reform writings), Latin text ed. Johann Loserth, Wyclif Society (London, 1886; public domain). No public-domain English translation verified this batch; circulating English is modern, so quote is null and the entry is own-words summary only.",
+    "explanation": "Wycliffe defines the holy catholic church as the whole number of the predestinate, past, present, and to come, whose head is Christ alone: no vicar of Christ may presume to assert he is head of that church, or even, without special revelation, that he is a member of it, since membership by predestination is known to God and shown only by a life. A predestinate person in mortal sin does not cease to be a member of the true church, and a pretended excommunication cannot expel him from it, while prelates who are foreknown to damnation hold office by human ordinance without thereby being parts of the true church. From this followed his attacks on papal claims, clerical endowment and dominion, and, in De Eucharistia (c. 1380), on transubstantiation. Jan Hus is carried in this note as the reserve and reception figure: his De Ecclesia (1413) takes over whole chapters of Wycliffe, and he was burned at Constance in 1415; a separate Hus entry is deferred, not silently merged. Candidate passage references for later asserted linking only: Ephesians 1:22-23, Ephesians 5:25-27, 1 John 2:19, Matthew 16:18-19.",
+    "historicalContext": "c. AD 1378-1379 (De Ecclesia)",
+    "id": "ecclesiology-fathers-john-wycliffe",
+    "notes": "Packet entryKind: new. Quote-null: no PD English located (packet); own-words summary only.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Wycliffe's predestinate-church definition is late fourteenth-century reform dissent, stated in his own terms, not a statement of any single biblical text (A) and not adjudicated here; the institutional church's counter-position and his condemnation are part of the record. (D) Visible/invisible church as a later system, and later Protestant and Catholic appropriations or repudiations of Wycliffe and Hus, are dated formulations; his definition must not be renamed as a later confession's doctrine without dating. Quote-null: no public-domain English translation was verified, and modern translation wording is not lifted. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-17-20-23",
+        "1-cor-12-12-27",
+        "heb-12-22-24",
+        "rev-21-1-14"
+      ],
+      "dateLabel": "c. AD 1378-1379 (De Ecclesia)",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [
+        "matt-16-13-20",
+        "eph-1-22-23",
+        "eph-5-25-32"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Elements Matt 16:18 (upon this rock I will build my church, via decree discussion) and 16:19 (bind/loose, stated as objection in ch. 23). Latin text read; objection locus flagged for ch. 23.",
+          "evidenceLocator": "De Ecclesia ch. 4 (Loserth pp. 84-88); ch. 23 (pp. 554-558)",
+          "linkStatus": "asserted",
+          "passageId": "matt-16-13-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 1:22-23: Christ head over all the church, which is his body; Ephesians chs. 1, 4, 5 cited for Christ as head. Latin text read; no English quotation reproduced.",
+          "evidenceLocator": "De Ecclesia ch. 1 (Loserth pp. 6-10)",
+          "linkStatus": "asserted",
+          "passageId": "eph-1-22-23",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Eph 5:27: church/bride without spot or wrinkle, holy and without blemish; predestinate church so defined. Latin text read.",
+          "evidenceLocator": "De Ecclesia ch. 1; ch. 4 (Loserth pp. 84-88)",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Unity of the predestinate church; explicit John 17 locator not verified.",
+          "evidenceLocator": "De Ecclesia (unity theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "john-17-20-23",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Mystical-body/members theme; explicit 1 Cor 12 locator not verified.",
+          "evidenceLocator": "De Ecclesia ch. 1 (mystical body)",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-12-12-27",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Heavenly Jerusalem/bride after judgment; thematic.",
+          "evidenceLocator": "De Ecclesia ch. 4 (heavenly Jerusalem)",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-12-22-24",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Same heavenly-Jerusalem element; thematic.",
+          "evidenceLocator": "De Ecclesia ch. 4 (heavenly Jerusalem)",
+          "linkStatus": "candidate-only",
+          "passageId": "rev-21-1-14",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-john-wycliffe-001",
+      "ver-ecclesiology-father-links-john-wycliffe-001"
+    ],
+    "workId": "john-wycliffe-de-ecclesia"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": "Martin Luther, The Babylonian Captivity of the Church (1520), introduction, trans. Albert T. W. Steinhaeuser, in Works of Martin Luther, vol. 2 (Philadelphia: A. J. Holman Company, 1915; public domain); http://www.truthontheweb.org/luther.htm",
+    "explanation": "In one of the three reforming treatises of 1520, Luther denies there are seven sacraments and holds for the present to three - baptism, penance, and the bread - all subjected, in his charge, to a miserable captivity by the Roman curia, the church deprived of her liberty; by the treatise's close, applying his test of a divinely instituted sign with the promise of forgiveness, strictly two remain, baptism and the bread. Withholding the cup from the laity, transubstantiation as a required dogma, the mass as a sacrifice and good work, and ordination as a sacrament conferring an indelible priestly character distinct from the baptized are each attacked; the companion Address to the German Nobility of the same year argues all Christians are priests by baptism, office being a matter of function and call. The Roman counter-position - seven sacraments, priestly orders, eucharistic sacrifice - is recorded at the Aquinas and Bellarmine entries in its own terms. Candidate passage references for later asserted linking only: Matthew 26:26-29, 1 Corinthians 11:23-26, 1 Peter 2:9, Acts 2:38-42.",
+    "historicalContext": "AD 1520",
+    "id": "ecclesiology-fathers-martin-luther",
+    "notes": "Packet entryKind: shared-author-new-record.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, The Babylonian Captivity of the Church (1520), introduction, trans. Albert T. W. Steinhaeuser, in Works of Martin Luther, vol. 2 (Philadelphia: A. J. Holman Company, 1915; public domain); http://www.truthontheweb.org/luther.htm",
+      "language": "English",
+      "location": "The Babylonian Captivity of the Church (1520), introduction",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "At the outset I must deny that there are seven sacraments, and hold for the present to but three--baptism, penance and the bread. These three have been subjected to a miserable captivity by the Roman curia, and the Church has been deprived of all her liberty.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Luther's sacramental reduction and priesthood of all believers are sixteenth-century reform formulation and dissent, not a statement of any single biblical text (A). (D) Sacrament versus ordinance vocabulary, later Lutheran confessional settlement (Augsburg Confession, 1530, and after), and the Tridentine counter-formulation are dated developments on both sides; Luther in 1520, still counting penance at the outset, must not be described as teaching a later two-sacrament system in its settled confessional form without dating. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-19-5-6",
+        "titus-3-5-7",
+        "1-pet-2-4-8"
+      ],
+      "dateLabel": "AD 1520",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [
+        "matt-16-13-20",
+        "matt-18-15-20",
+        "john-6-48-58",
+        "rom-6-3-11",
+        "1-cor-11-23-34",
+        "eph-5-25-32",
+        "1-pet-2-9-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Element Matt 16:19: bind/loose keys as promise, not despotic power.",
+          "evidenceLocator": "Babylonian Captivity, Penance sections 4.2-4.3",
+          "linkStatus": "asserted",
+          "passageId": "matt-16-13-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Matt 18:18: bind/loose.",
+          "evidenceLocator": "Babylonian Captivity, Penance section 4.2",
+          "linkStatus": "asserted",
+          "passageId": "matt-18-15-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements John 6:51, 53, 55: living bread; eat flesh/drink blood; flesh meat, blood drink. Luther argues John 6 concerns faith in the Word made flesh; explicit treatment nonetheless.",
+          "evidenceLocator": "Babylonian Captivity, introduction",
+          "linkStatus": "asserted",
+          "passageId": "john-6-48-58",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Rom 6:4: buried with Christ by baptism into death; raised to walk in newness of life; dipping/raising signification.",
+          "evidenceLocator": "Babylonian Captivity, On the Sacrament of Baptism",
+          "linkStatus": "asserted",
+          "passageId": "rom-6-3-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 1 Cor 11:23 (received/delivered, both kinds) and 11:24-25 (body/chalice words).",
+          "evidenceLocator": "Babylonian Captivity, introduction; Penance section 4.3",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-11-23-34",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 5:31-32: two in one flesh; great mystery (mysterion, not sacramentum) spoken of Christ and the church; marriage therefore not a sacrament in his definition.",
+          "evidenceLocator": "Babylonian Captivity, On Matrimony",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Pet 2:9: chosen race, royal priesthood, priestly kingdom; all baptized Christians are priests, ministers chosen from among them. Verified inside Babylonian Captivity, not only Address to the Christian Nobility.",
+          "evidenceLocator": "Babylonian Captivity, On Ordination (WA 6:564)",
+          "linkStatus": "asserted",
+          "passageId": "1-pet-2-9-10",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Priestly-kingdom element overlaps 1 Pet 2:9; candidate for Exodus.",
+          "evidenceLocator": "Babylonian Captivity, On Ordination",
+          "linkStatus": "candidate-only",
+          "passageId": "exod-19-5-6",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Washing of new birth phrase (Titus 3:5 element) alluded to; explicit citation not pinned.",
+          "evidenceLocator": "Babylonian Captivity, On Baptism",
+          "linkStatus": "candidate-only",
+          "passageId": "titus-3-5-7",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Priesthood theme; explicit living-stones element not verified.",
+          "evidenceLocator": "Babylonian Captivity, On Ordination",
+          "linkStatus": "candidate-only",
+          "passageId": "1-pet-2-4-8",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-martin-luther-001",
+      "ver-ecclesiology-father-links-martin-luther-001"
+    ],
+    "workId": "martin-luther-babylonian-captivity-of-the-church"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion, Book IV, ch. 1, section 9 (1559 edition), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://commonwealpress.org/files/institutes-of-the-christian-religion/institutes-of-the-christian-religion-vol-5-reader.html",
+    "explanation": "Book IV of the 1559 Institutes treats the external means by which God invites us into the society of Christ: the true church as mother of all the godly, known by its marks - the word sincerely preached and heard and the sacraments administered according to Christ's institution - with discipline, ministry in its offices, and the sacraments of baptism and the Supper ordered in the chapters that follow. Calvin distinguishes the church as God sees it, the whole multitude of the elect, from the visible church under observation, in which hypocrites are mingled and from whose external communion voluntary desertion is without excuse; Novatian, Donatist, and Anabaptist separatism are his stated counter-positions, answered as earlier by Augustine. Candidate passage references for later asserted linking only: Matthew 18:15-20, Acts 2:42, Ephesians 4:11-16, 1 Corinthians 11:23-26.",
+    "historicalContext": "AD 1559",
+    "id": "ecclesiology-fathers-john-calvin",
+    "notes": "Packet entryKind: shared-author-new-record.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion, Book IV, ch. 1, section 9 (1559 edition), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://commonwealpress.org/files/institutes-of-the-christian-religion/institutes-of-the-christian-religion-vol-5-reader.html",
+      "language": "English",
+      "location": "Institutes of the Christian Religion, Book IV, ch. 1, section 9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Wherever we see the word of God sincerely preached and heard, wherever we see the sacraments administered according to the institution of Christ, there we cannot have any doubt that the Church of God has some existence …",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Calvin's marks, ministry, and discipline are sixteenth-century Reformed formulation, not a statement of any single biblical text (A); the quoted sentence continues with a scriptural citation in Beveridge's translation, excluded here so no embedded Scripture wording is carried. (D) Marks of the church as a system, visible/invisible church terminology in its later confessional forms (Westminster Confession ch. XXV, 1646, and after), and presbyterian polity as a developed system are dated formulations and must not be projected back onto the apostolic or patristic entries. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ecclesiology-acts-2-37-41",
+        "acts-20-17-35",
+        "rom-12-4-8",
+        "2-cor-2-5-11",
+        "gal-6-1-5",
+        "gal-6-16",
+        "eph-5-18-21",
+        "1-tim-3-1-13",
+        "titus-3-10-11",
+        "heb-10-19-25"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [
+        "matt-13-24-30-36-43",
+        "matt-18-15-20",
+        "luke-22-14-20",
+        "john-6-48-58",
+        "acts-4-32-37",
+        "acts-10-44-48",
+        "acts-16-30-34",
+        "rom-6-3-11",
+        "1-cor-5-1-13",
+        "1-cor-11-23-34",
+        "1-cor-14-26-40",
+        "eph-4-1-6",
+        "eph-4-11-16",
+        "eph-5-25-32",
+        "col-2-11-12",
+        "col-3-16-17",
+        "titus-3-5-7",
+        "1-pet-3-18-22"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Field sown with good seed mixed with tares until harvest; net/threshing-floor parallels; mixed visible church against seeking a spotless church now.",
+          "evidenceLocator": "Institutes IV.1.13",
+          "linkStatus": "asserted",
+          "passageId": "matt-13-24-30-36-43",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Matt 18:15 (private admonition) and 18:17 (witnesses, tell the church, exclusion).",
+          "evidenceLocator": "Institutes IV.12.2-3",
+          "linkStatus": "asserted",
+          "passageId": "matt-18-15-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Luke 22:19-20: body given / cup the covenant in his blood, in the institution promise.",
+          "evidenceLocator": "Institutes IV.17.1",
+          "linkStatus": "asserted",
+          "passageId": "luke-22-14-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element John 6:51: Christ the living bread on which souls feed; bread given is his flesh for the life of the world.",
+          "evidenceLocator": "Institutes IV.17.1, 5",
+          "linkStatus": "asserted",
+          "passageId": "john-6-48-58",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Acts 4:32: multitude of believers of one heart and one soul, for communion of saints.",
+          "evidenceLocator": "Institutes IV.1.3",
+          "linkStatus": "asserted",
+          "passageId": "acts-4-32-37",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Cornelius, already endued with the Spirit, baptized not for fuller forgiveness but surer exercise of faith (Acts 10 element).",
+          "evidenceLocator": "Institutes IV.15.15",
+          "linkStatus": "asserted",
+          "passageId": "acts-10-44-48",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Acts 16:32: baptized household of the jailer (with 16:15 Lydia); infants not expressly excluded from baptized families.",
+          "evidenceLocator": "Institutes IV.16.8",
+          "linkStatus": "asserted",
+          "passageId": "acts-16-30-34",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Rom 6:3-4 quoted: baptized into Christ's death, buried by baptism, walk in newness of life.",
+          "evidenceLocator": "Institutes IV.15.5",
+          "linkStatus": "asserted",
+          "passageId": "rom-6-3-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 5:4: incestuous Corinthian excommunicated by apostolic authority.",
+          "evidenceLocator": "Institutes IV.12.4",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-5-1-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 1 Cor 11:24-25: body broken for you; cup the covenant in his blood.",
+          "evidenceLocator": "Institutes IV.17.1",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-11-23-34",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 14:15: sing with spirit and understanding. Inside Institutes though outside Book IV; element-level only.",
+          "evidenceLocator": "Institutes III.20.32",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-14-26-40",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 4:4-6 quoted in full in IV.3.1 (one body/Spirit/hope/Lord/faith/baptism/God); Eph 4:4 also IV.1.3.",
+          "evidenceLocator": "Institutes IV.3.1; IV.1.3",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-1-6",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 4:11-16 quoted/expounded: apostles, prophets, evangelists, pastors/teachers; perfecting, edifying body, unity of faith, growth into the Head.",
+          "evidenceLocator": "Institutes IV.3.1-2",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-11-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 5:25-26: Christ loved the church, sanctify/cleanse by washing of water by the word.",
+          "evidenceLocator": "Institutes IV.15.2",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Col 2:11-12: circumcised with circumcision made without hands; buried with him in baptism.",
+          "evidenceLocator": "Institutes IV.16.11",
+          "linkStatus": "asserted",
+          "passageId": "col-2-11-12",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Col 3:16 quoted: teaching/admonishing in psalms, hymns, spiritual songs, singing with grace. Inside Institutes though outside Book IV.",
+          "evidenceLocator": "Institutes III.20.32",
+          "linkStatus": "asserted",
+          "passageId": "col-3-16-17",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Titus 3:5: washing of regeneration and renewing of the Holy Spirit.",
+          "evidenceLocator": "Institutes IV.15.2",
+          "linkStatus": "asserted",
+          "passageId": "titus-3-5-7",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Pet 3:21: baptism also now saves us.",
+          "evidenceLocator": "Institutes IV.15.2",
+          "linkStatus": "asserted",
+          "passageId": "1-pet-3-18-22",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Acts 2:38-39 promise theme; exact section not pinned.",
+          "evidenceLocator": "Institutes IV.15-16 (Pentecost/promise)",
+          "linkStatus": "candidate-only",
+          "passageId": "ecclesiology-acts-2-37-41",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elder/overseer identity theme; exact Acts 20 section not pinned.",
+          "evidenceLocator": "Institutes IV.3.8 (elder/overseer)",
+          "linkStatus": "candidate-only",
+          "passageId": "acts-20-17-35",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Offices/gifts theme; exact Romans 12 section not pinned.",
+          "evidenceLocator": "Institutes IV.3 (offices/gifts)",
+          "linkStatus": "candidate-only",
+          "passageId": "rom-12-4-8",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Discipline/restoration theme; exact section not pinned.",
+          "evidenceLocator": "Institutes IV.12 (restoration)",
+          "linkStatus": "candidate-only",
+          "passageId": "2-cor-2-5-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Restoring theme; exact section not pinned.",
+          "evidenceLocator": "Institutes IV.12 (discipline)",
+          "linkStatus": "candidate-only",
+          "passageId": "gal-6-1-5",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Israel of God as all believers united in one church; commentary, not Institutes. Candidate.",
+          "evidenceLocator": "Commentary on Galatians 6:16 (other work)",
+          "linkStatus": "candidate-only",
+          "passageId": "gal-6-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Singing/psalms parallel to Col 3:16; explicit Eph 5:19 citation in Institutes not verified.",
+          "evidenceLocator": "Institutes III.20.32 (parallel)",
+          "linkStatus": "candidate-only",
+          "passageId": "eph-5-18-21",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Office/qualification theme; exact 1 Tim 3 section not pinned in this pass.",
+          "evidenceLocator": "Institutes IV.3 (offices)",
+          "linkStatus": "candidate-only",
+          "passageId": "1-tim-3-1-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Heretic/censure theme; commentary treatment is other-work.",
+          "evidenceLocator": "Institutes IV.12 (censure)",
+          "linkStatus": "candidate-only",
+          "passageId": "titus-3-10-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Assembly/sacrament theme; explicit Heb 10 locator not pinned.",
+          "evidenceLocator": "Institutes IV.14/17 (sacraments/assembly)",
+          "linkStatus": "candidate-only",
+          "passageId": "heb-10-19-25",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-john-calvin-001",
+      "ver-ecclesiology-father-links-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "robert-bellarmine",
+    "citation": "Robert Bellarmine, Disputationes de Controversiis Christianae Fidei (Controversies), De Ecclesia Militante, Book III, ch. 2, on the definition of the church (Ingolstadt, 1586-1593), Latin text in Opera Omnia (Paris: Vives, 1870-1874; public domain). No public-domain English translation verified this batch; circulating English renderings are modern, so quote is null and the entry is own-words summary only.",
+    "explanation": "Bellarmine is stated here from his own terms, not from opponents' summaries. Surveying rival opinions - that the church is the congregation of the predestined alone, of the perfect without sin, or of the just who truly believe, visible only to the eyes of faith, with a second external church in name only - he answers there is one church, not two, and that the one true church is the assembly of people bound together by profession of the same Christian faith and communion of the same sacraments, under the rule of legitimate pastors and chiefly of the one vicar of Christ on earth, the Roman pontiff. By the three parts of the definition - profession of the true faith, communion of the sacraments, subjection to the legitimate pastor - unbelievers, heretics, and apostates, catechumens and the excommunicated, and schismatics are respectively excluded, while no internal virtue is required for someone to be in some way part of the true church: the church is as visible and palpable, in his argument, as any other human assembly, though its inner life of faith, hope, and charity is real. Candidate passage references for later asserted linking only: Matthew 16:18-19, Ephesians 4:4-6, 1 Timothy 3:14-15.",
+    "historicalContext": "AD 1586-1593",
+    "id": "ecclesiology-fathers-robert-bellarmine",
+    "notes": "Packet entryKind: new. Quote-null: no PD English located (packet); own-words summary only.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Bellarmine's definition is late sixteenth-century Catholic controversial formulation, presented fairly in his own terms against the Reformation positions he names, not a statement of any single biblical text (A) and not adjudicated here. (D) Perfect society as a later technical label, Vatican I (1870) and Vatican II (1964) formulations, and later Protestant counter-definitions are dated developments; Bellarmine must not be described in Vatican II's people-of-God terms, nor his opponents in his polemical shorthand. Quote-null: no public-domain English translation was verified, and modern translation wording is not lifted. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-17-20-23",
+        "acts-15-1-35"
+      ],
+      "dateLabel": "AD 1586-1593",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "ecclesiology-jer-31-31-34",
+        "matt-5-13-16",
+        "matt-16-13-20",
+        "matt-18-15-20",
+        "matt-28-18-20",
+        "luke-17-20-21",
+        "rom-12-4-8",
+        "1-cor-12-4-11",
+        "eph-1-22-23",
+        "eph-4-1-6",
+        "eph-4-11-16",
+        "eph-5-25-32",
+        "1-tim-3-14-16",
+        "heb-12-22-24",
+        "1-pet-2-4-8"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Element Jer 31:33: law in hearts, I will be their God, they shall be my people; adversary invisible-church argument stated and answered. Latin read via Vivès OCR; English not quoted.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 15",
+          "linkStatus": "asserted",
+          "passageId": "ecclesiology-jer-31-31-34",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Matt 5:14: city seated on a mountain cannot be hid, expounded of the visible Church.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 12",
+          "linkStatus": "asserted",
+          "passageId": "matt-5-13-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Matt 16:18: upon this rock I will build my Church; gates shall not prevail; foundation sensible/visible.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, chs. 12-13",
+          "linkStatus": "asserted",
+          "passageId": "matt-16-13-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Matt 18:17: tell the Church; if he will not hear the Church. Used for visibility and binding authority.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, chs. 12, 14",
+          "linkStatus": "asserted",
+          "passageId": "matt-18-15-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Matt 28:20: I am with you all days to the consummation, said to the visible Church.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 13",
+          "linkStatus": "asserted",
+          "passageId": "matt-28-18-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Luke 17:20-21: kingdom not with observation / within you; adversary argument answered (grace/Christ present).",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 15",
+          "linkStatus": "asserted",
+          "passageId": "luke-17-20-21",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Rom 12:5 (one body, members one of another) and one-body unity against schismatics.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 5",
+          "linkStatus": "asserted",
+          "passageId": "rom-12-4-8",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 12:4: diversities of graces, same Spirit, as bond of unity.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 5",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-12-4-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 1:22-23: him given head over all the Church, which is his body.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, chs. 5, 14",
+          "linkStatus": "asserted",
+          "passageId": "eph-1-22-23",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 4:4-5: one body and one Spirit; one faith, one baptism.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, chs. 5, 14",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-1-6",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 4:11-13 quoted: apostles/prophets/evangelists/pastors/doctors, perfecting, edification, unity of faith, perfect man; ministries remain till judgment.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 13",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-11-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Eph 5:23: husband head of wife as Christ head of the Church; Church governed by Christ head/spouse.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 14",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 1 Tim 3:15: house of God, church of living God, pillar and ground of truth; visibility and non-erring argued.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, chs. 13-14",
+          "linkStatus": "asserted",
+          "passageId": "1-tim-3-14-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Heb 12:22: come to Mount Sion, city of living God; adversary spiritual-Sion argument answered.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 15",
+          "linkStatus": "asserted",
+          "passageId": "heb-12-22-24",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Pet 2:5: living stones built up, spiritual house, holy priesthood; adversary argument answered.",
+          "evidenceLocator": "De Ecclesia Militante, Book III, ch. 15",
+          "linkStatus": "asserted",
+          "passageId": "1-pet-2-4-8",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Unity bonds argued; explicit John 17 locator not verified.",
+          "evidenceLocator": "De Ecclesia Militante (unity theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "john-17-20-23",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Conciliar authority theme; explicit Acts 15 locator in Book III not verified in this pass.",
+          "evidenceLocator": "De Ecclesia Militante / councils controversy",
+          "linkStatus": "candidate-only",
+          "passageId": "acts-15-1-35",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-robert-bellarmine-001",
+      "ver-ecclesiology-father-links-robert-bellarmine-001"
+    ],
+    "workId": "robert-bellarmine-controversies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": "John Owen, The True Nature of a Gospel Church and Its Government (London: printed for William Marshall, 1689; public domain), preface to the reader; https://texts.earlyprint.org/downloads/A53/A53732_standard.pdf",
+    "explanation": "Published after Owen's death from a work he had promised in his answer on separation, the treatise distinguishes the catholic and mystical church - the whole mystical body of Christ, consisting of all the elect, militant or triumphant - from the visible church organised in particular congregations, and argues there is no other sort of visible organised church in Scripture but a particular church or congregation whose members ordinarily meet in one place for communion in the ordinances. A particular church is formally constituted, in his account, by the mutual confederation or solemn agreement of believers for the duties Christ prescribed, with its own officers, discipline, and power, against both episcopal and presbyterian claims to a wider visible government. Richard Hooker is carried as the reserve note: his Laws of Ecclesiastical Polity (1594) defends the established episcopal order and is the first reserve if an episcopal voice is wanted in place of, or beside, Owen's congregational one. Candidate passage references for later asserted linking only: Acts 2:42-47, 1 Corinthians 1:2, Matthew 18:15-20, Hebrews 12:22-24.",
+    "historicalContext": "AD 1689",
+    "id": "ecclesiology-fathers-john-owen",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Owen, The True Nature of a Gospel Church and Its Government (London: printed for William Marshall, 1689; public domain), preface to the reader; https://texts.earlyprint.org/downloads/A53/A53732_standard.pdf",
+      "language": "English",
+      "location": "The True Nature of a Gospel Church and Its Government, preface to the reader (1689 edition, original spelling retained)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "There is no other sort of Visible Church of Christ Organised, the subject of the aforesaid Institutions spoken of, but a particular Church or Congregation …",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Owen's congregational polity is seventeenth-century Independent formulation and dissent from the established church, stated in his own terms, not a statement of any single biblical text (A); Hooker's episcopal counter-position is named as reserve, not merged into Owen. (D) Congregational, presbyterian, and episcopal as polity systems, and later Baptist and free-church appropriations of Owen, are dated formulations and must not be projected back onto the apostolic entries. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-16-1-16",
+        "1-cor-12-12-27"
+      ],
+      "dateLabel": "AD 1689",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "matt-18-15-20",
+        "matt-28-18-20",
+        "john-17-20-23",
+        "ecclesiology-acts-2-37-41",
+        "acts-6-1-7",
+        "acts-13-1-3",
+        "acts-15-1-35",
+        "acts-20-17-35",
+        "ecclesiology-acts-20-28",
+        "rom-12-4-8",
+        "1-cor-5-1-13",
+        "1-cor-12-4-11",
+        "1-cor-14-26-40",
+        "2-cor-2-5-11",
+        "gal-6-1-5",
+        "eph-1-22-23",
+        "eph-4-11-16",
+        "eph-5-25-32",
+        "1-tim-3-1-13",
+        "titus-1-5-9",
+        "titus-3-5-7",
+        "titus-3-10-11",
+        "heb-10-19-25",
+        "heb-12-22-24",
+        "1-pet-5-1-5"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Elements Matt 18:15-20 quoted: trespass, tell the church, heathen/publican, bind/loose; direct institution of discipline.",
+          "evidenceLocator": "True Nature, ch. 10 (excommunication); preface",
+          "linkStatus": "asserted",
+          "passageId": "matt-18-15-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Matt 28:19-20 cited among especial promises annexed to pastoral office.",
+          "evidenceLocator": "True Nature, ch. 4 (officers)",
+          "linkStatus": "asserted",
+          "passageId": "matt-28-18-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element John 17:20 cited in pastoral intercession catalogue.",
+          "evidenceLocator": "True Nature, ch. 5 (duty of pastors)",
+          "linkStatus": "asserted",
+          "passageId": "john-17-20-23",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Acts 2:38: regeneration/baptism as sign, expression and representation.",
+          "evidenceLocator": "True Nature, preface",
+          "linkStatus": "asserted",
+          "passageId": "ecclesiology-acts-2-37-41",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Acts 6:1-6: election of deacons, look out men, choice by church, prayer and imposition of hands; apostles give themselves to word/prayer.",
+          "evidenceLocator": "True Nature, chs. 5, 7, 9 (deacons)",
+          "linkStatus": "asserted",
+          "passageId": "acts-6-1-7",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Acts 13:1-2: prophets/teachers at Antioch ministering; teachers distinguished.",
+          "evidenceLocator": "True Nature, ch. 6 (teachers)",
+          "linkStatus": "asserted",
+          "passageId": "acts-13-1-3",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Acts 15 as first synod: Jerusalem/Antioch delegates, apostles/elders/whole church (15:22, 25), divine-institution force for synods.",
+          "evidenceLocator": "True Nature, ch. 11 (communion of churches/synods)",
+          "linkStatus": "asserted",
+          "passageId": "acts-15-1-35",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Acts 20:17 (elders in every church catalogue) and 20:28 (feed flock/overseers).",
+          "evidenceLocator": "True Nature, ch. 7 (ruling elders)",
+          "linkStatus": "asserted",
+          "passageId": "acts-20-17-35",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Acts 20:28 repeatedly: feed the flock over which the Holy Spirit made them overseers; rule in the church.",
+          "evidenceLocator": "True Nature, chs. 5, 7",
+          "linkStatus": "asserted",
+          "passageId": "ecclesiology-acts-20-28",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Rom 12:6-8 quoted/analysed: gifts differing, prophecy/ministry/teaching/exhorting/ruling; distinct offices.",
+          "evidenceLocator": "True Nature, ch. 7 (ruling elders)",
+          "linkStatus": "asserted",
+          "passageId": "rom-12-4-8",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 5:11 with Matt 18: obstinate scandalous sinners cast out; excommunication.",
+          "evidenceLocator": "True Nature, preface; ch. 10",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-5-1-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 1 Cor 12:4, 7-10: diversities of gifts, same Spirit; manifestation given to profit withal.",
+          "evidenceLocator": "True Nature, ch. 7",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-12-4-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Cor 14:29: prophets at Corinth speaking in turn; teacher/prophet distinction.",
+          "evidenceLocator": "True Nature, ch. 6 (teachers)",
+          "linkStatus": "asserted",
+          "passageId": "1-cor-14-26-40",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 2 Cor 2:7-8: compassion/consolation, confirm love to restored person.",
+          "evidenceLocator": "True Nature, ch. 10 (restoration)",
+          "linkStatus": "asserted",
+          "passageId": "2-cor-2-5-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Gal 6:1: restore with meekness.",
+          "evidenceLocator": "True Nature, ch. 10 (restoration)",
+          "linkStatus": "asserted",
+          "passageId": "gal-6-1-5",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 1:22-23: God gave Christ head to the church, his body and fullness (reproduction misprints reference; element distinctive).",
+          "evidenceLocator": "True Nature, preface",
+          "linkStatus": "asserted",
+          "passageId": "eph-1-22-23",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Eph 4:11-15: officers given, perfect man, measure of stature of fullness, edifying body by ministry.",
+          "evidenceLocator": "True Nature, preface; chs. 3-4",
+          "linkStatus": "asserted",
+          "passageId": "eph-4-11-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Eph 5:27: glorious church not having spot or wrinkle, holy and without blemish.",
+          "evidenceLocator": "True Nature, preface",
+          "linkStatus": "asserted",
+          "passageId": "eph-5-25-32",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 1 Tim 3:4-5, 12: ruling (proistemi) applied to family/church government; 3:5 in rule catalogue.",
+          "evidenceLocator": "True Nature, ch. 7",
+          "linkStatus": "asserted",
+          "passageId": "1-tim-3-1-13",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Titus 1:5: elders in every church catalogue.",
+          "evidenceLocator": "True Nature, ch. 7",
+          "linkStatus": "asserted",
+          "passageId": "titus-1-5-9",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Titus 3:3-5: regeneration required for entrance into church/kingdom.",
+          "evidenceLocator": "True Nature, preface",
+          "linkStatus": "asserted",
+          "passageId": "titus-3-5-7",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements Titus 3:10-11 cited for sentence/withdrawal and fundamental-error cases.",
+          "evidenceLocator": "True Nature, ch. 10",
+          "linkStatus": "asserted",
+          "passageId": "titus-3-10-11",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Heb 10:25: remissness in attending assemblies of the church.",
+          "evidenceLocator": "True Nature, ch. 8 (polity/elders)",
+          "linkStatus": "asserted",
+          "passageId": "heb-10-19-25",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element Heb 12:23: general assembly, church of firstborn written in heaven; catholic/mystical church.",
+          "evidenceLocator": "True Nature, preface",
+          "linkStatus": "asserted",
+          "passageId": "heb-12-22-24",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Elements 1 Pet 5:1-5: elders feed flock, taking oversight, not lords but ensamples; chief Pastor 5:4.",
+          "evidenceLocator": "True Nature, ch. 4 (officers)",
+          "linkStatus": "asserted",
+          "passageId": "1-pet-5-1-5",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Particular-congregation theme; explicit Rom 16 locator not verified.",
+          "evidenceLocator": "True Nature (particular churches theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "rom-16-1-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Members/office comparison (Rom 12:4) thematic for 1 Cor 12 body.",
+          "evidenceLocator": "True Nature, ch. 7 (body/members)",
+          "linkStatus": "candidate-only",
+          "passageId": "1-cor-12-12-27",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-john-owen-001",
+      "ver-ecclesiology-father-links-john-owen-001"
+    ],
+    "workId": "john-owen-true-nature-of-a-gospel-church"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-henry-newman",
+    "citation": "John Henry Newman, An Essay on the Development of Christian Doctrine, ch. 1, section 1 (London: James Toovey, 1845; public domain); https://www.newmanreader.org/works/development/chapter1.html",
+    "explanation": "The modern node. Written as Newman was leaving Anglicanism for Rome, the Essay argues that Christian doctrine develops as a living idea develops - changing with changing circumstances in order to remain the same - and proposes tests distinguishing genuine development from corruption, applied to such later formulations as papal supremacy, purgatory, and Marian devotion. For ecclesiology its force is the claim that the church's later, developed form can be the same apostolic church by continuity of type, principle, and assimilative power, against the counter-claim, stated fairly, that later Roman formulations are corruptions of a primitive purity recoverable from the early centuries. Newman is recorded as a nineteenth-century controversialist, not as a father of the early church, and the entry is the first cut if the cap requires. Candidate passage references for later asserted linking only: John 16:12-13, Ephesians 4:11-16, Jude 3.",
+    "historicalContext": "AD 1845 (modern)",
+    "id": "ecclesiology-fathers-john-henry-newman",
+    "notes": "Packet entryKind: new.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Henry Newman, An Essay on the Development of Christian Doctrine, ch. 1, section 1 (London: James Toovey, 1845; public domain); https://www.newmanreader.org/works/development/chapter1.html",
+      "language": "English",
+      "location": "An Essay on the Development of Christian Doctrine, ch. 1, section 1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It changes with them in order to remain the same. In a higher world it is otherwise; but here below to live is to change, and to be perfect is to have changed often.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Newman's development theory is nineteenth-century historical interpretation and controversy, expressly modern, not a statement of any biblical text (A) and not patristic reception. (D) Development of doctrine as a theory, and its later Catholic reception and Protestant and Orthodox counter-arguments, are dated formulations; the theory must not be used in this timeline to dissolve the C/D discipline - every earlier entry still stands in its own dated terms, and no later formulation is projected back on Newman's authority. No passageId is asserted; candidate references are named by reference text only.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "dan-7-13-14-18-27",
+        "acts-15-1-35",
+        "eph-4-11-16"
+      ],
+      "dateLabel": "AD 1845 (modern)",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [
+        "matt-16-13-20",
+        "1-tim-3-14-16"
+      ],
+      "passageLinkEvidence": [
+        {
+          "evidence": "Element Matt 16:18: upon this rock I will build my Church; gates; Peter/rock testimonies marshalled for supremacy development. Modern (1845) formulation, not projected back.",
+          "evidenceLocator": "Essay on Development, ch. 4, section 3 (Papal Supremacy)",
+          "linkStatus": "asserted",
+          "passageId": "matt-16-13-20",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Element 1 Tim 3:15: church as pillar and ground of the truth; footnote cites 1 Tim iii.14-15.",
+          "evidenceLocator": "Essay on Development, ch. 4, section 1(4); note to section 3",
+          "linkStatus": "asserted",
+          "passageId": "1-tim-3-14-16",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Kingdom-growth theme; explicit Daniel 7 locator not verified.",
+          "evidenceLocator": "Essay on Development (kingdom growth theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "dan-7-13-14-18-27",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Ecumenical-council development theme; explicit Acts 15 locator not verified.",
+          "evidenceLocator": "Essay on Development (councils theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "acts-15-1-35",
+          "verification": "father-passage-link-verification-20261226"
+        },
+        {
+          "evidence": "Growth/perfect-man theme thematic; explicit Eph 4 locator not verified. Mustard-seed/leaven (Matt 13:31-33) is outside frozen Matt 13 range.",
+          "evidenceLocator": "Essay on Development (growth theme)",
+          "linkStatus": "candidate-only",
+          "passageId": "eph-4-11-16",
+          "verification": "father-passage-link-verification-20261226"
+        }
+      ],
+      "passageLinkStatus": "asserted",
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ecclesiology-fathers-john-henry-newman-001",
+      "ver-ecclesiology-father-links-john-henry-newman-001"
+    ],
+    "workId": "john-henry-newman-essay-on-development"
+  }
+]

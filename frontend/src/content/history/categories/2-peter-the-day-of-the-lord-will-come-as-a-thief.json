@@ -1,0 +1,490 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who wrote the whole letter, when, to whom, how chapter 2 relates to Jude, how Paul's epistles can be called scriptures in 3:15–16, and how canon reception unfolded are questions on which the reported positions divide, with dating proposals spread across more than a century. As presented, beloved readers are warned against false teachers, reminded of angels, Noah, Sodom, Lot, and Balaam, answered on scoffers and delay, pointed to the day of the Lord, new heavens and earth, Paul's hard and wrested epistles, and growth in grace. Wikipedia reports traditional attribution to Peter the Apostle beside most critical scholars considering the epistle pseudepigraphical by one or more followers using Peter as pseudonym, estimates AD 60 to 180, literal dating around AD 64–68 if Peter before martyrdom in the 60s, some reason to favour 80–90 beside general critical second-century views, and named dates including Bigg about 60, Davids 64–110, Bauckham 75–100 perhaps 80–90, late first or early second century, Brown and Sidebottom 130, Frey 140–160, and Knopf 150–180. The same article reports audience possibly the same Asia Minor churches as 1 Peter if second letter alludes to it, testament genre in Reicke and Bauckham beside detractors and farewell speech, Pauline epistles named scripture implying postdating them by some time beside 1 Clement and Ignatius collection hypotheses, linguistic distance from 1 Peter, Ehrman on unlettered fisherman, Bauckham vocabulary and Asiatic Greek, Kelly on different persons, amanuensis defence first suggested by Jerome, Schreiner and Kistemaker minority defences, apparent use of Jude, possible second-century gnosticism allusions, delayed parousia encouragement, and weak external support. On Jude it reports obvious relationship, one read the other or both a lost common source, shared passages including 2:1 with Jude 4, 2:4 with Jude 6, 2:6 with Jude 7, 2:13–17 with Jude 11–13, most scholars Jude first and 2 Peter adapting, others dependence on Jude and Apocalypse of Peter, Tartarus, Enoch, and paraenetic tradition. On canon it reports Papyrus 72 third or fourth century, Vaticanus, Sinaiticus, Alexandrinus, Ephraemi, Papyrus 74, Origen earliest undisputed mention doubtful, Guthrie on wide regard, inconclusive pre-Origen evidence and possible use in Clement of Alexandria, Theophilus, Aristides, Polycarp, and Justin, Picirilli, Bauckham, Davids, and Thiede arguments, apocryphal quotation possibilities, Eusebius doubts with majority support, mostly accepted by Jerome, and Peshitta absence. Barnes chapter notes treat Peter the apostle as writer, second epistle to same persons, Asia Minor Pauline regions, Paul acquainted, authoritative, inspired, and other scriptures on Old Testament level, naming no year for the letter. Ellicott chapter notes treat St. Peter character, same circle, mainly Gentile Christians, genuineness from fervour, repetition, beloved brother Paul, abrupt doxology, and Jude priority arguments in both directions at named sites, naming no year for the letter. Henry's Concise blocks name no author, date, destination, Jude, or canon argument and expound practically. Historical Peter, secretarial Peter, a testamentary follower, and later pseudepigraphical composition remain rival accounts of authorship; same Asia Minor readers, Gentile Christians in Asia Minor, and undefined beloved readers remain rival audiences; Jude first, 2 Peter first, and a lost common source remain rival directions of dependence; and canon recognition runs from doubtful early mention to mostly accepted standing by Jerome's time in the reported reception.",
+      "evidence": "King James wording of 2 Peter 2:1-3:18. Wikipedia lead, Authorship and date, Early surviving manuscripts, Relationship with the Epistle of Jude, Canonical acceptance, Content, and Outline Chapter 2 and Chapter 3 sections; Barnes chapter analyses and notes; Ellicott chapter notes; Henry Concise blocks.",
+      "id": "clm-2-peter-02-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] False prophets among the people and false teachers among you privily bringing damnable heresies denying the Lord that bought them set the warning; teacher identity, heresy sense, and Lord reference are disputed: Wikipedia reports damnable heresies, exploiting false words, denying Lord, licentiousness, and likely Jude adaptation; Barnes takes secret plausible introduction by the side of true doctrine, heresies of destruction as sects or parties founded on error, class not now determinable but generally supposed Gnostic form, Lord argued as Jesus against Father readings in Michaelis, Whitby, Benson, Slade and others as he reports them, bought as redemption price, swift destruction future and general atonement argued; Ellicott takes false teachers teaching false, parties of destruction inside church, Master that bought them, phrase from one who denied his Master and against partial redemption, swift as sudden not necessarily soon, Justin about AD 145 and doubtful Hippolytus homily as possible references; Henry takes seducers feigned words deceiving followers condemned already in his block. \"But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.\"",
+      "evidence": "King James wording of 2 Peter 2:1. Wikipedia Outline Chapter 2 section; Barnes and Ellicott notes on 2:1; Henry Concise block 2:1-9.",
+      "id": "clm-2-peter-02-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Many following pernicious ways and way of truth evil spoken of carries a wording site as sources present it: Barnes reports margin lascivious, many manuscripts and versions and editions in Tittman, Griesbach, and Hahn as he presents them, probable correct reading agreeing licentiousness; Ellicott calls pernicious undoubtedly wrong, margin lascivious or wanton right, false doctrine and licentiousness connexion often real and often asserted without foundation, many led astray as reason, heathen judging way by seduced lives, Clement of Alexandria near approach and Second Clement amplification as reception possibilities; Henry takes many ready walk error and care give no occasion blaspheme holy name. Pernicious or wanton ways, and seducers or seduced as cause, remain disputed readings of the verse. \"And many shall follow their pernicious ways; by reason of whom the way of truth shall be evil spoken of.\"",
+      "evidence": "King James wording of 2 Peter 2:2. Barnes and Ellicott notes on 2:2; Henry Concise block 2:1-9.",
+      "id": "clm-2-peter-02-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Covetousness, feigned words, and making merchandise probably make profit a motive beside doctrine: Barnes takes livelihood, power over purses, plausible reasoning made for occasion, merchandise as bale of goods, judgment long attentive and damnation sleepless justice; Ellicott takes in covetousness as atmosphere, Simon Magus and Greek Sophists teaching for money as illustrations he presents, bombastic mysticism lucrative, merchandise trade or gain over, sentence long pronounced working and destruction awake; Henry takes feigned words deceiving hearts and wrath abiding. \"And through covetousness shall they with feigned words make merchandise of you: whose judgment now of a long time lingereth not, and their damnation slumbereth not.\"",
+      "evidence": "King James wording of 2 Peter 2:3. Barnes and Ellicott notes on 2:3; Henry Concise block 2:1-9.",
+      "id": "clm-2-peter-02-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Angels that sinned cast down to hell chains of darkness reserved unto judgment begin the examples; which sin, Tartarus, and chains or caves are disputed: Wikipedia reports Tartarus holding fallen angels, Jude elaboration, Enoch reference, Bauckham partial dependence on Jude and independent paraenetic tradition in Sirach, Damascus Document, 3 Maccabees, Testament of Naphtali, and Mishna Sanhedrin as it presents them; Barnes takes revolt in heaven, when, why, and number unknown, Tartarus lower abyss Gehenna correspondence, chains as confinement figure, mass confined beside leader roaming possibilities; Ellicott takes definite sin not pre-human fall, Jude not keeping dignity, either Genesis sons of God as angels or more probably Enoch intercourse with women, teachers possibly using Enoch, argument to readers, Tartarus Gehenna, critical dens or caves for chains and attachment doubt; Henry takes angels cast down glory dignity disobedience, sin in heaven suffer hell. Genesis, Enoch, common tradition, and Jude dependence direction are disputed, never settled. \"For if God spared not the angels that sinned, but cast them down to hell, and delivered them into chains of darkness, to be reserved unto judgment;\"",
+      "evidence": "King James wording of 2 Peter 2:4. Wikipedia Content section; Barnes and Ellicott notes on 2:4; Henry Concise block 2:1-9.",
+      "id": "clm-2-peter-02-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Old world not spared, Noah eighth person preacher of righteousness saved, flood on ungodly, probably joins numerous judgment with few preserved: Barnes takes Noah one of eight idiom, eight only saved, just man reproving age presumed, wicked cut off; Ellicott takes Noah and seven others, signal punishment if only eight escaped, flood after angels in Enoch or Genesis sequence, coincidence with 1 Peter eight souls and spirits in prison as he presents it, mystical eight rejected; Henry takes number no favour, universal sin universal punishment. \"And spared not the old world, but saved Noah the eighth person, a preacher of righteousness, bringing in the flood upon the world of the ungodly;\"",
+      "evidence": "King James wording of 2 Peter 2:5. Barnes and Ellicott notes on 2:5; Henry Concise block 2:1-9.",
+      "id": "clm-2-peter-02-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Sodom and Gomorrha ashes ensample and just Lot delivered vexed day to day pair overthrow with rescue; Lot righteousness and vexing source are argued: Wikipedia reports Noah, Lot in Sodom and Gomorrah, and Balaam stories as warning, God rescues righteous holding unrighteous; Barnes takes ashes consume, overthrow disapproval, ensample warning, Lot just uncontaminated, vexed wearied burdened, seeing hearing effect not in Genesis tradition or inspiration undetermined, active torment solicitude, supposed sixteen years residence as he presents it; Ellicott takes overthrow or to overthrow, ensample of punishment, righteous relative to age and licentious contrast, hospitality, ten righteous, obedience, Zoar intercession, repetition genuineness, brighter rescue side wanting in Jude; Henry takes fruitful land ashes, deliverance righteous, bad company guilt or grief, integrity among profane by grace. \"And turning the cities of Sodom and Gomorrha into ashes condemned them with an overthrow, making them an ensample unto those that after should live ungodly;\" \"And delivered just Lot, vexed with the filthy conversation of the wicked:\" \"(For that righteous man dwelling among them, in seeing and hearing, vexed his righteous soul from day to day with their unlawful deeds;)\"",
+      "evidence": "King James wording of 2 Peter 2:6-8. Wikipedia Outline Chapter 2 section; Barnes and Ellicott notes on 2:6-8; Henry Concise block 2:1-9.",
+      "id": "clm-2-peter-02-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Lord knoweth deliver godly out of temptations and reserve unjust unto day of judgment probably states the examples' double moral: Barnes takes God able best way, angel hand, friends, removal, unjust kept under bonds for arraignment; Ellicott takes main sentence after disjointed conditionals, reserve ungodly under punishment emphasis, Clement of Rome Lot double moral possible not certain reference; Henry takes hinderances in sin intentions, wicked kept to judgment with devil and angels. \"The Lord knoweth how to deliver the godly out of temptations, and to reserve the unjust unto the day of judgment to be punished:\"",
+      "evidence": "King James wording of 2 Peter 2:9. Barnes and Ellicott notes on 2:9; Henry Concise block 2:1-9.",
+      "id": "clm-2-peter-02-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Walk after flesh, despise government, presumptuous selfwilled speak evil of dignities, angels greater bring not railing accusation, contrast audacity with restraint; dignities and angel incident are disputed: Barnes takes government state church family despised, dignities exalted men rank office, Jude resemblance, angels no reproachful language, Michael and devil body of Moses common tradition probable, against them adversaries or fallen angels; Ellicott takes lust of pollution, government and dominion same Greek, audacious fresh start teachers particular, dignities unclear spiritual powers alone context, Jude priority inference only probable, alternatives Zechariah Joshua contest or angels leaving teachers to judgment, greater than men or archangels, against dignities fallen angels or against teachers; Henry takes fleshly minds, despise authority God set, bold gratify lusts presuming grace. Earthly rulers, spiritual powers, fallen angels, Michael tradition, and Jude direction are disputed. \"But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.\" \"Whereas angels, which are greater in power and might, bring not railing accusation against them before the Lord.\"",
+      "evidence": "King James wording of 2 Peter 2:10-11. Barnes and Ellicott notes on 2:10-11; Henry Concise block 2:10-16.",
+      "id": "clm-2-peter-02-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Natural brute beasts made to be taken and destroyed, speak evil things understand not, perish own corruption, probably pictures appetite without reason rushing ruin: Barnes takes fierce savage beasts no control appetites, reason higher nature regulate, useless destructive, views means ruin; Ellicott takes born naturally capture destruction, animals cannot help nature against teachers voluntarily, destruction and corruption same root moral and literal, present evil anticipates final, Jude's form of the saying superior in his judgment, with priority between the two letters still disputed; Henry takes increase impurity and speak lightly restraints in his block. \"But these, as natural brute beasts, made to be taken and destroyed, speak evil of the things that they understand not; and shall utterly perish in their own corruption;\"",
+      "evidence": "King James wording of 2 Peter 2:12. Barnes and Ellicott notes on 2:12; Henry Concise block 2:10-16.",
+      "id": "clm-2-peter-02-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Reward unrighteousness, riot day time, spots blemishes feast, eyes adultery cannot cease sin beguiling unstable souls heart covetous cursed children, join feasting, lust, and gain; deceivings or love-feasts is a wording site as sources present it: Wikipedia reports spots stains dissipation eyes adultery insatiable hearts trained covetousness; Barnes takes future recompense, shameless day revel, spot garment scandal, luxury revel, versions and manuscripts feasts for deceivings as he presents them but common reading correct, sacred feasts or Lord's Supper sensual occasion, eyes gaze desire, cannot cease certainty not physical necessity, bait unstable, heart skilled cheating money; Ellicott takes about to receive, luxury dainty fare day or for day Cyrenaics possibilities, spots blemishes against spotless, deceits or love-feasts authorities divided Jude love-feasts stronger here deceits less decided, adulteress eyes, cannot be made cease refusing suffer flesh, bait fishing metaphor, covetousness singular, children malediction; Henry takes temporal good wages expected, tremble bold lusts, stand distance. \"And shall receive the reward of unrighteousness, as they that count it pleasure to riot in the day time. Spots they are and blemishes, sporting themselves with their own deceivings while they feast with you;\" \"Having eyes full of adultery, and that cannot cease from sin; beguiling unstable souls: an heart they have exercised with covetous practices; cursed children:\"",
+      "evidence": "King James wording of 2 Peter 2:13-14. Wikipedia Outline Chapter 2 section; Barnes and Ellicott notes on 2:13-14; Henry Concise block 2:10-16.",
+      "id": "clm-2-peter-02-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Forsaken right way gone astray following Balaam son of Bosor loved wages, rebuked dumb ass speaking forbade madness, make Balaam pattern; Bosor form, resemblance scope, and ass agency are argued: Wikipedia reports Balaam son of Bosor story warning; Barnes takes straight path, Beor corrupted Bosor or two names or Greek pronunciation in Rosenmuller and Schleusner as he reports them, imitation gain chiefly and professed teacher and inducing sin generally, counsel Moabite women, rewards, prohibition, second night hope, perverse heart, ass miracle extraordinary rebuke; Ellicott takes right way, Hermas possible, past tenses prediction confidence, Bosor Aramaic dialect Palestinian Jew indication, resemblance counter God will profit prostitute office, Nicolaitans possible from Revelation comparison, Jude Cain Korah addition priority argument, conviction transgression hope curse reward, beast burden, ass hindered infatuation against angel objection, madness alliteration rare formation; Henry's block gives no Balaam-specific gloss beyond seducers and authority. \"Which have forsaken the right way, and are gone astray, following the way of Balaam the son of Bosor, who loved the wages of unrighteousness;\" \"But was rebuked for his iniquity: the dumb ass speaking with man's voice forbad the madness of the prophet.\"",
+      "evidence": "King James wording of 2 Peter 2:15-16. Wikipedia Outline Chapter 2 section; Barnes and Ellicott notes on 2:15-16; Henry Concise block 2:10-16.",
+      "id": "clm-2-peter-02-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Wells without water, clouds carried tempest, mist darkness reserved for ever, picture promised refreshment failing; image source, Jude fullness, and for ever wording are disputed: Barnes takes Jude epithets same class, oriental desert well disappointment, clouds promise rain driven no rain Arab comparison in Benson as he reports it, mist intense darkness future punishment reserved prepared, for ever eternity; Ellicott takes springs dried watering places entice mock thirsty danger, Jude fuller amplification wandering stars neglected argument, Hebrew word wells clouds translation hypothesis insufficient, mists storm-wind promise refreshment blown away, gloom darkness, for ever wanting authority inserted from Jude as he presents it; Henry takes word truth water life, deceivers empty no truth, clouds darken sun, mist darkness portion next. Wells or springs, condensation or amplification, and for ever site are disputed, dependence never settled. \"These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever.\"",
+      "evidence": "King James wording of 2 Peter 2:17. Barnes and Ellicott notes on 2:17; Henry Concise block 2:17-22.",
+      "id": "clm-2-peter-02-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Great swelling words vanity allure lusts flesh wantonness clean escaped error, promise liberty servants corruption overcome bondage, expose liberty talk; clean or scarcely escaping is a wording site: Barnes takes pompous pretensions sound sense, allure bait promised unlimited indulgence, margin for a little while and later editions scarcely almost escaped as he presents them, liberty freedom needless restraint, slaves gross passions, overcome by what; Ellicott takes exaggeration unreality boastfulness emptiness, in lusts sphere through wantonness bait, adverb scarcely and verb present scarcely escaping correction, liberty Simon Magus doctrines in Irenaeus and Hippolytus as he reports them, bond-servants slaves corruption, John and Romans echoes and Peter knowing Romans possibilities; Henry takes liberty talk vilest slaves lusts victory bondage, entangled overcome keep close word. \"For when they speak great swelling words of vanity, they allure through the lusts of the flesh, through much wantonness, those that were clean escaped from them who live in error.\" \"While they promise them liberty, they themselves are the servants of corruption: for of whom a man is overcome, of the same is he brought in bondage.\"",
+      "evidence": "King James wording of 2 Peter 2:18-19. Barnes and Ellicott notes on 2:18-19; Henry Concise block 2:17-22.",
+      "id": "clm-2-peter-02-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Escaped pollutions knowledge Lord Saviour again entangled overcome latter end worse, better not known way righteousness turn holy commandment, dog vomit sow mire, state relapse severity; true conversion, falling, and proverb source are disputed: Wikipedia reports Proverbs quotation dog returns vomit fool folly in its rendering; Barnes takes escaped not necessarily true Christians fallen grace, outward reform knowledge doctrines no saving grace, entangled net, apostates worse reasons, better dishonour depth condemnation, proverbs nature unchanged no thorough internal change, not prove true Christians fall, dog Proverbs and rabbinical similar, sow rabbinical and Greek classics as he reports them; Ellicott takes teachers application, Hermas escaped world possible, in knowledge mature complete well-instructed Christians, entangled overcome thereby, latter end Matthew last state worse reproduction, way righteousness Christian life and holy commandment faith delivered equivalent, proverb but doubtful, Proverbs independent Hebrew translation or both popular tradition, LXX differences, Irenaeus mire Gnostic report and probably not know epistle; Henry takes apostasy worse ignorance, evil report heaviest condemnation, dreadful not utterly hopeless leper clean dead raised. Outward reform never changed, well-instructed relapse, and later falling doctrine are disputed and not presented as letter's settled teaching. \"For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.\" \"For it had been better for them not to have known the way of righteousness, than, after they have known it, to turn from the holy commandment delivered unto them.\" \"But it is happened unto them according to the true proverb, The dog is turned to his own vomit again; and the sow that was washed to her wallowing in the mire.\"",
+      "evidence": "King James wording of 2 Peter 2:20-22. Wikipedia Outline Chapter 2 section; Barnes and Ellicott notes on 2:20-22; Henry Concise block 2:17-22.",
+      "id": "clm-2-peter-02-015"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Second epistle stir pure minds remembrance, mindful prophets words and apostles commandment, turn to scoffers; same readers, us or your wording, and commandment scope are disputed: Wikipedia reports two-part authority prophets Old Testament part or whole and commandment Lord through your apostles, precursor old and new Testament possibility, plurality apostles remembered teaching oral or written questions; Barnes takes former epistle same persons proof, pure sincere candid minds liable plausible errors, prophets predictions Messiah, canon New Testament not completed small part known, commandment us apostles inspired level prophets; Ellicott takes now second already, no long time same circle, no two-letter seam, pure unsullied sensuality deceit, prophets and apostles warnings coming, of us false reading your apostles as he presents it, genuineness humility, commandment beware teachers or more probably ready coming; Henry takes purified minds stirred active holiness. \"This second epistle, beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance:\" \"That ye may be mindful of the words which were spoken before by the holy prophets, and of the commandment of us the apostles of the Lord and Saviour:\"",
+      "evidence": "King James wording of 2 Peter 3:1-2. Wikipedia Outline Chapter 3 section; Barnes and Ellicott notes on 3:1-2; Henry Concise block 3:1-4.",
+      "id": "clm-2-peter-02-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Last days scoffers own lusts saying where promise coming fathers asleep all continue creation, present delay objection; scoffer identity, fathers, and timing are disputed: Wikipedia reports delay explanation, waver led astray, all time commitment including false teachers in its reading; Barnes takes knowing first important, Jude mockers common preaching, last dispensation long period not necessarily end near, particular class ridicule return judgment fire, Tillotson Carpocratians reported, where fulfilment or signs, time fixing possible, fathers prophets ironical or aged pious apostolic men, laws nature stability argument; Ellicott takes second prediction, Jude parallel, Hippolytus doubtful homily, in scoffing addition best authorities as he presents them, where accomplishment, fathers ancestors, patriarchs prophets, first Christians, or each generation, remote ancestors probable, Clement scripture refutation fathers first Christians argued, Polycarp perverts oracles, continue as they are correction and two dates; Henry takes scoffers under gospel mock salvation, promise attacked till Lord come, no changes fear not God, never done fancy never can. \"Knowing this first, that there shall come in the last days scoffers, walking after their own lusts,\" \"And saying, Where is the promise of his coming? for since the fathers fell asleep, all things continue as they were from the beginning of the creation.\"",
+      "evidence": "King James wording of 2 Peter 3:3-4. Wikipedia Outline Chapter 3 section; Barnes and Ellicott notes on 3:3-4; Henry Concise block 3:1-4.",
+      "id": "clm-2-peter-02-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Willingly ignorant word heavens old earth standing out in water, world overflowed perished, answer continuity from creation and flood; willingly construction, consisting, and whereby reference are disputed: Wikipedia reports Genesis flood quotation claim and delay context; Barnes takes Beza Luther willingly ignorance against Bloomfield Robinson Mede Rosenmuller holding opinion as he reports them, will obstinacy either way, word command, heavens popular sun moon stars, standing consisting constituted, earth from and through waters mass Genesis, whereby waters plural antecedent mind, Rosenmuller pre-deluge catastrophe and geologists reported but Peter acquaintance no evidence; Ellicott takes escapes notice own will voluntarily blind, Mosaic creation, consisting coherence solidarity order, out material not island, in wrong by means, article omitted possibilities, Hermas and Melito resemblances, whereby creation facts, heavens earth, water, or all with word, heavens earth preferred, world transformed chaos returned new world; Henry takes scoffers considered vengeance swept world not scoff fire. \"For this they willingly are ignorant of, that by the word of God the heavens were of old, and the earth standing out of the water and in the water:\" \"Whereby the world that then was, being overflowed with water, perished:\"",
+      "evidence": "King James wording of 2 Peter 3:5-6. Wikipedia Outline Chapter 3 section; Barnes and Ellicott notes on 3:5-6; Henry Concise block 3:5-10.",
+      "id": "clm-2-peter-02-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Heavens earth now same word kept store reserved fire day judgment perdition ungodly probably parallels flood water with coming fire: Barnes takes heavens popular appearance atmosphere conflagration, same word will God, treasured reserved, Stoic fire opinion ancient philosophers, perdition involved, living or raised undetermined, elements enkindled; Ellicott takes same or his word authorities as he presents them but sense preserved judgment, present world treasured fire, flood type judgment discourse, unto fire attachment possibilities; Henry takes heavens earth same word destroyed fire sure truth power God. \"But the heavens and the earth, which are now, by the same word are kept in store, reserved unto fire against the day of judgment and perdition of ungodly men.\"",
+      "evidence": "King James wording of 2 Peter 3:7. Barnes and Ellicott notes on 3:7; Henry Concise block 3:5-10.",
+      "id": "clm-2-peter-02-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Beloved not ignorant one day Lord thousand years thousand years one day answers delay; Psalm relation and millenarian reception are argued: Wikipedia reports Psalm ninety quotation specifically verse four in its claim; Barnes takes no argument elapsed time, infinite duration designs, man brief life, rabbinical expression common and Psalm similar thought; Ellicott takes time human not God, first half original no Psalm equivalent, second partial parallel, Apostle Psalm mind probable not sure, distinctions long short nothing, Justin about AD 145 day Lord thousand years closer here possible know epistle, Barnabas, Irenaeus, Hippolytus, Methodius sayings contexts unlike, millenarian favourite possibility; Henry takes men vast difference God none, past present future before him, thousand delay less than day hour us. Later thousand-year doctrine is reception only, not presented as letter's teaching. \"But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day.\"",
+      "evidence": "King James wording of 2 Peter 3:8. Wikipedia Outline Chapter 3 section; Barnes and Ellicott notes on 3:8; Henry Concise block 3:5-10.",
+      "id": "clm-2-peter-02-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Lord not slack promise some count slackness longsuffering us-ward not willing any perish all repentance reads delay as mercy; Lord identity, us or you wording, and willing scope are disputed: Wikipedia reports delay facilitate salvation already faithful waver led astray, all sufficient time including false teachers in its reading; Barnes takes delay not changed forgotten unable principle, disheartened professing Christians, longsuffering desire all saved, not willing desire not final judge act, parent lawgiver judge analogies, not prove none perish or no purpose, sincere desire and offer; Ellicott takes Lord Christ or Father doubt, verse eight God against promise Christ, not delay beyond appointed, to us-ward true reading towards you beyond doubt as he presents it, Peter not include himself Gentile Christians longsuffering; Henry takes slackness longsuffering us-ward more time people advance knowledge holiness faith patience good works. \"The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.\"",
+      "evidence": "King James wording of 2 Peter 3:9. Wikipedia Outline Chapter 3 section; Barnes and Ellicott notes on 3:9; Henry Concise block 3:5-10.",
+      "id": "clm-2-peter-02-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Day Lord thief night heavens pass great noise elements melt fervent heat earth works burned up is the title crux; thief source, heavens scope, elements, and burned wording are disputed: Barnes takes day Lord Jesus judge, thief unexpected sudden, heavens popular appearance earth atmosphere conflagration not holy home or starry systems necessarily, elements component material parts popular ancient four or modern few, dissolved change form not annihilation, works God man burned change, interior fire and disappearing stars possibilities; Ellicott takes certainty nearness, thief echo Matthew saying heard or possibly 1 Thessalonians included epistles, in night wanting authority as he presents it, heavens pass Matthew reminiscence authenticity, rushing noise parting rolling, elements much disputed four excluded fire earth separate, water air unsatisfactory, forms matter probable, heavenly bodies possible Justin heavenly elements and signs, melt dissolved, works nature art not moral work, burned vanish found not found readings authorities as he presents them practically destruction; Henry takes day secure no expectation, palaces creatures works burned refining fire, affections earth portion. \"But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up.\"",
+      "evidence": "King James wording of 2 Peter 3:10. Barnes and Ellicott notes on 3:10; Henry Concise block 3:5-10.",
+      "id": "clm-2-peter-02-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] All dissolved what manner persons holy conversation godliness, looking hasting coming day God heavens fire dissolved elements melt, turn dissolution into conduct; hasting sense is disputed: Wikipedia reports instruction attention service perseverance, believers secure place and even hasten day in its reading; Barnes takes dissolved undoubted, holy conduct piety serious humble prayerful treasures heaven, looking expectation not surprise, hasting margin hasting coming eager desire welcome willing wait, day God manifested power glory; Ellicott takes thus dissolved prophetic present, exclamation sentence through verse twelve, ought found continued state, holy behaviours godlinesses plurals variety, no unto hasting the coming holy lives gospel nations elect number prayer, Acts speech parallel genuineness, day God phrase only, melt correct different word; Henry takes second coming purity godliness exact universal holiness, diligent not lazy idle peace. Eager awaiting, hastening by conduct, and later eschatology systems are disputed, none adopted. \"Seeing then that all these things shall be dissolved, what manner of persons ought ye to be in all holy conversation and godliness,\" \"Looking for and hasting unto the coming of the day of God, wherein the heavens being on fire shall be dissolved, and the elements shall melt with fervent heat?\"",
+      "evidence": "King James wording of 2 Peter 3:11-12. Wikipedia Outline Chapter 3 section; Barnes and Ellicott notes on 3:11-12; Henry Concise block 3:11-18.",
+      "id": "clm-2-peter-02-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] According promise look new heavens new earth dwelleth righteousness sets renewal after dissolution; newness, location, and timing are disputed: Barnes takes Isaiah passages allusion beyond doubt, Revelation vision compare, questions certainty impossible, after fire judgment, no personal millennial reign stated order, new created nothing, other world abode, or renovated earth, temporary revisited mansions speculation, matter not annihilated, holy righteousness home contrast sin; Ellicott takes nevertheless too strong emphasis new, promise Isaiah, new fresh worn out not young aged, righteousness home not wanderer, worthy entering; Henry takes true Christians look freed vanity sin, clothed righteousness Christ sanctified Holy Ghost admitted holy place, faithful promised. Renovated earth, new creation, other abode, and later millennial schemes are disputed, later doctrine not letter's settled teaching. \"Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness.\"",
+      "evidence": "King James wording of 2 Peter 3:13. Barnes and Ellicott notes on 3:13; Henry Concise block 3:11-18.",
+      "id": "clm-2-peter-02-024"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Wherefore beloved look such things diligent found peace without spot blameless probably makes expectation diligence: Barnes takes securing salvation earnest prepared holy world, found return eternal peace, spot stain removed; Ellicott takes found spotless blameless sight, pair against spots blemishes teachers, peace discord teachers possible or no special reference condition consequence; Henry takes follow peace holiness, lazy idle not found peace, diligent Christian happy day. \"Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless.\"",
+      "evidence": "King James wording of 2 Peter 3:14. Barnes and Ellicott notes on 3:14; Henry Concise block 3:11-18.",
+      "id": "clm-2-peter-02-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Account longsuffering Lord salvation beloved brother Paul wisdom given written unto you joins delay to Paul; Lord identity and which Paul writing are disputed: Wikipedia reports audience knew Paul written teachings, also first epistle, scriptures prophets Paul author himself grouping possibility, Pauline corpus may know Thessalonians Romans Galatians possibly Ephesians Colossians; Barnes takes delay mercy desire saved, Peter acquainted Paul writings readers acquainted, beloved brother despite rebuke, authority inspired, wisdom higher origin, written not specific named epistles Galatians Ephesians Colossians Asia Minor regions; Ellicott takes our Lord Jesus balance, account salvation use delay, beloved brother fellow worker friend not necessarily brother-apostle, Galatians dispute allusion doubtful, familiarity genuineness against Clement Ignatius Polycarp Clement Alexandria forms, Polycarp letters common property, which epistle seven theories lost, Hebrews, Asia Minor group, Ephesians, 1 Corinthians, Romans, Thessalonians, Thessalonians probable then Romans best requirements argued; Henry takes right use patience delays, Paul epistles not laid aside in following block. \"And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you;\"",
+      "evidence": "King James wording of 2 Peter 3:15. Wikipedia Content and Outline Chapter 3 sections; Barnes and Ellicott notes on 3:15; Henry Concise block 3:11-18.",
+      "id": "clm-2-peter-02-026"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] All epistles speaking these things some hard understood unlearned unstable wrest other scriptures own destruction places Paul beside scriptures; hard scope, other scriptures, and collection are disputed: Wikipedia reports Pauline epistles named scripture one of two New Testament works referring another so, postdate some time, 1 Clement scripture Pauline hypothesis and Ignatius collection; Barnes takes all epistles generally, great doctrines, in which subjects reading greater manuscripts critics against epistles reading versions Mill Beza as he presents them, difficulty truths grandeur prejudice not style obscurity, not all hard, people hands wrest, no infallible interpreter, unlearned expounders danger, unstable no landmarks, wrest windlass pervert, other scriptures unequivocal Paul inspired Old Testament level common estimate admitted; Ellicott takes all known writer not necessarily Paul dead collected volume, church collections conjecture, return destruction or holiness exhortations, hard Thessalonians man sin scoffers, justification faith works, resurrection past, liberty abuse possibilities, unlearned ordinary instruction instability, wrest rack strain, other scriptures Old Testament cannot well meant Christian writings canonical or not conjecture, apostle brother scripture claims Paul words, Clement scripture uncanonical; Henry takes proud carnal wrest seeming agreement, Paul or Scriptures not laid aside, practice easy prepare hard, self-denial submission. \"As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction.\"",
+      "evidence": "King James wording of 2 Peter 3:16. Wikipedia Authorship and date section; Barnes and Ellicott notes on 3:16; Henry Concise block 3:11-18.",
+      "id": "clm-2-peter-02-027"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, beloved readers who know these things before are warned to beware lest, led away with error of the wicked, they fall from their own stedfastness. \"Ye therefore, beloved, seeing ye know these things before, beware lest ye also, being led away with the error of the wicked, fall from your own stedfastness.\"",
+      "evidence": "King James wording of 2 Peter 3:17.",
+      "id": "clm-2-peter-02-028"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Grow grace knowledge Lord Saviour Jesus Christ glory now for ever Amen closes growth against instability; grace genitive, doxology abruptness, and Amen wording are argued: Barnes takes grace true religion cultivation feeble mustard seed, knowledge just views person character work sum essence, glory aspirations close; Ellicott takes grace our Lord giver or knowledge object genitive undecided, sound knowledge activity mature acquired, abrupt no greetings imitator unlikely genuineness, heart dangers warning, glory homage Jesus true God earliest hymn possibility Pliny, day eternity, Amen doubtful authority copyist addition as he presents it; Henry takes grow all grace faith virtue knowledge, labour know Christ like love, Paul knowledge attained, thanks praise glory now hereafter. \"But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen.\"",
+      "evidence": "King James wording of 2 Peter 3:18. Barnes and Ellicott notes on 3:18; Henry Concise block 3:11-18.",
+      "id": "clm-2-peter-02-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Jude",
+      "bookId": "jude",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 4,
+      "id": "conn-2-peter-02-001",
+      "note": "Targets Jude 1:4 (\"For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.\"). Certain men crept in denying Lord beside false teachers privily denying Lord in 2 Peter 2:1. Limits: crept-in and denial parallel only; the verse does not establish Jude first, 2 Peter first, common source, teacher identity, or date, and dependence direction is never settled.",
+      "startChapter": 1,
+      "startVerse": 4,
+      "type": "background"
+    },
+    {
+      "book": "Jude",
+      "bookId": "jude",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 6,
+      "id": "conn-2-peter-02-002",
+      "note": "Targets Jude 1:6 (\"And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day.\"). Angels reserved everlasting chains darkness judgment beside angels sinned chains darkness reserved judgment in 2 Peter 2:4. Limits: angels-chains-judgment parallel only; the verse does not establish Genesis or Enoch source, chains or caves wording, or dependence direction.",
+      "startChapter": 1,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Jude",
+      "bookId": "jude",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 7,
+      "id": "conn-2-peter-02-003",
+      "note": "Targets Jude 1:7 (\"Even as Sodom and Gomorrha, and the cities about them in like manner, giving themselves over to fornication, and going after strange flesh, are set forth for an example, suffering the vengeance of eternal fire.\"). Sodom Gomorrha example vengeance fire beside Sodom Gomorrha ashes ensample in 2 Peter 2:6. Limits: Sodom-example parallel only; the verse does not establish Lot detail source, order of examples, or dependence direction.",
+      "startChapter": 1,
+      "startVerse": 7,
+      "type": "background"
+    },
+    {
+      "book": "Jude",
+      "bookId": "jude",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 11,
+      "id": "conn-2-peter-02-004",
+      "note": "Targets Jude 1:11 (\"Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward, and perished in the gainsaying of Core.\"). Error Balaam reward beside way Balaam loved wages in 2 Peter 2:15, with Cain and Core in Jude only. Limits: Balaam-reward parallel only; the verse does not establish omission or addition, Nicolaitan identity, or dependence direction.",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "Jude",
+      "bookId": "jude",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 12,
+      "id": "conn-2-peter-02-005",
+      "note": "Targets Jude 1:12 (\"These are spots in your feasts of charity, when they feast with you, feeding themselves without fear: clouds they are without water, carried about of winds; trees whose fruit withereth, without fruit, twice dead, plucked up by the roots;\"). Spots feasts clouds without water beside spots blemishes feast and wells without water clouds tempest in 2 Peter 2:13 and 2:17. Limits: spots-feast-waterless parallel only; the verse does not establish deceivings or love-feasts reading, condensation or amplification, or dependence direction.",
+      "startChapter": 1,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Jude",
+      "bookId": "jude",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 13,
+      "id": "conn-2-peter-02-006",
+      "note": "Targets Jude 1:13 (\"Raging waves of the sea, foaming out their own shame; wandering stars, to whom is reserved the blackness of darkness for ever.\"). Wandering stars blackness darkness reserved for ever beside mist darkness reserved for ever in 2 Peter 2:17. Limits: darkness-reserved parallel only; the verse does not establish for ever wording in 2 Peter, wandering stars omission, or dependence direction.",
+      "startChapter": 1,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 2,
+      "id": "conn-2-peter-02-007",
+      "note": "Targets Genesis 6:2 (\"That the sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose.\"). Sons of God daughters men wives beside angels that sinned in 2 Peter 2:4 as Ellicott presents one interpretation. Limits: sons-of-God wording only; the verse does not establish angels meaning, Enoch tradition, flood sequence source, or dependence.",
+      "startChapter": 6,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 23,
+      "id": "conn-2-peter-02-008",
+      "note": "Targets Genesis 7:23 (\"And every living substance was destroyed which was upon the face of the ground, both man, and cattle, and the creeping things, and the fowl of the heaven; and they were destroyed from the earth: and Noah only remained alive, and they that were with him in the ark.\"). Every living substance destroyed Noah only remained ark beside old world not spared Noah eighth saved in 2 Peter 2:5. Limits: flood-Noah background only; the verse does not establish eighth idiom, preacher of righteousness, or exact source use.",
+      "startChapter": 7,
+      "startVerse": 23,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 24,
+      "id": "conn-2-peter-02-009",
+      "note": "Targets Genesis 19:24 (\"Then the LORD rained upon Sodom and upon Gomorrah brimstone and fire from the LORD out of heaven;\"). LORD rained Sodom Gomorrah brimstone fire beside cities ashes overthrow in 2 Peter 2:6. Limits: Sodom fire background only, Gomorrah spelling differs in the King James texts; the verse does not establish Lot vexing, ensample scope, or quotation.",
+      "startChapter": 19,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 28,
+      "id": "conn-2-peter-02-010",
+      "note": "Targets Numbers 22:28 (\"And the LORD opened the mouth of the ass, and she said unto Balaam, What have I done unto thee, that thou hast smitten me these three times?\"). LORD opened mouth ass speaking Balaam beside dumb ass speaking man's voice in 2 Peter 2:16. Limits: speaking-ass background only; the verse does not establish ass or angel forbidding agency, Balaam motive, or madness wording.",
+      "startChapter": 22,
+      "startVerse": 28,
+      "type": "background"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 11,
+      "id": "conn-2-peter-02-011",
+      "note": "Targets Proverbs 26:11 (\"As a dog returneth to his vomit, so a fool returneth to his folly.\"). Dog returneth vomit fool folly beside dog turned own vomit in 2 Peter 2:22. Limits: dog-vomit proverb only; the verse does not establish direct quotation against popular tradition, sow proverb source, or relapse doctrine.",
+      "startChapter": 26,
+      "startVerse": 11,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 2,
+      "id": "conn-2-peter-02-012",
+      "note": "Targets Genesis 1:2 (\"And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters.\"). Earth without form void darkness deep Spirit waters beside earth out of and in water in 2 Peter 3:5. Limits: waters-creation background only; the verse does not establish consisting rendering, material origin theory, or flood mechanism.",
+      "startChapter": 1,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 90,
+      "endVerse": 4,
+      "id": "conn-2-peter-02-013",
+      "note": "Targets Psalms 90:4 (\"For a thousand years in thy sight are but as yesterday when it is past, and as a watch in the night.\"). Thousand years sight yesterday watch night beside one day thousand years in 2 Peter 3:8. Limits: thousand-years parallel only, first half in 2 Peter has no exact Psalm equivalent as Ellicott presents it; the verse does not establish quotation, millenarian doctrine, or delay length.",
+      "startChapter": 90,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 4,
+      "id": "conn-2-peter-02-014",
+      "note": "Targets Isaiah 34:4 (\"And all the host of heaven shall be dissolved, and the heavens shall be rolled together as a scroll: and all their host shall fall down, as the leaf falleth off from the vine, and as a falling fig from the fig tree.\"). Host heaven dissolved heavens scroll beside heavens pass dissolved elements melt in 2 Peter 3:10 and 3:12. Limits: heavens-dissolved image only; the verse does not establish elements identity, noise sense, or dependence.",
+      "startChapter": 34,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 65,
+      "endVerse": 17,
+      "id": "conn-2-peter-02-015",
+      "note": "Targets Isaiah 65:17 (\"For, behold, I create new heavens and a new earth: and the former shall not be remembered, nor come into mind.\"). Create new heavens new earth former not remembered beside look new heavens new earth promise in 2 Peter 3:13. Limits: new-heavens-earth promise only; the verse does not establish renovated or newly created earth, timing, or millennial scheme.",
+      "startChapter": 65,
+      "startVerse": 17,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 66,
+      "endVerse": 22,
+      "id": "conn-2-peter-02-016",
+      "note": "Targets Isaiah 66:22 (\"For as the new heavens and the new earth, which I will make, shall remain before me, saith the LORD, so shall your seed and your name remain.\"). New heavens new earth make remain seed name beside new heavens earth dwelleth righteousness in 2 Peter 3:13. Limits: promise-remain parallel only; the verse does not establish location, inhabitants, or exact quotation form.",
+      "startChapter": 66,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 1,
+      "id": "conn-2-peter-02-017",
+      "note": "Targets Joel 2:1 (\"Blow ye the trumpet in Zion, and sound an alarm in my holy mountain: let all the inhabitants of the land tremble: for the day of the LORD cometh, for it is nigh at hand;\"). Day LORD cometh nigh hand trumpet alarm beside day Lord thief night in 2 Peter 3:10. Limits: day-of-Lord nearness only, trumpet Zion in Joel against thief in 2 Peter; the verse does not establish same event description or dependence.",
+      "startChapter": 2,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 24,
+      "endVerse": 35,
+      "id": "conn-2-peter-02-018",
+      "note": "Targets Matthew 24:35 (\"Heaven and earth shall pass away, but my words shall not pass away.\"). Heaven earth pass away words not pass beside heavens pass away noise in 2 Peter 3:10. Limits: heaven-earth passing parallel only; the verse does not establish discourse hearing, authenticity, or elements scope.",
+      "startChapter": 24,
+      "startVerse": 35,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 43,
+      "id": "conn-2-peter-02-019",
+      "note": "Targets Matthew 24:43 (\"But know this, that if the goodman of the house had known in what watch the thief would come, he would have watched, and would not have suffered his house to be broken up.\"). Goodman watch thief house broken beside day Lord thief night in 2 Peter 3:10. Limits: thief-watch image only, householder in Matthew against day in 2 Peter; the verse does not establish echo source against 1 Thessalonians, hearing, or date.",
+      "startChapter": 24,
+      "startVerse": 43,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Thessalonians",
+      "bookId": "1-thessalonians",
+      "confidence": "debated",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-2-peter-02-020",
+      "note": "Targets 1 Thessalonians 5:2 (\"For yourselves know perfectly that the day of the Lord so cometh as a thief in the night.\"). Day Lord cometh thief night beside day Lord will come thief night in 2 Peter 3:10. Limits: exact thief-day parallel only; the verse does not establish allusion, Paul epistle meant in 3:15, collection date, or dependence direction.",
+      "startChapter": 5,
+      "startVerse": 2,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Peter",
+      "bookId": "1-peter",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-2-peter-02-021",
+      "note": "Targets 1 Peter 1:1 (\"Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,\"). Peter apostle strangers scattered Pontus Galatia Cappadocia Asia Bithynia beside second epistle beloved in 2 Peter 3:1. Limits: named-region address only; the verse does not establish same audience, same author, Asia Minor destination, or interval.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 1,
+      "id": "conn-2-peter-02-022",
+      "note": "Targets Revelation 21:1 (\"And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.\"). New heaven new earth first passed no sea beside new heavens new earth righteousness in 2 Peter 3:13. Limits: new-heaven-earth parallel only, singular heaven and no sea in Revelation against plural heavens in 2 Peter; the verse does not establish dependence, timing, or renovated earth.",
+      "startChapter": 21,
+      "startVerse": 1,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated 2 Peter 2:1–3:18",
+    "note": "Authorship and dating are debated; the range as presented warns against false teachers, answers scoffers over the promise of his coming, and looks for new heavens and a new earth. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "2-peter",
+  "fullRange": {
+    "book": "2 Peter",
+    "bookId": "2-peter",
+    "endChapter": 3,
+    "endVerse": 18,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "id": "category-2-peter-the-day-of-the-lord-will-come-as-a-thief",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "2 Peter",
+    "bookId": "2-peter",
+    "endChapter": 3,
+    "endVerse": 18,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-27",
+    "notes": "2 Peter category 02 (narrativeOrder 441) built from the approved research after source registration. 29 claims ({'debated': 22, 'probable': 6, 'established': 1}), 22 connection objects from 22 connection rows (exact-target), coverage 2 Peter 2:1–3:18. Sources list 5 appendix-cited verified registry entries at exact scope; related-passage King James appendix sites (10) stripped, with descriptive attribution inserted where the prose did not already name the book. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-2-peter",
+    "source-ellicott-commentary-2-peter",
+    "source-henry-commentary-2-peter",
+    "source-king-james-version-2-peter",
+    "source-wikipedia-second-epistle-of-peter"
+  ],
+  "status": "published",
+  "title": "The Day of the Lord Will Come as a Thief",
+  "topics": []
+}

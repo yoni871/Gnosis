@@ -1,0 +1,328 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, synoptic relations, and the discourses are unsettled. The text names no author in this range. Wikipedia's article reports the traditional attribution to John the Apostle, first found in Irenaeus, beside no consensus on the beloved disciple, a plurality opting for John the Elder, a scholarly consensus dating completion between 90 and 100, scholars increasingly accepting John's knowledge of the Synoptics beside parallel-autonomous-traditions accounts, discourses less likely historical than synoptic parables yet carrying historical value and topography, and an early Judaean baptizing ministry rated by the Jesus Seminar as carrying no historically accurate information. Barnes and Henry, by contrast, read Nicodemus, the Samaritan woman, and the nobleman straightforwardly as the evangelist's record of teaching and signs. Neither side is settled and no date is assigned.",
+      "evidence": "Positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-john-02-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "There was a man of the Pharisees, named Nicodemus, a ruler of the Jews, who came to Jesus by night and said, Rabbi, we know thou art a teacher come from God, for no man can do these miracles except God be with him: \"There was a man of the Pharisees, named Nicodemus, a ruler of the Jews:\" \"The same came to Jesus by night, and said unto him, Rabbi, we know that thou art a teacher come from God: for no man can do these miracles that thou doest, except God be with him.\" Ruler probably means a Sanhedrin member, and by night probably caution before public opinion, its motive not stated: Ellicott glosses ruler so, the night visit as fear of exclusion from a hostile council, Rabbi as respect from trained to untrained, teacher come from God as conviction not yet beyond that; Barnes takes a friendly ruler whose testimony shows Messiahship, motive unknown with charitable possibilities; Henry takes afraid or ashamed to be seen, yet welcomed, afterward owning Christ publicly.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Except a man be born again, he cannot see the kingdom of God; how can a man be born when he is old, can he enter the second time into his mother's womb and be born; except a man be born of water and of the Spirit, he cannot enter into the kingdom of God: \"Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.\" \"Nicodemus saith unto him, How can a man be born when he is old? can he enter the second time into his mother's womb, and be born?\" \"Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.\" Born again and born of water are unsettled in the readings: Ellicott takes the Greek as both again and from above, scholars equally claiming each, this gospel elsewhere using from above while the dialogue sense is anew, and water and Spirit as borderland controversy, baptism of proselytes, John, and Jesus within the hearer's world beside inward grace and older promises; Barnes takes again as Nicodemus understood it, proselyte new-birth language applied to a Jew, water as baptism sign and seal in the regular way without saying the unbaptized cannot be saved; Henry takes regeneration as new nature by the Spirit, water as the Spirit's work compared and probably reference to baptism, not all baptized saved; Wikipedia reports scholars disagreeing on sacramental references, very few possible, no New Testament text unambiguously linking baptism with rebirth. Sense and reference are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "That which is born of the flesh is flesh, and that which is born of the Spirit is spirit; marvel not that I said, ye must be born again; the wind bloweth where it listeth, thou hearest the sound, but canst not tell whence it cometh and whither it goeth, so is every one born of the Spirit: \"That which is born of the flesh is flesh; and that which is born of the Spirit is spirit.\" \"Marvel not that I said unto thee, Ye must be born again.\" \"The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit.\" Flesh probably names human nature as it stands, and wind and Spirit one word turned to effect rather than mechanism: Ellicott glosses flesh as animal and sinful humanity, spirit as God's image dormant and quickened, and notes a minority rendering the Spirit breatheth where he will; Barnes takes flesh as corrupt nature and wind's effects as evidence where manner is unknown; Henry takes the same word for wind and Spirit, influences sent where, when, and in what measure God pleases, effects plain in mourning and breathing after Christ.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Nicodemus answered, how can these things be; art thou a master of Israel, and knowest not these things; we speak that we do know, and testify that we have seen, and ye receive not our witness; if I have told you earthly things and ye believe not, how shall ye believe if I tell you of heavenly things; no man hath ascended up to heaven, but he that came down from heaven, even the Son of man which is in heaven: \"Nicodemus answered and said unto him, How can these things be?\" \"Jesus answered and said unto him, Art thou a master of Israel, and knowest not these things?\" \"Verily, verily, I say unto thee, We speak that we do know, and testify that we have seen; and ye receive not our witness.\" \"If I have told you earthly things, and ye believe not, how shall ye believe, if I tell you of heavenly things?\" \"And no man hath ascended up to heaven, but he that came down from heaven, even the Son of man which is in heaven.\" Who we are, what earthly and heavenly divide, and the closing words are unsettled in the readings: Ellicott takes master of Israel as emphatic teacher of the council, we as joining John and disciples to the witness, earthly as the sphere of earth including new birth against heavenly counsels, and which is in heaven as omitted by Sinaitic and Vatican manuscripts though most editors retain it; Barnes takes we as Jesus with his ministers, ascended as returned with qualification, in heaven as two natures; Henry takes a teacher come down from heaven yet in heaven, Son of man and in heaven together. Speaker, division, and wording are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up, that whosoever believeth in him should not perish, but have eternal life; for God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life: \"And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up:\" \"That whosoever believeth in him should not perish, but have eternal life.\" \"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.\" How the serpent illustrates, and lifted up means, is unsettled in the readings: Barnes takes the serpent as illustration without evidence it was intended as type, lifted up as death, look and believe; Ellicott takes it as symbolical, trust in God rather than the thing seen, and not perish at 3:15 as added from 3:16; Henry takes healing by looking, cure by believing, God so loved as really and richly, given Son as Prophet, Priest, and King; Wikipedia takes lifted up as double meaning, death as glorification and return, serpent and new birth joined to belief and eternal life. Illustration and wording are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "God sent not his Son into the world to condemn the world, but that the world through him might be saved; he that believeth on him is not condemned, he that believeth not is condemned already; light is come into the world, and men loved darkness rather than light, because their deeds were evil; every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved; he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God: \"For God sent not his Son into the world to condemn the world; but that the world through him might be saved.\" \"He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God.\" \"And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil.\" \"For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved.\" \"But he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-02-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "After these things came Jesus and his disciples into the land of Judaea, and there he tarried with them, and baptized; John also was baptizing in Aenon near to Salim, because there was much water there, for John was not yet cast into prison; a question arose about purifying, and John's disciples said, he that was with thee beyond Jordan baptizeth, and all men come to him; John answered, a man can receive nothing, except it be given him from heaven: \"After these things came Jesus and his disciples into the land of Judaea; and there he tarried with them, and baptized.\" \"And John also was baptizing in Aenon near to Salim, because there was much water there: and they came, and were baptized.\" \"For John was not yet cast into prison.\" \"Then there arose a question between some of John's disciples and the Jews about purifying.\" \"And they came unto John, and said unto him, Rabbi, he that was with thee beyond Jordan, to whom thou barest witness, behold, the same baptizeth, and all men come to him.\" \"John answered and said, A man can receive nothing, except it be given him from heaven.\" Aenon and Salim probably name springs whose site is uncertain, much water probably proves nothing about mode, and the purifying question probably comparative efficacy of baptisms: Barnes glosses site as uncertain, jealousy in the disciples' report, receive nothing as gift from heaven; Ellicott takes Judaea as province, an unknown Judaean work before the Galilean ministry, Aenon placements disputed between Jordan valley and Judaea's limit, and expositors divided whether receive nothing speaks of John or of Christ, immediate connection favouring Christ; Henry takes John satisfied with place and work assigned.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Ye yourselves bear me witness, that I said, I am not the Christ, but that I am sent before him; he that hath the bride is the bridegroom, but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom's voice; this my joy therefore is fulfilled; he must increase, but I must decrease: \"Ye yourselves bear me witness, that I said, I am not the Christ, but that I am sent before him.\" \"He that hath the bride is the bridegroom: but the friend of the bridegroom, which standeth and heareth him, rejoiceth greatly because of the bridegroom's voice: this my joy therefore is fulfilled.\" \"He must increase, but I must decrease.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-02-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He that cometh from above is above all; he that is of the earth is earthly, and speaketh of the earth; he that cometh from heaven is above all; what he hath seen and heard, that he testifieth, and no man receiveth his testimony; he that hath received his testimony hath set to his seal that God is true: \"He that cometh from above is above all: he that is of the earth is earthly, and speaketh of the earth: he that cometh from heaven is above all.\" \"And what he hath seen and heard, that he testifieth; and no man receiveth his testimony.\" \"He that hath received his testimony hath set to his seal that God is true.\" Who speaks from 3:31 is unsettled in the readings: Barnes takes the speaker as doubted between John the Baptist and the evangelist, the former more probable though difficult and of little consequence; Ellicott takes a threefold contrast of origin, nature, and teaching, no man as pathos beyond strict fact, seal as stamp of attestation; Henry takes John knowing Jesus came from heaven as Son of God while he himself was mortal man speaking plainer subjects. The boundary is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He whom God hath sent speaketh the words of God, for God giveth not the Spirit by measure unto him; the Father loveth the Son, and hath given all things into his hand; he that believeth on the Son hath everlasting life, he that believeth not the Son shall not see life, but the wrath of God abideth on him: \"For he whom God hath sent speaketh the words of God: for God giveth not the Spirit by measure unto him.\" \"The Father loveth the Son, and hath given all things into his hand.\" \"He that believeth on the Son hath everlasting life: and he that believeth not the Son shall not see life; but the wrath of God abideth on him.\" Not by measure probably names fulness against prophets' occasional measure, and believeth not probably refusal as much as unbelief: Ellicott glosses measure with textual and interpretive options, fulness of gifts, believeth not as obeyeth not, wrath once in the gospels; Barnes takes words of God, Spirit without measure, everlasting life as present possession, wrath abiding; Henry takes Spirit in all fulness, not by measure as prophets, life only by faith in him.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John, though Jesus himself baptized not, but his disciples, he left Judaea, and departed again into Galilee: \"When therefore the LORD knew how the Pharisees had heard that Jesus made and baptized more disciples than John,\" \"(Though Jesus himself baptized not, but his disciples,)\" \"He left Judaea, and departed again into Galilee.\" The correction probably guards the report rather than the narrative, and leaving probably avoids a confrontation whose hour had not come: Ellicott glosses so, Jesus baptizing with the Holy Spirit rather than water, again as second return marking the Galilean ministry's starting point after the Judaean period; Barnes takes Pharisees as authority, Jesus not baptizing probably to avoid divisions, leaving for danger and time not come; Henry takes preaching as more excellent, disciples employed to baptize, benefit not depending on the administering hand.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He must needs go through Samaria; then cometh he to a city of Samaria, which is called Sychar, near to the parcel of ground that Jacob gave to his son Joseph; now Jacob's well was there, Jesus, being wearied with his journey, sat thus on the well, and it was about the sixth hour: \"And he must needs go through Samaria.\" \"Then cometh he to a city of Samaria, which is called Sychar, near to the parcel of ground that Jacob gave to his son Joseph.\" \"Now Jacob's well was there. Jesus therefore, being wearied with his journey, sat thus on the well: and it was about the sixth hour.\" Sychar, the well, and the hour are unsettled in the readings: Ellicott takes must needs as shortest usual road against Pharisees' longer Peræa road, Sychar as distinguished from Shechem already in the fourth century and found in modern Askar, Jacob's parcel through the portion given Joseph, the well agreed in position, deep and rock-dug, sixth hour as about noon with one woman implying an unusual hour; Barnes takes the direct route with occasional circuit east of Jordan, Jacob's parcel and Joseph's bones, a deep traditional well, sixth hour as noon; Henry takes road through Samaria amid great hatred, weariness as true manhood and poverty on foot. Site and detail are not settled beyond the names given.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "There cometh a woman of Samaria to draw water; Jesus saith, give me to drink; his disciples were gone away unto the city to buy meat; then saith the woman, how is it that thou, being a Jew, askest drink of me, which am a woman of Samaria, for the Jews have no dealings with the Samaritans: \"There cometh a woman of Samaria to draw water: Jesus saith unto her, Give me to drink.\" \"(For his disciples were gone away unto the city to buy meat.)\" \"Then saith the woman of Samaria unto him, How is it that thou, being a Jew, askest drink of me, which am a woman of Samaria? for the Jews have no dealings with the Samaritans.\" Meat probably means food, and no dealings probably the narrator's explanation of her surprise: Ellicott glosses Samaritan woman as religious and national position, meat as food, later Jewish reproach of Samaritans beside exceptions and Galilean practice, disciples buying food in the city; Barnes takes the request as occasion for discourse; Henry takes her surprise that he did not show his nation's anger, moderate men wondered at.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus answered, if thou knewest the gift of God, and who it is that saith to thee, give me to drink, thou wouldest have asked of him, and he would have given thee living water; sir, thou hast nothing to draw with, and the well is deep, from whence then hast thou that living water; art thou greater than our father Jacob, which gave us the well, and drank thereof himself, and his children, and his cattle: \"Jesus answered and said unto her, If thou knewest the gift of God, and who it is that saith to thee, Give me to drink; thou wouldest have asked of him, and he would have given thee living water.\" \"The woman saith unto him, Sir, thou hast nothing to draw with, and the well is deep: from whence then hast thou that living water?\" \"Art thou greater than our father Jacob, which gave us the well, and drank thereof himself, and his children, and his cattle?\" Gift of God and living water are unsettled in the readings: Ellicott notes expositors differ very widely, taking the gift as God's self-revelation and living water as the Spirit given as fountain, her tone turning to respect, living water as spring water in her hearing, Jacob claimed through Ephraim and Joseph; Barnes takes gift as favour, Jesus, or opportunity, living water as doctrine and grace against spring water, greater than Jacob as misunderstanding; Henry takes living water as the Spirit, Messiah's blessing promised under this comparison, figurative words taken literally. Reference is not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Whosoever drinketh of this water shall thirst again, but whosoever drinketh of the water that I shall give him shall never thirst, but the water that I shall give him shall be in him a well of water springing up into everlasting life; the woman saith, sir, give me this water, that I thirst not, neither come hither to draw: \"Jesus answered and said unto her, Whosoever drinketh of this water shall thirst again:\" \"But whosoever drinketh of the water that I shall give him shall never thirst; but the water that I shall give him shall be in him a well of water springing up into everlasting life.\" \"The woman saith unto him, Sir, give me this water, that I thirst not, neither come hither to draw.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-02-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Jesus saith, go, call thy husband, and come hither; I have no husband; thou hast well said, I have no husband, for thou hast had five husbands, and he whom thou now hast is not thy husband, in that saidst thou truly; sir, I perceive that thou art a prophet: \"Jesus saith unto her, Go, call thy husband, and come hither.\" \"The woman answered and said, I have no husband. Jesus said unto her, Thou hast well said, I have no husband:\" \"For thou hast had five husbands; and he whom thou now hast is not thy husband: in that saidst thou truly.\" \"The woman saith unto him, Sir, I perceive that thou art a prophet.\" The husband exchange probably exposes a life before gift, and prophet probably names a knower of hearts: Ellicott glosses the command as first stroke breaking a fair surface, five husbands through death or severed bonds, present partner not to be given the holy name; Barnes takes exposure leading toward Messiah, evasion answered, five husbands by death, divorce, or leaving as possibilities; Henry takes conviction brought home, present state reproved, searching knowledge as proof of divine authority.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Our fathers worshipped in this mountain, and ye say that in Jerusalem is the place where men ought to worship; woman, believe me, the hour cometh, when ye shall neither in this mountain, nor yet at Jerusalem, worship the Father; ye worship ye know not what, we know what we worship, for salvation is of the Jews: \"Our fathers worshipped in this mountain; and ye say, that in Jerusalem is the place where men ought to worship.\" \"Jesus saith unto her, Woman, believe me, the hour cometh, when ye shall neither in this mountain, nor yet at Jerusalem, worship the Father.\" \"Ye worship ye know not what: we know what we worship: for salvation is of the Jews.\" Mountain, Jerusalem, and salvation of the Jews are unsettled in the readings: Ellicott traces Gerizim worship through refusal of Samaritan help, rival temple, destruction about 129 before Christ, Samaritan Pentateuch readings for Gerizim, Jerusalem unnamed in the Pentateuch they accepted, and salvation of the Jews as guardians of oracles within first-century Hebrew thought; Barnes takes Gerizim temple and Samaritan reading against Jerusalem as commanded place, Jesus deciding for the Jews while making place of less consequence, Samaritan ignorance and rejected prophets; Henry takes Jewish worship certainly right and salvation's word through them, yet the former worship soon to be done away, Father of all believers. History and force are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth, for the Father seeketh such to worship him; God is a Spirit, and they that worship him must worship him in spirit and in truth; I know that Messias cometh, which is called Christ, when he is come, he will tell us all things; Jesus saith, I that speak unto thee am he: \"But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him.\" \"God is a Spirit: and they that worship him must worship him in spirit and in truth.\" \"The woman saith unto him, I know that Messias cometh, which is called Christ: when he is come, he will tell us all things.\" \"Jesus saith unto her, I that speak unto thee am he.\" Spirit and truth probably name worship answering God's nature rather than place, and Messias probably Samaritan expectation from the five books: Ellicott glosses true worshippers against accident of place, God is spirit as essence, Messias as the expected Converter or Returner from Genesis and Deuteronomy passages; Barnes takes spirit as heart against rites, truth against shadows, God incorporeal, first open profession here and not yet to Jews; Henry takes soul influenced by the Holy Spirit, spiritual affections as upright worship, fuller revelation to this alien woman than yet to disciples.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Upon this came his disciples, and marvelled that he talked with the woman, yet no man said, what seekest thou, or why talkest thou with her; the woman left her waterpot, went into the city, and saith, come, see a man which told me all things that ever I did, is not this the Christ; then they went out of the city, and came unto him: \"And upon this came his disciples, and marvelled that he talked with the woman: yet no man said, What seekest thou? or, Why talkest thou with her?\" \"The woman then left her waterpot, and went her way into the city, and saith to the men,\" \"Come, see a man, which told me all things that ever I did: is not this the Christ?\" \"Then they went out of the city, and came unto him.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-02-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In the mean while his disciples prayed him, master, eat; I have meat to eat that ye know not of; hath any man brought him ought to eat; my meat is to do the will of him that sent me, and to finish his work; say not ye, there are yet four months, and then cometh harvest, lift up your eyes and look on the fields, for they are white already to harvest; he that reapeth receiveth wages and gathereth fruit unto life eternal, that sower and reaper may rejoice together; one soweth, and another reapeth; I sent you to reap that whereon ye bestowed no labour, other men laboured, and ye are entered into their labours: \"In the mean while his disciples prayed him, saying, Master, eat.\" \"But he said unto them, I have meat to eat that ye know not of.\" \"Therefore said the disciples one to another, Hath any man brought him ought to eat?\" \"Jesus saith unto them, My meat is to do the will of him that sent me, and to finish his work.\" \"Say not ye, There are yet four months, and then cometh harvest? behold, I say unto you, Lift up your eyes, and look on the fields; for they are white already to harvest.\" \"And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together.\" \"And herein is that saying true, One soweth, and another reapeth.\" \"I sent you to reap that whereon ye bestowed no labour: other men laboured, and ye are entered into their labours.\" Meat probably means food, four months probably a note of season, and sower and reaper probably Christ and disciples within a wider inheritance: Ellicott glosses food so, four months toward a January conversation before Nisan harvest, Samaritans coming as firstfruits, sower as Christ and reapers as disciples, others perhaps Christ and the woman; Barnes takes meat as will and finished work, fields white as Samaritans coming, other labourers as prophets, teachers, and John; Henry takes harvest appointed, busy, and short, weak instruments beginning great work.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Many of the Samaritans of that city believed on him for the saying of the woman, he told me all that ever I did; so when the Samaritans were come unto him, they besought him that he would tarry with them, and he abode there two days; and many more believed because of his own word, and said unto the woman, now we believe, not because of thy saying, for we have heard him ourselves, and know that this is indeed the Christ, the Saviour of the world: \"And many of the Samaritans of that city believed on him for the saying of the woman, which testified, He told me all that ever I did.\" \"So when the Samaritans were come unto him, they besought him that he would tarry with them: and he abode there two days.\" \"And many more believed because of his own word;\" \"And said unto the woman, Now we believe, not because of thy saying: for we have heard him ourselves, and know that this is indeed the Christ, the Saviour of the world.\"",
+      "evidence": "Stored KJV text, read in full for the range.",
+      "id": "clm-john-02-022"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Now after two days he departed thence, and went into Galilee; for Jesus himself testified, that a prophet hath no honour in his own country; then when he was come into Galilee, the Galilaeans received him, having seen all the things that he did at Jerusalem at the feast, for they also went unto the feast: \"Now after two days he departed thence, and went into Galilee.\" \"For Jesus himself testified, that a prophet hath no honour in his own country.\" \"Then when he was come into Galilee, the Galilaeans received him, having seen all the things that he did at Jerusalem at the feast: for they also went unto the feast.\" Own country probably explains reception by honour brought from without rather than naming Nazareth alone: Ellicott glosses two days as the same period, geographical solutions as brought to the text, Judaean and Samaritan reception introducing Galilee, countrymen receiving because others had; Barnes takes Galilee as probably not Nazareth but Cana, honour saying with alternative connections; Henry takes faith growing in matter, certainty, and ground among Samaritans before Galilee.",
+      "evidence": "Stored KJV text, read in full for the range. Gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Jesus came again into Cana of Galilee, where he made the water wine; a certain nobleman, whose son was sick at Capernaum, besought him to come down and heal his son, at the point of death; except ye see signs and wonders, ye will not believe; sir, come down ere my child die; go thy way, thy son liveth; the man believed the word and went; servants met him, thy son liveth; yesterday at the seventh hour the fever left him, the same hour Jesus said thy son liveth; himself believed, and his whole house; this is again the second miracle, come out of Judaea into Galilee: \"So Jesus came again into Cana of Galilee, where he made the water wine. And there was a certain nobleman, whose son was sick at Capernaum.\" \"When he heard that Jesus was come out of Judaea into Galilee, he went unto him, and besought him that he would come down, and heal his son: for he was at the point of death.\" \"Then said Jesus unto him, Except ye see signs and wonders, ye will not believe.\" \"The nobleman saith unto him, Sir, come down ere my child die.\" \"Jesus saith unto him, Go thy way; thy son liveth. And the man believed the word that Jesus had spoken unto him, and he went his way.\" \"And as he was now going down, his servants met him, and told him, saying, Thy son liveth.\" \"Then enquired he of them the hour when he began to amend. And they said unto him, Yesterday at the seventh hour the fever left him.\" \"So the father knew that it was at the same hour, in the which Jesus said unto him, Thy son liveth: and himself believed, and his whole house.\" \"This is again the second miracle that Jesus did, when he was come out of Judaea into Galilee.\" Nobleman, hour, and relation to the centurion accounts are unsettled in the readings: Ellicott takes nobleman as king's officer or courtier of Herod Antipas, perhaps Chuza, seventh hour as one o'clock yesterday by Jewish counting, and distinguishes nobleman and son, personal pleading, Jew, Cana, fever, and blamed half-faith from centurion and servant, elders, Gentile, Capernaum, paralysis, and marvelled faith, a sign not in the earlier gospels; Barnes takes royal or Herodian officer, presence assumed necessary, signs rebuke to Galileans generally against Samaritans believing without miracle, seventh hour about one; Henry takes honours no security, weak faith persuaded distance is no hindrance, word believed and household saved; Wikipedia counts signs unveiling identity within debated synoptic relations. Identity, hour, and parallel are not settled.",
+      "evidence": "Stored KJV text, read in full for the range. Readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-john-02-024"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "debated",
+      "endChapter": 21,
+      "endVerse": 9,
+      "id": "conn-john-02-001",
+      "note": "Targets Numbers 21:9 (\"And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived.\"). A serpent of brass on a pole, beheld by the bitten man who lived, beside the Son of man lifted up in John 3:14–15. Limits: the target's healing by beholding is not imported whole, and whether serpent was intended type or illustration is debated in the readings.",
+      "startChapter": 21,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "debated",
+      "endChapter": 36,
+      "endVerse": 25,
+      "id": "conn-john-02-002",
+      "note": "Targets Ezekiel 36:25 (\"Then will I sprinkle clean water upon you, and ye shall be clean: from all your filthiness, and from all your idols, will I cleanse you.\"). Clean water sprinkled and cleansing from filthiness and idols, beside born of water and of the Spirit in John 3:5. Limits: thematic water-and-cleansing background only; the target names sprinkling without new birth, and water's reference in John remains debated.",
+      "startChapter": 36,
+      "startVerse": 25,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 19,
+      "id": "conn-john-02-003",
+      "note": "Targets Genesis 33:19 (\"And he bought a parcel of a field, where he had spread his tent, at the hand of the children of Hamor, Shechem's father, for an hundred pieces of money.\"). Jacob bought a parcel of a field from Hamor's children, Shechem's father, beside the parcel Jacob gave Joseph in John 4:5. Limits: background for the parcel only; the target is purchase at Shechem, John names Sychar near the parcel, and site identification is not settled.",
+      "startChapter": 33,
+      "startVerse": 19,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 48,
+      "endVerse": 22,
+      "id": "conn-john-02-004",
+      "note": "Targets Genesis 48:22 (\"Moreover I have given to thee one portion above thy brethren, which I took out of the hand of the Amorite with my sword and with my bow.\"). One portion above thy brethren given to Joseph, beside the parcel given to his son Joseph in John 4:5. Limits: background for the giving only; portion and place-name wordplay in the readings is not settled here.",
+      "startChapter": 48,
+      "startVerse": 22,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 24,
+      "id": "conn-john-02-005",
+      "note": "Targets 2 Kings 17:24 (\"And the king of Assyria brought men from Babylon, and from Cuthah, and from Ava, and from Hamath, and from Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel: and they possessed Samaria, and dwelt in the cities thereof.\"). Peoples from Babylon, Cuthah, Ava, Hamath, and Sepharvaim placed in Samaria's cities, beside the woman of Samaria and Jews having no dealings in John 4:7–9. Limits: background for Samaritan origins only; the target does not describe first-century worship or dealings.",
+      "startChapter": 17,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 15,
+      "id": "conn-john-02-006",
+      "note": "Targets Deuteronomy 18:15 (\"The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken;\"). A Prophet like Moses to be hearkened to, beside Messias cometh, he will tell us all things, in John 4:25. Limits: Samaritan expectation drawn from the five books in the readings is not settled, and the target does not name Messias or Christ.",
+      "startChapter": 18,
+      "startVerse": 15,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 3,
+      "id": "conn-john-02-007",
+      "note": "Targets Isaiah 12:3 (\"Therefore with joy shall ye draw water out of the wells of salvation.\"). With joy shall ye draw water out of the wells of salvation, beside living water and a well springing up in John 4:10–14. Limits: thematic water-and-salvation echo only; no quotation is claimed and living water's reference remains debated.",
+      "startChapter": 12,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 13,
+      "id": "conn-john-02-008",
+      "note": "Targets Jeremiah 2:13 (\"For my people have committed two evils; they have forsaken me the fountain of living waters, and hewed them out cisterns, broken cisterns, that can hold no water.\"). Forsaking the fountain of living waters for broken cisterns, beside living water given in John 4:10. Limits: thematic fountain language only; the target is accusation against Israel, the well scene an offer to a Samaritan woman.",
+      "startChapter": 2,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 4,
+      "id": "conn-john-02-009",
+      "note": "Targets Mark 6:4 (\"But Jesus said unto them, A prophet is not without honour, but in his own country, and among his own kin, and in his own house.\"). A prophet not without honour but in his own country and kin and house, beside a prophet hath no honour in his own country in John 4:44. Limits: parallel saying only, direction of dependence debated; John joins it to Galilean reception, Mark to kin and house.",
+      "startChapter": 6,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 8,
+      "endVerse": 5,
+      "id": "conn-john-02-010",
+      "note": "Targets Matthew 8:5 (\"And when Jesus was entered into Capernaum, there came unto him a centurion, beseeching him,\"). A centurion at Capernaum beseeching Jesus, beside the nobleman whose son was sick at Capernaum in John 4:46–47. Limits: parallel healing-at-distance only; centurion and servant against nobleman and son, and identification or distinction is debated.",
+      "startChapter": 8,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 2,
+      "id": "conn-john-02-011",
+      "note": "Targets Luke 7:2 (\"And a certain centurion's servant, who was dear unto him, was sick, and ready to die.\"). A centurion's servant sick and ready to die, beside come down ere my child die in John 4:49. Limits: parallel account only; servant and paralysis traditions against son and fever here, relation debated and not harmonised.",
+      "startChapter": 7,
+      "startVerse": 2,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated John 3:1–4:54",
+    "note": "The text names no author; traditional attribution to John the Apostle and identifications of the beloved disciple are carried as reception, and dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "john",
+  "fullRange": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 4,
+    "endVerse": 54,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-john-ye-must-be-born-again",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "John",
+    "bookId": "john",
+    "endChapter": 4,
+    "endVerse": 54,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "John category 02 (narrativeOrder 347) built from the approved research after source registration. 24 claims ({'debated': 9, 'probable': 10, 'established': 5}), 11 connection objects from 11 connection rows (exact-target), coverage John 3:1–4:54. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (10) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-john",
+    "source-ellicott-commentary-john",
+    "source-henry-commentary-john",
+    "source-king-james-version-john",
+    "source-wikipedia-gospel-of-john"
+  ],
+  "status": "published",
+  "title": "Ye Must Be Born Again",
+  "topics": []
+}

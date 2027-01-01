@@ -1,0 +1,292 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, dating, Luke-Acts unity, and synoptic relations are not settled. The text does not name its author; tradition identifies the writer as Luke the Evangelist, a doctor who travelled with Paul, and the same author is presented for Luke and Acts as a two-volume work. The Wikipedia article reports most critical scholars maintaining the author was a travelling companion of Paul, others citing differences with the Pauline epistles, Luke using Mark with the two-source hypothesis also positing Q, a growing number contending Luke used Matthew instead, and the most common dating around AD 80-90, with a number of recent scholars supporting a second-century date and arguments against late dating also reported. Marcion's shorter gospel in the second century, and whether it edited Luke or Luke expanded it, likewise remain debated in that account, the majority view there treating Marcion's gospel as a later edited form. No author, calendar date, unity conclusion, or direction of dependence is asserted; the date remains unknown. Ellicott notes the prodigal parable as peculiar to Luke; how much of this range is unique to Luke among the Synoptics is not asserted beyond Ellicott's note on the prodigal parable, and the distinctiveness sharpens rather than settles source questions.",
+      "evidence": "The King James text of this passage; the related King James wordings are quoted alongside this passage; Wikipedia's positions are attributed in the claim; reading from Ellicott on these verses.",
+      "id": "clm-luke-12-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Publicans and sinners draw near to hear, and Pharisees and scribes murmur, \"This man receiveth sinners, and eateth with them\", setting the parables that follow.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A man with a hundred sheep leaves ninety-nine in the wilderness for the lost one, lays it on his shoulders rejoicing, and calls friends and neighbours; joy in heaven over one repenting sinner exceeds that over ninety-nine just persons needing no repentance. Henry reads the lost sheep and coin as redemption seeking what was lost.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; reading from Henry on these verses.",
+      "id": "clm-luke-12-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A woman with ten pieces of silver lights a candle, sweeps, and seeks diligently for the lost piece, then calls friends and neighbours; joy in the presence of God's angels over one repenting sinner follows.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A younger son asks the portion of goods falling to him, the father divides his living, and not many days after the son gathers all, journeys to a far country, and wastes his substance with riotous living. Barnes and Ellicott both read the division with the elder son receiving twice the younger, Ellicott as a two-thirds portion, though the parable itself states no amounts.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-12-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Spent all, famine, and want drive the son to join a citizen who sends him to feed swine; he would fill his belly with husks the swine eat, and no man gives to him.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Coming to himself, the son reckons his father's hired servants' bread, resolves to arise and confess sin against heaven and before his father, and to ask to be made a hired servant. How the rehearsed confession relates to repentance, need, and the father's reception is debated and not settled.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "While yet a great way off, the father sees, has compassion, runs, falls on his neck, and kisses him; the son confesses sin and unworthiness to be called son, the hired-servant request unspoken in the presented speech.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Best robe, ring, shoes, and the fatted calf mark the return: \"this my son was dead, and is alive again; he was lost, and is found\", and merriment begins. Ellicott reads the robe as a garment of praise or righteousness, the ring as signet, favour, and seal, and the shoes as readiness in the gospel of peace, and Henry the robe as the Redeemer's righteousness with the Spirit of adoption; Barnes reads robe, ring, and shoes as favour and affection marking a son rather than a servant and warns that they should not be spiritualised, so the symbolism is carried as attributed and debated rather than settled.",
+      "evidence": "The King James text of this passage; readings from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-luke-12-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The elder son in the field hears music and dancing, learns his brother is come and the calf killed for safe return, is angry, will not go in, and is intreated by his father coming out.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The elder son pleads years of service without transgression and no kid for merriment, against the calf for the son who devoured the living with harlots; the father answers that all he has is the elder's and merriment was meet, for \"this thy brother was dead, and is alive again\". Who the elder son represents, and whether the parable ends open, are debated and not settled. Barnes takes the elder as the Pharisees and scribes and the younger as publicans and sinners; Ellicott takes the elder primarily as the respectably religious Pharisees, with wider readings for Israel and the heathen also canvassed; Henry takes the elder brother as the character of the Pharisees though not of them alone, and of Jews toward converted Gentiles.",
+      "evidence": "The King James text of this passage; readings from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-luke-12-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "A rich man's steward, accused of wasting his goods, is called to give account of his stewardship, for he may be no longer steward.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The steward, unable to dig and ashamed to beg, resolves what to do so that, put out of the stewardship, debtors may receive him into their houses.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Debtors' bills are rewritten: a hundred measures of oil to fifty, a hundred of wheat to fourscore. What the reductions represent, whose loss they are, and whether the act is fraud, remission of charges, or another arrangement are debated; the text as presented does not state the mechanism, and it is not settled here. Barnes reads the bills as altered fraudulently, a further injury to the master; Ellicott reads the reductions as Pharisaic casuistry accommodating followers, in the line of Corban, oaths, divorce, and tithes; Henry reads the steward as striking off part of the debt owed to his lord. Ellicott also lists many rival and discordant interpretations of the parable, and Barnes calls it perplexing with many explanations offered.",
+      "evidence": "The King James text of this passage; readings from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-luke-12-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"And the lord commended the unjust steward, because he had done wisely\", children of this world being wiser in their generation than children of light; friends are to be made of the mammon of unrighteousness for everlasting habitations. Who commends, what is commended, and how unrighteous mammon makes friends are debated cruxes and are not settled. Barnes takes the lord as the master commending shrewdness and forethought rather than unjustness, and unrighteous mammon as deceitful rather than necessarily unjustly acquired; Ellicott takes the lord as the worldly master admiring sharpness and the friends as made by right use of mammon in helping the poor; Henry reads the commendation as of the policy, not the fraud. Barnes takes the steward as professed followers, particularly publicans, where Ellicott takes him primarily as Pharisees and scribes in their teaching function, the parable addressed to disciples.",
+      "evidence": "The King James text of this passage; readings from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-luke-12-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Faithfulness in least and much, unjustness in least and much, unrighteous mammon against true riches, and another man's against one's own are set in parallel tests of trust.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "No servant can serve two masters, hating one and loving the other or holding to one and despising the other: \"Ye cannot serve God and mammon.\"",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-12-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Covetous Pharisees deride the teaching and are answered as self-justifying before men while God knows hearts, what is highly esteemed among men being abomination in God's sight.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The law and prophets were until John, since when the kingdom is preached and every man presseth into it, yet heaven and earth passing is easier than one tittle of the law failing. How pressing in, the John boundary, and the law's permanence relate are debated and not settled.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-019"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Putting away a wife and marrying another, and marrying her put away, are named adultery, without the exception wording a parallel carries. The saying's scope and relation to that parallel are debated and not settled.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage.",
+      "id": "clm-luke-12-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A rich man in purple and fine linen fares sumptuously daily while a beggar named Lazarus, full of sores, is laid at his gate desiring crumbs, dogs licking his sores. Whether the named beggar marks parable, example story, or another genre, and how the name relates to another Lazarus, are debated and not settled. Barnes takes the story as probably a parable rather than real history, with no evidence of an actual case; Ellicott canvasses three accounts of the name, an actual beggar known to the hearers, Eleazar as God-is-helper symbolism, and a warning aimed at Lazarus of Bethany, the last most probable in his reading.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-12-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The beggar dies and is carried by angels into Abraham's bosom; the rich man dies, is buried, and in hell lifts eyes in torments seeing Abraham and Lazarus afar off. How bosom, hell, sight, and torment map to afterlife teaching beyond the story's presented reversal are debated and not settled. Barnes reads Abraham's bosom as intimacy and heaven and the torment as fixed without escape; Ellicott distinguishes Hades from Gehenna as an earlier stage and reads the flame as symbolic, the torments possibly discipline as well as retribution.",
+      "evidence": "The King James text of this passage; the related King James wording is quoted alongside this passage; readings from Barnes and Ellicott on these verses.",
+      "id": "clm-luke-12-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The rich man's plea for Lazarus to cool his tongue is refused by remembrance of good and evil things received and by a great gulf fixed against passing either way. Whether gulf, flame, and reversal state doctrine, story scenery, or both is debated and not settled. Barnes reads the conversation and separation as representational rather than literal nearness; Ellicott warns that the gulf detail is not to be pressed literally; Henry reads the dialogue as not a probable literal discourse between the glorified and the damned, showing hopeless misery, the gulf fixed after death where none is fixed now between nature and grace.",
+      "evidence": "The King James text of this passage; readings from Barnes, Ellicott, and Henry on these verses.",
+      "id": "clm-luke-12-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A plea to send Lazarus to five brethren is refused: they have Moses and the prophets; if they hear not them, neither will they be persuaded though one rose from the dead. How the closing saying bears on resurrection witness and hearing scripture is debated and not settled. Ellicott reads a nearer fulfilment in Lazarus of Bethany rising and still not bringing repentance.",
+      "evidence": "The King James text of this passage; reading from Ellicott on these verses.",
+      "id": "clm-luke-12-024"
+    },
+    {
+      "assessment": "traditional",
+      "claim": "Reception is traditional and dated: a church tradition first recorded by Irenaeus identifies the author with the Luke named as Paul's companion, early attestation is reported as possible in Ignatius and as argued for the Didache, the Second Epistle of Clement, and the Gospel of Thomas, and Marcion in the second century used a gospel very similar to but shorter than canonical Luke. This reception does not settle authorship, dating, Luke-Acts unity, or synoptic dependence. Wikipedia's account reports that Marcion's gospel omitted the parable of the prodigal son, a reception fact carried without settling which form came first.",
+      "evidence": "Positions from Wikipedia's Gospel of Luke article are attributed in the claim.",
+      "id": "clm-luke-12-025"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Whether a historical rich man and Lazarus behind the presented story can be identified is not established here; the named beggar and unnamed rich man are carried as presented.",
+      "evidence": "The King James text of this passage.",
+      "id": "clm-luke-12-026"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 12,
+      "id": "conn-luke-12-001",
+      "note": "Matthew 18:12 reads, \"if a man have an hundred sheep, and one of them be gone astray\". It parallels Luke 15:4-7 in a discipleship setting against Luke's murmuring setting; dependence and setting are debated.",
+      "startChapter": 18,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "debated",
+      "endChapter": 34,
+      "endVerse": 16,
+      "id": "conn-luke-12-002",
+      "note": "Ezekiel 34:16 reads, \"I will seek that which was lost, and bring again that which was driven away\". Whether Ezekiel's seeking the lost stands behind Luke 15's sheep, coin, and son is debated; the parables themselves do not cite Ezekiel 34, and Ezekiel's referent is not settled by them.",
+      "startChapter": 34,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 17,
+      "id": "conn-luke-12-003",
+      "note": "Deuteronomy 21:17 reads, \"giving him a double portion of all that he hath\". Firstborn double portion is background to a younger son's portion in Luke 15:12, without the parable stating amounts; Barnes and Ellicott both read the division with the elder receiving twice the younger, Ellicott as two-thirds.",
+      "startChapter": 21,
+      "startVerse": 17,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 24,
+      "id": "conn-luke-12-004",
+      "note": "Matthew 6:24 reads, \"No man can serve two masters\". It parallels Luke 16:13 closely after the steward teaching; dependence is not settled.",
+      "startChapter": 6,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 9,
+      "id": "conn-luke-12-005",
+      "note": "Matthew 19:9 reads, \"Whosoever shall put away his wife, except it be for fornication\". Its exception wording is absent from Luke 16:18; scope and relation are debated, not harmonised.",
+      "startChapter": 19,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "debated",
+      "endChapter": 11,
+      "endVerse": 1,
+      "id": "conn-luke-12-006",
+      "note": "John 11:1 reads, \"Now a certain man was sick, named Lazarus, of Bethany\". John's Lazarus is a person in narrative where Luke 16's is a figure in a presented story; identity and relation are debated, not merged.",
+      "startChapter": 11,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 15,
+      "endVerse": 6,
+      "id": "conn-luke-12-007",
+      "note": "Genesis 15:6 reads, \"And he believed in the LORD; and he counted it to him for righteousness\". Abraham's standing stands behind Abraham's bosom in Luke 16:22-23; how the story uses Abraham is debated, Genesis' referent not settled here.",
+      "startChapter": 15,
+      "startVerse": 6,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Luke 15:1–16:31",
+    "note": "The text is anonymous, with traditional attribution to Luke, a doctor who travelled with Paul in the Irenaeus tradition, carried as reception; dating, Luke–Acts unity, and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "luke",
+  "fullRange": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 16,
+    "endVerse": 31,
+    "startChapter": 15,
+    "startVerse": 1
+  },
+  "id": "category-luke-this-thy-brother-was-dead",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Luke",
+    "bookId": "luke",
+    "endChapter": 16,
+    "endVerse": 31,
+    "startChapter": 15,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category LK12 (narrativeOrder 339) built from dossier 12_this-thy-brother-was-dead.md. 26 claims (5 established / 7 probable / 12 debated / 1 unknown / 1 traditional), 7 connection objects from 7 rows under exact-target splitting (2 probable, 5 debated preserved), coverage Luke 15:1-16:31 (63 verses). primaryScripture Luke 15:1-16:31 is the full range; fullRange 15:1-16:31. Sources 5, appendix-cited only, in first-citation order; Barnes, Ellicott, and Henry chapter keys for Luke 15 and Luke 16 each fold to the one registry entry per commentator. The other-book King James key (17 appendix sites) stripped with no registry citation; prose already naming Matthew, Ezekiel, Deuteronomy, John, Genesis, or Luke-only at every site, so strip-only throughout. Authorship, dating, Luke–Acts unity, and synoptic relations, the younger son's resolve, robe and calf, the elder son, bill reductions, the steward's commendation, law until John and tittle, the divorce saying's scope, and the rich man and Lazarus genre, bosom, flame, gulf, and refused warning preserved debated, never settled; a historical rich man and Lazarus behind the story held unknown, author reception traditional. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-luke",
+    "source-barnes-notes-luke",
+    "source-ellicott-commentary-luke",
+    "source-henry-commentary-luke",
+    "source-wikipedia-gospel-of-luke"
+  ],
+  "status": "published",
+  "title": "This Thy Brother Was Dead",
+  "topics": []
+}

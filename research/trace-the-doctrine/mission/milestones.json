@@ -1,0 +1,1081 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-56-3-8",
+      "zech-8-20-23",
+      "1-kgs-8-41-43",
+      "jonah-1-1-3-3-1-10",
+      "acts-8-26-40"
+    ],
+    "citation": "Tobit, Wisdom, Sirach, 1-2 Maccabees, and Qumran writings cited by locus only; diaspora and synagogue-adherent practice described from the traditions and sources that receive them. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 70,
+      "note": "Packet date label: c. 200 BC-AD 70 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-proselytes-god-fearers-c200bc-ad70",
+    "notes": "BACKGROUND/DISSENT only per scope 6.2 node 1. Summary-only: no single PD text. AuthorIds []: diffuse/accreted. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-56-3-8, zech-8-20-23, 1-kgs-8-41-43, jonah-1-1-3-3-1-10, acts-8-26-40.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: foreigner joined to the LORD element in Second Temple reception background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 56:3-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-56-3-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: nations seeking the LORD element in diaspora background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Zechariah 8:20-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "zech-8-20-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: foreigner praying toward the house element in background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Kings 8:41-43; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-kgs-8-41-43"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: prophet sent to a foreign city element in background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Jonah 1:1-3; 3:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jonah-1-1-3-3-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Ethiopian official element at the boundary of this background; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 8:26-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-8-26-40"
+      }
+    ],
+    "primaryText": {
+      "citation": "Tobit, Wisdom, Sirach, 1-2 Maccabees, and Qumran writings cited by locus only; diaspora and synagogue-adherent practice described from the traditions and sources that receive them. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Tobit, Wisdom, Sirach, 1-2 Maccabees, and Qumran writings cited by locus only; diaspora and synagogue-adherent practice described from the traditions and sources that receive them. No English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite background node with no single primary text; summary-only per scope, not a copyright bar. Any future quote requires one pinned, proofread, version-exact public-domain excerpt named by edition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Second Temple Proselytes and God-Fearers (c. 200 BC-AD 70) stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background/dissent only, never passage records. In their own surviving sources, Second Temple Jewish traditions variously welcomed the foreigner who joined Israel, ordered diaspora synagogue life among the nations, and debated the terms on which proselytes and God-fearing adherents belonged; Jewish traditions receiving these writings, and Roman Catholic and Orthodox traditions receiving Tobit, Wisdom, Sirach, and 1-2 Maccabees as Scripture, are described from their own sources, never as a foil. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission. The 66-book inventory records none of these writings as passage records, and no account here settles how any later doctrine must read the nations texts.",
+    "timelineSet": "councils",
+    "title": "Second Temple Proselytes and God-Fearers (c. 200 BC-AD 70) - Diaspora and Synagogue Adherents",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-proselytes-god-fearers-c200bc-ad70-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gal-2-1-14",
+      "acts-11-1-18",
+      "mission-eph-2-11-22",
+      "isa-56-3-8"
+    ],
+    "citation": "Acts 15 and Galatians 2 cited by reference only; no biblical wording displayed in this batch (any future display must be version-exact stored PD text, named). Shared-node candidate vs Ecclesiology.",
+    "date": {
+      "certainty": "range",
+      "earliest": 48,
+      "latest": 49,
+      "note": "Packet date label: c. AD 48-49 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "jerusalem-council-gentile-question-c48-49",
+    "notes": "Scope 6.2 node 2. Paraphrase only; Acts letter element not displayed. Shared-node dedupe vs Ecclesiology (jerusalem-council-acts-15-c48-49): one node record, doctrine-specific explanation, coordinator ruling. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gal-2-1-14, acts-11-1-18, mission-eph-2-11-22, isa-56-3-8.",
+    "passageIds": [
+      "acts-15-1-21"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Acts 15:1-21 (narrative locus)",
+        "note": "node subject is this passage's own narrative: the Jerusalem council meeting and letter element [packet reference: Acts 15:1-21; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "acts-15-1-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: related Jerusalem account, identification with Acts 15 debated; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Galatians 2:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-2-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Peter's defence of Gentile reception element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 11:1-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-11-1-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dividing-wall element in later reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Ephesians 2:11-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-eph-2-11-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: foreigner-welcomed element cited in reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 56:3-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-56-3-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Acts 15 and Galatians 2 cited by reference only; no biblical wording displayed in this batch (any future display must be version-exact stored PD text, named). Shared-node candidate vs Ecclesiology.",
+      "displayMode": "paraphrase",
+      "edition": "Acts 15 and Galatians 2 cited by reference only; no biblical wording displayed in this batch (any future display must be version-exact stored PD text, named). Shared-node candidate vs Ecclesiology.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: the Jerusalem meeting receives Gentile believers without circumcision and sends terms by letter, while the circumcision party's covenant concern stands in the narrative's own terms.",
+      "text": "[Paraphrase in own words, not a quotation] The Jerusalem meeting receives Gentile believers without circumcision and sends terms by letter, while the circumcision party's covenant concern stands in the narrative's own terms."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) As narrated in Acts 15, the Jerusalem meeting received Gentile believers without requiring circumcision, sending a letter whose terms later readers have weighed differently; the circumcision party's covenant-continuity concern is stated in the narrative's own terms, not as mere obstruction, and whether Galatians 2 narrates the same meeting remains debated. Received as precedent and contested ever since, the meeting settled belonging for its addressees, not a permanent method of sending. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "Jerusalem Council and the Gentile Question (c. AD 48-49) - Precedent Contested Ever Since",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-jerusalem-council-gentile-question-c48-49-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "mission-acts-2-1-21",
+      "rom-10-14-17",
+      "matt-28-16-20",
+      "ps-96-1-13"
+    ],
+    "citation": "Lives of Cyril and Methodius and papal correspondence cited by locus only; no edition pinned for display in this batch.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 863,
+      "latest": null,
+      "note": "Packet date label: 863-885 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "slavonic-liturgy-cyril-methodius-863-885",
+    "notes": "Scope 6.2 node 3. Summary-only fallback: no PD quote pinned/proofread. Cyril/Methodius home is this node, not Set 1. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): mission-acts-2-1-21, rom-10-14-17, matt-28-16-20, ps-96-1-13.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: each hearing in own language element in reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 2:1-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-acts-2-1-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: hearing through a sent preacher element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 10:14-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-10-14-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all-nations commission element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: declare among the nations element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Psalm 96:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-96-1-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lives of Cyril and Methodius and papal correspondence cited by locus only; no edition pinned for display in this batch.",
+      "displayMode": "summary-only",
+      "edition": "Lives of Cyril and Methodius and papal correspondence cited by locus only; no edition pinned for display in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no public-domain English excerpt of the Lives or papal correspondence was pinned and proofread in this batch, so the scope quote candidate is downgraded to summary-only; not quoted from unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Slavonic Liturgy Controversy: Cyril and Methodius (863-885) stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Cyril and Methodius and their circle rendered Scripture and liturgy into Slavonic for Moravian and Pannonian hearers, arguing in their own terms that peoples should hear and worship in a tongue they understand; defenders of a restricted set of liturgical languages answered from order, unity, and received practice in their own terms, and Roman and later Orthodox receptions of the brothers differ and are each described from own sources. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission. Shared-node candidates vs Scripture (translation) and Prayer/Worship (vernacular worship).",
+    "timelineSet": "councils",
+    "title": "Slavonic Liturgy Controversy: Cyril and Methodius (863-885) - Vernacular Scripture and Worship",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-slavonic-liturgy-cyril-methodius-863-885-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-28-16-20",
+      "luke-10-1-16",
+      "john-17-18-21",
+      "acts-17-22-31",
+      "isa-2-1-5"
+    ],
+    "citation": "Crusade, conquest, and Las Casas writings (incl. the 1552 defence of the Indians) cited by locus only; no edition pinned for display. Composite-node flag travels.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1095,
+      "latest": 1550,
+      "note": "Packet date label: 1095-1550 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "crusades-forced-conversion-las-casas-1095-1550",
+    "notes": "Scope 6.2 node 4. Composite node (1095-1550): flag travels; split only if ruled. Summary-only fallback; Las Casas shared with Set 1 fathers entry - dedupe rule 6.3. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-28-16-20, luke-10-1-16, john-17-18-21, acts-17-22-31, isa-2-1-5.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: commission element invoked and contested in conquest debates; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sent ones received or rejected element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Luke 10:1-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "luke-10-1-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sent as the Son was sent element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 17:18-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-17-18-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: proclamation to outsiders element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 17:22-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-22-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: nations streaming element in reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 2:1-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-2-1-5"
+      }
+    ],
+    "primaryText": {
+      "citation": "Crusade, conquest, and Las Casas writings (incl. the 1552 defence of the Indians) cited by locus only; no edition pinned for display. Composite-node flag travels.",
+      "displayMode": "summary-only",
+      "edition": "Crusade, conquest, and Las Casas writings (incl. the 1552 defence of the Indians) cited by locus only; no edition pinned for display. Composite-node flag travels.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite node; no public-domain English excerpt (including any Las Casas element, shared with the fathers entry) was pinned and proofread in this batch, so summary-only stands.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Crusades, Forced Conversion, and the Las Casas Debate (1095-1550) stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Across these centuries, armed pilgrimage, conquest, and forced or pressured conversion were defended by some in the language of Christendom and contested from within by others, Las Casas arguing in his own terms for peaceful evangelization and against the conquest's violence, while his opponents answered from claims about order, idolatry, and Spanish title in theirs; indigenous peoples' own accounts, where extant, are described from their own sources, never as scenery. No referee is supplied here. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "Crusades, Forced Conversion, and the Las Casas Debate (1095-1550) - Conquest Contested from Within",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-crusades-forced-conversion-las-casas-1095-1550-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-28-16-20",
+      "mission-acts-1-6-8",
+      "rom-10-14-17",
+      "matt-10-16-39",
+      "1-cor-9-1-18"
+    ],
+    "citation": "Reformation confessions and Anabaptist writings cited by locus only; no confession article pinned for display in this batch. The confessions' relative silence on foreign mission is recorded as data.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1520,
+      "latest": 1569,
+      "note": "Packet date label: 1520s-1560s (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-anabaptist-sending-1520s-1560s",
+    "notes": "Scope 6.2 node 5. Paraphrase fallback: PD quote candidate (confession article) not pinned/proofread for a mission element, so none quoted. SortYear 1520 = decade anchor. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-28-16-20, mission-acts-1-6-8, rom-10-14-17, matt-10-16-39, 1-cor-9-1-18.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: commission element in later confessional reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: witness to the ends of the earth element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 1:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-acts-1-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sent preacher element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 10:14-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-10-14-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sent under opposition element in Anabaptist reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 10:16-39; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-10-16-39"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: apostolic support and rights element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 9:1-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-9-1-18"
+      }
+    ],
+    "primaryText": {
+      "citation": "Reformation confessions and Anabaptist writings cited by locus only; no confession article pinned for display in this batch. The confessions' relative silence on foreign mission is recorded as data.",
+      "displayMode": "paraphrase",
+      "edition": "Reformation confessions and Anabaptist writings cited by locus only; no confession article pinned for display in this batch. The confessions' relative silence on foreign mission is recorded as data.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: the confessions order doctrine and church with comparatively little on foreign sending, while Anabaptist witnesses go itinerantly and accept the cost.",
+      "text": "[Paraphrase in own words, not a quotation] The confessions order doctrine and church with comparatively little on foreign sending, while Anabaptist witnesses go itinerantly and accept the cost."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The magisterial confessions largely ordered doctrine, church, and magistrate within Christendom and say comparatively little about sending to peoples beyond it - that silence is itself the datum, read by later historians in competing ways - while Anabaptist communities in their own terms sent itinerant witnesses and accepted the cost, and Roman Catholic sending orders of the same decades are described from their own sources in the neighbouring nodes. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission. Shared-node candidate vs Ecclesiology (confessions).",
+    "timelineSet": "councils",
+    "title": "Reformation and Anabaptist Sending (1520s-1560s) - Confessional Silence and Itinerant Witness",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-reformation-anabaptist-sending-1520s-1560s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "acts-17-22-31",
+      "1-cor-9-1-18",
+      "acts-15-1-21",
+      "matt-28-16-20",
+      "rom-15-20-21"
+    ],
+    "citation": "Propaganda Fide foundation (1622), Jesuit and mendicant correspondence, and the rites decrees cited by locus only; no edition pinned for display.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1622,
+      "latest": null,
+      "note": "Packet date label: 1622-1742 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "propaganda-fide-accommodation-1622-1742",
+    "notes": "Scope 6.2 node 6. Paraphrase; both sides own texts. Xavier shared with Set 1 (earlier letters). Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-17-22-31, 1-cor-9-1-18, acts-15-1-21, matt-28-16-20, rom-15-20-21.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: proclamation engaging local worship element in accommodation debates; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 17:22-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-22-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: becoming all things element in accommodation reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 9:1-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-9-1-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: terms imposed on converts element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 15:1-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-15-1-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all-nations commission element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: where Christ not named element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 15:20-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-15-20-21"
+      }
+    ],
+    "primaryText": {
+      "citation": "Propaganda Fide foundation (1622), Jesuit and mendicant correspondence, and the rites decrees cited by locus only; no edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Propaganda Fide foundation (1622), Jesuit and mendicant correspondence, and the rites decrees cited by locus only; no edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Propaganda Fide orders Roman sending from 1622, and accommodation of Chinese and Malabar rites is defended as translation and opposed as compromise, each from its own texts.",
+      "text": "[Paraphrase in own words, not a quotation] Propaganda Fide orders Roman sending from 1622, and accommodation of Chinese and Malabar rites is defended as translation and opposed as compromise, each from its own texts."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Rome's Propaganda Fide (1622) ordered sending as a standing structure of the Roman Catholic Church, described here in that communion's own terms; in China and India, Jesuit accommodation of local rites and terms for God was defended by its practitioners as faithful translation and opposed by other orders and finally by Roman decrees as compromise, each side stated from its own texts, with Chinese and Indian Christian receptions described from their own sources where extant. No referee is supplied. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "Propaganda Fide and the Accommodation Controversies (1622-1742) - Chinese and Malabar Rites",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-propaganda-fide-accommodation-1622-1742-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gal-2-1-14",
+      "mission-eph-2-11-22",
+      "acts-8-26-40",
+      "mission-rev-7-9-17",
+      "mission-isa-61-1-3"
+    ],
+    "citation": "Abolitionist, missionary-society, and enslaved and free Black Christian writings cited by locus only; no excerpt pinned for display in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1780,
+      "latest": 1869,
+      "note": "Packet date label: 1780s-1860s (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "mission-slavery-abolition-1780s-1860s",
+    "notes": "Scope 6.2 node 8. Summary-only fallback: PD quote candidate not pinned/proofread. SortYear 1780 = decade anchor; sorts before node 7 (1792) though scope order retained in file. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gal-2-1-14, mission-eph-2-11-22, acts-8-26-40, mission-rev-7-9-17, mission-isa-61-1-3.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: table-fellowship across division element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Galatians 2:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-2-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: one people element in abolition reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Ephesians 2:11-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-eph-2-11-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Ethiopian official element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 8:26-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-8-26-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: every tribe and tongue element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Revelation 7:9-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-rev-7-9-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: liberty to captives element in abolition reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 61:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-isa-61-1-3"
+      }
+    ],
+    "primaryText": {
+      "citation": "Abolitionist, missionary-society, and enslaved and free Black Christian writings cited by locus only; no excerpt pinned for display in this batch.",
+      "displayMode": "summary-only",
+      "edition": "Abolitionist, missionary-society, and enslaved and free Black Christian writings cited by locus only; no excerpt pinned for display in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no abolitionist, society, or Black Christian excerpt was pinned and proofread in this batch, so the scope quote candidate is downgraded to summary-only; the bar is pinning/proofreading, not a blanket copyright claim over period writings.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Mission, Slavery, and Abolition (1780s-1860s) stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In these decades some missionaries and sending societies campaigned against the slave trade and slavery in their own stated terms, while other missions were funded by, staffed within, or silent before slave economies, and enslaved and free Black Christians evangelized, organized, and judged both records in their own writings; each is recorded from its own sources, with no referee and no balancing verdict supplied here. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "Mission, Slavery, and Abolition (1780s-1860s) - Both Recorded, No Referee",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-mission-slavery-abolition-1780s-1860s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-28-16-20",
+      "rom-10-14-17",
+      "acts-13-1-5",
+      "phil-4-10-20",
+      "matt-9-35-38"
+    ],
+    "citation": "Carey, Enquiry (1792), and the Baptist, London, and Church Missionary society records cited by locus only; no Enquiry excerpt pinned/proofread for display in this batch.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1792,
+      "latest": null,
+      "note": "Packet date label: 1792-1813 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "voluntary-societies-carey-era-1792-1813",
+    "notes": "Scope 6.2 node 7. Paraphrase fallback: Carey quote candidate shared with Set 1 fathers entry - dedupe rule 6.3; quote only when version-exact PD excerpt pinned. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-28-16-20, rom-10-14-17, acts-13-1-5, phil-4-10-20, matt-9-35-38.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: commission-still-binds element in Carey-era reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: how shall they hear element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 10:14-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-10-14-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: church sending element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 13:1-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-13-1-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: partnership and support element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Philippians 4:10-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "phil-4-10-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: labourers for the harvest element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 9:35-38; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-9-35-38"
+      }
+    ],
+    "primaryText": {
+      "citation": "Carey, Enquiry (1792), and the Baptist, London, and Church Missionary society records cited by locus only; no Enquiry excerpt pinned/proofread for display in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Carey, Enquiry (1792), and the Baptist, London, and Church Missionary society records cited by locus only; no Enquiry excerpt pinned/proofread for display in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Carey argues the commission still binds and means must be used, and voluntary societies reimagine sending through subscribing Christians.",
+      "text": "[Paraphrase in own words, not a quotation] Carey argues the commission still binds and means must be used, and voluntary societies reimagine sending through subscribing Christians."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Carey argued in the Enquiry (1792), in his own terms, that the commission still binds and that means - societies, subscriptions, sent workers - must be used; the voluntary societies that followed reimagined sending as the work of subscribing Christians rather than only of state churches or religious orders, while critics in their own terms questioned timing, fitness, and colonial entanglement, and receiving communities' agency is recorded from their own sources where extant. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "Voluntary Societies and the Carey Era (1792-1813) - Sending Reimagined",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-voluntary-societies-carey-era-1792-1813-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-24-14",
+      "mission-acts-1-6-8",
+      "john-17-18-21",
+      "rom-15-18-19",
+      "rev-5-9-10"
+    ],
+    "citation": "Edinburgh 1910 conference report and addresses cited by locus only; no report excerpt pinned/proofread for display in this batch.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1910,
+      "latest": null,
+      "note": "Packet date label: 1910 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "edinburgh-1910-world-missionary-conference",
+    "notes": "Scope 6.2 node 9. Paraphrase fallback: conference-report PD quote candidate not pinned/proofread. Azariah shared with Set 1; Mott home is this node. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-24-14, mission-acts-1-6-8, john-17-18-21, rom-15-18-19, rev-5-9-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: gospel to all nations element in conference reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 24:14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-24-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: ends of the earth element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 1:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-acts-1-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sent and one element in unity reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 17:18-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-17-18-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: from Jerusalem round about element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 15:18-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-15-18-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: every tribe and tongue element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Revelation 5:9-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-5-9-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Edinburgh 1910 conference report and addresses cited by locus only; no report excerpt pinned/proofread for display in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Edinburgh 1910 conference report and addresses cited by locus only; no report excerpt pinned/proofread for display in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Edinburgh 1910 pursues cooperation, comity, and evangelisation in this generation, while Azariah presses the Indian church's claims and friendship.",
+      "text": "[Paraphrase in own words, not a quotation] Edinburgh 1910 pursues cooperation, comity, and evangelisation in this generation, while Azariah presses the Indian church's claims and friendship."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Edinburgh 1910 gathered mainly Western Protestant sending bodies around cooperation, comity between fields, and the evangelisation of the world in this generation in the conference's own terms; V. S. Azariah's address, in his own terms, pressed the claims of the Indian church and friendship between missionaries and Indian Christians, and later readers - ecumenical, evangelical, and decolonial - have received the conference in competing ways, each from its own literature. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "Edinburgh World Missionary Conference (1910) - Cooperation, Comity, and Azariah's Address",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-edinburgh-1910-world-missionary-conference-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "acts-4-8-12",
+      "john-3-16-17",
+      "matt-28-16-20",
+      "acts-17-22-31",
+      "2-cor-5-18-21"
+    ],
+    "citation": "Board reports, the Laymen's Foreign Missions Inquiry (1932), and fundamentalist and modernist responses cited by locus only; in-copyright risk, no text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1920,
+      "latest": 1939,
+      "note": "Packet date label: 1920s-1930s (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-mission-1920s-1930s",
+    "notes": "Scope 6.2 node 10. Summary-only (in-copyright risk). SortYear 1920 = decade anchor. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-4-8-12, john-3-16-17, matt-28-16-20, acts-17-22-31, 2-cor-5-18-21.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: no other name element in proclamation-centred reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 4:8-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-4-8-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: God so loved the world element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 3:16-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-3-16-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: commission purpose element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: proclamation to outsiders element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 17:22-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-22-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: ministry of reconciliation element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 2 Corinthians 5:18-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "2-cor-5-18-21"
+      }
+    ],
+    "primaryText": {
+      "citation": "Board reports, the Laymen's Foreign Missions Inquiry (1932), and fundamentalist and modernist responses cited by locus only; in-copyright risk, no text displayed.",
+      "displayMode": "summary-only",
+      "edition": "Board reports, the Laymen's Foreign Missions Inquiry (1932), and fundamentalist and modernist responses cited by locus only; in-copyright risk, no text displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: the 1932 Laymen's Foreign Missions Inquiry and board literature carry in-copyright risk and no excerpt was pinned/proofread; summary-only rests on that risk plus diffuse paired literature, not on a claim that every period source is in copyright.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Fundamentalist-Modernist Foreign-Mission Controversy (1920s-1930s) stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Fundamentalist and modernist parties contested the purpose of foreign missions in their own terms - proclamation and conversion on one account, service, education, and interreligious appreciation on another - dividing boards and missionaries; receiving churches' own judgments of the dispute are described from their own sources where extant, and opponents' labels are reported, never adopted. No referee is supplied. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission. Shared-node candidate vs Salvation.",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist Foreign-Mission Controversy (1920s-1930s) - Purpose Contested",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-mission-1920s-1930s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-17-18-21",
+      "john-20-19-23",
+      "mission-acts-1-6-8",
+      "2-cor-5-18-21",
+      "mission-eph-2-11-22"
+    ],
+    "citation": "Willingen (1952) and New Delhi (1961) statements cited by locus only; summary-only, no text displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1952,
+      "latest": null,
+      "note": "Packet date label: 1952-1961 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "imc-wcc-missio-dei-1952-1961",
+    "notes": "Scope 6.2 node 11. Summary-only per scope. Paired with nodes 12-13, no referee. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-17-18-21, john-20-19-23, mission-acts-1-6-8, 2-cor-5-18-21, mission-eph-2-11-22.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sent as the Son was sent element in missio Dei reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 17:18-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-17-18-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: as the Father sent me element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: John 20:19-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-20-19-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Spirit-empowered witness element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 1:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-acts-1-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: reconciliation entrusted element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 2 Corinthians 5:18-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "2-cor-5-18-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: one people element in integration reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Ephesians 2:11-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-eph-2-11-22"
+      }
+    ],
+    "primaryText": {
+      "citation": "Willingen (1952) and New Delhi (1961) statements cited by locus only; summary-only, no text displayed.",
+      "displayMode": "summary-only",
+      "edition": "Willingen (1952) and New Delhi (1961) statements cited by locus only; summary-only, no text displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern literature in copyright, translation copyright flagged, or no single PD text pinned in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: IMC, WCC, and Missio Dei (1952-1961) stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) At Willingen (1952) the International Missionary Council's circle formulated mission as God's own before it is the church's - the missio Dei framing, a dated modern formulation, never an ancient label - and at New Delhi (1961) the IMC integrated into the World Council of Churches; evangelical critics in their own terms warned against dissolving proclamation into general history, and Orthodox and younger-church participants stated their own accounts of witness and unity. No referee is supplied. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "IMC, WCC, and Missio Dei (1952-1961) - Willingen and New Delhi",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-imc-wcc-missio-dei-1952-1961-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-28-16-20",
+      "mission-acts-1-6-8",
+      "rom-10-14-17",
+      "acts-17-22-31",
+      "mission-rev-7-9-17"
+    ],
+    "citation": "Ad Gentes (1965) cited by locus only; English translation copyright flagged, no wording displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1965,
+      "latest": null,
+      "note": "Packet date label: 1965 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-ad-gentes-1965",
+    "notes": "Scope 6.2 node 12. Paraphrase only; translation copyright flagged. Type council = Vatican II in Roman Catholic reckoning; structural sentence travels. Verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-28-16-20, mission-acts-1-6-8, rom-10-14-17, acts-17-22-31, mission-rev-7-9-17.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: commission element in decree reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: witness element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 1:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-acts-1-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sent preacher element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 10:14-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-10-14-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: engaging local worship element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 17:22-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-22-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: nations gathered element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Revelation 7:9-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-rev-7-9-17"
+      }
+    ],
+    "primaryText": {
+      "citation": "Ad Gentes (1965) cited by locus only; English translation copyright flagged, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Ad Gentes (1965) cited by locus only; English translation copyright flagged, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Ad Gentes presents the pilgrim church as missionary by nature, with inculturation and local churches, in Roman Catholic terms.",
+      "text": "[Paraphrase in own words, not a quotation] Ad Gentes presents the pilgrim church as missionary by nature, with inculturation and local churches, in Roman Catholic terms."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Roman Catholic Church's Second Vatican Council issued Ad Gentes (1965), a decree on missionary activity stated here in that communion's own terms: the pilgrim church as missionary by nature, inculturation, and the role of local churches, alongside its own account of other religions and of separated brethren; ecumenical and evangelical receptions, and later Roman Catholic developments, are each described from their own sources, paired with nodes 11 and 13 with no referee. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission. Ad Gentes is a conciliar decree of one communion, not a dogmatic definition binding all churches.",
+    "timelineSet": "councils",
+    "title": "Vatican II: Ad Gentes (1965) - Decree on Missionary Activity",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-ad-gentes-1965-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "acts-17-22-31",
+      "1-cor-9-1-18",
+      "acts-8-1-4",
+      "mission-rom-16-1-16",
+      "rev-5-9-10",
+      "isa-49-1-6"
+    ],
+    "citation": "Contextualization, integral/holistic mission, unreached-peoples and church-planting-movement, colonial/decolonial, diaspora and reverse-mission literatures cited by locus only; summary-only, never adjudicated.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1970,
+      "latest": 2026,
+      "note": "Packet date label: 1970s- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-contested-classifications-1970s",
+    "notes": "Scope 6.2 node 14. Summary-only. Split ruling flagged: strategy debates vs colonial/decolonial debates as separate nodes only if ruled; held as one. SortYear 1970 = decade anchor, sorts before node 13. Latest 2026 as-of-writing. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-17-22-31, 1-cor-9-1-18, acts-8-1-4, mission-rom-16-1-16, rev-5-9-10, isa-49-1-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: contextual proclamation element in modern reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 17:22-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-22-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all things to all element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: 1 Corinthians 9:1-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-9-1-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: scattered witnesses element in diaspora reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 8:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-8-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: network of workers element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 16:1-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mission-rom-16-1-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: every tribe and tongue element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Revelation 5:9-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-5-9-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: light to the nations element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Isaiah 49:1-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-49-1-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Contextualization, integral/holistic mission, unreached-peoples and church-planting-movement, colonial/decolonial, diaspora and reverse-mission literatures cited by locus only; summary-only, never adjudicated.",
+      "displayMode": "summary-only",
+      "edition": "Contextualization, integral/holistic mission, unreached-peoples and church-planting-movement, colonial/decolonial, diaspora and reverse-mission literatures cited by locus only; summary-only, never adjudicated.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern literature in copyright, translation copyright flagged, or no single PD text pinned in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Modern Contested Classifications (1970s- ) stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Since the 1970s, contextualization and inculturation have been defended as faithful translation and warned against as syncretism; integral and holistic mission and proclamation-centred accounts have each stated the whole in their own terms; unreached-peoples and church-planting-movement strategies, colonial and decolonial critiques, and diaspora and reverse mission have each been described from their own literature, with receiving and sending churches of the global South in their own voices where extant. Every label here is a dated modern formulation, never projected back onto passages, and none is adjudicated. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications (1970s- ) - Contextualization, Integral Mission, Decolonial Critiques",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-contested-classifications-1970s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-24-14",
+      "rom-15-20-21",
+      "acts-13-16-41",
+      "col-4-2-4",
+      "luke-13-22-30"
+    ],
+    "citation": "Lausanne Covenant (1974) and later Lausanne documents cited by locus only; in copyright, summary-only, no text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1974,
+      "latest": 2026,
+      "note": "Packet date label: 1974- (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lausanne-evangelical-ecumenical-1974",
+    "notes": "Scope 6.2 node 13. Summary-only (in copyright). Open-ended: latest 2026 = as-of-writing reception, not an end date. Verification-pending. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-24-14, rom-15-20-21, acts-13-16-41, col-4-2-4, luke-13-22-30.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all nations element in unreached-peoples reception; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Matthew 24:14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-24-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: where Christ not named element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Romans 15:20-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-15-20-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: proclamation element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Acts 13:16-41; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-13-16-41"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: open door element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Colossians 4:2-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-4-2-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: from east and west element; no checked locus citing or distinctively treating this passage was pinned, and scope is never upgraded to citation [packet reference: Luke 13:22-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "luke-13-22-30"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lausanne Covenant (1974) and later Lausanne documents cited by locus only; in copyright, summary-only, no text displayed.",
+      "displayMode": "summary-only",
+      "edition": "Lausanne Covenant (1974) and later Lausanne documents cited by locus only; in copyright, summary-only, no text displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern literature in copyright, translation copyright flagged, or no single PD text pinned in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Lausanne and the Evangelical-Ecumenical Debates (1974- ) stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Lausanne (1974) gathered evangelical participants around a covenant joining proclamation, social responsibility - contested before and affirmed there in its own terms - and attention to unreached peoples, a dated modern classification; ecumenical partners and critics in their own literature pressed integral and justice-centred accounts, and later Lausanne gatherings restated and revised emphases in their own terms. No referee is supplied. Structural honesty: no ecumenical council defined a doctrine or method of mission; this node records sending practice, controversy, or a confessional, conference, or modern formulation, not a conciliar definition of mission.",
+    "timelineSet": "councils",
+    "title": "Lausanne and the Evangelical-Ecumenical Debates (1974- ) - Covenant and Unreached Peoples",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-lausanne-evangelical-ecumenical-1974-001"
+    ]
+  }
+]

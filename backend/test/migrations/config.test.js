@@ -65,3 +65,24 @@ test('production requires its own direct TLS-verified connection per project', (
     assert.ok(connectionFor('production', { MIGRATION_BIBLE_DATABASE_URL: 'postgresql://role@host/db?sslmode=verify-full' }, 'bible'));
     assert.throws(() => connectionFor('production', { MIGRATION_APP_DATABASE_URL: 'postgresql://role@host/db?sslmode=verify-full' }, 'bible'), /requires/);
 });
+test('production rejects duplicate and override connection parameters', () => {
+    for (const query of [
+        'sslmode=verify-full&sslmode=no-verify',
+        'sslmode=verify-full&sslmode=disable',
+        'sslmode=verify-full&host=evil.example.invalid',
+        'sslmode=verify-full&hostaddr=203.0.113.10',
+        'sslmode=verify-full&sslrootcert=/nonexistent/ca.pem',
+        'sslmode=verify-full&options=-c%20search_path%3Devil',
+        'sslmode=verify-full&ssl=no-verify',
+    ]) {
+        assert.throws(() => connectionFor('production', {
+            MIGRATION_APP_DATABASE_URL: `postgresql://role@host.example.invalid/db?${query}`,
+        }, 'app'), /direct/, query);
+    }
+    const config = connectionFor('production', {
+        MIGRATION_APP_DATABASE_URL: 'postgresql://role:fake@host.example.invalid:5432/db?sslmode=verify-full&channel_binding=require',
+    }, 'app');
+    assert.equal(config.connectionString, undefined);
+    assert.deepEqual(config.ssl, { rejectUnauthorized: true });
+    assert.equal(config.host, 'host.example.invalid');
+});

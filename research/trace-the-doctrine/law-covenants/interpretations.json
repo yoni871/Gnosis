@@ -1,0 +1,1468 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": "Justin Martyr, Dialogue with Trypho 11, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/01282.htm",
+    "explanation": "(C) Justin argues to Trypho that the law given on Horeb was for Israel, while a final law and covenant in Christ is for all peoples; he reads Jeremiah's new-covenant promise as now given and Christians as not bound to circumcision and Sabbath observance. This is Justin's second-century Christian reading in debate with a Jewish interlocutor, recorded as reception, not as a description of Judaism from its own sources.",
+    "historicalContext": "c. AD 150-160",
+    "id": "law-covenants-fathers-justin-martyr",
+    "notes": "FLAG: polemical dialogue genre; Trypho is Justin's literary interlocutor. Scripture wording in his citations not reproduced. Date circa. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): exod-19-1-8, gen-17-1-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho 11, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/01282.htm",
+      "language": "English",
+      "location": "Dialogue with Trypho 11",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "law placed against law has abrogated that which is before it, and a covenant which comes after in like manner has put an end to the previous one",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) New law/new covenant abrogating the Horeb law element (V7/V9). (D) Later supersessionist and covenant-scheme labels must not be projected back; paired dissent required.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-19-1-8",
+        "gen-17-1-14"
+      ],
+      "dateLabel": "c. AD 150-160",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "law-covenants-jer-31-31-34"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Jer 31:31-32, new-covenant element",
+          "evidenceLocator": "Dialogue 11",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "law-covenants-jer-31-31-34",
+          "reference": "Jeremiah 31:31-34"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Horeb law element, no verse citation in checked locus",
+          "evidenceLocator": "Dialogue 11",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-19-1-8",
+          "reference": "Exodus 19:1-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "circumcision element thematic",
+          "evidenceLocator": "Dialogue 10-11",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-17-1-14",
+          "reference": "Genesis 17:1-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-justin-martyr-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies III.11.8, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103311.htm",
+    "explanation": "(C) Irenaeus, arguing for four Gospels, speaks of four principal covenants given to the human race under Adam, Noah, Moses (the giving of the law), and the Gospel which sums up all things — one God's ordered dealings, against readings that sever law from gospel.",
+    "historicalContext": "c. AD 180-200",
+    "id": "law-covenants-fathers-irenaeus",
+    "notes": "FLAG: ANF follows the old Latin version here; a preserved Greek fragment enumerates Noah (rainbow), Abraham (circumcision), Moses, Gospel instead — transmission/enumeration variant, verifier to note. Date circa. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-9-8-17, exod-19-1-8, gen-17-1-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies III.11.8, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103311.htm",
+      "language": "English",
+      "location": "Against Heresies III.11.8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "four principal (katholikai) covenants given to the human race: one, prior to the deluge, under Adam; the second, that after the deluge, under Noah; the third, the giving of the law, under Moses; the fourth, that which renovates man, and sums up all things in itself by means of the Gospel",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Ordered covenants and recapitulation element (V1/V2/V3/V10). (D) Later covenant schemes and dispensation systems must not be projected back. Checked locus cites no frozen-80 verse explicitly; honest zero asserted.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-9-8-17",
+        "exod-19-1-8",
+        "gen-17-1-14"
+      ],
+      "dateLabel": "c. AD 180-200",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Noah covenant element, no verse citation in checked locus",
+          "evidenceLocator": "AH III.11.8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-9-8-17",
+          "reference": "Genesis 9:8-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "giving of the law under Moses element thematic",
+          "evidenceLocator": "AH III.11.8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-19-1-8",
+          "reference": "Exodus 19:1-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Abraham/circumcision element in Greek variant only",
+          "evidenceLocator": "AH III.11.8 Greek fragment",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-17-1-14",
+          "reference": "Genesis 17:1-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Marcion IV.1, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0312.htm",
+    "explanation": "(C) Against Marcion's severance of law from gospel into two gods, Tertullian grants a real difference between the old order under the Creator and the new under Christ, but insists both were arranged and foretold by the same God, citing prophetic promises of a new law and a new covenant.",
+    "historicalContext": "c. AD 200-210",
+    "id": "law-covenants-fathers-tertullian",
+    "notes": "FLAG: Marcion known here through a hostile source; his position described only as Tertullian reports it. Scripture wording in citations not reproduced. Date circa (work in third edition). Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-42-6-9, exod-19-1-8.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, Against Marcion IV.1, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0312.htm",
+      "language": "English",
+      "location": "Against Marcion IV.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I do allow that one order did run its course in the old dispensation under the Creator, and that another is on its way in the new under Christ",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) One God, old/new order difference element (V7/V10). (D) Later law/gospel and dispensation systems must not be projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-42-6-9",
+        "exod-19-1-8"
+      ],
+      "dateLabel": "c. AD 200-210",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [
+        "law-covenants-jer-31-31-34",
+        "isa-55-1-5"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Jer 31:31-32, new-covenant element",
+          "evidenceLocator": "Against Marcion IV.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "law-covenants-jer-31-31-34",
+          "reference": "Jeremiah 31:31-34"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Isa 55:3, everlasting-covenant element",
+          "evidenceLocator": "Against Marcion IV.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-55-1-5",
+          "reference": "Isaiah 55:1-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Isaiah new-law citations are Isa 2/51, outside frozen range; thematic only",
+          "evidenceLocator": "Against Marcion IV.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-42-6-9",
+          "reference": "Isaiah 42:6-9"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "old order under the Creator element thematic",
+          "evidenceLocator": "Against Marcion IV.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-19-1-8",
+          "reference": "Exodus 19:1-8"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-against-marcion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, De Principiis I.1.2, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04121.htm",
+    "explanation": "(C) Origen reads the letter/spirit and veil language of 2 Corinthians 3 as a rule for reading Moses: the law read without conversion to a spiritual understanding remains veiled, while turning to the Lord removes the veil. The law's letter is thus neither discarded nor left at its bodily sense.",
+    "historicalContext": "c. AD 220-240",
+    "id": "law-covenants-fathers-origen",
+    "notes": "FLAG: Rufinus-mediated Latin transmission mandatory — Rufinus altered/softened Origen's text; quote is never unmediated Origen. Scripture wording in citations not reproduced. Date circa. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): exod-34-1-10, law-covenants-jer-31-31-34.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, De Principiis I.1.2, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04121.htm",
+      "language": "English",
+      "location": "De Principiis I.1.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For so long as any one is not converted to a spiritual understanding, a veil is placed over his heart",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Letter/spirit, veil over Moses element (V10). (D) Later allegory/spiritual-sense systems must not be projected back unlabelled.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-34-1-10",
+        "law-covenants-jer-31-31-34"
+      ],
+      "dateLabel": "c. AD 220-240",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "2-cor-3-4-18"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of 2 Cor 3:6 and 3:15-17, letter/spirit and veil element",
+          "evidenceLocator": "De Principiis I.1.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "2-cor-3-4-18",
+          "reference": "2 Corinthians 3:4-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "veil on Moses' countenance element thematic, no Exodus verse cited",
+          "evidenceLocator": "De Principiis I.1.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-34-1-10",
+          "reference": "Exodus 34:1-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "law within/heart element thematic only",
+          "evidenceLocator": "De Principiis I.1.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "law-covenants-jer-31-31-34",
+          "reference": "Jeremiah 31:31-34"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-origen-001"
+    ],
+    "workId": "origen-on-first-principles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-chrysostom",
+    "citation": "John Chrysostom, Commentary on Galatians, on Gal 5:1-3 (Homily 5 in some arrangements), Oxford translation revised by Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (New York: Christian Literature Co., 1889; public domain); https://www.newadvent.org/fathers/23105.htm",
+    "explanation": "(C) Commenting verse by verse on Galatians 5, Chrysostom argues that returning to circumcision re-enters slavery: the Law's parts are linked, so taking one part makes a person debtor to the whole, whereas Christ's redemption ends the Law's sway over the freed.",
+    "historicalContext": "c. AD 390-400",
+    "id": "law-covenants-fathers-john-chrysostom",
+    "notes": "FLAG: continuous commentary, not numbered homilies in NPNF arrangement; New Advent labels this section Homily 5. Scripture wording in lemmata not reproduced. Date circa. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gal-3-19-29, gen-17-1-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Chrysostom, Commentary on Galatians, on Gal 5:1-3 (Homily 5 in some arrangements), Oxford translation revised by Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (New York: Christian Literature Co., 1889; public domain); https://www.newadvent.org/fathers/23105.htm",
+      "language": "English",
+      "location": "Commentary on Galatians, on Gal 5:1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For Another having once for all redeemed all of us from it, the Law ceases to have any sway",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Freedom from the Law, circumcision-as-whole-Law element (V9). (D) Later antinomian/legalism party labels must not be projected back; his polemical terms for opponents are his, recorded as reception.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gal-3-19-29",
+        "gen-17-1-14"
+      ],
+      "dateLabel": "c. AD 390-400",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "gal-5-1-15"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive verse-by-verse treatment of Gal 5:1-3, freedom/circumcision element",
+          "evidenceLocator": "Commentary on Gal 5:1-3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gal-5-1-15",
+          "reference": "Galatians 5:1-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "guardian element thematic, outside checked locus",
+          "evidenceLocator": "Commentary on Gal 5:1-3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gal-3-19-29",
+          "reference": "Galatians 3:19-29"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "circumcision element thematic, no Genesis verse cited",
+          "evidenceLocator": "Commentary on Gal 5:2-3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-17-1-14",
+          "reference": "Genesis 17:1-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-john-chrysostom-001"
+    ],
+    "workId": "john-chrysostom-commentary-on-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, On the Spirit and the Letter 33-35, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/1502.htm",
+    "explanation": "(C) Augustine reads Jeremiah's new covenant as the same law no longer only commanding from without but written within by the life-giving Spirit: the law exposes the carnal mind's fault, grace heals it, and the command once feared as letter is loved as written within.",
+    "historicalContext": "AD 412",
+    "id": "law-covenants-fathers-augustine",
+    "notes": "FLAG: anti-Pelagian setting; opponents' positions to be paired from their own sources in councils lane. Scripture wording in citations not reproduced. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 2-cor-3-4-18, rom-7-1-13.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, On the Spirit and the Letter 33-35, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/1502.htm",
+      "language": "English",
+      "location": "On the Spirit and the Letter 34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The law was therefore given, in order that grace might be sought; grace was given, in order that the law might be fulfilled",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Law and grace, spirit and letter, law on the heart element (V7/V10). (D) Later law/gospel schemes must not be projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "2-cor-3-4-18",
+        "rom-7-1-13"
+      ],
+      "dateLabel": "AD 412",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "law-covenants-jer-31-31-34",
+        "exod-20-1-17"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Jer 31:31-34, new-covenant/law-within element",
+          "evidenceLocator": "Spirit and Letter 33-35",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "law-covenants-jer-31-31-34",
+          "reference": "Jeremiah 31:31-34"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Exod 20:17, same-law element",
+          "evidenceLocator": "Spirit and Letter 35",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-1-17",
+          "reference": "Exodus 20:1-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "letter/spirit element thematic in checked locus",
+          "evidenceLocator": "Spirit and Letter 33-35",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "2-cor-3-4-18",
+          "reference": "2 Corinthians 3:4-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "law exposing fault element thematic",
+          "evidenceLocator": "Spirit and Letter 33-35",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-7-1-13",
+          "reference": "Romans 7:1-13"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-augustine-001"
+    ],
+    "workId": "augustine-on-the-spirit-and-the-letter"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+    "explanation": "(D) Later formulation: Aquinas holds the New Law is not distinct from the Old in end — both order humans to subjection to God — but distinct as perfect to imperfect, the Old a pedagogue, the New the law of charity; Christ fulfils the Old in works and teaching, explaining its true sense. His moral/ceremonial/judicial sorting of precepts (q.99) is a named scholastic scheme, dated here, never read back as a passage's own claim.",
+    "historicalContext": "AD 1265-1274",
+    "id": "law-covenants-fathers-thomas-aquinas",
+    "notes": "FLAG: (D) later-formulation label mandatory. Objections in the articles cite verses Aquinas then answers; asserted links below are from his own answer/sed contra, not objections alone. Scripture wording in citations not reproduced. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): heb-8-1-13.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+      "language": "English",
+      "location": "Summa I-II q.107 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the New Law fulfils the Old by supplying that which was lacking in the Old Law",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Old/new law, threefold-division scheme element (V3/V4/V8/V10), labelled later formulation and paired with readings refusing the sorting.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "heb-8-1-13"
+      ],
+      "dateLabel": "AD 1265-1274",
+      "entryKind": "later-formulation",
+      "order": 6,
+      "passageIds": [
+        "law-covenants-matt-5-17-20",
+        "matt-5-21-48",
+        "rom-3-19-31",
+        "gal-3-19-29"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Matt 5:17-18, fulfil-not-destroy element",
+          "evidenceLocator": "Summa I-II q.107 a.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "law-covenants-matt-5-17-20",
+          "reference": "Matthew 5:17-20"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit treatment of Matt 5:27-32 and the murder/adultery, oath, retaliation and enemy-love antitheses in Aquinas own answer/reply, not objection alone",
+          "evidenceLocator": "Summa I-II q.107 a.2, answer and reply to objection 2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-5-21-48",
+          "reference": "Matthew 5:21-48"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Rom 3:30, one-God element",
+          "evidenceLocator": "Summa I-II q.107 a.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-3-19-31",
+          "reference": "Romans 3:19-31"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Gal 3:24, pedagogue element",
+          "evidenceLocator": "Summa I-II q.107 a.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gal-3-19-29",
+          "reference": "Galatians 3:19-29"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "better-covenant element thematic, no Hebrews verse in checked locus",
+          "evidenceLocator": "Summa I-II q.107 aa.1-2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-8-1-13",
+          "reference": "Hebrews 8:1-13"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(D) Later formulation, summary only: Luther reads Paul's two-covenants allegory as law and gospel — Sinai/Hagar bearing a servile people under a conditional promise and the Law's curse, Sarah/the promise bearing free children; the Law accuses and drives to Christ but does not justify, and its civil ordinances are not to be reimposed. Student-notes transmission: the lectures were taken down and edited by hearers.",
+    "historicalContext": "AD 1531 lectures, published 1535",
+    "id": "law-covenants-fathers-martin-luther",
+    "notes": "FLAG: quote-null sustained (see citation). Allegory genre of Gal 4 flagged, not flattened. (D) label mandatory. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Martin Luther, Lectures/Commentary on Galatians (lectures 1531, from student notes; Latin edition 1535), on Gal 4:21-31. Summary only: no version-exact public-domain English wording was checked for this locus in this batch (the circulating Graebner 1949 translation public-domain claim was not independently verified), so quote is null rather than lifting unattributed or unverified online English. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gal-3-19-29, gal-5-1-15.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Law/gospel distinction and two-covenants allegory element (V9/V10), labelled later formulation, paired with covenant-unity readings (Calvin/Bullinger) without referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gal-3-19-29",
+        "gal-5-1-15"
+      ],
+      "dateLabel": "AD 1531 lectures, published 1535",
+      "entryKind": "later-formulation",
+      "order": 7,
+      "passageIds": [
+        "gal-4-21-31"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive verse-by-verse treatment of Gal 4:21-31, two-covenants element",
+          "evidenceLocator": "Commentary on Gal 4:21-31",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gal-4-21-31",
+          "reference": "Galatians 4:21-31"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "guardian/curse element thematic outside checked locus",
+          "evidenceLocator": "Commentary on Gal 4:21-31",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gal-3-19-29",
+          "reference": "Galatians 3:19-29"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "freedom element thematic",
+          "evidenceLocator": "Commentary on Gal 4:21-31",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gal-5-1-15",
+          "reference": "Galatians 5:1-15"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-commentary-on-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "heinrich-bullinger",
+    "citation": null,
+    "explanation": "(D) Later formulation, summary only: Bullinger's treatise argues from its title that God's testament or covenant is one and eternal — first made with Adam, renewed with Abraham and through the Old Testament, fulfilled and renewed by Christ and taught by the apostles. In the McCoy/Baker reading it is bilateral, with God's promise of all-sufficiency and human conditions of faith and love, the Decalogue restating the covenant conditions and outward signs changing while the covenant itself does not; that bilateral/conditional reading is disputed in later scholarship and is recorded as a reading, not settled fact. He does not teach a pre-fall covenant of works or an eternal covenant of redemption in the later senses.",
+    "historicalContext": "AD 1534",
+    "id": "law-covenants-fathers-heinrich-bullinger",
+    "notes": "FLAG: quote-null sustained. Summary from secondary literature (McCoy/Baker reading, disputed on bilateral/conditional character); no primary locus checked in this batch, so honest zero asserted — Genesis 17 opening reported secondarily stays candidate only. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Heinrich Bullinger, De testamento seu foedere Dei unico et aeterno (Zurich, 1534), Latin. Summary only: the available English translation (McCoy/Baker, 1991) is in copyright and no public-domain English was checked, so quote is null rather than lifting modern or unattributed online English. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-17-1-14, exod-20-1-17, law-covenants-jer-31-31-34.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) One-eternal-covenant formulation element (V1/V2/V3/V10), labelled later formulation; an early covenant-theology system, never projected back onto the passages.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-17-1-14",
+        "exod-20-1-17",
+        "law-covenants-jer-31-31-34"
+      ],
+      "dateLabel": "AD 1534",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "everlasting-covenant element reported as opening text, not checked in primary locus",
+          "evidenceLocator": "De testamento, opening (secondary report)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-17-1-14",
+          "reference": "Genesis 17:1-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Decalogue as covenant conditions element thematic",
+          "evidenceLocator": "De testamento (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-20-1-17",
+          "reference": "Exodus 20:1-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "new-covenant renewal element thematic",
+          "evidenceLocator": "De testamento (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "law-covenants-jer-31-31-34",
+          "reference": "Jeremiah 31:31-34"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-heinrich-bullinger-001"
+    ],
+    "workId": "heinrich-bullinger-de-testamento"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion II.11.1 and II.11.7, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iv.xii.html",
+    "explanation": "(D) Later formulation: Calvin holds the differences between the Old and New Testaments belong to mode of administration, not substance — the promises remain the same with Christ the foundation of both — while granting real contrasts of type/reality, letter/spirit, bondage/liberty, and one people/all peoples (II.11). His three-uses account of the law (II.7) is a named scheme, dated here.",
+    "historicalContext": "AD 1559",
+    "id": "law-covenants-fathers-john-calvin",
+    "notes": "FLAG: (D) label mandatory. Scripture wording in his Jeremiah quotation not reproduced; reference and element only. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): law-covenants-luke-22-14-20, heb-8-1-13, gal-4-21-31.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion II.11.1 and II.11.7, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iv.xii.html",
+      "language": "English",
+      "location": "Institutes II.11.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they all belong to the mode of administration rather than to the substance... the promises of the Old and New Testament from remaining the same, Christ being the foundation of both",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Covenant unity with administration difference, law's uses element (V7/V9/V10), labelled later formulation, paired with Luther's sharper law/gospel contrast without referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "law-covenants-luke-22-14-20",
+        "heb-8-1-13",
+        "gal-4-21-31"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [
+        "law-covenants-jer-31-31-34",
+        "2-cor-3-4-18"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Jer 31:31-33, new-covenant element",
+          "evidenceLocator": "Institutes II.11.7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "law-covenants-jer-31-31-34",
+          "reference": "Jeremiah 31:31-34"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of 2 Cor 3:5-6, letter/spirit element",
+          "evidenceLocator": "Institutes II.11.7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "2-cor-3-4-18",
+          "reference": "2 Corinthians 3:4-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "cup of the new testament element alluded without verse citation in checked locus",
+          "evidenceLocator": "Institutes II.11.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "law-covenants-luke-22-14-20",
+          "reference": "Luke 22:14-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "better-covenant/mediator element thematic (Heb 7:22 cited, outside frozen range)",
+          "evidenceLocator": "Institutes II.11.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-8-1-13",
+          "reference": "Hebrews 8:1-13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "bondage/liberty element thematic",
+          "evidenceLocator": "Institutes II.11.9-10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gal-4-21-31",
+          "reference": "Galatians 4:21-31"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "johannes-cocceius",
+    "citation": null,
+    "explanation": "(D) Later formulation, summary only: Cocceius makes the covenant the organizing principle of the whole system — a covenant of works with Adam before the fall promising life for obedience, and a covenant of grace after the fall, grounded in the eternal pact between Father and Son (pactum salutis), administered in successive periods before the Law, under the Law, and in the new covenant, with the covenant of works progressively abrogated across salvation history.",
+    "historicalContext": "AD 1648",
+    "id": "law-covenants-fathers-johannes-cocceius",
+    "notes": "FLAG: quote-null sustained. Summary from secondary literature; no primary locus checked, honest zero asserted. Edition growth 1648/1654/1660 flagged for verifier. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Johannes Cocceius, Summa doctrinae de foedere et testamento Dei (Franeker, 1648; enlarged 1654, 1660), Latin. Summary only: no public-domain English translation was checked for a locus in this batch, so quote is null rather than lifting unattributed online English. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-2-1-12, exod-19-1-8, heb-8-1-13.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Covenant-of-works/grace/redemption scheme and periodisation element (V1/V3/V10), labelled later formulation in full; none of the scheme terms may be described as what a biblical passage itself teaches.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-2-1-12",
+        "exod-19-1-8",
+        "heb-8-1-13"
+      ],
+      "dateLabel": "AD 1648",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Ps 2 reported among pactum salutis citations, not checked in primary locus",
+          "evidenceLocator": "Summa (secondary report)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-2-1-12",
+          "reference": "Psalms 2:1-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "under-the-Law administration element thematic",
+          "evidenceLocator": "Summa (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-19-1-8",
+          "reference": "Exodus 19:1-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "new-covenant administration element thematic",
+          "evidenceLocator": "Summa (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "heb-8-1-13",
+          "reference": "Hebrews 8:1-13"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-johannes-cocceius-001"
+    ],
+    "workId": "johannes-cocceius-summa-doctrinae-de-foedere"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": null,
+    "explanation": "(D) Later formulation: expounding Hebrews 8 verse by verse, Owen takes the chapter's second part to prove the new covenant's excellency above the old, Christ its mediator and surety where the Levitical priesthood was confined to the former covenant made at Sinai, whose whole church-state depended on it.",
+    "historicalContext": "AD 1668-1684",
+    "id": "law-covenants-fathers-john-owen",
+    "notes": "FLAG: (D) label mandatory. Exposition published in parts 1668-1684; Goold text checked, original-spelling verification left to verifier. Scripture wording in lemmata not reproduced. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): John Owen, An Exposition of the Epistle to the Hebrews, on Hebrews 8 (introduction to the chapter), in The Works of John Owen, vol. 22, ed. William H. Goold (Edinburgh: Johnstone & Hunter, 1855; public domain). Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): law-covenants-jer-31-31-34, exod-19-1-8.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Owen, An Exposition of the Epistle to the Hebrews, on Hebrews 8 (introduction to the chapter), in The Works of John Owen, vol. 22, ed. William H. Goold (Edinburgh: Johnstone & Hunter, 1855; public domain).",
+      "language": "English",
+      "location": "Exposition of Hebrews, introduction to Hebrews 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the apostle fully proves the excellency of this new covenant above the old",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) New-covenant excellency/mediator element (V10), labelled later formulation; his abrogation-of-Sinai-covenant framing is his reading, paired with covenant-continuity readings without referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "law-covenants-jer-31-31-34",
+        "exod-19-1-8"
+      ],
+      "dateLabel": "AD 1668-1684",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "heb-8-1-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive verse-by-verse treatment of Heb 8:1-13, new-covenant element",
+          "evidenceLocator": "Exposition on Hebrews 8",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "heb-8-1-13",
+          "reference": "Hebrews 8:1-13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Jeremiah promise element inside Hebrews quotation, not separately asserted",
+          "evidenceLocator": "Exposition on Hebrews 8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "law-covenants-jer-31-31-34",
+          "reference": "Jeremiah 31:31-34"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Sinai covenant element thematic, no Exodus verse cited",
+          "evidenceLocator": "Exposition on Hebrews 8 introduction",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-19-1-8",
+          "reference": "Exodus 19:1-8"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-john-owen-001"
+    ],
+    "workId": "john-owen-exposition-of-hebrews"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "herman-witsius",
+    "citation": null,
+    "explanation": "(D) Later formulation, summary only: Witsius distinguishes two covenants of God with man, the covenant of works (of nature/the legal covenant) and the covenant of grace, agreeing in parties, promised life, and required perfect obedience, differing in that in the former man works and reward is of debt, while in the latter the ungodly believe and life is the mediator's merit — the substitution of the person being, for Witsius, the principal difference.",
+    "historicalContext": "AD 1677",
+    "id": "law-covenants-fathers-herman-witsius",
+    "notes": "FLAG: quote-null sustained (Crookshank 1763/1837 is the named PD candidate; no excerpt pinned/proofread). Scripture wording in his citations not reproduced; references only. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Herman Witsius, De oeconomia foederum Dei cum hominibus (Leeuwarden, 1677), Book I, ch. 1, sec. 15. Summary only: a named public-domain English translation exists (William Crookshank, 1763; reprinted 1837), but no version-exact excerpt was pinned and proofread in this batch, so quote is null rather than lifting unattributed online English; citation references in the checked locus are recorded as evidence only. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): exod-20-1-17, gen-17-1-14.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Covenant economy / works-grace scheme element (V9/V10), labelled later formulation, paired with Bullinger's one-covenant and Cocceius's periodisation without referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-20-1-17",
+        "gen-17-1-14"
+      ],
+      "dateLabel": "AD 1677",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "rom-3-19-31",
+        "rom-10-4-13"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Rom 3:27, law-of-works/law-of-faith element",
+          "evidenceLocator": "Economy I.1.15",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-3-19-31",
+          "reference": "Romans 3:19-31"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Rom 10:5 and 10:11, forms of the two covenants element",
+          "evidenceLocator": "Economy I.1.15",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-10-4-13",
+          "reference": "Romans 10:4-13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Decalogue/law-of-nature element thematic",
+          "evidenceLocator": "Economy I.1-3 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-20-1-17",
+          "reference": "Exodus 20:1-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "covenant sign element thematic",
+          "evidenceLocator": "Economy I.1 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-17-1-14",
+          "reference": "Genesis 17:1-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-herman-witsius-001"
+    ],
+    "workId": "herman-witsius-economy-of-the-covenants"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, Sermon 35, The Law Established through Faith, Discourse I, sec. 3, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1872 edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xxxv.html",
+    "explanation": "(D) Later formulation: preaching on Romans 3:31, Wesley distinguishes the ceremonial law, made void through faith, from the moral law, which faith establishes — justification without works of the law is no dispensation from holiness, and faith itself is the handmaid of love, re-establishing the law of love in heart and life (Sermon 36).",
+    "historicalContext": "AD 1750",
+    "id": "law-covenants-fathers-john-wesley",
+    "notes": "FLAG: (D) label mandatory. Jackson 1872 wording only. Sermons 35-36 dated 1750 (Outler chronology). Quote contains Wesley own echo of the sermon text, reference only in evidence. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): law-covenants-matt-5-17-20, rom-13-8-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, Sermon 35, The Law Established through Faith, Discourse I, sec. 3, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1872 edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xxxv.html",
+      "language": "English",
+      "location": "Sermon 35, sec. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It was the moral law only, of which he might truly say, We do not make void, but establish this through faith",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Moral-law-established, ceremonial-law-abolished element (V9), labelled later formulation; the moral/ceremonial sorting is a named scheme, paired with readings refusing it.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "law-covenants-matt-5-17-20",
+        "rom-13-8-10"
+      ],
+      "dateLabel": "AD 1750",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [
+        "rom-3-19-31"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive treatment of Rom 3:31 with Rom 3:20-28, law-established element",
+          "evidenceLocator": "Sermon 35, sermon text and secs. 1-3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-3-19-31",
+          "reference": "Romans 3:19-31"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fulfil-not-abolish element thematic",
+          "evidenceLocator": "Sermon 35-36 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "law-covenants-matt-5-17-20",
+          "reference": "Matthew 5:17-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "law-of-love element thematic",
+          "evidenceLocator": "Sermon 36 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-13-8-10",
+          "reference": "Romans 13:8-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-law-covenants-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-the-law-established-through-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": "Justin Martyr, Dialogue with Trypho 11, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/01282.htm",
+    "explanation": "explicit citation of Jer 31:31-32, new-covenant element",
+    "historicalContext": "c. AD 150-160",
+    "id": "justin-martyr-jer-31-31-34-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-justin-martyr); explanation is the packet passageLinkEvidence element.",
+    "passageId": "law-covenants-jer-31-31-34",
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho 11, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/01282.htm",
+      "language": "English",
+      "location": "Dialogue with Trypho 11",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "law placed against law has abrogated that which is before it, and a covenant which comes after in like manner has put an end to the previous one",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) New law/new covenant abrogating the Horeb law element (V7/V9). (D) Later supersessionist and covenant-scheme labels must not be projected back; paired dissent required.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-justin-martyr-jer-31-31-34-001-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Marcion IV.1, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0312.htm",
+    "explanation": "explicit citation of Jer 31:31-32, new-covenant element",
+    "historicalContext": "c. AD 200-210",
+    "id": "tertullian-jer-31-31-34-007",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-tertullian); explanation is the packet passageLinkEvidence element.",
+    "passageId": "law-covenants-jer-31-31-34",
+    "quotation": {
+      "edition": "Tertullian, Against Marcion IV.1, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0312.htm",
+      "language": "English",
+      "location": "Against Marcion IV.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I do allow that one order did run its course in the old dispensation under the Creator, and that another is on its way in the new under Christ",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) One God, old/new order difference element (V7/V10). (D) Later law/gospel and dispensation systems must not be projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-jer-31-31-34-007-001"
+    ],
+    "workId": "tertullian-against-marcion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": "Tertullian, Against Marcion IV.1, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0312.htm",
+    "explanation": "explicit citation of Isa 55:3, everlasting-covenant element",
+    "historicalContext": "c. AD 200-210",
+    "id": "tertullian-isa-55-1-5-008",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-tertullian); explanation is the packet passageLinkEvidence element.",
+    "passageId": "isa-55-1-5",
+    "quotation": {
+      "edition": "Tertullian, Against Marcion IV.1, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0312.htm",
+      "language": "English",
+      "location": "Against Marcion IV.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "I do allow that one order did run its course in the old dispensation under the Creator, and that another is on its way in the new under Christ",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) One God, old/new order difference element (V7/V10). (D) Later law/gospel and dispensation systems must not be projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-isa-55-1-5-008-001"
+    ],
+    "workId": "tertullian-against-marcion"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, De Principiis I.1.2, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04121.htm",
+    "explanation": "explicit citation of 2 Cor 3:6 and 3:15-17, letter/spirit and veil element",
+    "historicalContext": "c. AD 220-240",
+    "id": "origen-2-cor-3-4-18-011",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-origen); explanation is the packet passageLinkEvidence element.",
+    "passageId": "2-cor-3-4-18",
+    "quotation": {
+      "edition": "Origen, De Principiis I.1.2, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04121.htm",
+      "language": "English",
+      "location": "De Principiis I.1.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For so long as any one is not converted to a spiritual understanding, a veil is placed over his heart",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Letter/spirit, veil over Moses element (V10). (D) Later allegory/spiritual-sense systems must not be projected back unlabelled.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-2-cor-3-4-18-011-001"
+    ],
+    "workId": "origen-on-first-principles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-chrysostom",
+    "citation": "John Chrysostom, Commentary on Galatians, on Gal 5:1-3 (Homily 5 in some arrangements), Oxford translation revised by Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (New York: Christian Literature Co., 1889; public domain); https://www.newadvent.org/fathers/23105.htm",
+    "explanation": "distinctive verse-by-verse treatment of Gal 5:1-3, freedom/circumcision element",
+    "historicalContext": "c. AD 390-400",
+    "id": "john-chrysostom-gal-5-1-15-014",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-john-chrysostom); explanation is the packet passageLinkEvidence element.",
+    "passageId": "gal-5-1-15",
+    "quotation": {
+      "edition": "John Chrysostom, Commentary on Galatians, on Gal 5:1-3 (Homily 5 in some arrangements), Oxford translation revised by Gross Alexander, in Nicene and Post-Nicene Fathers, First Series, vol. 13, ed. Philip Schaff (New York: Christian Literature Co., 1889; public domain); https://www.newadvent.org/fathers/23105.htm",
+      "language": "English",
+      "location": "Commentary on Galatians, on Gal 5:1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For Another having once for all redeemed all of us from it, the Law ceases to have any sway",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Freedom from the Law, circumcision-as-whole-Law element (V9). (D) Later antinomian/legalism party labels must not be projected back; his polemical terms for opponents are his, recorded as reception.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-chrysostom-gal-5-1-15-014-001"
+    ],
+    "workId": "john-chrysostom-commentary-on-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, On the Spirit and the Letter 33-35, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/1502.htm",
+    "explanation": "explicit citation of Jer 31:31-34, new-covenant/law-within element",
+    "historicalContext": "AD 412",
+    "id": "augustine-jer-31-31-34-017",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-augustine); explanation is the packet passageLinkEvidence element.",
+    "passageId": "law-covenants-jer-31-31-34",
+    "quotation": {
+      "edition": "Augustine, On the Spirit and the Letter 33-35, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/1502.htm",
+      "language": "English",
+      "location": "On the Spirit and the Letter 34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The law was therefore given, in order that grace might be sought; grace was given, in order that the law might be fulfilled",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Law and grace, spirit and letter, law on the heart element (V7/V10). (D) Later law/gospel schemes must not be projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-jer-31-31-34-017-001"
+    ],
+    "workId": "augustine-on-the-spirit-and-the-letter"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": "Augustine, On the Spirit and the Letter 33-35, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/1502.htm",
+    "explanation": "explicit citation of Exod 20:17, same-law element",
+    "historicalContext": "AD 412",
+    "id": "augustine-exod-20-1-17-018",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-augustine); explanation is the packet passageLinkEvidence element.",
+    "passageId": "exod-20-1-17",
+    "quotation": {
+      "edition": "Augustine, On the Spirit and the Letter 33-35, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain); https://www.newadvent.org/fathers/1502.htm",
+      "language": "English",
+      "location": "On the Spirit and the Letter 34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "The law was therefore given, in order that grace might be sought; grace was given, in order that the law might be fulfilled",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Law and grace, spirit and letter, law on the heart element (V7/V10). (D) Later law/gospel schemes must not be projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-exod-20-1-17-018-001"
+    ],
+    "workId": "augustine-on-the-spirit-and-the-letter"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+    "explanation": "explicit citation of Matt 5:17-18, fulfil-not-destroy element",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-matt-5-17-20-021",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element.",
+    "passageId": "law-covenants-matt-5-17-20",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+      "language": "English",
+      "location": "Summa I-II q.107 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the New Law fulfils the Old by supplying that which was lacking in the Old Law",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Old/new law, threefold-division scheme element (V3/V4/V8/V10), labelled later formulation and paired with readings refusing the sorting.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-matt-5-17-20-021-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+    "explanation": "explicit treatment of Matt 5:27-32 and the murder/adultery, oath, retaliation and enemy-love antitheses in Aquinas own answer/reply, not objection alone",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-matt-5-21-48-022",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element.",
+    "passageId": "matt-5-21-48",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+      "language": "English",
+      "location": "Summa I-II q.107 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the New Law fulfils the Old by supplying that which was lacking in the Old Law",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Old/new law, threefold-division scheme element (V3/V4/V8/V10), labelled later formulation and paired with readings refusing the sorting.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-matt-5-21-48-022-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+    "explanation": "explicit citation of Rom 3:30, one-God element",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-rom-3-19-31-023",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-3-19-31",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+      "language": "English",
+      "location": "Summa I-II q.107 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the New Law fulfils the Old by supplying that which was lacking in the Old Law",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Old/new law, threefold-division scheme element (V3/V4/V8/V10), labelled later formulation and paired with readings refusing the sorting.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-rom-3-19-31-023-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+    "explanation": "explicit citation of Gal 3:24, pedagogue element",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-gal-3-19-29-024",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element.",
+    "passageId": "gal-3-19-29",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I-II, q. 107, aa. 1-2, trans. Fathers of the English Dominican Province (London: Burns, Oates & Washbourne, 1920; public domain); https://www.newadvent.org/summa/2107.htm",
+      "language": "English",
+      "location": "Summa I-II q.107 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the New Law fulfils the Old by supplying that which was lacking in the Old Law",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Old/new law, threefold-division scheme element (V3/V4/V8/V10), labelled later formulation and paired with readings refusing the sorting.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-gal-3-19-29-024-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "distinctive verse-by-verse treatment of Gal 4:21-31, two-covenants element",
+    "historicalContext": "AD 1531 lectures, published 1535",
+    "id": "martin-luther-gal-4-21-31-026",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-martin-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL. Quote-null sustained per packet; summary only.",
+    "passageId": "gal-4-21-31",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Law/gospel distinction and two-covenants allegory element (V9/V10), labelled later formulation, paired with covenant-unity readings (Calvin/Bullinger) without referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-gal-4-21-31-026-001"
+    ],
+    "workId": "martin-luther-commentary-on-galatians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion II.11.1 and II.11.7, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iv.xii.html",
+    "explanation": "explicit citation of Jer 31:31-33, new-covenant element",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-jer-31-31-34-032",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-john-calvin); explanation is the packet passageLinkEvidence element.",
+    "passageId": "law-covenants-jer-31-31-34",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion II.11.1 and II.11.7, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iv.xii.html",
+      "language": "English",
+      "location": "Institutes II.11.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they all belong to the mode of administration rather than to the substance... the promises of the Old and New Testament from remaining the same, Christ being the foundation of both",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Covenant unity with administration difference, law's uses element (V7/V9/V10), labelled later formulation, paired with Luther's sharper law/gospel contrast without referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-jer-31-31-34-032-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": "John Calvin, Institutes of the Christian Religion II.11.1 and II.11.7, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iv.xii.html",
+    "explanation": "explicit citation of 2 Cor 3:5-6, letter/spirit element",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-2-cor-3-4-18-033",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-john-calvin); explanation is the packet passageLinkEvidence element.",
+    "passageId": "2-cor-3-4-18",
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion II.11.1 and II.11.7, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain); https://ccel.org/ccel/calvin/institutes.iv.xii.html",
+      "language": "English",
+      "location": "Institutes II.11.1",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they all belong to the mode of administration rather than to the substance... the promises of the Old and New Testament from remaining the same, Christ being the foundation of both",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Covenant unity with administration difference, law's uses element (V7/V9/V10), labelled later formulation, paired with Luther's sharper law/gospel contrast without referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-2-cor-3-4-18-033-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-owen",
+    "citation": null,
+    "explanation": "distinctive verse-by-verse treatment of Heb 8:1-13, new-covenant element",
+    "historicalContext": "AD 1668-1684",
+    "id": "john-owen-heb-8-1-13-040",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-john-owen); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "heb-8-1-13",
+    "quotation": {
+      "edition": "John Owen, An Exposition of the Epistle to the Hebrews, on Hebrews 8 (introduction to the chapter), in The Works of John Owen, vol. 22, ed. William H. Goold (Edinburgh: Johnstone & Hunter, 1855; public domain).",
+      "language": "English",
+      "location": "Exposition of Hebrews, introduction to Hebrews 8",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the apostle fully proves the excellency of this new covenant above the old",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) New-covenant excellency/mediator element (V10), labelled later formulation; his abrogation-of-Sinai-covenant framing is his reading, paired with covenant-continuity readings without referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-owen-heb-8-1-13-040-001"
+    ],
+    "workId": "john-owen-exposition-of-hebrews"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "herman-witsius",
+    "citation": null,
+    "explanation": "explicit citation of Rom 3:27, law-of-works/law-of-faith element",
+    "historicalContext": "AD 1677",
+    "id": "herman-witsius-rom-3-19-31-043",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-herman-witsius); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL. Quote-null sustained per packet; summary only.",
+    "passageId": "rom-3-19-31",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Covenant economy / works-grace scheme element (V9/V10), labelled later formulation, paired with Bullinger's one-covenant and Cocceius's periodisation without referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-herman-witsius-rom-3-19-31-043-001"
+    ],
+    "workId": "herman-witsius-economy-of-the-covenants"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "herman-witsius",
+    "citation": null,
+    "explanation": "explicit citation of Rom 10:5 and 10:11, forms of the two covenants element",
+    "historicalContext": "AD 1677",
+    "id": "herman-witsius-rom-10-4-13-044",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-herman-witsius); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL. Quote-null sustained per packet; summary only.",
+    "passageId": "rom-10-4-13",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Covenant economy / works-grace scheme element (V9/V10), labelled later formulation, paired with Bullinger's one-covenant and Cocceius's periodisation without referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-herman-witsius-rom-10-4-13-044-001"
+    ],
+    "workId": "herman-witsius-economy-of-the-covenants"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, Sermon 35, The Law Established through Faith, Discourse I, sec. 3, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1872 edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xxxv.html",
+    "explanation": "distinctive treatment of Rom 3:31 with Rom 3:20-28, law-established element",
+    "historicalContext": "AD 1750",
+    "id": "john-wesley-rom-3-19-31-047",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry law-covenants-fathers-john-wesley); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-3-19-31",
+    "quotation": {
+      "edition": "John Wesley, Sermon 35, The Law Established through Faith, Discourse I, sec. 3, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London, 1872 edition; public domain); https://ccel.org/ccel/wesley/sermons.v.xxxv.html",
+      "language": "English",
+      "location": "Sermon 35, sec. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "It was the moral law only, of which he might truly say, We do not make void, but establish this through faith",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Moral-law-established, ceremonial-law-abolished element (V9), labelled later formulation; the moral/ceremonial sorting is a named scheme, paired with readings refusing it.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-rom-3-19-31-047-001"
+    ],
+    "workId": "john-wesley-the-law-established-through-faith"
+  }
+]

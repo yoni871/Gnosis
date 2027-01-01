@@ -1,0 +1,7 @@
+# Pelagian Controversy, Carthage, and Orange (411-529) - Fallenness, Grace, and Human Ability
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Pelagius and Caelestius, in their own surviving words, defended created human ability, responsibility for one's own sins, and grace as teaching, example, and forgiveness; Augustine answered that humanity is fallen in Adam, that the will is bound apart from grace, and that even infants need regeneration. Carthage in 418 condemned Pelagian propositions and Orange in 529 confessed grace preceding and enabling every good act while rejecting predestination to evil, a settlement received differently in Western and Eastern traditions, whose own accounts of ancestral sin, synergy, and grace are stated in their own terms. The node records fallenness and ability as contested, and settles no transmission mechanism. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.
+
+Citation: Pelagian and Augustinian writings and the canons of Carthage (418) and Orange (529) cited by locus only; PD quote candidate downgraded to paraphrase, no canon wording displayed.

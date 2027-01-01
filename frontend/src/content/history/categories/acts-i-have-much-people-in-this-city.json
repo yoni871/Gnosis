@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, speeches, and the Gallio anchor are unsettled. The text names no author in these chapters and no first-person-plural narration appears here. Wikipedia's article reports Luke-Acts as a two-volume work by one unnamed author, tradition identifying Luke the physician and Paul's companion, critical opinion evenly divided on that identification, most scholars still regarding the author as a companion of Paul beside others noting tensions with the Pauline epistles, and the book usually dated 80–90, most scholars dating 70–90 on use of Mark, looking back on Jerusalem's destruction, and no awareness of Paul's letters, beside arguments against a late date from silence about Rome's burning, persecution, and the destruction, the abrupt ending, and early reception. It outlines the trial before Gallio at about 51–52 and the Ephesus riot, and treats Acts as historiography with a theological agenda, Roman officials clearing the missionaries. Barnes, by contrast, reads Paul's arrival at Corinth in 52 or 53 and Gallio made proconsul in 53, and Henry's concise exposition treats the vision, the hearing before Gallio, and the Ephesian tumult as straightforward narrative. Whether Gallio fixes the chronology at 51–52 or 53, and whether the speeches and vision are summary, reconstruction, or free composition, are not settled and no date is assigned.",
+      "evidence": "The positions are paraphrased from the Wikipedia article's account, Albert Barnes's comments and Matthew Henry's comments where each is named.",
+      "id": "clm-acts-10-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Paul departed from Athens and came to Corinth, found Aquila, born in Pontus, lately come from Italy with his wife Priscilla because Claudius had commanded all Jews to depart from Rome, and abode and wrought with them, for by their occupation they were tentmakers: \"After these things Paul departed from Athens, and came to Corinth;\" \"And found a certain Jew named Aquila, born in Pontus, lately come from Italy, with his wife Priscilla; (because that Claudius had commanded all Jews to depart from Rome:) and came unto them.\" \"And because he was of the same craft, he abode with them, and wrought: for by their occupation they were tentmakers.\" Tentmakers probably means makers of tents of skin or cloth rather than tapestry weavers, and the Claudius command probably lies behind a recent arrival from Italy rather than a dated expulsion year: Barnes glosses the craft so, notes the command's timing in Claudius's reign is not certainly known and Suetonius's Chrestus may or may not be Christ, and takes Paul's manual work as honest maintenance; Ellicott notes the wife's name given priority in the couple's later mentions; Henry takes Paul working at his calling though entitled to support, an honest trade not to be despised. The date and scope of Claudius's command and the exact sense of tentmaking remain debated.",
+      "evidence": "The King James text of Acts 18:1–3. Albert Barnes's comments, Charles John Ellicott's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Paul reasoned in the synagogue every sabbath and persuaded Jews and Greeks; when Silas and Timotheus came from Macedonia he was pressed in the spirit and testified that Jesus was Christ; when they opposed themselves and blasphemed he shook his raiment and said, your blood be upon your own heads, I am clean, from henceforth I will go unto the Gentiles: \"And he reasoned in the synagogue every sabbath, and persuaded the Jews and the Greeks.\" \"And when Silas and Timotheus were come from Macedonia, Paul was pressed in the spirit, and testified to the Jews that Jesus was Christ.\" \"And when they opposed themselves, and blasphemed, he shook his raiment, and said unto them, Your blood be upon your own heads; I am clean: from henceforth I will go unto the Gentiles.\" Your blood probably names guilt for rejection resting on the hearers and I am clean discharge of the watchman's duty: Barnes glosses pressed as urged by unusual impulse, shaking raiment as shaking off guilt, and clean as duty done after a fair offer rejected; Henry reads most of the Jews persisting in contradicting and blaspheming, Paul leaving them without giving over his work. Whether pressed in the spirit describes inward constraint, the coming of Silas and Timotheus, or both remains debated.",
+      "evidence": "The King James text of Acts 18:4–6. Albert Barnes's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Acts presents the scene as follows: Paul departed thence and entered into Justus's house, one that worshipped God, whose house joined hard to the synagogue; and Crispus, the chief ruler of the synagogue, believed on the Lord with all his house, and many of the Corinthians hearing believed and were baptized: \"And he departed thence, and entered into a certain man's house, named Justus, one that worshipped God, whose house joined hard to the synagogue.\" \"And Crispus, the chief ruler of the synagogue, believed on the Lord with all his house; and many of the Corinthians hearing believed, and were baptized.\"",
+      "evidence": "The King James text of Acts 18:7–8.",
+      "id": "clm-acts-10-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Then spake the Lord to Paul in the night by a vision, be not afraid, but speak, and hold not thy peace, for I am with thee, and no man shall set on thee to hurt thee, for I have much people in this city; and he continued there a year and six months, teaching the word of God among them: \"Then spake the Lord to Paul in the night by a vision, Be not afraid, but speak, and hold not thy peace:\" \"For I am with thee, and no man shall set on thee to hurt thee: for I have much people in this city.\" \"And he continued there a year and six months, teaching the word of God among them.\" Barnes, Henry, and Wikipedia differ over what much people claims and how the vision functions: Barnes takes much people as many God purposed to save and gather, not the moral mass of Corinth already his, given to remove fear of the rich and learned, and the long stay as placing a church from corrupt materials on a firm foundation; Henry takes the Lord knowing those that are his and those that shall be his, not despairing of wicked Corinth where Christ had much people, a numerous church growing up; Wikipedia, by contrast, reads Acts as historiography with a theological agenda, the Spirit driving the spread and Roman protection framing the mission, without settling the vision as transcript or composition. The vision's status and the phrase's force are not settled.",
+      "evidence": "The King James text of Acts 18:9–11. The Wikipedia article's account, Albert Barnes's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When Gallio was the deputy of Achaia, the Jews made insurrection with one accord against Paul and brought him to the judgment seat, saying, this fellow persuadeth men to worship God contrary to the law; and when Paul was now about to open his mouth, Gallio said, if it were a matter of wrong or wicked lewdness, reason would that I should bear with you: \"And when Gallio was the deputy of Achaia, the Jews made insurrection with one accord against Paul, and brought him to the judgment seat,\" \"Saying, This fellow persuadeth men to worship God contrary to the law.\" \"And when Paul was now about to open his mouth, Gallio said unto the Jews, If it were a matter of wrong or wicked lewdness, O ye Jews, reason would that I should bear with you:\" Wikipedia and Barnes place the Gallio hearing in different years: Wikipedia outlines the trial before Gallio at about 51–52, a fixed point for Paul's chronology; Barnes instead makes Gallio, Seneca's brother, proconsul of Achaia in 53, Paul arriving at Corinth in 52 or 53, deputy meaning proconsul, and contrary to the law as contrary to Roman and Jewish law alike, a charge of unlawful worship; Henry takes Paul about to show he did not teach contrary to law, the judge refusing a complaint outside his office. The year and the charge's legal shape are not settled.",
+      "evidence": "The King James text of Acts 18:12–14. The Wikipedia article's account, Albert Barnes's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] But if it be a question of words and names, and of your law, look ye to it, for I will be no judge of such matters; and he drave them from the judgment seat; then all the Greeks took Sosthenes, the chief ruler of the synagogue, and beat him before the judgment seat, and Gallio cared for none of those things: \"But if it be a question of words and names, and of your law, look ye to it; for I will be no judge of such matters.\" \"And he drave them from the judgment seat.\" \"Then all the Greeks took Sosthenes, the chief ruler of the synagogue, and beat him before the judgment seat. And Gallio cared for none of those things.\" How Gallio's refusal and indifference are to be read is unsettled: Barnes defends Gallio as mild, amiable, and upright, not indifferent to religion, refusing only theological questions outside his office and not rescuing Sosthenes from public indignation, and notes some manuscripts read Jews for Greeks and Sosthenes probably later a convert; Henry takes it right to leave the Jews to themselves in religion yet wrong to let them persecute another, Gallio boasting ignorance of scripture and his indifference carried too far if unconcerned for abuses of good men; Wikipedia reads such scenes as Roman officials arbitrating Jewish disputes and clearing missionaries of violating Roman law. Gallio's character, the beating's agents, and the scene's function are not settled.",
+      "evidence": "The King James text of Acts 18:15–17. The Wikipedia article's account, Albert Barnes's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Paul tarried there yet a good while, took leave of the brethren, and sailed into Syria with Priscilla and Aquila, having shorn his head in Cenchrea, for he had a vow; he came to Ephesus and left them there, entered the synagogue and reasoned with the Jews, consented not to tarry longer, but bade them farewell, saying, I must by all means keep this feast that cometh in Jerusalem, but I will return again unto you, if God will, and sailed from Ephesus: \"And Paul after this tarried there yet a good while, and then took his leave of the brethren, and sailed thence into Syria, and with him Priscilla and Aquila; having shorn his head in Cenchrea: for he had a vow.\" \"And he came to Ephesus, and left them there: but he himself entered into the synagogue, and reasoned with the Jews.\" \"When they desired him to tarry longer time with them, he consented not;\" \"But bade them farewell, saying, I must by all means keep this feast that cometh in Jerusalem: but I will return again unto you, if God will. And he sailed from Ephesus.\" Whose vow, what vow, and which feast are unsettled: Barnes takes the shorn head as Paul's though the Greek construction does not certainly determine it, a Nazarite vow cut off at Cenchrea and perfected at Jerusalem, made perhaps from gratitude or to convince Jews he did not despise the law, and the feast probably Passover; Ellicott takes a temporary Nazarite vow, shorn as cropping lawful during the vow with hair to be burnt at the temple explaining eagerness for the feast, probably Pentecost, and the wife's name priority noted; Henry takes labour continued while not in vain and promises made with submission, if God will. Vow, feast, and motive are not settled.",
+      "evidence": "The King James text of Acts 18:18–21. Albert Barnes's comments, Charles John Ellicott's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Acts presents the scene as follows: when Paul had landed at Caesarea, and gone up, and saluted the church, he went down to Antioch; and after he had spent some time there, he departed, and went over all the country of Galatia and Phrygia in order, strengthening all the disciples: \"And when he had landed at Caesarea, and gone up, and saluted the church, he went down to Antioch.\" \"And after he had spent some time there, he departed, and went over all the country of Galatia and Phrygia in order, strengthening all the disciples.\"",
+      "evidence": "The King James text of Acts 18:22–23.",
+      "id": "clm-acts-10-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A certain Jew named Apollos, born at Alexandria, an eloquent man and mighty in the scriptures, came to Ephesus; instructed in the way of the Lord, fervent in the spirit, he spake and taught diligently the things of the Lord, knowing only the baptism of John; he began to speak boldly in the synagogue, and Aquila and Priscilla took him unto them and expounded unto him the way of God more perfectly: \"And a certain Jew named Apollos, born at Alexandria, an eloquent man, and mighty in the scriptures, came to Ephesus.\" \"This man was instructed in the way of the Lord; and being fervent in the spirit, he spake and taught diligently the things of the Lord, knowing only the baptism of John.\" \"And he began to speak boldly in the synagogue: whom when Aquila and Priscilla had heard, they took him unto them, and expounded unto him the way of God more perfectly.\" What Apollos knew and lacked is unsettled: Barnes takes correct views of a coming humble suffering Messiah from the Old Testament, having heard of John and probably baptized with reference to him to come, but not yet that Jesus was Messiah, whether he had heard John himself undecidable; Ellicott takes his standpoint exactly corresponding to the Ephesian disciples of the next chapter, reasonably thought converted by his preaching; Henry takes Apollos teaching as far as John's ministry would carry him and no further, perhaps having heard of Christ's death and resurrection without the mystery of them, fervent and zealous. His knowledge, baptism, and relation to the Ephesian disciples are not settled.",
+      "evidence": "The King James text of Acts 18:24–26. Albert Barnes's comments, Charles John Ellicott's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When Apollos was disposed to pass into Achaia, the brethren wrote, exhorting the disciples to receive him, who, when he was come, helped them much which had believed through grace, for he mightily convinced the Jews, and that publickly, shewing by the scriptures that Jesus was Christ: \"And when he was disposed to pass into Achaia, the brethren wrote, exhorting the disciples to receive him: who, when he was come, helped them much which had believed through grace:\" \"For he mightily convinced the Jews, and that publickly, shewing by the scriptures that Jesus was Christ.\" Helped probably names strengthening believers and aiding controversy, and convinced probably silencing opposition by argument: Barnes glosses both so, through grace referring either to Apollos enabled or believers led by grace; Henry takes a minister's business as preaching Christ and proving and defending truth with meekness and power.",
+      "evidence": "The King James text of Acts 18:27–28. Albert Barnes's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] While Apollos was at Corinth, Paul having passed through the upper coasts came to Ephesus and found certain disciples, and said, have ye received the Holy Ghost since ye believed; they said, we have not so much as heard whether there be any Holy Ghost; unto what then were ye baptized, unto John's baptism; John verily baptized with the baptism of repentance, saying they should believe on him which should come after him, that is, on Christ Jesus; when they heard this they were baptized in the name of the Lord Jesus, and when Paul had laid his hands upon them the Holy Ghost came on them, and they spake with tongues and prophesied, and all the men were about twelve: \"And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper coasts came to Ephesus: and finding certain disciples,\" \"He said unto them, Have ye received the Holy Ghost since ye believed? And they said unto him, We have not so much as heard whether there be any Holy Ghost.\" \"And he said unto them, Unto what then were ye baptized? And they said, Unto John's baptism.\" \"Then said Paul, John verily baptized with the baptism of repentance, saying unto the people, that they should believe on him which should come after him, that is, on Christ Jesus.\" \"When they heard this, they were baptized in the name of the Lord Jesus.\" \"And when Paul had laid his hands upon them, the Holy Ghost came on them; and they spake with tongues, and prophesied.\" \"And all the men were about twelve.\" Who these disciples were and what their rebaptism implies is unsettled: Ellicott takes the question as did ye receive the Holy Ghost when ye believed, imperfect instruction and experience, practically disciples of the Baptist believing Jesus as Christ, Jewish not Gentile disciples, John's baptism provisional and preparatory, tongues and prophesying continuous; Henry takes Paul instructing disciples of John at Ephesus, who thankfully accept that John pointed to Christ Jesus and are baptized in his name; Wikipedia takes the Holy Spirit as driving force, conferring power and confirming the message for all, without settling this group's prior status. Their identity and the rite's necessity are not settled.",
+      "evidence": "The King James text of Acts 19:1–7. The Wikipedia article's account, Charles John Ellicott's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Paul went into the synagogue and spake boldly for three months, disputing and persuading the things concerning the kingdom of God; when divers were hardened and believed not, but spake evil of that way before the multitude, he departed and separated the disciples, disputing daily in the school of one Tyrannus, and this continued two years, so that all they which dwelt in Asia heard the word of the Lord Jesus, both Jews and Greeks: \"And he went into the synagogue, and spake boldly for the space of three months, disputing and persuading the things concerning the kingdom of God.\" \"But when divers were hardened, and believed not, but spake evil of that way before the multitude, he departed from them, and separated the disciples, disputing daily in the school of one Tyrannus.\" \"And this continued by the space of two years; so that all they which dwelt in Asia heard the word of the Lord Jesus, both Jews and Greeks.\" School probably names a hired lecture place and that way the Christian movement as a path: Ellicott notes nothing more known with certainty of Tyrannus, hypotheses connecting him with physicians, Rome's expulsion, or Aquila and Priscilla fitting but unproved; Henry takes separation from hardened unbelief as the reason for withdrawing to teach elsewhere. Who Tyrannus was and on what terms his school was used remain debated.",
+      "evidence": "The King James text of Acts 19:8–10. Charles John Ellicott's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] God wrought special miracles by the hands of Paul, so that from his body were brought unto the sick handkerchiefs or aprons, and the diseases departed from them, and the evil spirits went out of them: \"And God wrought special miracles by the hands of Paul:\" \"So that from his body were brought unto the sick handkerchiefs or aprons, and the diseases departed from them, and the evil spirits went out of them.\" How these special miracles are to be read is unsettled: Ellicott glosses handkerchiefs and aprons as Latin loanwords, sweat-cloths and artisans' short aprons, the working clothes of the tentmaker carried to the sick; Henry takes God confirming the teaching by works, and true faith resisting the devil rather than Christ's name used as a spell or charm in what follows; Wikipedia reads Acts' Spirit as conferring power and the work as historiography with theological agenda, historicity judged by Hellenistic standards beside devotional readings. Mechanism and historicity are not settled.",
+      "evidence": "The King James text of Acts 19:11–12. The Wikipedia article's account, Charles John Ellicott's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Certain vagabond Jews, exorcists, took upon them to call over them which had evil spirits the name of the LORD Jesus, saying, we adjure you by Jesus whom Paul preacheth; there were seven sons of one Sceva, a Jew and chief of the priests, which did so; the evil spirit answered, Jesus I know, and Paul I know, but who are ye; and the man leaped on them, overcame them, and prevailed, so they fled out of that house naked and wounded: \"Then certain of the vagabond Jews, exorcists, took upon them to call over them which had evil spirits the name of the LORD Jesus, saying, We adjure you by Jesus whom Paul preacheth.\" \"And there were seven sons of one Sceva, a Jew, and chief of the priests, which did so.\" \"And the evil spirit answered and said, Jesus I know, and Paul I know; but who are ye?\" \"And the man in whom the evil spirit was leaped on them, and overcame them, and prevailed against them, so that they fled out of that house naked and wounded.\" Adjure probably names using the name as a formula of command: Henry glosses exorcists as common, especially among Jews, resisting by faith fleeing the devil but using Christ's name as spell or charm prevailing against the user.",
+      "evidence": "The King James text of Acts 19:13–16. Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "This was known to all Jews and Greeks dwelling at Ephesus, fear fell on them all, and the name of the Lord Jesus was magnified; many that believed came, confessed, and shewed their deeds; many which used curious arts brought their books together and burned them before all men, counting the price fifty thousand pieces of silver; so mightily grew the word of God and prevailed: \"And this was known to all the Jews and Greeks also dwelling at Ephesus; and fear fell on them all, and the name of the Lord Jesus was magnified.\" \"And many that believed came, and confessed, and shewed their deeds.\" \"Many of them also which used curious arts brought their books together, and burned them before all men: and they counted the price of them, and found it fifty thousand pieces of silver.\" \"So mightily grew the word of God and prevailed.\" Curious arts probably names magical practices and the counted price a public renunciation of valuable books: Henry takes free confession where true sorrow is, converts burning lewd and wicked books rather than trafficking for gain, every hindering pursuit given up; Wikipedia notes the book's title word for deeds appears only here, of followers' confessed deeds, not the apostles.",
+      "evidence": "The King James text of Acts 19:17–20. The Wikipedia article's account and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Acts presents the scene as follows: after these things Paul purposed in the spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying, after I have been there, I must also see Rome; so he sent into Macedonia Timotheus and Erastus, but he himself stayed in Asia for a season: \"After these things were ended, Paul purposed in the spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying, After I have been there, I must also see Rome.\" \"So he sent into Macedonia two of them that ministered unto him, Timotheus and Erastus; but he himself stayed in Asia for a season.\"",
+      "evidence": "The King James text of Acts 19:21–22.",
+      "id": "clm-acts-10-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The same time there arose no small stir about that way, for Demetrius, a silversmith which made silver shrines for Diana, brought no small gain unto the craftsmen, whom he called together and said, sirs, ye know that by this craft we have our wealth; ye see and hear that not alone at Ephesus, but almost throughout all Asia, Paul hath persuaded and turned away much people, saying they be no gods which are made with hands, so that not only this craft is in danger to be set at nought, but the temple of the great goddess Diana should be despised and her magnificence destroyed, whom all Asia and the world worshippeth: \"And the same time there arose no small stir about that way.\" \"For a certain man named Demetrius, a silversmith, which made silver shrines for Diana, brought no small gain unto the craftsmen;\" \"Whom he called together with the workmen of like occupation, and said, Sirs, ye know that by this craft we have our wealth.\" \"Moreover ye see and hear, that not alone at Ephesus, but almost throughout all Asia, this Paul hath persuaded and turned away much people, saying that they be no gods, which are made with hands:\" \"So that not only this our craft is in danger to be set at nought; but also that the temple of the great goddess Diana should be despised, and her magnificence should be destroyed, whom all Asia and the world worshippeth.\" Silver shrines probably names small portable temples representing Diana's temple, perhaps containing her image, and the speech probably joins livelihood first to worship second: Barnes glosses shrines and craft so, the charge's grounds as business destroyed and worship ceasing; Henry takes visitors buying little silver shrines to carry home, craftsmen advantaging themselves of superstition, jealous for wealth and setting themselves against the gospel. How far Demetrius's speech joins livelihood to worship, and which motive came first, remain debated.",
+      "evidence": "The King James text of Acts 19:23–27. Albert Barnes's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Acts presents the scene as follows: when they heard these sayings they were full of wrath and cried, great is Diana of the Ephesians; the whole city was filled with confusion, and having caught Gaius and Aristarchus, men of Macedonia, Paul's companions, they rushed with one accord into the theatre; Paul would have entered, the disciples suffered him not, and certain chief of Asia, his friends, desired him not to adventure himself into the theatre: \"And when they heard these sayings, they were full of wrath, and cried out, saying, Great is Diana of the Ephesians.\" \"And the whole city was filled with confusion: and having caught Gaius and Aristarchus, men of Macedonia, Paul's companions in travel, they rushed with one accord into the theatre.\" \"And when Paul would have entered in unto the people, the disciples suffered him not.\" \"And certain of the chief of Asia, which were his friends, sent unto him, desiring him that he would not adventure himself into the theatre.\"",
+      "evidence": "The King James text of Acts 19:28–31.",
+      "id": "clm-acts-10-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Some cried one thing and some another, the assembly was confused, and the more part knew not wherefore they were come together; they drew Alexander out of the multitude, the Jews putting him forward, and Alexander beckoned with the hand and would have made his defence; when they knew he was a Jew, all with one voice about two hours cried, great is Diana of the Ephesians: \"Some therefore cried one thing, and some another: for the assembly was confused; and the more part knew not wherefore they were come together.\" \"And they drew Alexander out of the multitude, the Jews putting him forward. And Alexander beckoned with the hand, and would have made his defence unto the people.\" \"But when they knew that he was a Jew, all with one voice about the space of two hours cried out, Great is Diana of the Ephesians.\" Alexander's defence probably aimed to separate Jews from Paul's companions before the crowd: Henry takes the Jews coming forward in the tumult and providence overruling to keep public peace; Wikipedia outlines the Ephesus riot among Paul's missions and Roman protection against Gentile rioters. What Alexander intended to say and who put him forward remain debated.",
+      "evidence": "The King James text of Acts 19:32–34. The Wikipedia article's account and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-020"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The townclerk appeased the people, saying, ye men of Ephesus, what man knoweth not that the city is a worshipper of the great goddess Diana, and of the image which fell down from Jupiter; seeing these things cannot be spoken against, ye ought to be quiet and do nothing rashly, for ye have brought hither these men, neither robbers of churches nor blasphemers of your goddess: \"And when the townclerk had appeased the people, he said, Ye men of Ephesus, what man is there that knoweth not how that the city of the Ephesians is a worshipper of the great goddess Diana, and of the image which fell down from Jupiter?\" \"Seeing then that these things cannot be spoken against, ye ought to be quiet, and to do nothing rashly.\" \"For ye have brought hither these men, which are neither robbers of churches, nor yet blasphemers of your goddess.\" Image fallen from Jupiter probably names a heaven-sent sacred object grounding Ephesus's custodianship, and robbers of churches temple-robbers: Barnes glosses quiet as appeased, rashly as heated inconsideration, no danger to established worship from a few Jews; Henry takes party zeal and disappointed covetousness answering arguments by wealth. What the image fallen from Jupiter was and how the townclerk's custodianship claim functioned remain debated.",
+      "evidence": "The King James text of Acts 19:35–37. Albert Barnes's comments and Matthew Henry's comments on this passage are paraphrased where each is named.",
+      "id": "clm-acts-10-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Acts presents the scene as follows: wherefore if Demetrius and the craftsmen have a matter against any man, the law is open and there are deputies, let them implead one another; if ye enquire concerning other matters, it shall be determined in a lawful assembly, for we are in danger to be called in question for this day's uproar; and when he had thus spoken, he dismissed the assembly: \"Wherefore if Demetrius, and the craftsmen which are with him, have a matter against any man, the law is open, and there are deputies: let them implead one another.\" \"But if ye enquire any thing concerning other matters, it shall be determined in a lawful assembly.\" \"For we are in danger to be called in question for this day's uproar, there being no cause whereby we may give an account of this concourse.\" \"And when he had thus spoken, he dismissed the assembly.\"",
+      "evidence": "The King James text of Acts 19:38–41.",
+      "id": "clm-acts-10-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 3,
+      "id": "conn-acts-10-001",
+      "note": "Targets Romans 16:3 (\"Greet Priscilla and Aquila my helpers in Christ Jesus:\"). Greet Priscilla and Aquila, helpers in Christ, beside household tentmakers in Acts 18:2–3. Limits: greeting only; order of names and helper role do not date Corinth arrival or prove conversion timing.",
+      "startChapter": 16,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 14,
+      "id": "conn-acts-10-002",
+      "note": "Targets 1 Corinthians 1:14 (\"I thank God that I baptized none of you, but Crispus and Gaius;\"). Paul baptized Crispus and Gaius, beside Crispus believing with house in Acts 18:8. Limits: letter names baptism by Paul; Acts names believing and baptized many without naming baptizer.",
+      "startChapter": 1,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "debated",
+      "endChapter": 3,
+      "endVerse": 18,
+      "id": "conn-acts-10-003",
+      "note": "Targets Ezekiel 3:18 (\"When I say unto the wicked, Thou shalt surely die; and thou givest him not warning, nor speakest to warn the wicked from his wicked way, to save his life; the same wicked man shall die in his iniquity; but his blood will I require at thine hand.\"). Blood required at watchman's hand for unwarned wicked, beside your blood be upon your own heads, I am clean in Acts 18:6. Limits: prophet's warning office not imported whole; application to synagogue rejection debated.",
+      "startChapter": 3,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "debated",
+      "endChapter": 6,
+      "endVerse": 5,
+      "id": "conn-acts-10-004",
+      "note": "Targets Numbers 6:5 (\"All the days of the vow of his separation there shall no razor come upon his head: until the days be fulfilled, in the which he separateth himself unto the LORD, he shall be holy, and shall let the locks of the hair of his head grow.\"). No razor during vow separation, hair growing holy, beside shorn head and vow in Acts 18:18. Limits: background for Nazarite hair only; whose vow, kind, and completion debated.",
+      "startChapter": 6,
+      "startVerse": 5,
+      "type": "background"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 6,
+      "id": "conn-acts-10-005",
+      "note": "Targets 1 Corinthians 3:6 (\"I have planted, Apollos watered; but God gave the increase.\"). Paul planted, Apollos watered, God gave increase, beside Apollos helping believers in Acts 18:27–28. Limits: Corinthian party context not imported; sequence of planting and watering not dated here.",
+      "startChapter": 3,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Mark",
+      "bookId": "mark",
+      "confidence": "debated",
+      "endChapter": 1,
+      "endVerse": 8,
+      "id": "conn-acts-10-006",
+      "note": "Targets Mark 1:8 (\"I indeed have baptized you with water: but he shall baptize you with the Holy Ghost.\"). John baptized water, he shall baptize Holy Ghost, beside knowing only John's baptism and Ephesian disciples in Acts 18:25 and 19:2–6. Limits: saying's original setting not settled; rebaptism necessity debated.",
+      "startChapter": 1,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 9,
+      "id": "conn-acts-10-007",
+      "note": "Targets 1 Corinthians 16:9 (\"For a great door and effectual is opened unto me, and there are many adversaries.\"). Great door opened at Ephesus, many adversaries, beside two years disputing and riot in Acts 19:8–10, 23–41. Limits: door metaphor and adversaries unnamed; letter timing beside riot not settled.",
+      "startChapter": 16,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 115,
+      "endVerse": 4,
+      "id": "conn-acts-10-008",
+      "note": "Targets Psalms 115:4 (\"Their idols are silver and gold, the work of men's hands.\"). Idols silver and gold, work of men's hands, beside no gods made with hands in Demetrius speech Acts 19:26. Limits: psalm idol polemic not quoted in Acts; whether speech echoes it debated.",
+      "startChapter": 115,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 44,
+      "endVerse": 9,
+      "id": "conn-acts-10-009",
+      "note": "Targets Isaiah 44:9 (\"They that make a graven image are all of them vanity; and their delectable things shall not profit; and they are their own witnesses; they see not, nor know; that they may be ashamed.\"). Graven image makers vanity, delectable things unprofitable, beside silver shrines craft danger Acts 19:24–27. Limits: Isaiah image-making context not imported whole; Ephesian shrine economics distinct.",
+      "startChapter": 44,
+      "startVerse": 9,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 19,
+      "id": "conn-acts-10-010",
+      "note": "Targets 1 Corinthians 16:19 (\"The churches of Asia salute you. Aquila and Priscilla salute you much in the Lord, with the church that is in their house.\"). Aquila and Priscilla salute with church in house, beside couple expounding to Apollos Acts 18:26. Limits: house church location in letter's Asian setting not pinned to Ephesus episode date.",
+      "startChapter": 16,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 46,
+      "id": "conn-acts-10-011",
+      "note": "Targets Acts 13:46 (\"Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.\"). We turn to Gentiles after word put away, beside from henceforth I will go unto Gentiles Acts 18:6. Limits: parallel turning pattern only; Pisidian Antioch and Corinth audiences differ, repetition function debated.",
+      "startChapter": 13,
+      "startVerse": 46,
+      "type": "direct-account"
+    }
+  ],
+  "date": {
+    "label": "Undated Acts 18:1–19:41",
+    "note": "The text names no author; traditional attribution to Luke the physician and Paul's companion is carried as reception, and dating, the speeches, the we-passages, and the ending are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "acts",
+  "fullRange": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 19,
+    "endVerse": 41,
+    "startChapter": 18,
+    "startVerse": 1
+  },
+  "id": "category-acts-i-have-much-people-in-this-city",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Acts",
+    "bookId": "acts",
+    "endChapter": 19,
+    "endVerse": 41,
+    "startChapter": 18,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Acts category 10 (narrativeOrder 367) built from the approved research after source registration. 22 claims ({'debated': 8, 'probable': 9, 'established': 5}), 11 connection objects from 11 connection rows (exact-target), coverage Acts 18:1–19:41. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (5) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-acts",
+    "source-ellicott-commentary-acts",
+    "source-henry-commentary-acts",
+    "source-king-james-version-acts",
+    "source-wikipedia-acts-of-the-apostles"
+  ],
+  "status": "published",
+  "title": "I Have Much People in This City",
+  "topics": []
+}

@@ -1,0 +1,184 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and unity are unsettled. The chapter names no author, king, or year; it addresses priests and community in Judah, Israel, and Jerusalem. Wikipedia's *Book of Malachi* article reports the author may or may not have been an eponymous figure named Malachi, the word meaning simply my messenger and not used as a personal name at the time, with the Septuagint rendering it his messenger; Talmud and Targum tradition identify Ezra, a view the article calls traditional for most Jews and some Christians, while other scholars take the name as an abbreviation of a longer messenger-of-Yah form, some consider Zechariah 9–14 and Malachi anonymous, and some argue the superscription is a late addition. On date, the article reports a Persian-period majority, oldest portions around 500 BCE, the governor term of 1:8 indicating composition after 538 BCE and the rebuilt temple after 515 BCE, most scholars placing it after Haggai and Zechariah close to Ezra and Nehemiah's coming in 445 BCE; Henry instead heads the chapter b.c. 400. On unity, the article reports most scholars holding the book underwent multiple stages of redaction with later Hellenistic modifications, and the majority considering it six distinct oracles or disputes, while Ellicott treats 2:17 as the start of a new section running into chapter 3 — so where this chapter's disputes begin and end within the book's growth is itself part of the question. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-malachi-02-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "And now, O ye priests, this commandment is for you: if ye will not hear and lay it to heart, to give glory unto my name, I will send a curse upon you and curse your blessings, yea, I have cursed them already, because ye do not lay it to heart; behold, I will corrupt your seed, spread dung upon your faces, even the dung of your solemn feasts, and one shall take you away with it: \"And now, O ye priests, this commandment is for you.\" \"If ye will not hear, and if ye will not lay it to heart, to give glory unto my name, saith the LORD of hosts, I will even send a curse upon you, and I will curse your blessings: yea, I have cursed them already, because ye do not lay it to heart.\" \"Behold, I will corrupt your seed, and spread dung upon your faces, even the dung of your solemn feasts; and one shall take you away with it.\" The seed is probably the crop seed, rebuked so it does not grow, its failure hitting priests who lived from tithes: Barnes, Ellicott, and Henry all read it so, Henry adding a possible second sense of the seed of the word preached, and Mechon Mamre's English gives the verb a sense of rebuking rather than corrupting, and the dung as that of sacrifices.",
+      "evidence": "Stored KJV text, read in full; Hebrew wording checked in Mechon Mamre's Malachi 2; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-malachi-02-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Ye shall know I have sent this commandment, that my covenant might be with Levi: my covenant was with him of life and peace, given for the fear wherewith he feared me, and he was afraid before my name: \"And ye shall know that I have sent this commandment unto you, that my covenant might be with Levi, saith the LORD of hosts.\" \"My covenant was with him of life and peace; and I gave them to him for the fear wherewith he feared me, and was afraid before my name.\" Who Levi denotes and what the decree does to the covenant are unsettled in the readings. Barnes takes the covenant as not with Levi himself but with Aaron his representative, and in him his succeeding race, the punishment of the present priests sparing later ones if they repent. Ellicott takes Levi throughout as the tribe, especially the priests as sons of Aaron, and the decree as a new covenant compelled against the house of Levi instead of the old one. Henry layers it: made with the whole tribe when set apart, with Aaron at his taking to the priest's office, and with Phinehas and his family on a particular occasion, the present commandment sent for its re-establishing so it might not be cut off. The fear clause likewise divides: gift held with awe, motive for fear, or each party's part performed, as Barnes, Ellicott, and Henry variously render it. Neither the referent nor the decree's effect is settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-malachi-02-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The law of truth was in his mouth, iniquity was not found in his lips, he walked with me in peace and equity and turned many away from iniquity; for the priest's lips should keep knowledge, they should seek the law at his mouth, for he is the messenger of the LORD of hosts: \"The law of truth was in his mouth, and iniquity was not found in his lips: he walked with me in peace and equity, and did turn many away from iniquity.\" \"For the priest's lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the LORD of hosts.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-malachi-02-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "But ye are departed out of the way, ye have caused many to stumble at the law, ye have corrupted the covenant of Levi; therefore have I made you contemptible and base before all the people, according as ye have not kept my ways, but have been partial in the law: \"But ye are departed out of the way; ye have caused many to stumble at the law; ye have corrupted the covenant of Levi, saith the LORD of hosts.\" \"Therefore have I also made you contemptible and base before all the people, according as ye have not kept my ways, but have been partial in the law.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-malachi-02-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Have we not all one father, hath not one God created us, why do we deal treacherously every man against his brother, by profaning the covenant of our fathers: \"Have we not all one father? hath not one God created us? why do we deal treacherously every man against his brother, by profaning the covenant of our fathers?\" Who the one father is divides the readings. Ellicott takes him expressly as not Adam, Abraham, or Jacob, as various commentators have held, but God himself, spiritual Father of the nation; Barnes likewise, the one Father manifestly Almighty God, who created them as his people. Henry, while granting God as common Father of all mankind, takes the reference here as seemingly to the Jewish nation — one father Abraham, or Jacob, in whom they prided themselves — with one God created us meaning formed into a distinct people. The referent is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-malachi-02-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Judah hath dealt treacherously, an abomination is committed in Israel and in Jerusalem, for Judah hath profaned the holiness of the LORD which he loved and married the daughter of a strange god; the LORD will cut off the man that doeth this, the master and the scholar, out of the tabernacles of Jacob, and him that offereth an offering unto the LORD of hosts: \"Judah hath dealt treacherously, and an abomination is committed in Israel and in Jerusalem; for Judah hath profaned the holiness of the LORD which he loved, and hath married the daughter of a strange god.\" \"The LORD will cut off the man that doeth this, the master and the scholar, out of the tabernacles of Jacob, and him that offereth an offering unto the LORD of hosts.\" The master-and-scholar phrase is probably an exhaustive pairing for everyone, watcher and answerer, rather than teachers and taught: Barnes and Ellicott both so read it, Ellicott calling the teacher reading philologically precarious, Henry noting the watcher-and-answerer sense in the margin while expounding master and scholar, and Mechon Mamre's English likewise gives a calling-and-answering sense.",
+      "evidence": "Stored KJV text, read in full; Hebrew wording checked in Mechon Mamre's Malachi 2; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-malachi-02-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "This have ye done again, covering the altar of the LORD with tears, weeping, and crying out, insomuch that he regardeth not the offering any more or receiveth it with good will at your hand; yet ye say, Wherefore? Because the LORD hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously, yet she is thy companion and the wife of thy covenant: \"And this have ye done again, covering the altar of the LORD with tears, with weeping, and with crying out, insomuch that he regardeth not the offering any more, or receiveth it with good will at your hand.\" \"Yet ye say, Wherefore? Because the LORD hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet is she thy companion, and the wife of thy covenant.\" The tears are probably the wronged wives' complaints brought to the altar, so that God regards their tears rather than the offerers' sacrifices, as Barnes, Ellicott, and Henry all read it; whether again means a second thing done or the same abuse repeated after an earlier reform is left as Ellicott leaves it.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-malachi-02-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Did not he make one, yet had he the residue of the spirit, and wherefore one, that he might seek a godly seed? Take heed to your spirit, let none deal treacherously against the wife of his youth; for the LORD, the God of Israel, saith he hateth putting away, for one covereth violence with his garment; take heed to your spirit, deal not treacherously: \"And did not he make one? Yet had he the residue of the spirit. And wherefore one? That he might seek a godly seed. Therefore take heed to your spirit, and let none deal treacherously against the wife of his youth.\" \"For the LORD, the God of Israel, saith that he hateth putting away: for one covereth violence with his garment, saith the LORD of hosts: therefore take heed to your spirit, that ye deal not treacherously.\" The wording of both verses is unsettled. Barnes and Henry read the one as Adam, made one with one Eve though God, having the residue of the spirit, could have made more, seeking a godly seed from the one union. Ellicott calls the two verses very difficult, construing the residue as a superiority of spirit no husband has that would justify divorcing at will, and reporting rival constructions — Abraham seeking the promised seed, and the nation made one people — as the only other admissible ones among many proposed. Mechon Mamre's English shifts the subject in both verses: in 2:15 no one with abundance of spirit has done this, the one seeking a seed given of God; in 2:16 the hatred of putting away is spoken in the first person and the garment-covering attaches to the man who does it. Wikipedia's article further reports the dispute aimed either at divorcing Jewish wives for foreign ones or the reverse, and a metaphorical reading of unfaithfulness to God. No construction is settled.",
+      "evidence": "Stored KJV text, read in full; Hebrew wording checked in Mechon Mamre's Malachi 2, paraphrase only; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-malachi-02-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Ye have wearied the LORD with your words; yet ye say, Wherein have we wearied him? When ye say, every one that doeth evil is good in the sight of the LORD and he delighteth in them, or, where is the God of judgment: \"Ye have wearied the LORD with your words. Yet ye say, Wherein have we wearied him? When ye say, Every one that doeth evil is good in the sight of the LORD, and he delighteth in them; or, Where is the God of judgment?\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-malachi-02-010"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 6,
+      "id": "conn-malachi-02-001",
+      "note": "Targets Deuteronomy 32:6 (\"Do ye thus requite the LORD, O foolish people and unwise? is not he thy father that hath bought thee? hath he not made thee, and established thee?\"). The LORD as father who made and established the people, beside the one father and one God who created us in Malachi 2:10. Limits: parallel fatherhood language only; Ellicott and Barnes cite the verse for God as the one father while Henry reads Malachi's father as Abraham or Jacob, and that question is not settled by the target.",
+      "startChapter": 32,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 13,
+      "id": "conn-malachi-02-002",
+      "note": "Targets Numbers 25:13 (\"And he shall have it, and his seed after him, even the covenant of an everlasting priesthood; because he was zealous for his God, and made an atonement for the children of Israel.\"). A covenant of priesthood granted for zeal, beside the covenant with Levi of life and peace in Malachi 2:4–5. Limits: background for one layer of the covenant readings only; the target names neither Levi nor life and peace, and whether Malachi's covenant is this grant, Aaron's, or the tribe's is debated and not settled here.",
+      "startChapter": 25,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 10,
+      "id": "conn-malachi-02-003",
+      "note": "Targets Deuteronomy 33:10 (\"They shall teach Jacob thy judgments, and Israel thy law: they shall put incense before thee, and whole burnt sacrifice upon thine altar.\"). Teaching Jacob and Israel the law, beside the priest's lips keeping knowledge and the law sought at his mouth in Malachi 2:6–7. Limits: shared teaching office only; the target also names altar service, which Malachi 2:6–7 does not, and no quotation is claimed.",
+      "startChapter": 33,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 23,
+      "id": "conn-malachi-02-004",
+      "note": "Targets Nehemiah 13:23 (\"In those days also saw I Jews that had married wives of Ashdod, of Ammon, and of Moab:\"). Jews married to foreign wives, beside Judah marrying the daughter of a strange god in Malachi 2:11. Limits: background for a comparable abuse only; Ellicott identifies Malachi's case with the Nehemiah 13 marriages rather than the earlier Ezra case, but the target names places Malachi does not, and the dating relation is debated and not settled here.",
+      "startChapter": 13,
+      "startVerse": 23,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 24,
+      "endVerse": 1,
+      "id": "conn-malachi-02-005",
+      "note": "Targets Deuteronomy 24:1 (\"When a man hath taken a wife, and married her, and it come to pass that she find no favour in his eyes, because he hath found some uncleanness in her: then let him write her a bill of divorcement, and give it in her hand, and send her out of his house.\"). The bill of divorcement procedure, beside the putting away hated in Malachi 2:16. Limits: legal background only; the target regulates a sending-out Malachi condemns as treachery against the wife of the covenant, how the two stand together is part of the debated wording, and no harmonisation is asserted.",
+      "startChapter": 24,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 43,
+      "endVerse": 24,
+      "id": "conn-malachi-02-006",
+      "note": "Targets Isaiah 43:24 (\"Thou hast bought me no sweet cane with money, neither hast thou filled me with the fat of thy sacrifices: but thou hast made me to serve with thy sins, thou hast wearied me with thine iniquities.\"). Wearied with iniquities, beside ye have wearied the LORD with your words in Malachi 2:17. Limits: parallel wearying language only; Isaiah names sins and withheld sacrifice where Malachi names words questioning God's judgment, and no quotation or dependence is claimed.",
+      "startChapter": 43,
+      "startVerse": 24,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Malachi 2:1–2:17)",
+    "note": "Authorship, the Persian-period date and Ezra–Nehemiah placement, and the unity of the book are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "malachi",
+  "fullRange": {
+    "book": "Malachi",
+    "bookId": "malachi",
+    "endChapter": 2,
+    "endVerse": 17,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "id": "category-malachi-have-we-not-all-one-father",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Malachi",
+    "bookId": "malachi",
+    "endChapter": 2,
+    "endVerse": 17,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Malachi category 02 (narrativeOrder 300) built from the approved research after source registration. 10 claims ({'debated': 4, 'probable': 3, 'established': 3}), 6 connection objects from 6 connection rows (exact-target), coverage Malachi 2:1–2:17. Sources list 5 appendix-cited verified registry entries at exact scope, including the Mechon Mamre Hebrew–English presentation. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-malachi",
+    "source-ellicott-commentary-malachi",
+    "source-henry-commentary-malachi",
+    "source-mechon-mamre-malachi-masoretic-text",
+    "source-wikipedia-book-of-malachi"
+  ],
+  "status": "published",
+  "title": "Have We Not All One Father",
+  "topics": []
+}

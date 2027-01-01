@@ -1,0 +1,1087 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "dan-12-1-4",
+      "isa-26-14-21",
+      "resurrection-ezek-37-1-14",
+      "mark-12-18-27",
+      "luke-20-27-40"
+    ],
+    "citation": "Second Temple sources (2 Maccabees, sectarian scrolls, Josephus on the parties) cited by locus only; described from their own traditions, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 70,
+      "note": "Packet date label: c. 200 BC-AD 70 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-resurrection-debate-c200bc-ad70",
+    "notes": "Background/dissent only per scope fence (Apocrypha/Second Temple: timeline and dissent only). Dedupe: distinct resurrection element vs Eschatology/Humanity Second Temple nodes; cross-referenced, never copied. sortYear -100 anchors the debate's floruit. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: Composite background node; traditions described from own sources, never as a foil; Upgrade only with one pinned, proofread, version-exact public-domain excerpt named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): dan-12-1-4, isa-26-14-21, resurrection-ezek-37-1-14, mark-12-18-27, luke-20-27-40.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sleepers in dust awake element beside Second Temple debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 12:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-12-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dead live and dwellers in dust awake element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 26:14-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-26-14-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dry bones and graves opened element, national restoration stated; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ezekiel 37:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-ezek-37-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Sadducees answered element as narrated; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Mark 12:18-27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mark-12-18-27"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: age to come and sons of resurrection element as narrated; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 20:27-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "luke-20-27-40"
+      }
+    ],
+    "primaryText": {
+      "citation": "Second Temple sources (2 Maccabees, sectarian scrolls, Josephus on the parties) cited by locus only; described from their own traditions, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "2 Maccabees, sectarian scrolls, and Josephus cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite background node; translations differ and none was pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Second Temple resurrection debate summarised in own words from the parties' own and reporting sources; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background and dissent only, never canonical passage records. Jewish groups in the Second Temple period disagreed in their own terms: Pharisaic and many sectarian sources affirmed that the dead, above all martyrs and the righteous, would be raised or vindicated, while Sadducean sources as reported by others denied resurrection and an afterlife of reward; Essene and other writings are reported variously and are not flattened into one position. Martyrdom hope, judgment of the wicked, and national restoration stand beside one another without being merged into a single system, and Jewish readings are recorded from Jewish sources, never as a foil. Paired positions stand with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Second Temple Resurrection Debate (c. 200 BC-AD 70) - Background and Dissent Only",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-second-temple-resurrection-debate-c200bc-ad70-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "luke-24-36-49",
+      "1-cor-15-12-20",
+      "resurrection-john-20-19-23",
+      "resurrection-john-20-24-29",
+      "resurrection-1-cor-15-35-44"
+    ],
+    "citation": "Ignatius, Justin, Irenaeus, and the writings they opposed cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 100,
+      "latest": 250,
+      "note": "Packet date label: c. 100-250 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "gnostic-docetic-denials-100-250",
+    "notes": "Dedupe: vs Christology docetism node (Christ's body there, resurrection of the flesh element here). sortYear 200 anchors the controversy floruit. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Reporting bias named: opposed positions often known through critics; Upgrade only with one pinned, proofread, version-exact public-domain excerpt, paired so one voice is never displayed alone Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): luke-24-36-49, 1-cor-15-12-20, resurrection-john-20-19-23, resurrection-john-20-24-29, resurrection-1-cor-15-35-44.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Ignatius of Antioch, Letter to the Smyrnaeans chapter 3, distinctive treatment of the risen Jesus inviting touch, flesh and bones (Luke 24:39)",
+        "note": "Candidate-do-not-display: Ignatius, Smyrnaeans ch. 3, treats the risen Christ handled, but its handling saying is not pinned as a citation of Luke 24:36-49; scope is never upgraded to citation. [packet reference: Luke 24:36-49; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "luke-24-36-49"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: if the dead are not raised element in fleshly-resurrection argument; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:12-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-12-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: wounds shown element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 20:19-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-john-20-19-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Thomas invited to touch element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 20:24-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-john-20-24-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sown and raised body element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:35-44; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-1-cor-15-35-44"
+      }
+    ],
+    "primaryText": {
+      "citation": "Ignatius, Justin, Irenaeus, and the writings they opposed cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Ignatius and opposed writings cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite node, opposed sources survive unevenly and translations differ; none pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: docetic and spiritual-only resurrection teachings and the early fathers' replies summarised in own words; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Some second-century teachers, as reported by their critics and in surviving writings of their own, treated resurrection as a present spiritual awakening or denied that flesh as such is raised, often alongside a docetic account of Christ's body; Ignatius, Justin, Irenaeus, and others answered by confessing that the risen Jesus was tangible and that the flesh is not abandoned. The labels are later and contested, the opposed writings differ among themselves, and both sides are recorded in their own terms with the reporting bias named, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Gnostic and Docetic Denials of Fleshly Resurrection (c. 100-250)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-gnostic-docetic-denials-100-250-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1-cor-15-12-20",
+      "resurrection-john-5-24-29",
+      "resurrection-matt-22-29-32",
+      "dan-12-1-4",
+      "resurrection-rev-21-1-8"
+    ],
+    "citation": "Apostles' and Nicene-Constantinopolitan creedal articles cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 180,
+      "latest": 381,
+      "note": "Packet date label: c. 180-381 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "creedal-confession-resurrection-of-the-body-c180-381",
+    "notes": "Dedupe: shared creedal node vs Trinity/Christology; resurrection articles element only here. sortYear 180 anchors the early creedal/rule-of-faith form so scope order and ascending sort both hold; the Constantinopolitan form is 381. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Upgrade only with a pinned, proofread, version-exact public-domain creedal text named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1-cor-15-12-20, resurrection-john-5-24-29, resurrection-matt-22-29-32, dan-12-1-4, resurrection-rev-21-1-8.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Christ raised and firstfruits element beside creedal article; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:12-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-12-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: resurrection of life and of judgment element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 5:24-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-john-5-24-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: God of the living element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 22:29-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-matt-22-29-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: awakening to life or contempt element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 12:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-12-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: death no more and new creation element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 21:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-rev-21-1-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Apostles' and Nicene-Constantinopolitan creedal articles cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Creedal articles cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: creedal translations are public-domain in some editions, but none was pinned version-exact and proofread in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: the creedal articles confess Christ raised, resurrection of the dead/body, and life of the age to come, in own words; no mechanism, sequence, or intermediate-state map is stated in the articles.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The early creeds confess, in brief articles, that Christ rose on the third day, that there is a resurrection of the dead or of the body, and a life of the age to come, without defining the raised body's properties, the order of events, or the state of the dead between death and resurrection. Later churches that receive these creeds read the articles with differing elaborations, and churches and traditions that do not use them state resurrection hope in other forms; both are recorded in their own terms, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Creedal Confession: Resurrection of the Body and Life of the Age to Come (c. 180-381)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-creedal-confession-resurrection-of-the-body-c180-381-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "phil-3-17-21",
+      "dan-12-1-4",
+      "resurrection-rev-20-11-15",
+      "resurrection-ezek-37-1-14"
+    ],
+    "citation": "Origen and his critics and the later condemnations cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 230,
+      "latest": 553,
+      "note": "Packet date label: 230-553 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "origenist-controversy-230-553",
+    "notes": "Dedupe: vs Eschatology restoration node and Humanity soul node; raised-body element only here. sortYear 553 anchors the Constantinople condemnations, not the start of the debate. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Attribution contested: Origen vs later Origenism distinguished; Upgrade only with a pinned, proofread, version-exact public-domain excerpt, paired with a critic Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): phil-3-17-21, dan-12-1-4, resurrection-rev-20-11-15, resurrection-ezek-37-1-14.",
+    "passageIds": [
+      "resurrection-1-cor-15-35-44"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Origen, On First Principles book 2, chapter 10, distinctive treatment of the sown and raised body in 1 Corinthians 15",
+        "note": "Explicit evidence: Origen, On First Principles book 2, chapter 10, distinctive treatment of the sown and raised body in 1 Corinthians 15. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: 1 Corinthians 15:35-44; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "resurrection-1-cor-15-35-44"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: lowly body transformed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Philippians 3:17-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "phil-3-17-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: awakening and stated ends element beside restoration debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 12:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-12-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dead judged and stated ends element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 20:11-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-rev-20-11-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: bones, breath, and graves opened element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ezekiel 37:1-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-ezek-37-1-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Origen and his critics and the later condemnations cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Origen, critics, and condemnations cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite node across three centuries; translations differ and none was pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Origen's spiritual-body and restoration teaching, his critics, and the condemnations summarised in own words; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Origen taught a transformed, spiritual raised body with continuity of form or identity argued in his own terms, alongside pre-existence and a hoped-for restoration of all things; Methodius, Epiphanius, Jerome, and later councils and edicts opposed parts of this, while other readers defended Origen or distinguished his teaching from later Origenism. What exactly was condemned, and whether it was Origen's own view, remains contested and is recorded as such, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Origenist Controversy: Spiritual Body and Restoration (230-553)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-origenist-controversy-230-553-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "job-14-7-22",
+      "dan-12-1-4",
+      "resurrection-matt-25-31-46",
+      "resurrection-rev-20-11-15"
+    ],
+    "citation": "Lateran IV constitution 1 and scholastic treatments cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1215,
+      "latest": 1274,
+      "note": "Packet date label: 1215-1274 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lateran-iv-medieval-constitution-1215-1274",
+    "notes": "Lateran IV stated exactly as a Roman Catholic council, not an ecumenical definition for all churches. Dedupe: vs Humanity medieval body node; own-bodies element only here. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Primary-text basis flagged per scope: upgrade only with a pinned, proofread, version-exact public-domain translation named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): job-14-7-22, dan-12-1-4, resurrection-matt-25-31-46, resurrection-rev-20-11-15.",
+    "passageIds": [
+      "resurrection-1-cor-15-35-44"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Aquinas, Summa Theologiae Supplement, questions 79-84, distinctive treatment of the sown and raised body in 1 Corinthians 15:35-44",
+        "note": "Explicit evidence: Aquinas, Summa Theologiae Supplement, questions 79-84, distinctive treatment of the sown and raised body in 1 Corinthians 15:35-44. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: 1 Corinthians 15:35-44; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "resurrection-1-cor-15-35-44"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: man lies down and hope questioned element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Job 14:7-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "job-14-7-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: awakening to life or contempt element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 12:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-12-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: receive according to works element beside the constitution; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 25:31-46; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-matt-25-31-46"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dead judged element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 20:11-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-rev-20-11-15"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lateran IV constitution 1 and scholastic treatments cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Lateran IV constitution 1 and Aquinas cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: conciliar and scholastic translations exist in public-domain editions, but none was pinned version-exact and proofread in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Lateran IV constitution 1 confesses all rising with their own bodies to receive according to their works, in own words; scholastic body questions summarised, not quoted.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Lateran IV (1215), a Roman Catholic council, confessed in its opening constitution that all will rise with their own bodies and receive according to their works; medieval schoolmen then disputed in detail the raised body's identity, integrity, age, and properties, and the fate of infants and the mutilated, without those disputes being settled by the constitution itself. Eastern and other traditions state the hope without this constitution and are recorded in their own terms, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Lateran IV and the Medieval Constitution of the Raised Body (1215-1274)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-lateran-iv-medieval-constitution-1215-1274-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "dan-12-1-4",
+      "resurrection-john-5-24-29",
+      "resurrection-1-thess-4-13-18"
+    ],
+    "citation": "Augsburg, Belgic, and Heidelberg confessional articles cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1529,
+      "latest": 1563,
+      "note": "Packet date label: 1529-1563 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-resurrection-1529-1563",
+    "notes": "Dedupe: vs Eschatology Reformation node (sequence there, resurrection confession element here); soul-sleep and Anabaptist cases paired as distinct, never conflated. sortYear 1530 anchors Augsburg. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Upgrade only with a pinned, proofread, version-exact public-domain confessional text named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): dan-12-1-4, resurrection-john-5-24-29, resurrection-1-thess-4-13-18.",
+    "passageIds": [
+      "phil-3-17-21",
+      "1-cor-15-50-57"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Heidelberg Catechism question 57, explicit citation of Philippians 3:21 on the body made like Christ's glorious body",
+        "note": "Explicit evidence: Heidelberg Catechism question 57, explicit citation of Philippians 3:21 on the body made like Christ's glorious body. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Philippians 3:17-21; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "phil-3-17-21"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Heidelberg Catechism question 57, explicit citation of 1 Corinthians 15:53 on perishable putting on imperishable",
+        "note": "Explicit evidence: Heidelberg Catechism question 57, explicit citation of 1 Corinthians 15:53 on perishable putting on imperishable. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: 1 Corinthians 15:50-57; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "1-cor-15-50-57"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: awakening element beside confessional articles; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 12:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-12-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: resurrection of life and judgment element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 5:24-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-john-5-24-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dead in Christ rise first element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Thessalonians 4:13-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-1-thess-4-13-18"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg, Belgic, and Heidelberg confessional articles cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Augsburg, Belgic, and Heidelberg articles cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: public-domain translations exist, but none was pinned version-exact and proofread in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Reformation confessional articles on resurrection, judgment, and the body made like Christ's, in own words; soul-sleep cases summarised distinctly.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Lutheran and Reformed confessions confessed Christ's return, the resurrection of the dead, and judgment, and the Heidelberg Catechism comforted believers that the body will be raised and made like Christ's glorious body; in the same decades some Anabaptist and other teachers taught a sleep of the dead or disputed the intermediate state, distinct cases that are not conflated with one another or with the confessions. Catholic teaching of the period is recorded in the next node in its own terms. Paired positions stand with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions on Resurrection and Judgment (1529-1563)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-resurrection-1529-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "resurrection-luke-16-19-31",
+      "rev-14-12-13",
+      "heb-11-32-40",
+      "resurrection-matt-25-31-46",
+      "1-cor-15-50-57"
+    ],
+    "citation": "Trent's decree on purgatory and Protestant confessional articles cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1545,
+      "latest": 1563,
+      "note": "Packet date label: 1545-1563 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "trent-protestant-purgatory-and-the-dead-1545-1563",
+    "notes": "Trent stated exactly as a Roman Catholic council. Dedupe: vs Salvation/Ecclesiology Trent nodes; resurrection-and-the-dead element only here, intermediate-state map fenced. sortYear 1563 anchors the purgatory decree. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Upgrade only with pinned, proofread, version-exact public-domain texts, paired so one voice is never displayed alone Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): resurrection-luke-16-19-31, rev-14-12-13, heb-11-32-40, resurrection-matt-25-31-46, 1-cor-15-50-57.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: rich man, Lazarus, and chasm element in debate over the dead; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 16:19-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-luke-16-19-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: blessed dead rest element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 14:12-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-14-12-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: better resurrection element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Hebrews 11:32-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-11-32-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: stated ends element beside judgment confession; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 25:31-46; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-matt-25-31-46"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: trumpet and transformation element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:50-57; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-50-57"
+      }
+    ],
+    "primaryText": {
+      "citation": "Trent's decree on purgatory and Protestant confessional articles cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Trent session 25 decree and Protestant articles cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: public-domain translations exist, but none was pinned version-exact and proofread in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Trent's purgatory decree and Protestant rejections paraphrased in own words, resurrection element only; no intermediate-state map displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Council of Trent, a Roman Catholic council, affirmed purgatory and help for the dead by the prayers and offerings of the living, while Protestant confessions rejected purgatory as without scriptural warrant and stated the dead's rest or presence with Christ in differing terms; both sides confessed resurrection and judgment, which is the element recorded here, while the intermediate-state systems themselves are fenced to Eschatology and recorded, not mapped. Paired positions stand in their own terms with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Trent and Protestant Confessions on Purgatory and the Dead (1545-1563)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-trent-protestant-purgatory-and-the-dead-1545-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "dan-12-1-4",
+      "resurrection-matt-25-31-46"
+    ],
+    "citation": "Westminster Confession chapters 32-33 and Baptist confessional articles cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1646,
+      "latest": 1689,
+      "note": "Packet date label: 1646-1689 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "resurrection-westminster-baptist-confessions-1646-1689",
+    "notes": "Dedupe: vs Eschatology Westminster node (sequence there, raised bodies element here). Verification-pending. Passage links: 3 asserted (explicit basis only), 2 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Quote-upgrade candidate once a version-exact public-domain excerpt is pinned and proofread with edition named Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): dan-12-1-4, resurrection-matt-25-31-46.",
+    "passageIds": [
+      "acts-24-14-16",
+      "resurrection-john-5-24-29",
+      "phil-3-17-21"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession chapter 32, section 3, proof-text treatment of Acts 24:15 on resurrection of just and unjust",
+        "note": "Explicit evidence: Westminster Confession chapter 32, section 3, proof-text treatment of Acts 24:15 on resurrection of just and unjust. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Acts 24:14-16; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "acts-24-14-16"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession chapter 32, section 3, proof-text treatment of John 5:28-29 on resurrection of life and judgment",
+        "note": "Explicit evidence: Westminster Confession chapter 32, section 3, proof-text treatment of John 5:28-29 on resurrection of life and judgment. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: John 5:24-29; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "resurrection-john-5-24-29"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession chapter 32, section 3, proof-text treatment of Philippians 3:21 on the body made like Christ's glorious body",
+        "note": "Explicit evidence: Westminster Confession chapter 32, section 3, proof-text treatment of Philippians 3:21 on the body made like Christ's glorious body. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Philippians 3:17-21; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "phil-3-17-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: awakening to life or contempt element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 12:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-12-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: stated ends element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 25:31-46; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-matt-25-31-46"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession chapters 32-33 and Baptist confessional articles cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Westminster Confession chapters 32-33 cited by locus only; no edition pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: the confessional text is public domain, but no version-exact excerpt was pinned and proofread in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Westminster and Baptist articles on the raised bodies of just and unjust paraphrased in own words; proof texts noted by reference only.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Westminster Confession taught that the bodies of the just and unjust will be raised, the just to honour and the unjust to dishonour, with souls meanwhile returning to God in stated terms; Baptist confessions of the period confessed resurrection and judgment in closely related but not identical articles, and other traditions of the same century stated the dead's state differently. The confessions' proof-text apparatus is part of their own presentation and is recorded as such. Paired positions stand with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Westminster and Baptist Confessions: Bodies of Just and Unjust (1646-1689)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-resurrection-westminster-baptist-confessions-1646-1689-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "resurrection-matt-28-1-10",
+      "mark-16-1-8",
+      "john-20-1-10",
+      "1-cor-15-5-8"
+    ],
+    "citation": "Reimarus's Fragments as published by Lessing and contemporary responses cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1690,
+      "latest": 1778,
+      "note": "Packet date label: c. 1690-1778 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "enlightenment-reimarus-1690-1778",
+    "notes": "Dedupe: vs Scripture/Christology Enlightenment nodes; resurrection-narrative element only here. sortYear 1778 anchors the completed Fragments publication. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Upgrade only with a pinned, proofread, version-exact public-domain excerpt, paired with a contemporary response Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): resurrection-matt-28-1-10, mark-16-1-8, john-20-1-10, 1-cor-15-5-8.",
+    "passageIds": [
+      "matt-28-11-15"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Reimarus, Fragments (published by Lessing 1774-1778), distinctive treatment of the guard's report and stolen-body story in Matthew 28",
+        "note": "Explicit evidence: Reimarus, Fragments (published by Lessing 1774-1778), distinctive treatment of the guard's report and stolen-body story in Matthew 28. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 28:11-15; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "matt-28-11-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: women, angel, fear and joy element in narrative criticism; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 28:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-matt-28-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fear and silence element, ending flagged; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Mark 16:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mark-16-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: stone removed and linen cloths element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 20:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-20-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: appearance list element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:5-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-5-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Reimarus's Fragments as published by Lessing and contemporary responses cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Reimarus Fragments and responses cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: translations differ and none was pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Reimarus's natural-explanation argument and contemporary responses summarised in own words; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Enlightenment critics proposed natural explanations of the resurrection narratives; Reimarus, published posthumously by Lessing, argued that the disciples' accounts, including the guard and stolen-body report, were inconsistent and contrived, while defenders answered on historical and theological grounds and other writers separated historical enquiry from confession in differing ways. The theories are dated, attributed, and paired with the responses they drew, with no referee and no theory described as what a passage itself teaches. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Enlightenment Criticism and Reimarus on the Resurrection Narratives (c. 1690-1778)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-enlightenment-reimarus-1690-1778-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "resurrection-matt-28-16-20",
+      "resurrection-john-20-24-29",
+      "mark-16-1-8",
+      "1-cor-15-5-8"
+    ],
+    "citation": "Strauss and the lives-of-Jesus literature and confessional responses cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1835,
+      "latest": 1906,
+      "note": "Packet date label: 1835-1906 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "nineteenth-century-lives-of-jesus-1835-1906",
+    "notes": "Dedupe: vs Christology lives-of-Jesus node (person there, tomb/appearance element here). sortYear 1835 anchors Strauss. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Upgrade only with a pinned, proofread, version-exact public-domain excerpt, paired with a response Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): resurrection-matt-28-16-20, resurrection-john-20-24-29, mark-16-1-8, 1-cor-15-5-8.",
+    "passageIds": [
+      "luke-24-13-35"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Strauss, The Life of Jesus (1835), section 139, distinctive treatment of the Emmaus account in Luke 24:13-35",
+        "note": "Explicit evidence: Strauss, The Life of Jesus (1835), section 139, distinctive treatment of the Emmaus account in Luke 24:13-35. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Luke 24:13-35; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "luke-24-13-35"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Galilee mountain, worship and doubt element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 28:16-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-matt-28-16-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Thomas element in appearance criticism; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 20:24-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-john-20-24-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: empty tomb and fear element, ending flagged; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Mark 16:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mark-16-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: named witnesses element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:5-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-5-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Strauss and the lives-of-Jesus literature and confessional responses cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Strauss and responses cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: translations differ and none was pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: legend and myth readings of the tomb and appearance accounts and confessional responses summarised in own words; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Strauss's Life of Jesus read the resurrection narratives as mythic elaboration of messianic expectation, and later lives of Jesus proposed legend, vision, and development accounts in differing forms; confessional and other historical writers answered by defending the narratives' early attestation or by reframing the question, and Jewish scholarship of the period stated its own readings. Each account is dated and attributed, paired with no referee, and none is described as what a passage itself teaches. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Nineteenth-Century Lives of Jesus: Legend and Myth Readings (1835-1906)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-nineteenth-century-lives-of-jesus-1835-1906-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1-cor-15-12-20",
+      "resurrection-matt-28-1-10",
+      "john-20-11-18",
+      "resurrection-acts-2-22-36",
+      "resurrection-rom-10-9-13"
+    ],
+    "citation": "The Fundamentals, modernist writings, and denominational statements cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 1930,
+      "note": "Packet date label: 1900-1930 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-controversy-1900-1930",
+    "notes": "Dedupe: vs Scripture/Christology fundamentalist-modernist nodes; bodily-resurrection boundary element only here. Asserted links held at zero: per-author locus pinning needed before assertion. sortYear 1910 anchors The Fundamentals. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Upgrade only with pinned, proofread, version-exact public-domain excerpts, paired so one voice is never displayed alone Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1-cor-15-12-20, resurrection-matt-28-1-10, john-20-11-18, resurrection-acts-2-22-36, resurrection-rom-10-9-13.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: if Christ not raised element in boundary argument; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:12-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-12-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: empty tomb element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 28:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-matt-28-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Mary as first witness element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 20:11-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-20-11-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: David's tomb contrasted element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Acts 2:22-36; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-acts-2-22-36"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confess and believe God raised him element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 10:9-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-rom-10-9-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "The Fundamentals, modernist writings, and denominational statements cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Period literature cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite node; some period texts are public domain but none was pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: fundamentalist and modernist statements on bodily resurrection summarised in own words; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the Fundamentalist-Modernist controversy, bodily resurrection was named by fundamentalist writers among the non-negotiable fundamentals, while modernist writers variously reinterpreted resurrection as spiritual survival, symbolic renewal, or a matter beyond historical verification, and still others held confessional positions outside both camps. The boundary-drawing itself, and what each side meant by bodily, is recorded in their own terms, paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist Controversy: Bodily Resurrection as Boundary (1900-1930)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-controversy-1900-1930-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1-cor-15-5-8",
+      "mark-16-1-8",
+      "resurrection-john-20-24-29",
+      "rom-6-1-11",
+      "acts-17-30-34"
+    ],
+    "citation": "Bultmann's demythologising writings and critics and defenders cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1941,
+      "latest": 1960,
+      "note": "Packet date label: 1941-1960 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "bultmann-demythologising-1941-1960",
+    "notes": "Dedupe: vs Scripture demythologising node (hermeneutic there, Easter kerygma element here). Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Modern/copyrighted node: summary-only Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1-cor-15-5-8, mark-16-1-8, resurrection-john-20-24-29, rom-6-1-11, acts-17-30-34.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Bultmann, New Testament and Mythology (1941) and related writings, distinctive treatment of the received appearance tradition in 1 Corinthians 15",
+        "note": "Candidate-do-not-display: Bultmann's 1941 locus treats resurrection as kerygma and cites other verses of 1 Corinthians 15; no explicit citation or distinctive treatment of 1 Corinthians 15:5-8 was pinned. Scope is never upgraded to citation. [packet reference: 1 Corinthians 15:5-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-5-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: empty tomb element, ending flagged; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Mark 16:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mark-16-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seeing and believing element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 20:24-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-john-20-24-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: buried and raised with Christ element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 6:1-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-6-1-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: assurance and mockery element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Acts 17:30-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-30-34"
+      }
+    ],
+    "primaryText": {
+      "citation": "Bultmann's demythologising writings and critics and defenders cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Bultmann and respondents cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: writings and translations in copyright; summarised in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Bultmann's kerygma account of Easter and paired critics and defenders summarised in own words; no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Bultmann argued that resurrection faith arises in the proclaimed word and that the tomb and appearance narratives, read as mythic objectification, are not to be believed as historical reports in the modern sense; critics answered that this emptied Easter of its event character, defenders distinguished his intent from denial, and other theologians of the period stated historical and confessional accounts in their own terms. All are dated, attributed, and paired with no referee. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Bultmann and Demythologising: Resurrection as Kerygma (1941-1960)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-bultmann-demythologising-1941-1960-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-28-11-15",
+      "1-cor-15-5-8",
+      "resurrection-luke-16-19-31",
+      "resurrection-rev-20-11-15",
+      "resurrection-1-thess-4-13-18"
+    ],
+    "citation": "Modern literature on tomb and appearance theories, the intermediate state, stated ends, near-death claims, and life extension cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1960,
+      "latest": 2026,
+      "note": "Packet date label: 1960-2026 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "resurrection-modern-contested-classifications-1960-2026",
+    "notes": "Combined node; split ruling flagged, held combined. Dedupe: vs Eschatology modern node (sequence/intermediate map there) and Humanity life-extension node; contested-classification resurrection element only here. sortYear 2000 anchors the combined modern node after Vatican II, preserving scope order; latest year is as-of-writing reception, not an end date. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Modern/copyrighted node: summary-only; Combined node; split ruling flagged, held combined; No living person classified Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-28-11-15, 1-cor-15-5-8, resurrection-luke-16-19-31, resurrection-rev-20-11-15, resurrection-1-thess-4-13-18.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: stolen-body story element in modern tomb theories; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 28:11-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-28-11-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: appearance list element in modern theories; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:5-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-5-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: chasm element in intermediate-state debate, genre flagged; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 16:19-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-luke-16-19-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: stated ends element in annihilation and restoration debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 20:11-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-rev-20-11-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dead in Christ rise first element in sequence debate, fenced; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Thessalonians 4:13-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-1-thess-4-13-18"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature on tomb and appearance theories, the intermediate state, stated ends, near-death claims, and life extension cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: living and in-copyright modern literature, held as one combined node pending any split ruling, summarised in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern contested classifications across tomb theories, intermediate state, stated ends, near-death, and life-extension claims summarised in own words; combined node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) One combined node, held combined pending any split ruling. Modern writers contest the classification of the tomb and appearance reports (historical, visionary, legendary, and other accounts), the state of the dead between death and resurrection, the stated ends of the wicked (annihilation, universal restoration, and eternal punishment readings), and whether near-death research or life-extension programmes bear on resurrection at all. Each position is recorded from its own literature, dated and paired with no referee; no modern theory or programme is described as what a passage itself teaches, and no living person is classified. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications (1960-2026) - Combined Node",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-resurrection-modern-contested-classifications-1960-2026-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "resurrection-1-cor-15-35-44",
+      "phil-3-17-21",
+      "resurrection-rev-21-1-8"
+    ],
+    "citation": "Vatican II documents, the Catechism, and Orthodox statements cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1962,
+      "latest": 2026,
+      "note": "Packet date label: 1962-2026 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-modern-catholic-orthodox-1962-2026",
+    "notes": "Vatican II stated exactly as a Roman Catholic council. Dedupe: vs Eschatology Vatican II node; resurrection hope element only here. sortYear 1962 anchors the council opening; latest year is as-of-writing reception. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: text null; paraphrase in own words; Modern/copyrighted node: no quote upgrade without a licensed or public-domain basis Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): resurrection-1-cor-15-35-44, phil-3-17-21, resurrection-rev-21-1-8.",
+    "passageIds": [
+      "resurrection-john-5-24-29",
+      "dan-12-1-4"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Catechism of the Catholic Church paragraph 998, explicit citation of John 5:28-29 on resurrection of life and judgment",
+        "note": "Explicit evidence: Catechism of the Catholic Church paragraph 998, explicit citation of John 5:28-29 on resurrection of life and judgment. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: John 5:24-29; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "resurrection-john-5-24-29"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Catechism of the Catholic Church paragraph 998, explicit citation of Daniel 12:2 on those who sleep in the dust awaking",
+        "note": "Explicit evidence: Catechism of the Catholic Church paragraph 998, explicit citation of Daniel 12:2 on those who sleep in the dust awaking. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Daniel 12:1-4; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "dan-12-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sown and raised body element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 15:35-44; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-1-cor-15-35-44"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: body transformed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Philippians 3:17-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "phil-3-17-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: death no more element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Revelation 21:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "resurrection-rev-21-1-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Vatican II documents, the Catechism, and Orthodox statements cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Vatican II documents and Catechism cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: documents and translations in copyright; paraphrased in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase: Vatican II and modern Catholic and Orthodox resurrection teaching paraphrased in own words, in each tradition's own terms; no wording displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Vatican II, a Roman Catholic council, taught resurrection hope within its teaching on death, judgment, and the renewal of creation, and later Catholic catechetical teaching confessed resurrection of the body and life everlasting with stated distinctions about the dead; Orthodox statements confess resurrection and judgment in their own liturgical and doctrinal terms, differing from Catholic formulations on purgatory and related questions. Both are recorded in their own terms, paired with no referee, and neither is presented as an ecumenical definition for all churches. Structural honesty: no ecumenical council defined a complete doctrine of resurrection or canonised a mechanism, sequence, or intermediate-state map; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Vatican II and Modern Catholic and Orthodox Statements (1962-2026)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-modern-catholic-orthodox-1962-2026-001"
+    ]
+  }
+]

@@ -1,0 +1,244 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The superscription reads \"The song of songs, which is Solomon's.\" Whether the phrase rendered \"which is Solomon's\" claims authorship by Solomon, dedication to him, a song about him, or a collection label is debated; the superlative sense, the song above songs, is reported in paraphrase.",
+      "evidence": "Stored KJV 1:1 is numbered verse text, read in full. Of/by/for/about senses paraphrased from Wikipedia and Ellicott ch. 1, both read in full; Henry treats Solomon as penman and also reports a concerning-Solomon rendering in paraphrase. Wording certain, claim debated [D].",
+      "id": "clm-song-of-solomon-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Longing opens with shifting pronouns: \"Let him kiss me with the kisses of his mouth: for thy love is better than wine.\" \"Because of the savour of thy good ointments thy name is as ointment poured forth, therefore do the virgins love thee.\" \"Draw me, we will run after thee: the king hath brought me into his chambers: we will be glad and rejoice in thee, we will remember thy love more than wine: the upright love thee.\" Who speaks each clause — the woman alone shifting person, or the woman with others joining at the plural forms — and whether the king whose chambers are named is the beloved himself or a third figure beside the lovers, is debated. Speaker headings in modern editions are interpretation and are not quoted or treated as established.",
+      "evidence": "Grammar/address basis stated: third-person him in 1:2a turns to second-person thy/thee, singular me turns to plural we, and the king is spoken of in third person. The plural forms are the textual basis for others joining; no source at stated scope here argues a named chorus for 1:2–4, so no chorus assignment is asserted. Ellicott reports the person-shift as poetic enallage by a woman and a hypothetical reading of the king clause in paraphrase; Henry assigns 1:2–4 to the bride/church in paraphrase; Wikipedia reports the poem opening with the woman's desire in paraphrase. Divided attribution and king identity remain debated [D].",
+      "id": "clm-song-of-solomon-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A woman probably addresses the daughters of Jerusalem about her appearance and the vineyard charge laid on her by her mother's children (the stored wording; brothers is an inference from it, not the text's word): \"I am black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.\" \"Look not upon me, because I am black, because the sun hath looked upon me: my mother's children were angry with me; they made me the keeper of the vineyards; but mine own vineyard have I not kept.\" Her self-description as darkened by the sun while keeping others' vineyards is text-stated; what her own unkept vineyard figures — appearance neglected, herself, her beloved, or a literal plot — is debated.",
+      "evidence": "Speaker basis: first-person self-reference, direct address to daughters, mother's children made me keeper. Ellicott paraphrase reports appearance sacrificed to the severity of her mother's children, whom commentary tradition infers to be her brothers, and notes beloved/reputation/literal alternatives; Henry's allegorical application is reception, not literal sense. Vineyard figure debated [D].",
+      "id": "clm-song-of-solomon-01-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The woman probably speaks, seeking the beloved as a shepherd at noon: \"Tell me, O thou whom my soul loveth, where thou feedest, where thou makest thy flock to rest at noon: for why should I be as one that turneth aside by the flocks of thy companions?\"",
+      "evidence": "Speaker basis: first-person my soul loveth, second-person address to the beloved, fear of turning aside by companions' flocks; self-reference continues from 1:5–6. Ellicott treats the verse as her question in paraphrase; Henry is cited for 1:7 from his chapter outline only (his exposition read in full covers 1:2–6, with 1:7 begun), which likewise places it as her question. Shepherd language may be literal, figurative, or both and is not settled by this claim.",
+      "id": "clm-song-of-solomon-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The reply directs her by the flock's footsteps to feed her kids beside the shepherds' tents: \"If thou know not, O thou fairest among women, go thy way forth by the footsteps of the flock, and feed thy kids beside the shepherds' tents.\" Whether the beloved answers, or the daughters/chorus answer teasingly or ironically, is debated.",
+      "evidence": "Address basis: second-person fairest among women answers 1:7, but no speaker is named in stored text. Ellicott reports court-ladies irony in the dramatic theory against a playful arrangement of a meeting in paraphrase; Henry's chapter outline (his exposition of 1:8–11 was not read) assigns 1:8–11 to the bridegroom in paraphrase. Divided, hence debated [D].",
+      "id": "clm-song-of-solomon-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Praise compares her to horses in Pharaoh's chariots and promises gold and silver ornaments: \"I have compared thee, O my love, to a company of horses in Pharaoh's chariots.\" \"Thy cheeks are comely with rows of jewels, thy neck with chains of gold.\" \"We will make thee borders of gold with studs of silver.\" Whether the male lover speaks throughout, a chorus joins at the plural we of 1:11, or Solomon as a third figure makes a seductive offer, is debated.",
+      "evidence": "Grammar basis: singular I have compared thee in 1:9 turns to plural we will make thee in 1:11; my love is feminine address. Barnes on 1:9–14, read in full at that scope, assigns 1:11 to a chorus from the we in paraphrase; Ellicott reports the dramatic-theory Solomon offer against a lover's wish to adorn her in paraphrase. Divided, hence debated [D].",
+      "id": "clm-song-of-solomon-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] A woman's probable reply sets the king at his table beside her spikenard, myrrh, and camphire in Engedi's vineyards: \"While the king sitteth at his table, my spikenard sendeth forth the smell thereof.\" \"A bundle of myrrh is my well-beloved unto me; he shall lie all night betwixt my breasts.\" \"My beloved is unto me as a cluster of camphire in the vineyards of Engedi.\" Whether the king is the beloved at table or a royal figure contrasted with the beloved she holds in thought is debated.",
+      "evidence": "Speaker basis (probable; speaker unnamed in the verses): first-person my spikenard, my well-beloved, my beloved. Barnes on 1:12–14 and Ellicott on 1:12, read in full, report in paraphrase both anointing the king at banquet and preferring union with the beloved to the royal table. King identity debated [D]; fragrance plants are named, not botanically settled here.",
+      "id": "clm-song-of-solomon-01-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Mutual praise probably exchanges between the lovers, ending in a shared green bed and cedar-and-fir house: \"Behold, thou art fair, my love; behold, thou art fair; thou hast doves' eyes.\" \"Behold, thou art fair, my beloved, yea, pleasant: also our bed is green.\" \"The beams of our house are cedar, and our rafters of fir.\" The speaker of 1:17 is not assigned: its shared our house could continue either voice or both together. Whether the house is a literal dwelling or a woodland bower figured as beams and rafters is not settled.",
+      "evidence": "Address basis: my love (feminine companion term reported by Ellicott in paraphrase) in 1:15 answers to my beloved and shared our bed/our house in 1:16–17. Ellicott reports a male speaker at 1:15, her reply at 1:16, and a woodland-bower reading of 1:17 in paraphrase; no assignment of 1:17's speaker is asserted. Hence probable for the 1:15–16 exchange, 1:17 unassigned, house figure open.",
+      "id": "clm-song-of-solomon-01-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "She probably names herself rose of Sharon and lily of the valleys, and he probably answers by exalting her as lily among thorns among the daughters: \"I am the rose of Sharon, and the lily of the valleys.\" \"As the lily among thorns, so is my love among the daughters.\" The exact flowers behind the stored words rose and lily are not identified in the stored text.",
+      "evidence": "Speaker basis (probable on grammar/address alone; speakers unnamed): first-person self-naming in 2:1, then my love among the daughters in 2:2, matching the feminine address of 1:15. No commentary at stated scope covers 2:1–2 (Ellicott ch. 2 is Needs-checking and unused); Wikipedia's summary, read in full, places the lily-among-thorns line among the lovers' exchanged compliments in paraphrase and is corroboration only, not a scope commentary. No source read in full at stated scope settles the botany, so none is claimed.",
+      "id": "clm-song-of-solomon-01-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The woman probably speaks of the beloved as apple tree, banqueting house, banner of love, lovesickness, and embrace: \"As the apple tree among the trees of the wood, so is my beloved among the sons. I sat down under his shadow with great delight, and his fruit was sweet to my taste.\" \"He brought me to the banqueting house, and his banner over me was love.\" \"Stay me with flagons, comfort me with apples: for I am sick of love.\" \"His left hand is under my head, and his right hand doth embrace me.\" Whether the embrace is present, remembered, or wished for is not settled by the stored wording alone.",
+      "evidence": "Speaker basis (probable on grammar/self-reference alone; speaker unnamed): my beloved among the sons, he brought me, I am sick of love, his hand under my head — internal markers that do not depend on the 2:1 attribution, though the sequence probably continues that voice. No commentary at stated scope covers 2:3–6, so the grade rests on this stated textual basis and is capped at probable. Tense/mood of the embrace is left open rather than settled from licensed renderings, which are not quoted.",
+      "id": "clm-song-of-solomon-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The movement closes with an adjuration to the daughters of Jerusalem by the roes and hinds: \"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\" Its force is debated: a warning not to stir or awaken love before its time, or a refrain marking the close of a division, with the referent of my love and till he please likewise open.",
+      "evidence": "Stored wording read in full; the charge recurs at 3:5 and 8:4 in stored text. Wikipedia paraphrases the warning as not stirring love until it is ready; Ellicott's ch. 1 introduction (ch. 2 is Needs-checking and unused) reports the charge formula as a division break in paraphrase. Force and referent remain debated [D].",
+      "id": "clm-song-of-solomon-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and date are debated. Traditional reading: Solomon himself, the song among his thousand and five songs. Reported critical readings: a later anonymous poet or collection, with language argued to point centuries after Solomon, speculation reported from the tenth to the second century BCE and a date around the third century supported by some, while others dispute that the language demands a post-exilic date; Ellicott reports a northern poet not long after the kingdoms separated. No date is assigned.",
+      "evidence": "Stored text attaches the song to Solomon at 1:1 and names him again at 1:5, but gives no date. Both sides paraphrased from Wikipedia and Ellicott excursus read in full, Henry for the traditional penman in paraphrase; authorship and date remain debated [D].",
+      "id": "clm-song-of-solomon-01-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Genre and unity are debated: a single lyric poem with a framework, an anthology or collection of love poems loosely joined, a drama with assigned speakers, and a wedding song (epithalamium) are all reported. The adjuration at 2:7 marks a seam visible on any of those readings; none of them is settled.",
+      "evidence": "Abrupt speaker/scene shifts and repeated refrains are visible in stored text. Anthology, unity, drama, and epithalamium proposals paraphrased from Wikipedia, Ellicott introduction/excursus, and Henry introduction, read in full at stated scope. Genre and unity remain debated [D].",
+      "id": "clm-song-of-solomon-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Reception is divided and both traditions are preserved as reception, neither settled as the poem's meaning. Allegorical reception, dated in the sources: Jewish reading of God and Israel, defended in canon discussion associated with Rabbi Akiva in the first–second century; Christian reading of Christ and the Church beginning with Origen and carried through Gregory of Nyssa, Ambrose, and Augustine, and in Matthew Henry's exposition. Literal reception: Theodore of Mopsuestia read it literally as Solomon's love poetry and was condemned at the Second Council of Constantinople, while modern scholarship reported in paraphrase predominantly reads it as erotic love poetry celebrating human love.",
+      "evidence": "Reception claims are attributed and dated only as the sources read in full report them: Wikipedia canonisation/interpretation sections, Ellicott introduction, Henry introduction and ch. 1 exposition at stated scope, Barnes ancient-commentator notes only at their stated 1:9–14 scope (not the whole range), all paraphrase only. Reception-history limb: the dated, attributed traditions above are established as reception history. Meaning limb: which, if either, gives the poem's meaning remains debated, and neither is presented as settled meaning; the claim is therefore graded debated overall [D].",
+      "id": "clm-song-of-solomon-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "In this range the stored text names no God, covenant, law, temple, priest, or prophet; the persons it names are Solomon and Pharaoh, its other figures appear by role only (the king, the daughters/virgins, the mother's children, companions, and shepherds), and its named places are Jerusalem, Kedar, Sharon, and Engedi.",
+      "evidence": "Established by full read of stored 1:1–2:7 alone; no material from outside the range is imported. Absence is reported, not filled with allegory or biography.",
+      "id": "clm-song-of-solomon-01-015"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "The woman's name, the beloved's identity beyond king/shepherd/beloved language, the names of her mother's children, and any datable occasion for these exchanges are unknown from the stored text.",
+      "evidence": "Full read of 1:1–2:7 supplies no such names or occasion; identities are not supplied from later chapters, Kings, or speaker headings in modern editions.",
+      "id": "clm-song-of-solomon-01-016"
+    }
+  ],
+  "connections": [
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 32,
+      "id": "conn-song-of-solomon-01-001",
+      "note": "Targets 1 Kings 4:32 (\"And he spake three thousand proverbs: and his songs were a thousand and five.\"). Solomon credited with a thousand and five songs, beside the superscription attaching this song to Solomon. Limits: a songs tradition does not prove Solomon wrote this poem, or when.",
+      "startChapter": 4,
+      "startVerse": 32,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 45,
+      "endVerse": 1,
+      "id": "conn-song-of-solomon-01-002",
+      "note": "Targets Psalms 45:1 (\"My heart is inditing a good matter: I speak of the things which I have made touching the king: my tongue is the pen of a ready writer.\"). A song touching the king, beside the king language of Song 1:4 and 1:12. Limits: shared royal-song setting only; it does not identify the Song's king or settle allegorical reading.",
+      "startChapter": 45,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 28,
+      "id": "conn-song-of-solomon-01-003",
+      "note": "Targets 1 Kings 10:28 (\"And Solomon had horses brought out of Egypt, and linen yarn: the king's merchants received the linen yarn at a price.\"). Horses brought from Egypt for Solomon, beside the comparison to horses in Pharaoh's chariots at Song 1:9. Limits: shared horse-and-Egypt motif; no event, gift, or marriage is identified from it.",
+      "startChapter": 10,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 1,
+      "id": "conn-song-of-solomon-01-004",
+      "note": "Targets Ecclesiastes 7:1 (\"A good name is better than precious ointment; and the day of death than the day of one's birth.\"). Name and precious ointment joined, beside the name as ointment poured forth at Song 1:3. Limits: shared name-and-ointment image only; dependence and direction are not settled.",
+      "startChapter": 7,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "probable",
+      "endChapter": 8,
+      "endVerse": 12,
+      "id": "conn-song-of-solomon-01-005",
+      "note": "Targets Song of Solomon 8:12 (\"My vineyard, which is mine, is before me: thou, O Solomon, must have a thousand, and those that keep the fruit thereof two hundred.\"). Her own vineyard asserted against Solomon's thousand, answering the unkept own vineyard of Song 1:6. Limits: the echo links the poem's frame; it does not settle what the vineyard figures in either place.",
+      "startChapter": 8,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 3,
+      "endVerse": 5,
+      "id": "conn-song-of-solomon-01-006",
+      "note": "Targets Song of Solomon 3:5, Song of Solomon 8:4 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O daughters of Jerusalem, that ye stir not up, nor awake my love, until he please.\"). The adjuration closing Song 1:1–2:7 returns twice as the poem's refrain. Limits: refrain identity is established; the adjuration's force remains debated.",
+      "startChapter": 3,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 8,
+      "endVerse": 4,
+      "id": "conn-song-of-solomon-01-007",
+      "note": "Targets Song of Solomon 3:5, Song of Solomon 8:4 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O daughters of Jerusalem, that ye stir not up, nor awake my love, until he please.\"). The adjuration closing Song 1:1–2:7 returns twice as the poem's refrain. Limits: refrain identity is established; the adjuration's force remains debated.",
+      "startChapter": 8,
+      "startVerse": 4,
+      "type": "direct-account"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 35,
+      "endVerse": 1,
+      "id": "conn-song-of-solomon-01-008",
+      "note": "Targets Isaiah 35:1 (\"The wilderness and the solitary place shall be glad for them; and the desert shall rejoice, and blossom as the rose.\"). Blossoming as the rose, beside the rose of Sharon at Song 2:1. Limits: shared flower word in stored KJV only; the exact plant in either place is not identified here.",
+      "startChapter": 35,
+      "startVerse": 1,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Song of Solomon 1:1–2:7",
+    "note": "The superscription attaches the song to Solomon, but whether that claims authorship, dedication, subject, or a collection label is debated, and authorship and date remain unsettled. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "song-of-solomon",
+  "fullRange": {
+    "book": "Song of Solomon",
+    "bookId": "song-of-solomon",
+    "endChapter": 2,
+    "endVerse": 7,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-song-of-solomon-longing-and-the-vineyard",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Song of Solomon",
+    "bookId": "song-of-solomon",
+    "endChapter": 2,
+    "endVerse": 7,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category SG01 (narrativeOrder 204) built from dossier 01_longing-and-the-vineyard.md. 16 claims (1 established / 4 probable / 10 debated / 1 unknown), 8 connection objects from 7 §11 rows under exact-target splitting, coverage Song of Solomon 1:1–2:7 (24 verses). Sources[] 5, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Song of Solomon entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; speaker attribution graded per R-1 and allegorical/literal reception preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-song-of-solomon-masoretic-text",
+    "source-wikipedia-song-of-songs",
+    "source-barnes-notes-song-of-solomon",
+    "source-ellicott-commentary-song-of-solomon",
+    "source-henry-commentary-song-of-solomon"
+  ],
+  "status": "published",
+  "title": "Longing and the Vineyard",
+  "topics": []
+}

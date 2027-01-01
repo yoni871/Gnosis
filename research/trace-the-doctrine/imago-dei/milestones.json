@@ -1,0 +1,991 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-8-3-5",
+      "gen-2-7",
+      "gen-9-6"
+    ],
+    "citation": "Sirach (Ecclesiasticus) 17:1-4 and Wisdom of Solomon 2:23-24, received as deuterocanonical Scripture in Catholic and Orthodox traditions and as Apocrypha/background in Protestant traditions; Philo of Alexandria, On the Creation, on the image and the rational mind. No English wording displayed; passages and these works cited by reference only.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 100,
+      "note": "Packet date label: c. 200 BC-AD 100 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-image-language-c200bc-ad100",
+    "notes": "BACKGROUND/DISSENT only per scope 2 and 6.2 node 1; described from receiving traditions, never disparaged. Dating ranges for Sirach/Wisdom/Philo are circa and flagged. AuthorIds []: stub/reuse candidates ben-sira, philo-of-alexandria; none asserted. No shared-node dedupe candidate named in scope. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Background/reception only; canon status stated from receiving traditions, never disparaged; Dating circa; image definition not settled by this node Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-8-3-5, gen-2-7, gen-9-6.",
+    "passageIds": [
+      "gen-1-26-28"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit-allusion",
+        "locator": "Sirach 17:1-4; Wisdom 2:23-24",
+        "note": "Explicit allusion/distinctive treatment: Sirach 17 and Wisdom 2 reuse the image-and-dominion element of Genesis 1 in their own arguments; reference only, reading is C/D never layer A [packet reference: Genesis 1:26-28; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: crowned glory/honour element paired with Sirach dominion element; scope only [packet reference: Psalm 8:3-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-8-3-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: formed-from-earth/dust element in Sirach 17 reception; scope only [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: retained-image and guarded-life element, later reception context; scope only [packet reference: Genesis 9:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-9-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Sirach 17:1-4; Wisdom of Solomon 2:23-24; Philo, On the Creation, cited by reference/locus only. No edition pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Sirach 17:1-4; Wisdom of Solomon 2:23-24; Philo, On the Creation, cited by reference/locus only. No edition pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: English translations of Sirach/Wisdom vary by canon/edition and no version-exact public-domain text was pinned and proofread in this batch; paraphrase avoids unattributed online English and any licensed-translation wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: three distinct Second Temple receptions of Genesis image language, stated without displaying any translation wording.",
+      "text": "[Paraphrase in own words, not a quotation] Sirach 17 presents human beings formed from earth, given strength and dominion, and endowed with speech, judgment, and moral discernment in God's image; Wisdom 2 presents humanity made for incorruption in God's image, with death entering through envy; Philo reads the image chiefly through the rational mind."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Second Temple Jewish writers took up the image language of Genesis in their own terms. Sirach 17 connects humanity formed from earth with strength, dominion over creatures, speech, judgment, and moral discernment. Wisdom 2 connects the image with incorruption and presents death as entering through envy, in the book's own sapiential argument. Philo, in a different Alexandrian idiom, reads the image chiefly through the rational mind and distinguishes the intelligible pattern from embodied humanity. Traditions that receive Sirach and Wisdom as Scripture and traditions that receive them as background are both stated in their own terms; this node is background/reception only, is not a passage record, and does not settle canon or the definition of the image.",
+    "timelineSet": "councils",
+    "title": "Second Temple Image Language (c. 200 BC-AD 100) - Wisdom, Sirach, Philo Reception",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-image-language-c200bc-ad100-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-1-26-28",
+      "gen-2-7",
+      "col-1-15-20",
+      "1-cor-15-42-49"
+    ],
+    "citation": "Second-century Gnostic teachers and systems as reported by Irenaeus, Against Heresies, and other opponents, with fragmentary surviving Gnostic texts (including Nag Hammadi writings in modern translation, not displayed). Ante-Nicene Fathers translations are public-domain candidates, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 140,
+      "latest": 200,
+      "note": "Packet date label: c. 140-200 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "gnostic-anthropology-irenaean-response-c140-200",
+    "notes": "HOSTILE/FRAGMENTARY transmission flag mandatory. Shared-node dedupe candidate: Angels/God Gnostic node (one node, multiple displays, coordinator decision). AuthorIds []: stub/reuse candidates irenaeus; Gnostic teachers not asserted as single authors. Passage links scope candidates only; scope never upgraded to citation. Status verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Hostile/fragmentary transmission; dissent stated only as far as witnesses allow; Shared-node dedupe candidate: Angels, God; No licensed-translation wording; passages by reference only Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-1-26-28, gen-2-7, col-1-15-20, 1-cor-15-42-49.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: created image element divided or relocated in reported Gnostic anthropology and defended by Irenaeus; scope only [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: dust and breath element paired with body/spark distinction; scope only [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Christ the image element as later read against aeon systems; scope only [packet reference: Colossians 1:15-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-1-15-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: earthly/heavenly image and resurrection body element paired with flesh question; scope only [packet reference: 1 Corinthians 15:42-49; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-42-49"
+      }
+    ],
+    "primaryText": {
+      "citation": "Irenaeus, Against Heresies, and fragmentary Gnostic witnesses as named in the milestone citation; no excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Irenaeus, Against Heresies, and fragmentary Gnostic witnesses as named in the milestone citation; no excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: hostile/fragmentary transmission; a single excerpt would display one side's voice only and risk unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: reported Gnostic spark/aeon anthropologies paired with Irenaeus's confession of humanity created body-and-soul in God's image and recapitulated in Christ. No text displayed because transmission is hostile and fragmentary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Various Gnostic systems, in the terms surviving texts and hostile reports allow, located true humanity in a divine spark or seed from a higher realm, distinguished classes of human beings by their relation to that spark, and treated the material body and its maker as lower or hostile. Irenaeus answered in his own terms that the one Creator made humanity, body and soul, in God's image and likeness, that the fall is healed by recapitulation in Christ, and that flesh is capable of salvation and resurrection. Because much Gnostic teaching survives fragmentarily or through opponents, its position is stated only as far as those witnesses allow; the record pairs the positions and does not referee human constitution.",
+    "timelineSet": "councils",
+    "title": "Gnostic Anthropology and Irenaean Response (c. 140-200) - Spark, Aeons, Created Image",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-gnostic-anthropology-irenaean-response-c140-200-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1-cor-15-42-49",
+      "gen-1-26-28",
+      "imago-dei-rom-8-18-25",
+      "col-3-9-10"
+    ],
+    "citation": "Origen, On First Principles (transmission through Rufinus's Latin and Greek fragments flagged); Epiphanius, Jerome, Theophilus of Alexandria and later critics; Justinian's anathematisms against Origen (543) and the fifteen anathemas associated with Constantinople (553), in Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900).",
+    "date": {
+      "certainty": "range",
+      "earliest": 390,
+      "latest": 553,
+      "note": "Packet date label: 390s-553 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "origenist-controversy-390s-553",
+    "notes": "PAIRED DISSENT in own-confession terms; Rufinus transmission flag mandatory. Attribution of the fifteen anathemas to the 553 council itself is disputed in scholarship and flagged, never asserted as settled. Shared-node dedupe candidate: Angels/Eschatology Origenist nodes. AuthorIds []: reuse candidate origen. Status verification-pending. Primary-text flags: QUOTE: version-exact public-domain text (Percival 1900); Attribution flag: fifteen anathemas associated with 553; conciliar status disputed, never asserted as settled; Paired dissent and Rufinus transmission flag in milestone summary; quote displays one side's own text, no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1-cor-15-42-49, gen-1-26-28, imago-dei-rom-8-18-25, col-3-9-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Justinian anathematisms against Origen (543), V; fifteen anathemas I, XIV-XV",
+        "note": "Explicit distinctive treatment: the 543 anathematisms treat resurrection-body form (anathema V) inside the earthly/heavenly image element of the frozen range; reference only [packet reference: 1 Corinthians 15:42-49; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-42-49"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: image element located in inner rational person in Origenist reading; scope only [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: creation groaning/restoration element paired with apokatastasis debate; scope only [packet reference: Romans 8:18-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "imago-dei-rom-8-18-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: renewed after creator's image element in restoration debate; scope only [packet reference: Colossians 3:9-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-3-9-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "The Anathemas Against Origen, I, trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900).",
+      "displayMode": "quote",
+      "edition": "The Anathemas Against Origen, I, trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900).",
+      "gloss": "Anathema I only; the adjectives are the anathema's own polemical terms and are not adopted by the record.",
+      "language": "English (translation)",
+      "publicDomainBasis": "Percival NPNF2-14 (1900) public domain; excerpt web-verified 2026-12-26 against reproductions of the same edition. Attribution of the fifteen anathemas to the 553 council itself is disputed; flag travels with the text.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "The first of the fifteen anathemas associated with Constantinople (553) rejects pre-existence of souls and the restoration said to follow from it; Origen's own position and its transmission are paired in the milestone summary.",
+      "text": "If anyone asserts the fabulous pre-existence of souls, and shall assert the monstrous restoration which follows from it: let him be anathema."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Origen taught, in the transmitted form of On First Principles, that rational creatures existed before their embodied condition, that the image of God belongs pre-eminently to the inner rational person, and that restoration extends very widely, with the scope and certainty of that restoration debated in his own text and reception. Critics from the 390s onward, and imperial and conciliar anathemas in 543 and in material associated with 553, rejected pre-existence of souls and a restoration that would erase embodied distinction and judgment. Defenders and later readers distinguish Origen himself from later Origenist systems and state the transmission problem in their own terms. The record pairs these positions, flags Rufinus transmission, and does not referee pre-existence or restoration.",
+    "timelineSet": "councils",
+    "title": "Origenist Controversy (390s-553) - Pre-existence, Image, Restoration",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-origenist-controversy-390s-553-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-3-1-13",
+      "gen-9-6",
+      "jas-3-9"
+    ],
+    "citation": "Pelagius and Caelestius in surviving writings and as transmitted by opponents; Augustine, On the Spirit and the Letter (412), On Nature and Grace (415), On Grace and Free Will (426); councils of Carthage (411, 418). Nicene and Post-Nicene Fathers translations are public-domain candidates, none pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 411,
+      "latest": 430,
+      "note": "Packet date label: 411-430 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "pelagian-controversy-411-430",
+    "notes": "PAIRED DISSENT in own terms; Pelagius partly through opponents, flagged. Shared-node dedupe candidate: Salvation/God Pelagian node (dedupe default). AuthorIds []: reuse candidates augustine, pelagius, caelestius. Status verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Pelagius partly through opponents; paired dissent in own terms; Shared-node dedupe candidate: Salvation, God Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-3-1-13, gen-9-6, jas-3-9.",
+    "passageIds": [
+      "rom-5-12-19"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augustine anti-Pelagian works; Pelagius/Caelestius on Romans 5 element",
+        "note": "Explicit distinctive treatment: both sides distinctively treat the Adam/Christ element of Romans 5 in the controversy; reference only, readings are C/D [packet reference: Romans 5:12-19; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: fall element whose inherited effect is disputed; scope only [packet reference: Genesis 3:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: retained-image element paired against image-lost readings; scope only [packet reference: Genesis 9:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-9-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: likeness retained element paired in image-status debate; scope only [packet reference: James 3:9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-3-9"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augustine anti-Pelagian works and Pelagius/Caelestius as named in the milestone citation; NPNF translations are public-domain candidates, none pinned or proofread in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Augustine anti-Pelagian works and Pelagius/Caelestius as named in the milestone citation; NPNF translations are public-domain candidates, none pinned or proofread in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained rather than risk a one-sided or unattributed excerpt; upgrade path is to pin and proofread a named NPNF locus for each side.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only: Augustinian and Pelagian positions paired; no excerpt pinned because Pelagius survives partly through opponents.",
+      "text": "[Paraphrase in own words, not a quotation] Augustine's anti-Pelagian position holds that grace is not merely teaching or example: God inwardly heals the wounded will and gives the willing and doing of good, so that human merit does not precede grace; Pelagius and Caelestius hold that free will remains able to choose good and that Adam's sin harms chiefly by example."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Pelagius and Caelestius taught, in their own terms, that human beings retain free will to choose good, that Adam's sin harmed descendants chiefly by example and mortality rather than by inherited guilt, and that grace assists willing through teaching, forgiveness, and example. Augustine answered in his own terms that the fallen will is bound and wounded, that the image is not erased but needs healing, and that grace precedes and effects good willing. African councils and later Western reception largely followed Augustine on grace, while Eastern traditions state synergy of grace and freedom in their own terms. Image-lost, image-marred, and image-retained systems are D formulations with dated holders; the record pairs them and does not referee.",
+    "timelineSet": "councils",
+    "title": "Pelagian Controversy (411-430) - Fall, Ability, Image",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-pelagian-controversy-411-430-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-3-1-13",
+      "gen-9-6",
+      "eph-4-22-24"
+    ],
+    "citation": "Canons and concluding definition of the Second Council of Orange (529), presided over by Caesarius of Arles, as extracted in Philip Schaff, History of the Christian Church, vol. III, section 160 (CCEL). The widely copied full English canon text online is unattributed and was not used.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 529,
+      "latest": null,
+      "note": "Packet date label: 529 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "imago-dei-council-of-orange-529",
+    "notes": "Shared-node dedupe candidate: Salvation Orange node. Semi-Pelagian is a later label (D), flagged. AuthorIds []: corporate conciliar act; reuse candidate caesarius-of-arles not asserted. Status verification-pending. Primary-text flags: PARAPHRASE: no primary text displayed; paraphrase is editorial, never in quotation marks; Never substitute the unattributed online English canons; Shared-node dedupe candidate: Salvation Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-3-1-13, gen-9-6, eph-4-22-24.",
+    "passageIds": [
+      "rom-5-12-19"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit-allusion",
+        "locator": "Orange canons 1-2, 13, as extracted in Schaff III section 160",
+        "note": "Explicit allusion: canons 1-2 distinctively treat Adam's sin affecting all, the Adam element of the frozen range; reference only [packet reference: Romans 5:12-19; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: fall element behind canons 1-2; scope only [packet reference: Genesis 3:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: retained-image element paired with weakened-will confession; scope only [packet reference: Genesis 9:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-9-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: renewal element paired with grace-restores-will element; scope only [packet reference: Ephesians 4:22-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-4-22-24"
+      }
+    ],
+    "primaryText": {
+      "citation": "Canons of Orange (529) as extracted in Schaff, History of the Christian Church vol. III, section 160, https://ccel.org/ccel/schaff/hcc3.iii.xii.xliv.html (web-verified 2026-12-26). Schaff gives extracts/summary, not a full canon translation.",
+      "displayMode": "paraphrase",
+      "edition": "Canons of Orange (529) as extracted in Schaff, History of the Christian Church vol. III, section 160, https://ccel.org/ccel/schaff/hcc3.iii.xii.xliv.html (web-verified 2026-12-26). Schaff gives extracts/summary, not a full canon translation.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verified public-domain English canon translation checked: the widely copied full English text online is unattributed (apparently Denzinger-derived) and was not used, per Salvation precedent. Paraphrase is editorial, based on Schaff (public domain).",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, following Schaff's extracts of canons 1-2, 5, 13, and 18; no canon wording displayed.",
+      "text": "[Paraphrase in own words, not a quotation] Orange confesses that Adam's sin injured body and soul and brought death to all, that the beginning of faith itself is God's gift, that the will weakened in Adam is restored only by baptismal grace, and that unmerited grace precedes good works."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The council at Orange in 529, addressing Gallic teaching later labelled semi-Pelagian, confessed in its own canons that Adam's sin injured the whole person, body and soul, and brought sin and death to all; that even the beginning of faith is effected by grace; that free will weakened in Adam is restored only through baptismal grace; and that grace precedes meritorious works, without defining absolute predestination in the Augustinian form later debated. The teachers it answered held, in their own terms, that the beginning of faith or good desire could arise from human nature and then be assisted by grace. The record states both positions and does not referee the extent of grace.",
+    "timelineSet": "councils",
+    "title": "Council of Orange (529) - Grace and the Fallen Will",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-imago-dei-council-of-orange-529-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "deut-4-15-19",
+      "rom-1-22-25"
+    ],
+    "citation": "Iconoclast measures under Leo III and Constantine V and the Council of Hiereia (754), surviving chiefly through opponents' acts; John of Damascus, On the Divine Images; Decree of the Second Council of Nicaea (787), trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), p. 549.",
+    "date": {
+      "certainty": "range",
+      "earliest": 726,
+      "latest": 787,
+      "note": "Packet date label: 726-787 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "imago-dei-iconoclasm-nicaea-ii-726-787",
+    "notes": "PAIRED DISSENT own-confession terms; Hiereia hostile-transmission flag. Shared-node dedupe candidate: Ecclesiology/Prayer-Worship iconoclasm node (dedupe default). AuthorIds []: reuse candidate john-of-damascus. Status verification-pending. Primary-text flags: QUOTE: version-exact public-domain text (Percival 1900); Paired dissent in milestone summary in own-confession terms; quote displays one side's own text, no referee; Shared-node dedupe candidate: Ecclesiology, Prayer/Worship Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): deut-4-15-19, rom-1-22-25.",
+    "passageIds": [
+      "exod-20-4-6",
+      "col-1-15-20"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Hiereia (754) as transmitted; John of Damascus, On the Divine Images; Nicaea II decree",
+        "note": "Explicit distinctive treatment: carved-image prohibition is the stated ground of iconoclast argument and is distinctively answered by image defenders; reference only [packet reference: Exodus 20:4-6; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-20-4-6"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "John of Damascus, On the Divine Images; Nicaea II definition element",
+        "note": "Explicit distinctive treatment: Christ as image element grounds depictability argument in image defence; reference only [packet reference: Colossians 1:15-20; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "col-1-15-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: saw-no-form element paired with incarnation depictability claim; scope only [packet reference: Deuteronomy 4:15-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-4-15-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: exchanged-glory-for-images element in idolatry charge; scope only [packet reference: Romans 1:22-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-1-22-25"
+      }
+    ],
+    "primaryText": {
+      "citation": "Decree of Nicaea II (787), operative definition, trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), p. 549; web-verified 2026-12-26.",
+      "displayMode": "quote",
+      "edition": "Decree of Nicaea II (787), operative definition, trans. Henry R. Percival, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), p. 549; web-verified 2026-12-26.",
+      "gloss": "Greek terms for salutation/honourable reverence and true worship are printed in the edition and omitted in this excerpt, as in the Prayer/Worship precedent; glossed in the summary.",
+      "language": "English (translation)",
+      "publicDomainBasis": "Percival NPNF2-14 (1900) public domain; excerpt is a version-exact substring of the proofread Prayer/Worship display text. Paired Hiereia dissent remains in milestone summary (hostile transmission flagged).",
+      "reproducibilityStatus": "public-domain",
+      "summary": "The operative definition of Nicaea II directs salutation and honourable reverence to images of Christ, the Mother of God, angels, and saints, reserving true worship for God alone, on the ground that honour to the image passes to the prototype. The Hiereia position it answers is paired in the milestone summary.",
+      "text": "For by so much more frequently as they are seen in artistic representation, by so much more readily are men lifted up to the memory of their prototypes, and to a longing after them; and to these should be given due salutation and honourable reverence (ἀσπασμὸν καὶ τιμητικὴν προσκύνησιν), not indeed that true worship of faith (λατρείαν) which pertains alone to the divine nature; but to these, as to the figure of the precious and life-giving Cross and to the Book of the Gospels and to the other holy objects, incense and lights may be offered according to ancient pious custom. For the honour which is paid to the image passes on to that which the image represents, and he who reveres the image reveres in it the subject represented."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Iconoclast emperors and the Council of Hiereia held, in the terms their opponents transmit, that making and venerating images of Christ and the saints violates the carved-image prohibition, divides or confuses Christ's natures, and is idolatry. John of Damascus and the Second Council of Nicaea answered in their own terms that the incarnation makes Christ depictable, that honour shown to an image passes to its prototype, and that salutation and honourable reverence to images is distinct from the true worship belonging to God alone. Later Eastern, Roman Catholic, and Reformation receptions state icon practice in their own confessional terms. The record pairs the positions, flags hostile transmission of Hiereia, and does not settle icon practice.",
+    "timelineSet": "councils",
+    "title": "Iconoclasm and Nicaea II (726-787) - Image of Christ and Representation",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-imago-dei-iconoclasm-nicaea-ii-726-787-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-1-26-28",
+      "gen-2-7",
+      "gen-3-1-13",
+      "col-1-15-20"
+    ],
+    "citation": "Fourth Lateran Council (1215), constitution 1 (Firmiter), in H. J. Schroeder, Disciplinary Decrees of the General Councils (B. Herder, 1937), via Fordham Internet Medieval Sourcebook transcription (web-verified 2026-12-26).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1215,
+      "latest": null,
+      "note": "Packet date label: 1215 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "imago-dei-lateran-iv-firmiter-1215",
+    "notes": "PROOFREAD-AGAINST-SCAN flag mandatory and travels: excerpt verified against Fordham transcription only, not yet against the Schroeder scan (Angels/God precedent). Shared-node dedupe candidate: God/Ecclesiology Lateran IV node. AuthorIds []: corporate conciliar act. Status verification-pending. Primary-text flags: QUOTE: version-exact to Schroeder 1937 as transmitted by Fordham, including punctuation; PROOFREAD FLAG: verified against Fordham transcription only; proofread against Schroeder scan still required before publication; Shared-node dedupe candidate: God, Ecclesiology; Constitution 1 contains no image-of-God vocabulary; no image definition read into it Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-1-26-28, gen-2-7, gen-3-1-13, col-1-15-20.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Lateran IV constitution 1, creation sentences",
+        "note": "Explicit allusion: Creator and human-creation element of Firmiter distinctively confesses the creation element, without image vocabulary; stored as allusion, never upgraded to citation [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: spirit-and-body composition element paired with dust/breath element; scope only [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: human sinned at devil's suggestion element; scope only [packet reference: Genesis 3:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: all things created element in later reception; scope only [packet reference: Colossians 1:15-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-1-15-20"
+      }
+    ],
+    "primaryText": {
+      "citation": "H. J. Schroeder, Disciplinary Decrees of the General Councils (B. Herder, 1937), Fourth Lateran Council, constitution 1; via Fordham Internet Medieval Sourcebook transcription, https://sourcebooks.fordham.edu/basis/lateran4.asp (web-verified 2026-12-26).",
+      "displayMode": "quote",
+      "edition": "H. J. Schroeder, Disciplinary Decrees of the General Councils (B. Herder, 1937), Fourth Lateran Council, constitution 1; via Fordham Internet Medieval Sourcebook transcription, https://sourcebooks.fordham.edu/basis/lateran4.asp (web-verified 2026-12-26).",
+      "gloss": "Excerpt begins mid-sentence at the Creator clause; Trinity, incarnation, and judgment elements of constitution 1 are summarized in the milestone, not displayed.",
+      "language": "English (translation)",
+      "publicDomainBasis": "Schroeder 1937 translation: Fordham records TAN Books, which bought B. Herder's list, confirmed US copyright was not renewed after the statutory 28 years and the text is public domain in the US; basis US-specific.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Excerpt of Firmiter: God creates spiritual, corporeal, and then human creatures composed of spirit and body; demons created good became bad through themselves; the human being sinned at the devil's suggestion.",
+      "text": "who from the beginning of time and by His omnipotent power made from nothing creatures both spiritual and corporeal, angelic, namely, and mundane, and then human, as it were, common, composed of spirit and body. The devil and the other demons were indeed created by God good by nature but they became bad through themselves; man, however, sinned at the suggestion of the devil."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The opening constitution of Lateran IV confesses, in its own terms, one true God, Creator of all things visible and invisible, who made from nothing spiritual and corporeal creatures and then the human creature, composed as it were of spirit and body in common; that the devil and demons were created good by nature and became bad through themselves; and that the human being sinned at the devil's suggestion. It states human constitution and fall without using image-of-God vocabulary in this constitution, so no image definition is read into it. Medieval and later traditions develop image, natural/supernatural gift, and constitution systems from such confessions in their own terms (D), paired in later nodes.",
+    "timelineSet": "councils",
+    "title": "Lateran IV, Firmiter (1215) - Creator and Human Creation",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-imago-dei-lateran-iv-firmiter-1215-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-5-1-3",
+      "gen-9-6",
+      "col-3-9-10",
+      "jas-3-9"
+    ],
+    "citation": "Luther, Genesis lectures and On the Bondage of the Will (1525); Augsburg Confession II (1530) and Apology II, in F. Bente and W. H. T. Dau, Concordia Triglotta (1921); Calvin, Institutes I.15 (1559); Council of Trent, Session V on original sin and Session VI on justification (1546-1547); Anabaptist and Radical statements in their own terms.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1520,
+      "latest": 1563,
+      "note": "Packet date label: 1520s-1563 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-image-controversies-1520s-1563",
+    "notes": "PAIRED DISSENT own-confession terms. Shared-node dedupe candidate: Salvation Reformation node. AuthorIds []: reuse candidates luther, calvin, melanchthon. Quote displays the Lutheran confession's own text only; Trent and Calvin positions are in the summary. Status verification-pending. Primary-text flags: QUOTE: version-exact public-domain text (Triglotta 1921); Paired dissent in milestone summary in own-confession terms; quote displays one tradition's own text, no referee; Shared-node dedupe candidate: Salvation Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-5-1-3, gen-9-6, col-3-9-10, jas-3-9.",
+    "passageIds": [
+      "rom-5-12-19"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augsburg Confession II; Trent Session V",
+        "note": "Explicit distinctive treatment: Augsburg II, Apology II, and Trent Session V distinctively treat the Adam element and inherited sin; reference only [packet reference: Romans 5:12-19; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-5-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Seth in Adam's likeness element in image-lost/retained debate; scope only [packet reference: Genesis 5:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-5-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: retained-image counter-text paired with image-lost statements; scope only [packet reference: Genesis 9:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-9-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: renewed after creator's image element in Calvin/Reformed renewal teaching; scope only [packet reference: Colossians 3:9-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-3-9-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: likeness retained element paired against total-loss readings; scope only [packet reference: James 3:9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-3-9"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession II (1530), trans. F. Bente and W. H. T. Dau, Concordia Triglotta (St. Louis: Concordia Publishing House, 1921); web-verified 2026-12-26.",
+      "displayMode": "quote",
+      "edition": "Augsburg Confession II (1530), trans. F. Bente and W. H. T. Dau, Concordia Triglotta (St. Louis: Concordia Publishing House, 1921); web-verified 2026-12-26.",
+      "gloss": "Article II, first paragraph only; the condemnation paragraph is summarized, not displayed.",
+      "language": "English (translation)",
+      "publicDomainBasis": "Bente/Dau Triglotta translation published 1921, public domain in the US.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Augsburg Confession II confesses inherited sin since Adam's fall; Luther's image-lost, Calvin's marred-yet-retained, Trent's weakened-not-extinguished, and Anabaptist positions are paired in the milestone summary.",
+      "text": "Also they teach that since the fall of Adam all men begotten in the natural way are born with sin, that is, without the fear of God, without trust in God, and with concupiscence; and that this disease, or vice of origin, is truly sin, even now condemning and bringing eternal death upon those not born again through Baptism and the Holy Ghost."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Reformation traditions stated the fallen image differently in their own confessions. Lutheran confession teaches that since Adam's fall all are born with sin, without fear of or trust in God and with concupiscence; Luther's stronger statements speak of the image as lost and the will as bound. Calvin teaches that the image was not utterly annihilated but so corrupted that what remains is a deformed ruin, renewed in Christ. Trent confesses in its own terms that original sin is transmitted, that free will is weakened and inclined but not extinguished, and that concupiscence remaining in the baptized is not sin in the proper sense. Anabaptist writers variously stress restored obedience and the new creation. Image-lost, image-marred, and image-retained are D systems with dated holders, paired here with retained-image texts; the record does not referee.",
+    "timelineSet": "councils",
+    "title": "Reformation Image Controversies (1520s-1563) - Image Lost, Marred, Retained",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-reformation-image-controversies-1520s-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-3-1-13",
+      "rom-5-12-19",
+      "1-cor-15-42-49",
+      "gen-9-6"
+    ],
+    "citation": "Racovian Catechism, first published in Polish at Rakow (1605), Latin 1609, revised and enlarged Amsterdam Latin edition (1680), trans. Thomas Rees (London, 1818), especially sections on Christ, free will, and justification. No excerpt pinned for display in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1605,
+      "latest": 1680,
+      "note": "Packet date label: 1605-1680 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "socinian-racovian-formulations-1605-1680",
+    "notes": "DATING DISCIPLINE mandatory: sortYear 1605 is first Polish publication only; any displayed wording must be dated 1680 Latin or Rees 1818 English, never dated 1605. Shared-node dedupe candidates: Salvation/Ecclesiology/God Racovian nodes. AuthorIds []: corporate catechism; reuse candidates socinus, wiszowaty not asserted. Status verification-pending. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; DATING DISCIPLINE: sortYear 1605; wording 1680 Latin / Rees 1818, never dated 1605; Paired dissent in own-confession terms; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-3-1-13, rom-5-12-19, 1-cor-15-42-49, gen-9-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: fall element whose inherited effect Racovian teaching denies; scope only, no locus pinned [packet reference: Genesis 3:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-3-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: Adam/Christ element in inherited-guilt debate; scope only [packet reference: Romans 5:12-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-5-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: mortality and heavenly-image element paired with natural-mortality teaching; scope only [packet reference: 1 Corinthians 15:42-49; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-15-42-49"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: retained-image element in ability debate; scope only [packet reference: Genesis 9:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-9-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Racovian Catechism, expanded Latin edition (1680), English translation by Thomas Rees (1818, public domain); first Polish edition 1605 (web-verified 2026-12-26). No excerpt pinned or proofread in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Racovian Catechism, expanded Latin edition (1680), English translation by Thomas Rees (1818, public domain); first Polish edition 1605 (web-verified 2026-12-26). No excerpt pinned or proofread in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained because no image/ability excerpt was pinned and proofread version-exact under the 1605/1680/Rees-1818 dating discipline. Upgrade path: pin a Rees 1818 locus, label it 1680/1818, never 1605.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only; no excerpt pinned because any wording would date to the 1680 Latin or Rees 1818 English, never to 1605.",
+      "text": "[Paraphrase in own words, not a quotation] The Racovian confession, in its expanded form, holds that human beings are mortal by nature, are not born with inherited guilt from Adam, and retain free will to obey God; its opponents hold that the fall corrupted human nature and that renewal requires grace in Christ."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Socinian and Racovian teaching, in its own confessional terms, denies inherited guilt and a corrupted nature transmitted from Adam, holds that human beings are mortal by nature and retain free will to obey God, and treats Christ as truly human, exalted by God, and exemplary in obedience. Reformed, Lutheran, and Roman Catholic opponents answered in their own terms that Adam's fall corrupted human nature, that the image needs renewal by grace, and that Christ's person and satisfaction are necessary. Mortality, ability, and image systems here are D formulations with dated holders; the record pairs them and does not referee.",
+    "timelineSet": "councils",
+    "title": "Socinian and Racovian Formulations (1605-1680) - Image, Mortality, Ability",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-socinian-racovian-formulations-1605-1680-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [],
+    "citation": "Westminster Confession of Faith IV (Of Creation) and V (Of Providence) (1646), restored-1646 text as in CCEL, https://www.ccel.org/ccel/anonymous/westminster3.i.iv.html (web-verified 2026-12-26); later American revisions distinguished.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Packet date label: 1646 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-iv-v-1646",
+    "notes": "SCOPE FLAG: fall as a chapter is Westminster VI (Of the Fall of Man), outside the IV-V range named in scope 6.2/task; this node displays IV.2 and summarizes V, and does not silently expand to VI. Coordinator ruling needed if VI is to be included. PROOFREAD FLAG: CCEL/restored-1646 discipline; American revisions distinguished. Shared-node dedupe candidate: God/Salvation Westminster node. AuthorIds []: corporate confession. Status verification-pending. Primary-text flags: QUOTE: version-exact public-domain text as in CCEL (1646); PROOFREAD FLAG: restored-1646/CCEL discipline; American revisions distinguished; SCOPE FLAG: fall chapter is VI, outside IV-V; coordinator ruling needed to include it; Image definition is D formulation dated 1646, never layer A; Shared-node dedupe candidate: God, Salvation",
+    "passageIds": [
+      "gen-1-26-28",
+      "gen-1-27",
+      "col-3-9-10",
+      "eph-4-22-24",
+      "gen-2-7"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession IV.2 proof texts",
+        "note": "Explicit: IV.2 image, male/female, and dominion element carries Genesis 1 proof-text element; reference only [packet reference: Genesis 1:26-28; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-1-26-28"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession IV.2 proof texts",
+        "note": "Explicit: IV.2 male-and-female element carries Genesis 1:27 proof-text element; distinct-element overlap with I1 flagged in freeze-note [packet reference: Genesis 1:27; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-1-27"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession IV.2 proof texts",
+        "note": "Explicit: IV.2 knowledge-after-image element carries Colossians 3:10 proof-text element inside frozen range; reference only [packet reference: Colossians 3:9-10; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "col-3-9-10"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession IV.2 proof texts",
+        "note": "Explicit: IV.2 righteousness/holiness-after-image element carries Ephesians 4:24 proof-text element inside frozen range; reference only [packet reference: Ephesians 4:22-24; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "eph-4-22-24"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession IV.2 proof texts",
+        "note": "Scope element: reasonable/immortal soul element paired with dust/breath element; scope only in this batch [packet reference: Genesis 2:7; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-2-7"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith IV.2 (1646), CCEL transcription (web-verified 2026-12-26), whose spelling is modernized (Besides/fulfill for restored Beside/fulfil); later American revisions distinguished and not substituted.",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith IV.2 (1646), CCEL transcription (web-verified 2026-12-26), whose spelling is modernized (Besides/fulfill for restored Beside/fulfil); later American revisions distinguished and not substituted.",
+      "gloss": "Chapter IV.2 only, CCEL punctuation as displayed; chapter V summarized, chapter VI (fall) outside the IV-V range and flagged, not displayed.",
+      "language": "English",
+      "publicDomainBasis": "1646 confession text public domain; text is version-exact to CCEL, not letter-exact to the restored-1646 printing. Proofread flag travels.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Westminster IV.2 confesses humanity created male and female, after God's image in knowledge, righteousness, and true holiness, with dominion; chapter V on providence is summarized in the milestone.",
+      "text": "After God had made all other creatures, he created man, male and female, with reasonable and immortal souls, endued with knowledge, righteousness, and true holiness after his own image, having the law of God written in their hearts, and power to fulfill it; and yet under a possibility of transgressing, being left to the liberty of their own will, which was subject unto change. Besides this law written in their hearts, they received a command not to eat of the tree of the knowledge of good and evil; which while they kept were happy in their communion with God, and had dominion over the creatures."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Westminster IV confesses in its own terms that God created humanity male and female with reasonable and immortal souls, endued with knowledge, righteousness, and true holiness after his own image, with the law written in their hearts, power to fulfil it, liberty of will subject to change, and dominion over the creatures while they kept communion with God. Chapter V confesses God's providence upholding and governing all creatures and actions, including the fall's permission and ordering, in the Confession's own terms. Other traditions state created image, soul, and providence differently (see Reformation and Racovian nodes); the Confession's knowledge/righteousness/holiness definition is a D formulation dated 1646, never projected back as a passage's own claim.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession IV-V (1646) - Creation, Image, Providence",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-confession-iv-v-1646-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-9-6",
+      "mal-2-10",
+      "imago-dei-gal-3-26-29",
+      "jas-3-9"
+    ],
+    "citation": "Abolitionist and pro-slavery primary literature in their own terms, including Frederick Douglass, Oration delivered in Corinthian Hall, Rochester, July 5, 1852 (Rochester: Lee, Mann and Co., 1852); pro-slavery writers such as Thornton Stringfellow and Albert Taylor Bledsoe; polygenist and monogenist scientific literature of the period. Public-domain candidates named; one Douglass sentence displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1700,
+      "latest": 1899,
+      "note": "Packet date label: 1700s-1800s (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "slavery-race-image-1700s-1900s",
+    "notes": "PAIRED, FACTUAL, primary-source discipline per scope 6.2 node 12; eugenics split ruling flagged (excluded as separate node unless approved). SortYear 1700 (range start) places this node before Darwin (1859) chronologically, reversing scope list order 11/12. AuthorIds []: stub candidates frederick-douglass, thornton-stringfellow; none asserted. Status verification-pending. Primary-text flags: QUOTE: version-exact public-domain text (Douglass 1852); Paired factual summary: abolitionist, pro-slavery, monogenist, and polygenist positions in own terms; neither disparaged nor whitewashed by editorial voice; Eugenics separate-node split ruling flagged Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-9-6, mal-2-10, imago-dei-gal-3-26-29, jas-3-9.",
+    "passageIds": [
+      "acts-17-26-28"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Frederick Douglass, Oration (5 July 1852), appeal to Acts 17:26 one-blood element; abolitionist literature generally",
+        "note": "Explicit distinctive treatment: one-from-whom-every-nation element was distinctively treated on both sides of the slavery/origins debate; reference only [packet reference: Acts 17:26-28; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "acts-17-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: image-grounded guarded-life element in abolitionist reception; scope only [packet reference: Genesis 9:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-9-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: one Father/Creator element in one-humanity arguments; scope only [packet reference: Malachi 2:10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mal-2-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: neither slave nor free element in reception, paired both ways; scope only [packet reference: Galatians 3:26-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "imago-dei-gal-3-26-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: likeness and cursing element in dignity reception; scope only [packet reference: James 3:9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-3-9"
+      }
+    ],
+    "primaryText": {
+      "citation": "Frederick Douglass, Oration, Delivered in Corinthian Hall, Rochester, July 5th, 1852 (Rochester: Lee, Mann and Co., 1852); web-verified 2026-12-26 against the 1852 pamphlet text and reproductions.",
+      "displayMode": "quote",
+      "edition": "Frederick Douglass, Oration, Delivered in Corinthian Hall, Rochester, July 5th, 1852 (Rochester: Lee, Mann and Co., 1852); web-verified 2026-12-26 against the 1852 pamphlet text and reproductions.",
+      "gloss": "Single sentence only; surrounding argument summarized in milestone, not displayed.",
+      "language": "English",
+      "publicDomainBasis": "1852 pamphlet public domain. Other public-domain candidates (Stringfellow, Bledsoe, abolitionist sermons) named in citation for verifier pairing; none displayed, to avoid a one-sided excerpt set without proofreading each side.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Douglass argues that slave law itself concedes enslaved people's moral, intellectual, and responsible manhood; pro-slavery and polygenist positions are paired factually in the milestone summary.",
+      "text": "The manhood of the slave is conceded."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the slavery controversies, abolitionist writers, including enslaved and formerly enslaved authors, argued in their own terms from one humanity, common creation, and the image of God that enslaved people are full human beings whose manhood and moral responsibility slave law itself conceded. Pro-slavery writers argued in their own terms from claimed biblical permission, household order, racial hierarchy, or polygenist origins that enslavement of Africans was lawful, providential, or beneficent. Scientific writers divided between monogenist common descent and polygenist separate origins, each stated in its own literature. The record describes these positions factually from primary sources, neither disparaging nor whitewashing any party by editorial voice, and does not adjudicate modern race questions from this node.",
+    "timelineSet": "councils",
+    "title": "Slavery, Race, and the Image (1700s-1800s) - One Humanity in Reception",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-slavery-race-image-1700s-1900s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-1-26-28",
+      "gen-2-7",
+      "ps-8-3-5",
+      "acts-17-26-28"
+    ],
+    "citation": "Charles Darwin, On the Origin of Species (1859) and The Descent of Man, vol. II, ch. XXI (London: John Murray, 1871), Project Gutenberg eBook #36520 (web-verified 2026-12-26); theological and scientific reception in own literature, including Asa Gray, Charles Hodge, B. B. Warfield, and later creationist, intelligent-design, and evolutionary-creation writers (modern literature summarized, not displayed).",
+    "date": {
+      "certainty": "range",
+      "earliest": 1859,
+      "latest": 2026,
+      "note": "Packet date label: 1859-  (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "darwin-human-origins-controversies-1859",
+    "notes": "PAIRED own-literature terms; split ruling flagged if modern creation/evolution positions need separate nodes. Latest year 2026 is as-of-writing, not an end date. AuthorIds []: stub candidate charles-darwin; modern writers not asserted. Passage links scope only; Darwin does not treat the passages. Status verification-pending. Primary-text flags: QUOTE: version-exact public-domain text (Darwin 1871, Gutenberg #36520); Paired dissent/reception in own-literature terms; quote displays Darwin's own conclusion only, no referee; Genesis records settle no scientific question by assertion in either direction; Modern split ruling flagged Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-1-26-28, gen-2-7, ps-8-3-5, acts-17-26-28.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: image/uniqueness element in origins reception; scope only, never upgraded to citation [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: dust/breath element in Adam/origins reception; scope only [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: crowned glory/honour element paired with descent claims; scope only [packet reference: Psalm 8:3-5; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-8-3-5"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: from-one element in monogeny/polygeny and common-descent reception; scope only [packet reference: Acts 17:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-26-28"
+      }
+    ],
+    "primaryText": {
+      "citation": "Charles Darwin, The Descent of Man, and Selection in Relation to Sex, vol. II (1st edition, London: John Murray, 1871), ch. XXI, Project Gutenberg eBook #36520 (web-verified 2026-12-26).",
+      "displayMode": "quote",
+      "edition": "Charles Darwin, The Descent of Man, and Selection in Relation to Sex, vol. II (1st edition, London: John Murray, 1871), ch. XXI, Project Gutenberg eBook #36520 (web-verified 2026-12-26).",
+      "gloss": "Closing sentence of ch. XXI only; Darwin's racial and sexual-selection arguments elsewhere in the work are not displayed and are not endorsed by display.",
+      "language": "English",
+      "publicDomainBasis": "1871 first edition public domain; Gutenberg transcription of the 1871 text.",
+      "reproducibilityStatus": "public-domain",
+      "summary": "Darwin's concluding sentence in Descent of Man pairs noble human qualities and intellect with descent from a lower origin; theological and scientific reception positions are paired in the milestone summary.",
+      "text": "I have given the evidence to the best of my ability; and we must acknowledge, as it seems to me, that man with all his noble qualities, with sympathy which feels for the most debased, with benevolence which extends not only to other men but to the humblest living creature, with his god-like intellect which has penetrated into the movements and constitution of the solar system—with all these exalted powers—Man still bears in his bodily frame the indelible stamp of his lowly origin."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Darwin argued in his own terms that human beings descend with modification from lower forms, that mental and moral faculties differ from animals in degree rather than kind, and that noble human qualities coexist with a bodily frame bearing the stamp of lowly origin. Reception divided in own-literature terms: some theologians rejected common descent as incompatible with created image and human uniqueness; some, such as Gray and Warfield in different ways, explored compatibility with providence and inspiration; later creationist, intelligent-design, and evolutionary-creation schools state origins, image, and Adam differently from one another. Genesis records state the text's element and its reception and settle no scientific question by assertion in either direction; this node does not referee origins.",
+    "timelineSet": "councils",
+    "title": "Darwin and Human-Origins Controversies (1859- ) - Descent and Uniqueness",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-darwin-human-origins-controversies-1859-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "rom-1-22-25",
+      "acts-17-26-28"
+    ],
+    "citation": "Emil Brunner, Nature and Grace (1934) and Karl Barth, No! Answer to Emil Brunner (1934), modern works in copyright, described from their own literature; no text displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1934,
+      "latest": null,
+      "note": "Packet date label: 1934 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "barth-brunner-natural-theology-1934",
+    "notes": "SUMMARY-ONLY copyright node. Shared-node dedupe candidate: Scripture/God Barth-Brunner node. AuthorIds []: stub candidates karl-barth, emil-brunner; none asserted. Status verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Copyright modern node; own-literature terms, no referee; Shared-node dedupe candidate: Scripture, God Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rom-1-22-25, acts-17-26-28.",
+    "passageIds": [
+      "gen-1-26-28"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Brunner, Nature and Grace; Barth, No! (1934), image element",
+        "note": "Explicit distinctive treatment: both 1934 essays distinctively treat the image element and its formal/material status; reference only [packet reference: Genesis 1:26-28; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: exchanged-glory element in natural-knowledge debate; scope only [packet reference: Romans 1:22-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-1-22-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: offspring/point-of-contact element in apologetics debate; scope only [packet reference: Acts 17:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-26-28"
+      }
+    ],
+    "primaryText": {
+      "citation": "Brunner, Nature and Grace (1934); Barth, No! Answer to Emil Brunner (1934); modern copyright, described from own literature.",
+      "displayMode": "summary-only",
+      "edition": "Brunner, Nature and Grace (1934); Barth, No! Answer to Emil Brunner (1934); modern copyright, described from own literature.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern copyright; summary from own literature, never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: Brunner's formal image and point of contact paired with Barth's rejection of natural theology, from their own 1934 literature. No text displayed because both works are in copyright.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Brunner argued in his own terms that the image of God, though materially lost in the fall, remains formally as human personhood, rationality, and responsibility, providing a point of contact that natural theology and apologetics may address. Barth answered in his own terms with an unqualified rejection of natural theology as an independent source, holding that knowledge of God and restored humanity come only through revelation in Christ and that any retained point of contact risks making grace conditional on human capacity. Later Reformed, Roman Catholic, and ecumenical writers state natural knowledge, image, and analogy in their own terms. The record pairs the positions from their own literature and does not referee.",
+    "timelineSet": "councils",
+    "title": "Barth-Brunner Natural-Theology Controversy (1934) - Image Retained, Point of Contact",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-barth-brunner-natural-theology-1934-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-1-26-28",
+      "gen-9-6",
+      "jas-3-9",
+      "imago-dei-gal-3-26-29"
+    ],
+    "citation": "Modern literature described from its own sources: Universal Declaration of Human Rights (1948) and later rights instruments; Vatican II, Gaudium et Spes (1965); bioethics and personhood literature on both sides; disability theology and advocacy literature; animal-standing, artificial-intelligence, and transhumanist literature and their critics. No text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1948,
+      "latest": 2026,
+      "note": "Packet date label: 1948-  (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-dignity-controversies-1948",
+    "notes": "SUMMARY-ONLY paired modern node; split ruling flagged if rights/Vatican II/bioethics/disability/AI need separate nodes (scope 6.2 node 14). Latest year 2026 as-of-writing. AuthorIds []: diffuse modern literature. Passage links scope only. Status verification-pending. Primary-text flags: SUMMARY-ONLY: no text displayed; Paired modern positions; split ruling flagged; Living traditions: own-literature terms, never adjudicated; Rights/personhood/dignity systems are D formulations, dated, never layer A Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-1-26-28, gen-9-6, jas-3-9, imago-dei-gal-3-26-29.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: image element invoked across modern dignity literature; scope only [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: guarded-life element in bioethics/rights reception, paired both ways; scope only [packet reference: Genesis 9:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-9-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: likeness/speech element in disability and dignity reception; scope only [packet reference: James 3:9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-3-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element: equality-in-Christ element in rights/community reception; scope only [packet reference: Galatians 3:26-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "imago-dei-gal-3-26-29"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern declarations, conciliar, bioethics, disability, and AI/transhumanism literature as named in the milestone citation; no excerpt displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern declarations, conciliar, bioethics, disability, and AI/transhumanism literature as named in the milestone citation; no excerpt displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern copyright and living, diverse schools; summary from own literature, never adjudicated and never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: human-rights, Vatican II, bioethics/personhood, disability, animal-standing, AI, and transhumanist positions paired from their own literature. No text displayed because the literature is modern, in copyright, and diverse.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Modern dignity language developed in several own-literature idioms that do not agree with one another. Human-rights instruments ground inherent dignity and equal rights in membership in the human family. Gaudium et Spes and later Catholic teaching ground dignity in creation in God's image and redemption in Christ, in that tradition's own terms. Bioethics writers divide over whether personhood and moral status track image-bearing, rational capacity, sentience, or relational recognition, with pro-life and pro-choice, and euthanasia-supporting and opposing, positions stated in their own terms. Disability writers variously reclaim image language against capacity-based definitions or criticize it. Animal-rights, AI, and transhumanist writers variously extend, revise, or reject human uniqueness, with critics answering in their own terms. Rights, personhood, and dignity as modern systems are D formulations; the record pairs them, describes living traditions from their own literature, and never adjudicates modern applications.",
+    "timelineSet": "councils",
+    "title": "Modern Dignity Controversies (1948- ) - Rights, Personhood, Disability, AI",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-dignity-controversies-1948-001"
+    ]
+  }
+]

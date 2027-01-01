@@ -31,8 +31,6 @@ export default function AboutPage() {
     useAboutMotion(page);
     return (
         <div className="public-page about-page" ref={page}>
-            <link rel="preload" href="/fonts/hero/cormorant-garamond-latin-600.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-            <link rel="preload" href="/fonts/hero/inter-latin-variable.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
             <Seo title="About Gnosis | Scripture, Commentary & Thoughtful Study"
                 description="Learn about Gnosis, a Christian Bible study application bringing Scripture, classic commentary, notes, bookmarks, and highlights into one focused space."
                 canonical={pageUrl("/about")} />

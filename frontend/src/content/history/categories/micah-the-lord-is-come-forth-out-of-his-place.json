@@ -1,0 +1,232 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and unity are unsettled. The text names only Micah the Morasthite and the three kings of the superscription, assigning no oracle to a named reign. Barnes and Henry take Micah himself as author, Isaiah's contemporary, preaching under Jotham, Ahaz, and Hezekiah, the written book an abstract or collection of that preaching; Barnes argues the title's fit with the contents against a later hand. Wikipedia's *Book of Micah* article reports the heading as supplied by an anonymous editor or scribe, a consensus long formation history with a Persian or Hellenistic final stage, some but not all scholars accepting only chapters 1–3 as the eighth-century prophet's material, and the latest material placed after the exile. Neither side is settled here and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-micah-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The word of the LORD came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem: \"The word of the LORD that came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-01-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "All peoples and the earth are summoned to hear, the Lord GOD witness against them from his holy temple; the LORD comes forth out of his place, comes down, and treads on the high places of the earth; mountains are molten under him and valleys cleft, as wax before the fire and waters poured down a steep place: \"Hear, all ye people; hearken, O earth, and all that therein is: and let the Lord GOD be witness against you, the LORD from his holy temple.\" \"For, behold, the LORD cometh forth out of his place, and will come down, and tread upon the high places of the earth.\" \"And the mountains shall be molten under him, and the valleys shall be cleft, as wax before the fire, and as the waters that are poured down a steep place.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "All this is for the transgression of Jacob and the sins of the house of Israel — Samaria is the transgression of Jacob and Jerusalem the high places of Judah; Samaria will be made a heap of the field and plantings of a vineyard, her stones poured into the valley and foundations discovered, her graven images beaten to pieces, her hires burned, her idols laid desolate, gathered of the hire of an harlot and returning to it: \"What is the transgression of Jacob? is it not Samaria? and what are the high places of Judah? are they not Jerusalem?\" \"Therefore I will make Samaria as an heap of the field, and as plantings of a vineyard: and I will pour down the stones thereof into the valley, and I will discover the foundations thereof.\" \"for she gathered it of the hire of an harlot, and they shall return to the hire of an harlot.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The prophet will wail and howl, go stripped and naked, wailing like the dragons and mourning as the owls, for her wound is incurable, come unto Judah, to the gate of my people, even to Jerusalem: \"Therefore I will wail and howl, I will go stripped and naked: I will make a wailing like the dragons, and mourning as the owls.\" \"For her wound is incurable; for it is come unto Judah; he is come unto the gate of my people, even to Jerusalem.\" Whose wound, and which advance stands behind it, is unsettled in the readings: Barnes and Ellicott read Samaria's incurable wound reaching Judah in an Assyrian advance that stops at Jerusalem's gate, Barnes naming Sennacherib's taking of Judah's fenced cities with Jerusalem spared; Wikipedia's *Book of Micah* article likewise ties 1:8–16 to the Assyrian attack on Judah via the coast and Shephelah, while its composition account allows these chapters a longer formation. No single campaign is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, and Ellicott as read.",
+      "id": "clm-micah-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Declare it not at Gath and weep not at all; in the house of Aphrah roll in the dust; Saphir passes away in naked shame, Zaanan does not come forth, Bethezel's mourning takes away standing; Maroth waits carefully for good, but evil comes down from the LORD to Jerusalem's gate: \"Declare ye it not at Gath, weep ye not at all: in the house of Aphrah roll thyself in the dust.\" \"For the inhabitant of Maroth waited carefully for good: but evil came down from the LORD unto the gate of Jerusalem.\" The town sites and several renderings are unsettled: Ellicott calls the sites of Aphrah, Saphir, and Zaanan a matter of conjecture, probably south-west of Jerusalem, and records a possible Accho reading behind \"at all\" in 1:10; Barnes reads the names for their meanings — fair Saphir shamed, bitter Maroth waiting for good — and likewise leaves Maroth unidentified. The wordplay on town names is plain in the readings, and the Hebrew presentation was checked in Mechon Mamre's Micah 1–2; no site is pinned here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read; Hebrew wording/numbering checked in Mechon Mamre.",
+      "id": "clm-micah-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Lachish is told to bind the chariot to the swift beast, she being the beginning of the sin to the daughter of Zion, the transgressions of Israel found in her; presents are given to Moreshethgath, and the houses of Achzib will be a lie to the kings of Israel: \"O thou inhabitant of Lachish, bind the chariot to the swift beast: she is the beginning of the sin to the daughter of Zion: for the transgressions of Israel were found in thee.\" \"Therefore shalt thou give presents to Moreshethgath: the houses of Achzib shall be a lie to the kings of Israel.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] An heir will be brought to Mareshah and come to Adullam, the glory of Israel; the addressee must make herself bald and poll herself for her delicate children, enlarging baldness as the eagle, for they are gone into captivity: \"Yet will I bring an heir unto thee, O inhabitant of Mareshah: he shall come unto Adullam the glory of Israel.\" \"Make thee bald, and poll thee for thy delicate children; enlarge thy baldness as the eagle; for they are gone into captivity from thee.\" Who the heir is and which captivity is in view are unsettled: Barnes and Ellicott read the heir or possessor as Sennacherib taking Mareshah by force; Ellicott adds that the desolation language suits a more complete calamity than Sennacherib's, rather the Babylonian captivity. Neither identification is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-micah-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Woe to them that devise iniquity and work evil on their beds, practising it when the morning is light because it is in the power of their hand; they covet fields and take them by violence, and houses and take them away, oppressing a man and his house, even a man and his heritage: \"Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.\" \"And they covet fields, and take them by violence; and houses, and take them away: so they oppress a man and his house, even a man and his heritage.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD devises an evil against this family from which they shall not remove their necks nor go haughtily, for this time is evil; in that day a parable and doleful lamentation will say, we be utterly spoiled, the portion of my people changed and our fields divided; therefore none shall cast a cord by lot in the congregation of the LORD: \"Behold, against this family do I devise an evil, from which ye shall not remove your necks; neither shall ye go haughtily: for this time is evil.\" \"We be utterly spoiled: he hath changed the portion of my people: how hath he removed it from me! turning away he hath divided our fields.\" \"Therefore thou shalt have none that shall cast a cord by lot in the congregation of the LORD.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-01-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Prophesy ye not, say they to them that prophesy; they shall not prophesy to them, that they shall not take shame; the house of Jacob is asked whether the spirit of the LORD is straitened, whether these are his doings, and whether his words do not do good to him that walks uprightly: \"Prophesy ye not, say they to them that prophesy: they shall not prophesy to them, that they shall not take shame.\" \"O thou that art named the house of Jacob, is the spirit of the LORD straitened? are these his doings? do not my words do good to him that walketh uprightly?\" Who speaks each clause of 2:6 is unsettled: Ellicott calls the construction very confused, reading the oppressors' address to the true prophets and their reply within it; Barnes reads the prohibition recited back with its consequence, shame not departing. The silencing itself is plain; the speaker division is not settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-micah-01-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Of late my people is risen up as an enemy, pulling the robe with the garment from those who pass by securely as men averse from war; the women of my people are cast out from their pleasant houses and my glory taken from their children for ever: \"Even of late my people is risen up as an enemy: ye pull off the robe with the garment from them that pass by securely as men averse from war.\" \"The women of my people have ye cast out from their pleasant houses; from their children have ye taken away my glory for ever.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Arise and depart, for this is not your rest, because it is polluted and shall destroy you with a sore destruction; if a man walking in the spirit and falsehood lies, saying he will prophesy of wine and strong drink, he shall even be the prophet of this people: \"Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.\" \"If a man walking in the spirit and falsehood do lie, saying, I will prophesy unto thee of wine and of strong drink; he shall even be the prophet of this people.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-micah-01-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The LORD will surely assemble Jacob, all of thee, and gather the remnant of Israel, putting them together as the sheep of Bozrah and a flock in their fold, making great noise for the multitude of men; the breaker has come up before them, they have broken up and passed through the gate, their king passes before them and the LORD on the head of them: \"I will surely assemble, O Jacob, all of thee; I will surely gather the remnant of Israel; I will put them together as the sheep of Bozrah, as the flock in the midst of their fold: they shall make great noise by reason of the multitude of men.\" \"The breaker is come up before them: they have broken up, and have passed through the gate, and are gone out by it: and their king shall pass before them, and the LORD on the head of them.\" The promise's date and the breaker's identity are unsettled: Barnes and Henry read deliverance after captivity with the breaker as Christ going before his people; Ellicott notes the abrupt turn to deliverance and records the breaker as a Jewish title of the Messiah; Wikipedia's *Book of Micah* article calls 2:12–13 a later promise assuming judgment already fallen and Israel already scattered. None of these is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-micah-01-014"
+    }
+  ],
+  "connections": [
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 6,
+      "id": "conn-micah-01-001",
+      "note": "Targets 2 Kings 17:6 (\"In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away into Assyria, and placed them in Halah and in Habor by the river of Gozan, and in the cities of the Medes.\"). Samaria taken and Israel carried away, beside the heap-of-the-field sentence of Micah 1:6. Limits: background for Samaria's fate only; it does not date Micah's oracle before or after the fall.",
+      "startChapter": 17,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 10,
+      "id": "conn-micah-01-002",
+      "note": "Targets 2 Kings 18:10 (\"And at the end of three years they took it: even in the sixth year of Hezekiah, that is the ninth year of Hoshea king of Israel, Samaria was taken.\"). Samaria's taking placed in Hezekiah's sixth year, beside the superscription's three kings in Micah 1:1. Limits: regnal synchronism only; no oracle in Micah 1–2 is assigned to that year by this verse.",
+      "startChapter": 18,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-micah-01-003",
+      "note": "Targets Isaiah 1:1 (\"The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.\"). The overlapping royal superscription, beside Micah 1:1. Limits: shared dating formula and kings only; it does not settle either book's composition or their relation.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 26,
+      "endVerse": 18,
+      "id": "conn-micah-01-004",
+      "note": "Targets Jeremiah 26:18 (\"Micah the Morasthite prophesied in the days of Hezekiah king of Judah, and spake to all the people of Judah, saying, Thus saith the LORD of hosts; Zion shall be plowed like a field, and Jerusalem shall become heaps, and the mountain of the house as the high places of a forest.\"). Micah the Morasthite remembered as prophesying under Hezekiah. Limits: the words quoted there are those of Micah 3:12; background for the figure and his Hezekiah association only, settling neither authorship nor date of chapters 1–2.",
+      "startChapter": 26,
+      "startVerse": 18,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 8,
+      "id": "conn-micah-01-005",
+      "note": "Targets Isaiah 5:8 (\"Woe unto them that join house to house, that lay field to field, till there be no place, that they may be placed alone in the midst of the earth!\"). Field added to field and house to house, beside the coveting and violent taking of Micah 2:2. Limits: parallel woe only; no quotation or direction of dependence claimed.",
+      "startChapter": 5,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 14,
+      "id": "conn-micah-01-006",
+      "note": "Targets Deuteronomy 19:14 (\"Thou shalt not remove thy neighbour's landmark, which they of old time have set in thine inheritance, which thou shalt inherit in the land that the LORD thy God giveth thee to possess it.\"). The protected landmark and inheritance, set beside the heritage seized in Micah 2:2. Limits: legal background only; Micah does not cite this verse.",
+      "startChapter": 19,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 23,
+      "id": "conn-micah-01-007",
+      "note": "Targets Leviticus 25:23 (\"The land shall not be sold for ever: for the land is mine; for ye are strangers and sojourners with me.\"). The land as the LORD's, set beside the portion changed and fields divided in Micah 2:4. Limits: tenure background only; it does not by itself explain the lot language of 2:5.",
+      "startChapter": 25,
+      "startVerse": 23,
+      "type": "background"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 19,
+      "id": "conn-micah-01-008",
+      "note": "Targets 1 Kings 21:19 (\"And thou shalt speak unto him, saying, Thus saith the LORD, Hast thou killed, and also taken possession? And thou shalt speak unto him, saying, Thus saith the LORD, In the place where dogs licked the blood of Naboth shall dogs lick thy blood, even thine.\"). Killing and taking possession, beside the violent field-taking of Micah 2:2; Barnes, Ellicott, and Henry each recall the Naboth episode at Micah 2:2. Limits: thematic precedent only; the target verse itself names Naboth, killing, and possession, and Micah names neither Ahab nor Naboth.",
+      "startChapter": 21,
+      "startVerse": 19,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Micah 1:1–2:13)",
+    "note": "Authorship, date, and unity are debated, from an eighth-century Micah of Moresheth in the days of Jotham, Ahaz, and Hezekiah to editorial-growth proposals assigning parts of the book later. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "micah",
+  "fullRange": {
+    "book": "Micah",
+    "bookId": "micah",
+    "endChapter": 2,
+    "endVerse": 13,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-micah-the-lord-is-come-forth-out-of-his-place",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Micah",
+    "bookId": "micah",
+    "endChapter": 2,
+    "endVerse": 13,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Micah category 01 (narrativeOrder 277) built from the approved research after source registration. 14 claims ({'debated': 6, 'established': 8}), 8 connection objects from 8 connection rows (exact-target), coverage Micah 1:1–2:13. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-micah",
+    "source-ellicott-commentary-micah",
+    "source-henry-commentary-micah",
+    "source-mechon-mamre-micah-masoretic-text",
+    "source-wikipedia-book-of-micah"
+  ],
+  "status": "published",
+  "title": "The LORD Is Come Forth Out of His Place",
+  "topics": []
+}

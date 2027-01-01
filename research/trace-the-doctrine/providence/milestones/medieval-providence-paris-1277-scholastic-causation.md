@@ -1,0 +1,7 @@
+# Medieval Constitution of Providence: Paris 1277 and Scholastic Causation (c. 1200-1277)
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(C/D) Medieval scholastic writers constituted providence as a technical doctrine in their own terms: God as primary cause governing all things, creaturely secondary causes genuinely acting, contingency and human freedom preserved within divine ordering, and evil permitted rather than caused as evil. The Paris condemnations of 1277, issued by a bishop and university masters, rejected a series of propositions that appeared to limit God's freedom and knowledge or to subject events to astral or natural necessity. Primary/secondary causation, concurrence, and permission as technical schemes are dated D formulations here, paired across schools, never projected back onto the passage records, and the condemnations are a local act, not a conciliar definition. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.
+
+Citation: Scholastic treatments of providence and the Paris condemnations of 1277 cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.

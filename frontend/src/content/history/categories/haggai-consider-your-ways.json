@@ -1,0 +1,172 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, Darius's identity and the 520 conversion, the editorial frame, and the relation to Ezra are unsettled. The text dates the address and the work's beginning only by Darius's second year, sixth month, first and twenty-fourth days, and speaks of Haggai in the third person throughout. Wikipedia's *Book of Haggai* article reports the setting around 520 BC and events in 520 BC, some eighteen years after Cyrus's decree of 538 BC, yet authorship uncertain: some presume Haggai wrote himself, but the repeated third-person references make that unlikely and a disciple preserving his spoken prophecies more probable; the written text's precise date is uncertain, most likely within a generation, traditionally completed about 515 BC, while other scholars complete it about 417 BC, arguing Darius II (424–405 BC) rather than Darius the Great is meant; the same article also dates the rebuilding's start to September 7, 521 BC, which sits uneasily beside its own 520 BC setting. Barnes, Ellicott, and Henry all identify Darius Hystaspis, Darius I: Ellicott has him become king in B.C. 521, so the second year converts to 520, and rejects Darius Nothus, who acceded in B.C. 423–4, because men who had seen the first temple still lived; Henry heads the chapter B.C. 520; Barnes counts sixteen years from Cyrus's command to build and reads the intervening prohibition as applying to the city and walls, not the temple. On the frame, Barnes treats the preserved words as representatives of many like words from a brief, aged prophet's office, while the article's disciple-editor and its first-address-and-effects division (1:2–11, 1:12–15) leave an editorial hand open. On Ezra, the article notes these discourses are referred to in Ezra 5:1 and 6:14; Barnes and Henry read Ezra's Cyrus grant, Samaritan hindrance, and prohibition as the background the people's not-yet outlasted, and Ellicott likewise sends the reader to Ezra 5–6 for Darius giving the people's enemies no countenance — but whether Ezra narrates this same resumption, frames it later, or both, is not settled here. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-haggai-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "In the second year of Darius the king, in the sixth month, in the first day of the month, the word of the LORD came by Haggai the prophet to Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest; this people say the time is not come that the LORD's house should be built: \"In the second year of Darius the king, in the sixth month, in the first day of the month, came the word of the LORD by Haggai the prophet unto Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, saying,\" \"Thus speaketh the LORD of hosts, saying, This people say, The time is not come, the time that the LORD's house should be built.\"",
+      "evidence": "Stored KJV text, read in full; Hebrew numbering checked in Mechon Mamre's Haggai 1.",
+      "id": "clm-haggai-01-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Then came the word of the LORD by Haggai the prophet: is it time for you to dwell in your cieled houses, and this house lie waste: \"Then came the word of the LORD by Haggai the prophet, saying,\" \"Is it time for you, O ye, to dwell in your cieled houses, and this house lie waste?\" Cieled is probably panelled or lined with costly wood: Ellicott renders houses, and those ceiled, probably with cedar and other costly woods; Barnes likewise, probably with costly woods such as cedar, artificially adorned not so much for use as for delight; Henry reads beautified and adorned houses, wainscoted or painted, beyond walls and roofs for necessity. The gloss is carried probable, not upgraded.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-haggai-01-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Now therefore thus saith the LORD of hosts, consider your ways: ye have sown much and bring in little, eat and have not enough, drink and are not filled, clothe you and none is warm, and he that earneth wages earneth wages to put it into a bag with holes: \"Now therefore thus saith the LORD of hosts; Consider your ways.\" \"Ye have sown much, and bring in little; ye eat, but ye have not enough; ye drink, but ye are not filled with drink; ye clothe you, but there is none warm; and he that earneth wages earneth wages to put it into a bag with holes.\" The bag with holes is probably a bold metaphor for wages vanishing as fast as earned: Ellicott takes it as the general prevalence of poverty, scarcity and high prices making money run away as fast as earned; Barnes, a perforated bag, the hire gone immediately; Henry, everything so scarce and dear that money is spent as fast as gotten. The gloss is carried probable, not upgraded.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-haggai-01-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Thus saith the LORD of hosts, consider your ways: go up to the mountain, bring wood, and build the house, and I will take pleasure in it and be glorified: \"Thus saith the LORD of hosts; Consider your ways.\" \"Go up to the mountain, and bring wood, and build the house; and I will take pleasure in it, and I will be glorified, saith the LORD.\" Which mountain is unsettled in the readings: Henry sends them to Lebanon for wood and materials; Barnes expressly denies Mount Lebanon, reading the mountainous country where trees grew, the people's own labour rather than purchased cedar; Ellicott likewise takes no one mountain, the high lands generally as growing the most suitable timber. The wording as it stands is carried here; the mountain is not identified.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-haggai-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Ye looked for much and it came to little; when ye brought it home, I did blow upon it, because of mine house that is waste while ye run every man to his own house; therefore heaven is stayed from dew and earth from her fruit, and I called for a drought upon land, mountains, corn, new wine, oil, the ground's produce, men, cattle, and all the labour of the hands: \"Ye looked for much, and lo, it came to little; and when ye brought it home, I did blow upon it. Why? saith the LORD of hosts. Because of mine house that is waste, and ye run every man unto his own house.\" \"Therefore the heaven over you is stayed from dew, and the earth is stayed from her fruit.\" \"And I called for a drought upon the land, and upon the mountains, and upon the corn, and upon the new wine, and upon the oil, and upon that which the ground bringeth forth, and upon men, and upon cattle, and upon all the labour of the hands.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-haggai-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Then Zerubbabel, Joshua the high priest, and all the remnant of the people obeyed the voice of the LORD their God and the words of Haggai the prophet, as the LORD their God had sent him, and the people feared before the LORD; then Haggai, the LORD's messenger in the LORD's message, said, I am with you, saith the LORD: \"Then Zerubbabel the son of Shealtiel, and Joshua the son of Josedech, the high priest, with all the remnant of the people, obeyed the voice of the LORD their God, and the words of Haggai the prophet, as the LORD their God had sent him, and the people did fear before the LORD.\" \"Then spake Haggai the LORD's messenger in the LORD's message unto the people, saying, I am with you, saith the LORD.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-haggai-01-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD stirred up the spirit of Zerubbabel, of Joshua, and of all the remnant of the people, and they came and did work in the house of the LORD of hosts, their God, in the four and twentieth day of the sixth month, in the second year of Darius the king: \"And the LORD stirred up the spirit of Zerubbabel the son of Shealtiel, governor of Judah, and the spirit of Joshua the son of Josedech, the high priest, and the spirit of all the remnant of the people; and they came and did work in the house of the LORD of hosts, their God,\" \"In the four and twentieth day of the sixth month, in the second year of Darius the king.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-haggai-01-008"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 1,
+      "id": "conn-haggai-01-001",
+      "note": "Targets Ezra 5:1 (\"Then the prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied unto the Jews that were in Judah and Jerusalem in the name of the God of Israel, even unto them.\"). Haggai prophesying to the Jews in Judah and Jerusalem, beside the address of Haggai 1:1–11. Limits: the target names Haggai and Zechariah together and gives no date or content; it does not by itself identify which of Haggai's addresses it refers to, and no date is imported from it.",
+      "startChapter": 5,
+      "startVerse": 1,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 2,
+      "id": "conn-haggai-01-002",
+      "note": "Targets Ezra 5:2 (\"Then rose up Zerubbabel the son of Shealtiel, and Jeshua the son of Jozadak, and began to build the house of God which is at Jerusalem: and with them were the prophets of God helping them.\"). Zerubbabel and Jeshua beginning to build with the prophets helping, beside the work begun in Haggai 1:14–15. Limits: background for a building resumption under the same two leaders only; the target names Jerusalem where Haggai 1 does not, spells the high priest Jeshua son of Jozadak, and whether it narrates this same beginning is debated and is not settled here.",
+      "startChapter": 5,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 14,
+      "id": "conn-haggai-01-003",
+      "note": "Targets Ezra 6:14 (\"And the elders of the Jews builded, and they prospered through the prophesying of Haggai the prophet and Zechariah the son of Iddo. And they builded, and finished it, according to the commandment of the God of Israel, and according to the commandment of Cyrus, and Darius, and Artaxerxes king of Persia.\"). Building prospering and finished through Haggai's prophesying, beside the rebuke that starts the work in Haggai 1. Limits: the target looks back over the whole building to its finish under three kings; Haggai 1 records only the start, and the finish and its date are not imported here.",
+      "startChapter": 6,
+      "startVerse": 14,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 1,
+      "id": "conn-haggai-01-004",
+      "note": "Targets Zechariah 1:1 (\"In the eighth month, in the second year of Darius, came the word of the LORD unto Zechariah, the son of Berechiah, the son of Iddo the prophet, saying,\"). The word coming to Zechariah in the eighth month of Darius's second year, beside Haggai's sixth-month address in the same regnal year. Limits: shared dating formula and sequence only; which Darius and how the year converts remain open, and Zechariah's content is not imported.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 9,
+      "id": "conn-haggai-01-005",
+      "note": "Targets Amos 4:9 (\"I have smitten you with blasting and mildew: when your gardens and your vineyards and your fig trees and your olive trees increased, the palmerworm devoured them: yet have ye not returned unto me, saith the LORD.\"). Crop smiting meant to turn the people back, beside the drought and futility of Haggai 1:6 and 1:9–11. Limits: parallel judgment imagery only; Amos names blasting, mildew, and the palmerworm where Haggai 1 names withheld dew and drought, and no quotation or dependence is claimed.",
+      "startChapter": 4,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 22,
+      "id": "conn-haggai-01-006",
+      "note": "Targets Deuteronomy 28:22 (\"The LORD shall smite thee with a consumption, and with a fever, and with an inflammation, and with an extreme burning, and with the sword, and with blasting, and with mildew; and they shall pursue thee until thou perish.\"). Blasting and mildew among the threatened covenant curses, beside the failed harvests of Haggai 1:6 and 1:9–11. Limits: Barnes links the grain disease of Haggai's day to this threat; the target's full curse list is not read into Haggai 1, which names drought and withheld dew, and no quotation is claimed.",
+      "startChapter": 28,
+      "startVerse": 22,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Haggai 1:1–1:15)",
+    "note": "Authorship, the Darius date formulas and their calendar conversion, and the editorial frame are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "haggai",
+  "fullRange": {
+    "book": "Haggai",
+    "bookId": "haggai",
+    "endChapter": 1,
+    "endVerse": 15,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-haggai-consider-your-ways",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Haggai",
+    "bookId": "haggai",
+    "endChapter": 1,
+    "endVerse": 15,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Haggai category 01 (narrativeOrder 290) built from the approved research after source registration. 8 claims ({'debated': 2, 'established': 4, 'probable': 2}), 6 connection objects from 6 connection rows (exact-target), coverage Haggai 1:1–1:15. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-haggai",
+    "source-ellicott-commentary-haggai",
+    "source-henry-commentary-haggai",
+    "source-mechon-mamre-haggai-masoretic-text",
+    "source-wikipedia-book-of-haggai"
+  ],
+  "status": "published",
+  "title": "Consider Your Ways",
+  "topics": []
+}

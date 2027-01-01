@@ -1,0 +1,267 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The scene opens in sleep with a waking heart and a knocking beloved whose head and locks carry night dew: \"I sleep, but my heart waketh: it is the voice of my beloved that knocketh\" and \"for my head is filled with dew, and my locks with the drops of the night.\" Barnes, Ellicott, and Wikipedia read the scene as a dream in paraphrase; the stored wording states sleep and a waking heart without naming a dream, so dream versus waking narration remains debated.",
+      "evidence": "Stored KJV 5:2 read in full. Dream readings paraphrased from Barnes ch. 5, Ellicott ch. 5, and Wikipedia, all read in full at stated scope; no arguing source for a waking-event reading is cited, so that side is carried only as the text's silence about a dream, not as a sourced reading [D].",
+      "id": "clm-song-of-solomon-04-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The beloved is quoted asking to be admitted with four terms of endearment: \"Open to me, my sister, my love, my dove, my undefiled\" (5:2). Speaker division in this category is probable on textual basis only — the woman narrates and says \"my beloved\" (5:2, 4–6, 10–16; 6:2–3), the beloved is quoted inside her narration (5:2), and the daughters of Jerusalem are addressed (5:8, 16) and then question her (5:9; 6:1); supplied speaker headings in modern editions are interpretation, not stored text.",
+      "evidence": "Stored KJV 5:2–6:3 read in full; forms of address and self-reference stated as basis (R-1: grammar and address strongly indicate the division, but no verse names its speaker, so the division is probable, not established). Barnes ch. 5 and ch. 6 and Ellicott ch. 5 and ch. 6 speaker divisions paraphrased from pages read in full at stated scope.",
+      "id": "clm-song-of-solomon-04-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Who the lovers are beyond the text's own terms — woman, beloved, daughters of Jerusalem — is debated: whether the beloved is Solomon is not settled here; shepherd-lover and third-figure identifications are not carried as sourced sides, no named source at stated scope arguing them, and bride, bridegroom, and chorus identifications are interpretation. Solomon is not named in this range.",
+      "evidence": "Stored KJV 5:2–6:3 read in full; neither lover is named and Solomon does not occur in the range. Barnes ch. 5 and ch. 6 and Ellicott ch. 5 and ch. 6 divisions in paraphrase use bride, bridegroom, and chorus terms without settling the beloved's identity; Wikipedia reports the title and authorship debate in paraphrase. Identities remain debated [D], split from the probable division claim at Step 5; the shepherd/third-figure limbs are expressly not retained for want of a named arguing source at stated scope.",
+      "id": "clm-song-of-solomon-04-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Admission is delayed by two questions about garment and washed feet: \"I have put off my coat; how shall I put it on? I have washed my feet; how shall I defile them?\" Whether the delay is trivial excuse, as Barnes reads it in paraphrase, or dream-hindrance, as Ellicott reads it in paraphrase, is debated; the text gives the questions and no motive.",
+      "evidence": "Stored KJV 5:3 read in full. Barnes ch. 5 (trivial excuses as in a dream) and Ellicott ch. 5 (hindrances reappearing in sleep) paraphrased from pages read in full; motive debated [D].",
+      "id": "clm-song-of-solomon-04-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"My beloved put in his hand by the hole of the door, and my bowels were moved for him.\" How the hand at the door opening works — Barnes explaining in paraphrase a hollow lock with dropping pins and anointed fingers, Ellicott an aperture above the lock and a hand raising the pins — and how the inward movement should be rendered are debated; no licensed rendering of this verse is reproduced.",
+      "evidence": "Stored KJV 5:4 read in full. The two lock-mechanism explanations paraphrased from Barnes ch. 5 and Ellicott ch. 5, read in full, each attributed to its source; no further door alternative is asserted without an arguing source. Mechanism and rendering debated [D], licensed wording nowhere in this file.",
+      "id": "clm-song-of-solomon-04-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] She rises to open and finds myrrh on her hands and fingers at the lock: \"I rose up to open to my beloved; and my hands dropped with myrrh, and my fingers with sweet smelling myrrh, upon the handles of the lock.\" Whether the myrrh is a token left by the beloved or material used in trying the lock is debated; a further own-anointing explanation is not carried here, no source at stated scope arguing it.",
+      "evidence": "Stored KJV 5:5 read in full. Token and lock explanations paraphrased from Barnes ch. 5 and Ellicott ch. 5, read in full; source of the myrrh debated [D] between those sourced limbs only.",
+      "id": "clm-song-of-solomon-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Opening is to absence, seeking without finding, and calling without answer: \"I opened to my beloved; but my beloved had withdrawn himself, and was gone: my soul failed when he spake: I sought him, but I could not find him; I called him, but he gave me no answer.\"",
+      "evidence": "Stored KJV 5:6 read in full. Ellicott's supposition about a parting cry, paraphrased from the page read in full, is recorded as supposition only and is not claimed. Speaker basis (R-1): content reported without attribution; the narrator's identity is probable on address and self-reference, not named in the verse.",
+      "id": "clm-song-of-solomon-04-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The watchmen find, strike, and wound, and the keepers of the walls take the veil: \"The watchmen that went about the city found me, they smote me, they wounded me; the keepers of the walls took away my veil from me.\" This contrasts with the first search, where the watchmen are questioned and passed and the beloved is found (3:3–4); no reason for the violence is given in the text.",
+      "evidence": "Stored KJV 5:7 read in full, contrasted with stored 3:3–4 checked in the workbook. Ellicott's veil note paraphrased from ch. 5 read in full; absence of a stated reason established by full read. Speaker basis (R-1): narrated content reported without asserting the narrator's identity, which is probable, not named.",
+      "id": "clm-song-of-solomon-04-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The charge to the daughters is a variant of the adjuration refrain: \"I charge you, O daughters of Jerusalem, if ye find my beloved, that ye tell him, that I am sick of love.\" Unlike 2:7, 3:5, and 8:4, it does not charge them by the roes and hinds not to stir up love, but asks them to carry a message.",
+      "evidence": "Stored KJV 5:8 read in full; adjuration wordings at 2:7, 3:5, 8:4 checked in the workbook and compared in the connections register. The daughters are named as addressees in the verse itself (R-1); the speaker's identity is probable and is not asserted in this claim.",
+      "id": "clm-song-of-solomon-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "A doubled question prompts the praise: \"What is thy beloved more than another beloved, O thou fairest among women? what is thy beloved more than another beloved, that thou dost so charge us?\"",
+      "evidence": "Stored KJV 5:9 read in full. Barnes ch. 5 and Ellicott ch. 5 on this verse as introducing the description, paraphrased from pages read in full. Speaker basis (R-1): the question's us strongly indicates the charged daughters, a probable attribution since the verse names no speaker; this established claim reports the speech content without asserting that attribution.",
+      "id": "clm-song-of-solomon-04-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "The praise opens with complexion, pre-eminence, head, and hair: \"My beloved is white and ruddy, the chiefest among ten thousand.\" \"His head is as the most fine gold, his locks are bushy, and black as a raven.\"",
+      "evidence": "Stored KJV 5:10–11 read in full. Barnes and Ellicott notes on pre-eminence, gold, and locks paraphrased from pages read in full; imagery reported as praise, not as a physical description to be reconstructed.",
+      "id": "clm-song-of-solomon-04-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eyes, cheeks, and lips are praised through doves, waters, milk, spices, flowers, lilies, and myrrh: \"His eyes are as the eyes of doves by the rivers of waters, washed with milk, and fitly set.\" \"His cheeks are as a bed of spices, as sweet flowers: his lips like lilies, dropping sweet smelling myrrh.\"",
+      "evidence": "Stored KJV 5:12–13 read in full. Barnes and Ellicott notes on the dove, spice-bed, and lily images paraphrased from pages read in full.",
+      "id": "clm-song-of-solomon-04-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hands, belly, legs, and countenance are praised through gold, beryl, ivory, sapphires, marble, Lebanon, and cedars: \"His hands are as gold rings set with the beryl: his belly is as bright ivory overlaid with sapphires.\" \"His legs are as pillars of marble, set upon sockets of fine gold: his countenance is as Lebanon, excellent as the cedars.\"",
+      "evidence": "Stored KJV 5:14–15 read in full. Barnes and Ellicott notes on rings or cylinders, the body term, stones, and countenance paraphrased from pages read in full; the stored term belly is retained in the paraphrase and quoted; the wider body-term rendering reported in the older notes is not asserted in this established content claim, and no modern substitute is imposed.",
+      "id": "clm-song-of-solomon-04-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The praise closes in summary and address: \"His mouth is most sweet: yea, he is altogether lovely. This is my beloved, and this is my friend, O daughters of Jerusalem.\" Whether the opening word points to mouth, palate, or speech, and how the summary term should be rendered, is debated.",
+      "evidence": "Stored KJV 5:16 read in full. Ellicott on palate and speech and Barnes on the summary term paraphrased from pages read in full; rendering debated [D].",
+      "id": "clm-song-of-solomon-04-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "A further question asks where the beloved has gone, with an offer to seek together: \"Whither is thy beloved gone, O thou fairest among women? whither is thy beloved turned aside? that we may seek him with thee.\"",
+      "evidence": "Stored KJV 6:1 read in full. Barnes ch. 6 and Ellicott ch. 6 on the chorus question and answer, paraphrased from pages read in full at stated scope. Speaker basis (R-1): fairest among women and we may seek strongly indicate the daughters, a probable attribution since the verse names no speaker; this established claim reports the content without asserting it.",
+      "id": "clm-song-of-solomon-04-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "The garden answer and the mutual-possession refrain reversed follow: \"My beloved is gone down into his garden, to the beds of spices, to feed in the gardens, and to gather lilies.\" \"I am my beloved's, and my beloved is mine: he feedeth among the lilies.\" At 2:16 the order runs the other way, beloved first, then the woman.",
+      "evidence": "Stored KJV 6:2–3 read in full; 2:16 checked in the workbook. Ellicott ch. 6 on the garden figure and sole affection paraphrased from the page read in full. Speaker basis (R-1): first-person my beloved strongly indicates the woman, a probable attribution since the verses name no speaker; this established claim reports the wording and the reversal without asserting attribution.",
+      "id": "clm-song-of-solomon-04-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Allegorical and literal readings are both reception history, sourced and dated, and neither is settled as the poem's meaning here. Jewish allegory of God and Israel and Christian allegory of Christ and the Church are reported from early centuries onward, with canonicity tied to Solomonic attribution and allegorical reading; a literal reading was condemned in the sixth century in the reported account and became predominant among biblical scholars only from the eighteenth century onward, while most modern scholars are reported to read erotic love poetry celebrating human love. Barnes likewise reports ancient Jewish allegory of exile and return for this section and Christian application to Christ in paraphrase.",
+      "evidence": "Both sides paraphrased from Wikipedia read in full and Barnes ch. 5 read in full; dates and attributions are as those sources report them. Dated, attributed reception facts are reported as reception history (R-3); whether either tradition is the poem's own meaning remains debated [D], and neither is carried as its settled voice.",
+      "id": "clm-song-of-solomon-04-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, genre, and unity are debated. The superscription at 1:1 attaches the song to Solomon, and traditional reading ascribes it to him; reported critical argument holds there is no evidence Solomon wrote it, points to language judged late, and ranges speculation from the tenth to the second centuries BCE with language supporting about the third century, while other scholars are reported skeptical that the language demands a post-exilic date. Anthology, unified poem, drama, and wedding-song readings likewise divide the sources. No date is assigned.",
+      "evidence": "Stored text in this range names neither Solomon nor any date. Both sides paraphrased from Wikipedia read in full; Barnes and Ellicott genre and speaker proposals paraphrased from pages read in full; authorship, date, genre, and unity remain debated [D].",
+      "id": "clm-song-of-solomon-04-018"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 4,
+      "id": "conn-song-of-solomon-04-001",
+      "note": "Targets Song of Solomon 3:1–4 (\"By night on my bed I sought him whom my soul loveth: I sought him, but I found him not.\"; \"I will rise now, and go about the city in the streets, and in the broad ways I will seek him whom my soul loveth: I sought him, but I found him not.\"; \"The watchmen that go about the city found me: to whom I said, Saw ye him whom my soul loveth?\"; \"It was but a little that I passed from them, but I found him whom my soul loveth: I held him, and would not let him go, until I had brought him into my mother's house, and into the chamber of her that conceived me.\"). The first night search ends in finding and holding, beside the second search of 5:2–8, which ends in absence, wounding, and a charge to tell. Limits: the parallel is textual and structural; it does not settle whether either search is dream or event, or whether one search narrates a later occasion than the other.",
+      "startChapter": 3,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 2,
+      "endVerse": 16,
+      "id": "conn-song-of-solomon-04-002",
+      "note": "Targets Song of Solomon 2:16 (\"My beloved is mine, and I am his: he feedeth among the lilies.\"). Mutual possession with feeding among lilies, beside its reversal at 6:3, where the woman names herself first. Limits: the reversal is a wording fact; what change of emphasis, if any, it signals is interpretation and is not settled here.",
+      "startChapter": 2,
+      "startVerse": 16,
+      "type": "direct-account"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 2,
+      "endVerse": 7,
+      "id": "conn-song-of-solomon-04-003",
+      "note": "Targets Song of Solomon 2:7, Song of Solomon 3:5, Song of Solomon 8:4 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O daughters of Jerusalem, that ye stir not up, nor awake my love, until he please.\"). The three adjurations not to stir up love, beside the charge variant at 5:8, which asks the daughters to tell the beloved she is sick of love. Limits: shared charge language does not make 5:8 a fourth adjuration; its content differs, and the force of the adjuration itself remains debated.",
+      "startChapter": 2,
+      "startVerse": 7,
+      "type": "direct-account"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 3,
+      "endVerse": 5,
+      "id": "conn-song-of-solomon-04-004",
+      "note": "Targets Song of Solomon 2:7, Song of Solomon 3:5, Song of Solomon 8:4 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O daughters of Jerusalem, that ye stir not up, nor awake my love, until he please.\"). The three adjurations not to stir up love, beside the charge variant at 5:8, which asks the daughters to tell the beloved she is sick of love. Limits: shared charge language does not make 5:8 a fourth adjuration; its content differs, and the force of the adjuration itself remains debated.",
+      "startChapter": 3,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 8,
+      "endVerse": 4,
+      "id": "conn-song-of-solomon-04-005",
+      "note": "Targets Song of Solomon 2:7, Song of Solomon 3:5, Song of Solomon 8:4 (\"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please.\"; \"I charge you, O daughters of Jerusalem, that ye stir not up, nor awake my love, until he please.\"). The three adjurations not to stir up love, beside the charge variant at 5:8, which asks the daughters to tell the beloved she is sick of love. Limits: shared charge language does not make 5:8 a fourth adjuration; its content differs, and the force of the adjuration itself remains debated.",
+      "startChapter": 8,
+      "startVerse": 4,
+      "type": "direct-account"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 16,
+      "id": "conn-song-of-solomon-04-006",
+      "note": "Targets Song of Solomon 4:12–16 (\"A garden inclosed is my sister, my spouse; a spring shut up, a fountain sealed.\"; \"Thy plants are an orchard of pomegranates, with pleasant fruits; camphire, with spikenard,\"; \"Spikenard and saffron; calamus and cinnamon, with all trees of frankincense; myrrh and aloes, with all the chief spices:\"; \"A fountain of gardens, a well of living waters, and streams from Lebanon.\"; \"Awake, O north wind; and come, thou south; blow upon my garden, that the spices thereof may flow out. Let my beloved come into his garden, and eat his pleasant fruits.\"). The enclosed garden and the invitation to the beloved to come into his garden, beside his going down into his garden at 6:2. Limits: garden language is figurative in both places; the link does not locate a literal garden or settle what the figure denotes.",
+      "startChapter": 4,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Song of Solomon",
+      "bookId": "song-of-solomon",
+      "confidence": "established",
+      "endChapter": 2,
+      "endVerse": 5,
+      "id": "conn-song-of-solomon-04-007",
+      "note": "Targets Song of Solomon 2:5 (\"Stay me with flagons, comfort me with apples: for I am sick of love.\"). Sickness of love in the opening movement, beside the same words carried as a message at 5:8. Limits: the repeated phrase links the movements; it does not diagnose a condition or settle the scene's setting.",
+      "startChapter": 2,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Revelation",
+      "bookId": "revelation",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 20,
+      "id": "conn-song-of-solomon-04-008",
+      "note": "Targets Revelation 3:20 (\"Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.\"). Standing at a door, knocking, voice, and opening, beside the knocking and request to open at Song of Solomon 5:2, a kinship long used in allegorical reception. Limits: Revelation does not quote the Song here, and the kinship is thematic and reception-based; it does not prove dependence, direction, or that the Song's beloved is Christ.",
+      "startChapter": 3,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 12,
+      "id": "conn-song-of-solomon-04-009",
+      "note": "Targets 1 Samuel 16:12 (\"And he sent, and brought him in. Now he was ruddy, and withal of a beautiful countenance, and goodly to look to. And the LORD said, Arise, anoint him: for this is he.\"). Ruddy with a beautiful countenance, beside white and ruddy and the countenance praised at Song of Solomon 5:10 and 5:15. Limits: shared praise vocabulary only; David is not identified with the beloved, and no dependence direction is settled.",
+      "startChapter": 16,
+      "startVerse": 12,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated wisdom discourse (Song of Solomon 5:2–6:3)",
+    "note": "No verse in this range names a person, king, place, or date; authorship and dating are debated [D]. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "song-of-solomon",
+  "fullRange": {
+    "book": "Song of Solomon",
+    "bookId": "song-of-solomon",
+    "endChapter": 6,
+    "endVerse": 3,
+    "startChapter": 5,
+    "startVerse": 2
+  },
+  "id": "category-song-of-solomon-the-second-night-search",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Song of Solomon",
+    "bookId": "song-of-solomon",
+    "endChapter": 6,
+    "endVerse": 3,
+    "startChapter": 5,
+    "startVerse": 2
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-18",
+    "notes": "Category SG04 (narrativeOrder 207) built from dossier 04_the-second-night-search.md post-Step-5/registry gate. 18 claims ({'debated': 8, 'probable': 1, 'established': 9}), 9 connection objects from 7 §11 rows (exact-target), coverage Song of Solomon 5:2–6:3. Sources[] 4 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-song-of-solomon",
+    "source-ellicott-commentary-song-of-solomon",
+    "source-mechon-mamre-song-of-solomon-masoretic-text",
+    "source-wikipedia-song-of-songs"
+  ],
+  "status": "published",
+  "title": "The Second Night Search",
+  "topics": []
+}

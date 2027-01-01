@@ -1,0 +1,987 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "eccl-9-11-12",
+      "dan-2-20-23",
+      "job-1-6-22-2-1-10",
+      "ps-33-10-15"
+    ],
+    "citation": "Qumran writings, Sirach, and Wisdom cited by locus only; described from the traditions that receive them. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 70,
+      "note": "Packet date label: c. 200 BC-AD 70 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-determinism-responsibility-c200bc-ad70",
+    "notes": "BACKGROUND/DISSENT only per scope 6.2 node 1. Summary-only: composite, no single PD text. authorIds []: diffuse/accreted. Dedupe: distinct determinism/responsibility element vs Sin second-temple-sin-evil-traditions, Creation second-temple-creation-traditions, Eschatology resurrection nodes; one node cross-referenced, never copied. Verification-pending. Passage links asserted at freeze: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; Composite background node; traditions described from own sources, never as a foil Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): eccl-9-11-12, dan-2-20-23, job-1-6-22-2-1-10, ps-33-10-15.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: time and chance element paired with determinism traditions; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Ecclesiastes 9:11-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eccl-9-11-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: times, seasons, and kings element in apocalyptic background; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Daniel 2:20-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-2-20-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: bounded hostile agency element in suffering background; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Job 1:6-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "job-1-6-22-2-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: counsel of nations and hearts fashioned element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 33:10-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-33-10-15"
+      }
+    ],
+    "primaryText": {
+      "citation": "Qumran writings, Sirach, and Wisdom cited by locus only; described from the traditions that receive them. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Qumran writings, Sirach, and Wisdom cited by locus only; no English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite background node with no single primary text; summary-only per scope, not a copyright bar. Any future quote requires one pinned, proofread, version-exact public-domain excerpt named by edition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Second Temple Determinism and Human Responsibility (c. 200 BC-AD 70) - Background and Dissent stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background/dissent only, never passage records. Second Temple traditions did not speak with one voice about divine ordering and human responsibility: some Qumran writings order human lots and times under God's prior determination and opposed spirits, Sirach insists on human choice and warns against blaming God for sin, and Wisdom presents God's governance of history and care for the righteous amid suffering. Jewish traditions receiving these writings, and Roman Catholic and Orthodox traditions receiving Sirach and Wisdom as Scripture, are described from their own sources, never as a foil, and none is flattened into a single determinism or free-will system. Determinism and responsibility are paired in their own terms, with no referee. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Second Temple Determinism and Human Responsibility (c. 200 BC-AD 70) - Background and Dissent",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-determinism-responsibility-c200bc-ad70-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-45-1-7",
+      "providence-heb-1-3",
+      "ps-104-10-30",
+      "providence-rom-11-33-36"
+    ],
+    "citation": "Gnostic and Manichaean writings and their critics cited by locus only, each from own texts where preserved. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 100,
+      "latest": 400,
+      "note": "Packet date label: 2nd-4th c. (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "gnostic-manichaean-fate-dualism-2nd-4th-c",
+    "notes": "Summary-only: fragmentary/composite, mediation flags travel. authorIds []: diffuse. Dedupe: shared-node candidate vs God marcion-gnostic-dualism-c140-180, Creation gnostic-marcionite-creator-controversies and manichaean-dualism-creation, Sin gnostic-manichaean-dualism; distinct governance-denied/divided element here, cross-referenced not copied. Verification-pending. Passage links asserted at freeze: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; Fragmentary survival and hostile-source mediation flags travel with this node Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-45-1-7, providence-heb-1-3, ps-104-10-30, providence-rom-11-33-36.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: none beside him in rule element against divided governance; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Isaiah 45:1-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-45-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: upholding all things element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Hebrews 1:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-heb-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creaturely provision under one ruler element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 104:10-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-104-10-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: from, through, and to him element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Romans 11:33-36; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-rom-11-33-36"
+      }
+    ],
+    "primaryText": {
+      "citation": "Gnostic and Manichaean writings and their critics cited by locus only, each from own texts where preserved. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Gnostic and Manichaean writings and patristic responses cited by locus only; no English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch; summary-only avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Gnostic and Manichaean Fate and Dualism (2nd-4th c.) - Governance Denied or Divided stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In several Gnostic systems the ordering of the material world was attributed to lesser powers, fate, or astral rulers rather than to the highest God, and in Manichaean teaching light and darkness stood as opposed principles, so that governance of evil and suffering was divided rather than confessed of one creator-ruler. Writers such as Irenaeus and Augustine answered in their own terms that the one God made and governs all things and that evil is not a rival substance. Both sides are stated from their own literature where it survives, opponents' labels are reported and never adopted, and fate or dualism is recorded as a dated C/D formulation, never projected back onto the passage records. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Gnostic and Manichaean Fate and Dualism (2nd-4th c.) - Governance Denied or Divided",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-gnostic-manichaean-fate-dualism-2nd-4th-c-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "providence-phil-2-12-13",
+      "prov-16-1-9-33",
+      "jas-4-13-17",
+      "providence-rom-8-28-30",
+      "eph-1-9-12"
+    ],
+    "citation": "Pelagian and Augustinian writings cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 411,
+      "latest": 430,
+      "note": "Packet date label: 411-430 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "pelagian-controversy-grace-will-governance-411-430",
+    "notes": "Paraphrase: PD candidates downgraded, none pinned/proofread. authorIds []: corporate/controversy. Dedupe: shared-node candidate vs Salvation pelagian-controversy-411-418, God augustinian-sovereignty-pelagian-411-430, Sin pelagian-controversy-ability-original-sin-411-430, Atonement pelagian-controversy-carthage-orange-411-529; governance element only here. Verification-pending. Passage links asserted at freeze: 0 asserted, 5 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): providence-phil-2-12-13, prov-16-1-9-33, jas-4-13-17, providence-rom-8-28-30, eph-1-9-12.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: work out and God works in you pairing at the centre of the dispute; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Philippians 2:12-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-phil-2-12-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: plans and steps established pairing; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Proverbs 16:1-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-16-1-9-33"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: if the Lord wills and human planning pairing; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: James 4:13-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-4-13-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: purpose and all things working together element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Romans 8:28-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-rom-8-28-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: purpose and all things united element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Ephesians 1:9-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-1-9-12"
+      }
+    ],
+    "primaryText": {
+      "citation": "Pelagian and Augustinian writings cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Pelagian and Augustinian writings cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Pelagian writers, paraphrased in own words, defended created ability and personal responsibility and described grace as God's aid to a will that can choose; Augustinian writers, paraphrased in own words, confessed that grace precedes and enables good willing and that God orders human history without being author of the evil he permits and overrules.",
+      "text": "[Paraphrase in own words, not a quotation] Pelagian writers, paraphrased in own words, defended created ability and personal responsibility and described grace as God's aid to a will that can choose; Augustinian writers, paraphrased in own words, confessed that grace precedes and enables good willing and that God orders human history without being author of the evil he permits and overrules."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The controversy asked how God's governance of human willing relates to created ability and responsibility. Pelagian writers in their own terms defended created freedom, personal responsibility, and grace as aid, teaching, and example; Augustine and his allies in their own terms confessed grace preceding and enabling every good willing, and God's ordering of human history including evil he permits and overrules. The governance element claimed here is only that dispute over grace, will, and divine ordering; election and application stay in Salvation, guilt and fallenness in Sin. Positions are paired from own sources with no referee, and later system labels are dated, never read back into the passages. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Pelagian Controversy (411-430) - Grace, Will, and Governance",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-pelagian-controversy-grace-will-governance-411-430-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "providence-phil-2-12-13",
+      "prov-21-1",
+      "jas-1-2-4-12-15",
+      "providence-rom-8-28-30",
+      "ps-33-10-15"
+    ],
+    "citation": "Canons of the Second Council of Orange (529) cited by canon/locus only; PD quote candidate downgraded to paraphrase, no canon wording displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 529,
+      "latest": null,
+      "note": "Packet date label: 529 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "council-of-orange-grace-will-529",
+    "notes": "Paraphrase: PD canon translations exist but none pinned/proofread version-exact in this batch. authorIds []: corporate. Dedupe: SHARED NODE, one node cross-referenced vs Salvation council-of-orange-529 and Sin second-council-of-orange-529; coordinator to confirm single-node ownership, never copied. Verification-pending. Passage links asserted at freeze: 0 asserted, 5 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee; Regional council received in Western traditions; not an ecumenical definition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): providence-phil-2-12-13, prov-21-1, jas-1-2-4-12-15, providence-rom-8-28-30, ps-33-10-15.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: God works in you element beside human working; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Philippians 2:12-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-phil-2-12-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: king's heart turned element, governance of willing; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Proverbs 21:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-21-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: testing and God tempts no one pairing; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: James 1:12-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-1-2-4-12-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: purpose element, Salvation cross-reference; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Romans 8:28-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-rom-8-28-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: hearts fashioned and deeds seen element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 33:10-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-33-10-15"
+      }
+    ],
+    "primaryText": {
+      "citation": "Canons of the Second Council of Orange (529) cited by canon/locus only; PD quote candidate downgraded to paraphrase, no canon wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Canons of Orange (529) cited by canon/locus only; PD quote candidate downgraded to paraphrase, no canon wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The canons of Orange, paraphrased in own words, confess that God's grace goes before human willing, that no good beginning or completion is apart from his prior gift, and that God does not predestine anyone to evil.",
+      "text": "[Paraphrase in own words, not a quotation] The canons of Orange, paraphrased in own words, confess that God's grace goes before human willing, that no good beginning or completion is apart from his prior gift, and that God does not predestine anyone to evil."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The canons of Orange, a regional council received in Western traditions, confess in their own terms that grace precedes human willing, that no one begins or completes a good work apart from God's prior gift, and that God does not predestine anyone to evil. The governance element claimed here is that ordered relation of grace, will, and divine non-authorship of evil; the canons do not define a concurrence or permission mechanism for events generally, and later systems built on them are dated C/D formulations, paired with the Pelagian and semi-Pelagian positions they answered, described from their own sources, with no referee. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Council of Orange (529) - Grace and Will Canons",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-orange-grace-will-529-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "providence-heb-1-3",
+      "prov-16-1-9-33",
+      "providence-isa-46-9-11",
+      "ps-103-19"
+    ],
+    "citation": "Scholastic treatments of providence and the Paris condemnations of 1277 cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1200,
+      "latest": 1277,
+      "note": "Packet date label: c. 1200-1277 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "medieval-providence-paris-1277-scholastic-causation",
+    "notes": "Paraphrase: composite scholastic corpus, no excerpt pinned. authorIds []: diffuse/corporate. Dedupe: shared-node check vs God paris-condemnations-scholastic-attributes-1277-1300s and lateran-iv-firmiter-1215, Creation paris-condemnations-eternity-world-1270-1277 and lateran-iv-firmiter-creation-1215, Angels paris-condemnations-1277-angelology; Lateran IV is NOT this node and is not duplicated here. Verification-pending. Passage links asserted at freeze: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee; Paris 1277 is a local episcopal/university act, not a council definition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): providence-heb-1-3, prov-16-1-9-33, providence-isa-46-9-11, ps-103-19.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: upholding all things element in scholastic governance accounts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Hebrews 1:3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-heb-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: all things for his purpose element, paired; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Proverbs 16:4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-16-1-9-33"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: declaring the end and purpose standing element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Isaiah 46:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-isa-46-9-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom rules over all element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 103:19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-103-19"
+      }
+    ],
+    "primaryText": {
+      "citation": "Scholastic treatments of providence and the Paris condemnations of 1277 cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Scholastic providence treatises and Paris 1277 condemnations cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Scholastic writers, paraphrased in own words, taught that God governs all things as primary cause while creaturely causes truly act as secondary causes, so that contingency and freedom stand within divine ordering; the Paris condemnations, paraphrased in own words, rejected propositions subjecting events to necessity or limiting God's freedom and knowledge.",
+      "text": "[Paraphrase in own words, not a quotation] Scholastic writers, paraphrased in own words, taught that God governs all things as primary cause while creaturely causes truly act as secondary causes, so that contingency and freedom stand within divine ordering; the Paris condemnations, paraphrased in own words, rejected propositions subjecting events to necessity or limiting God's freedom and knowledge."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Medieval scholastic writers constituted providence as a technical doctrine in their own terms: God as primary cause governing all things, creaturely secondary causes genuinely acting, contingency and human freedom preserved within divine ordering, and evil permitted rather than caused as evil. The Paris condemnations of 1277, issued by a bishop and university masters, rejected a series of propositions that appeared to limit God's freedom and knowledge or to subject events to astral or natural necessity. Primary/secondary causation, concurrence, and permission as technical schemes are dated D formulations here, paired across schools, never projected back onto the passage records, and the condemnations are a local act, not a conciliar definition. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Medieval Constitution of Providence: Paris 1277 and Scholastic Causation (c. 1200-1277)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-medieval-providence-paris-1277-scholastic-causation-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "providence-matt-6-25-34",
+      "ps-121-1-8",
+      "gen-50-19-21",
+      "prov-3-5-6"
+    ],
+    "citation": "Augsburg Confession (1530), Belgic Confession (1561), and Heidelberg Catechism (1563) providence loci cited by article/question only; PD quote candidate downgraded to paraphrase, no confessional wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1530,
+      "latest": 1563,
+      "note": "Packet date label: 1530-1563 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-providence-1530-1563",
+    "notes": "Paraphrase: PD confessional translations exist but none pinned/proofread version-exact. authorIds []: corporate. Dedupe: acute overlap vs Creation reformation-confessions-creation-providence-1530-1646; also Atonement reformation-confessions-1530-1563, Sin reformation-confessions-original-sin-1530-1646, Ecclesiology confessional nodes; providence-article element only here, coordinator to rule single-node cross-reference vs distinct element. Verification-pending. Passage links asserted at freeze: 1 asserted, 4 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): providence-matt-6-25-34, ps-121-1-8, gen-50-19-21, prov-3-5-6.",
+    "passageIds": [
+      "providence-rom-8-28-30"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: daily provision and seek first the kingdom element in catechetical teaching; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Matthew 6:25-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-matt-6-25-34"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Heidelberg Catechism Q.1 (proof text Rom 8:28), with Q.26-28 providence element",
+        "note": "Explicit citation: Heidelberg Catechism Q.1 proof text Rom 8:28 for all things subservient to salvation, read with the providence teaching of Q.26-28 (whose own proof texts are Rom 8:38-39 and Job 1:12; 2:6, not Rom 8:28). Asserted on the Q.1 explicit citation inside the frozen range only. [packet reference: Romans 8:28-30; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "providence-rom-8-28-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: keeper who does not slumber element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 121:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-121-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: evil meant and good meant pairing in confessional providence; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Genesis 50:19-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-50-19-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: trust and paths made straight element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Proverbs 3:5-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-3-5-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession (1530), Belgic Confession (1561), and Heidelberg Catechism (1563) providence loci cited by article/question only; PD quote candidate downgraded to paraphrase, no confessional wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Augsburg (1530), Belgic (1561), and Heidelberg (1563) providence loci cited by article/question only; PD quote candidate downgraded to paraphrase.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Augsburg, paraphrased in own words, has no providence article and states the adjacent element in its free-will and cause-of-sin articles; the Belgic Confession, paraphrased in own words, confesses that God governs and upholds all things without being author of sin or removing human responsibility; the Heidelberg Catechism, paraphrased in own words, teaches providence as the Father's upholding hand over all creatures and as comfort when things go against us.",
+      "text": "[Paraphrase in own words, not a quotation] Augsburg, paraphrased in own words, has no providence article and states the adjacent element in its free-will and cause-of-sin articles; the Belgic Confession, paraphrased in own words, confesses that God governs and upholds all things without being author of sin or removing human responsibility; the Heidelberg Catechism, paraphrased in own words, teaches providence as the Father's upholding hand over all creatures and as comfort when things go against us."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Reformation confessions stated providence in their own terms and at different lengths: the Belgic Confession devotes an article to God's governing and upholding of all things while denying that God is author of sin or that human responsibility is removed; the Heidelberg Catechism teaches providence as fatherly upholding of heaven, earth, and all creatures, and comfort under adversity; Augsburg has no providence article; its adjacent element is stated in its articles on free will and the cause of sin, where God is not made author of sin. Each is described from its own confession, paired with the Trent node that follows and with Anabaptist and other dissenting accounts in their own terms, with no referee and no system label projected back. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions on Providence (1530-1563) - Providence Articles in Own Terms",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-providence-1530-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "providence-phil-2-12-13",
+      "jas-1-2-4-12-15",
+      "heb-12-3-11",
+      "providence-rom-8-28-30"
+    ],
+    "citation": "Trent decrees on original sin (1546) and justification (1547) cited by session/chapter/canon only; PD quote candidate downgraded to paraphrase, no decree wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1546,
+      "latest": 1547,
+      "note": "Packet date label: 1546-1547 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "council-of-trent-grace-merit-governance-1546-1547",
+    "notes": "Paraphrase: PD decree translations exist but none pinned/proofread version-exact. authorIds []: corporate. Dedupe: SHARED NODE candidate vs Salvation council-of-trent-1547-justification, Sin council-of-trent-original-sin-justification-1546-1547, Ecclesiology council-of-trent-eucharist-orders-1551-1563, Eschatology trent-purgatory-1545-1563; governance element only here, one node cross-referenced. Verification-pending. Passage links asserted at freeze: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee; Council of a particular communion, stated in its own terms Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): providence-phil-2-12-13, jas-1-2-4-12-15, heb-12-3-11, providence-rom-8-28-30.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: work out and God works in you pairing in grace and cooperation debates; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Philippians 2:12-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-phil-2-12-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: testing of faith element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: James 1:2-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-1-2-4-12-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: discipline and fruit element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Hebrews 12:3-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-12-3-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: purpose element, Salvation cross-reference; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Romans 8:28-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-rom-8-28-30"
+      }
+    ],
+    "primaryText": {
+      "citation": "Trent decrees on original sin (1546) and justification (1547) cited by session/chapter/canon only; PD quote candidate downgraded to paraphrase, no decree wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Trent sessions 5-6 (1546-1547) cited by session/chapter/canon only; PD quote candidate downgraded to paraphrase.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Trent, paraphrased in own words, decreed that God's grace precedes and enables human response, that cooperation under grace is real and not merely passive, and that merit is confessed only within that prior grace.",
+      "text": "[Paraphrase in own words, not a quotation] Trent, paraphrased in own words, decreed that God's grace precedes and enables human response, that cooperation under grace is real and not merely passive, and that merit is confessed only within that prior grace."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Trent, a council of the Roman Catholic communion stated in its own terms, decreed on original sin and justification: grace precedes and enables, human cooperation under grace is real, and merit is confessed within that grace rather than apart from it. The governance element claimed here is only that ordered relation of divine grace, human willing, and outcomes; justification and merit as such stay with Salvation, and Trent defined no general providence mechanism for events, nations, or evil. Paired with the Reformation confessions node from each side's own sources, opponents' labels reported and never adopted, no referee. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Council of Trent (1546-1547) - Grace, Merit, and the Governance Element",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-trent-grace-merit-governance-1546-1547-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "eph-1-9-12",
+      "gen-50-19-21"
+    ],
+    "citation": "Remonstrance (1610) and Canons of Dort (1618-1619) cited by article/head only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1610,
+      "latest": 1619,
+      "note": "Packet date label: 1610-1619 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "dort-remonstrance-decree-responsibility-1610-1619",
+    "notes": "Paraphrase: PD translations exist but none pinned/proofread version-exact. authorIds []: corporate. Dedupe: shared-node candidate vs Salvation remonstrance-1610 and synod-of-dort-1618-1619, Atonement dort-remonstrance-extent-1610-1619, Sin remonstrant-arminian-formulations-1610-; decree/responsibility pairing only here. Verification-pending. Passage links asserted at freeze: 1 asserted, 2 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee; Synod of particular churches, not an ecumenical council Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): eph-1-9-12, gen-50-19-21.",
+    "passageIds": [
+      "providence-rom-8-28-30"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Canons of Dort, First Head, Article 7 (Rom 8:30)",
+        "note": "Explicit citation: Canons of Dort, First Head, Article 7 cites Rom 8:30 for the predestined-called-justified-glorified chain, inside the frozen Rom 8:28-30 range; election/application fenced to Salvation, governance pairing claimed here. [packet reference: Romans 8:28-30; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "providence-rom-8-28-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: purpose and all things united element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Ephesians 1:9-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-1-9-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: evil meant and good meant pairing on authorship of evil; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Genesis 50:19-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-50-19-21"
+      }
+    ],
+    "primaryText": {
+      "citation": "Remonstrance (1610) and Canons of Dort (1618-1619) cited by article/head only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Remonstrance (1610) and Canons of Dort (1618-1619) cited by article/head only; PD quote candidate downgraded to paraphrase.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Remonstrant writers, paraphrased in own words, confessed election in view of foreseen faith and grace that can be resisted; the Canons of Dort, paraphrased in own words, confessed God's unconditional purpose in election and calling while denying that God is the author of sin or that human responsibility is removed.",
+      "text": "[Paraphrase in own words, not a quotation] Remonstrant writers, paraphrased in own words, confessed election in view of foreseen faith and grace that can be resisted; the Canons of Dort, paraphrased in own words, confessed God's unconditional purpose in election and calling while denying that God is the author of sin or that human responsibility is removed."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Remonstrance and the Synod of Dort stated opposed accounts of decree and responsibility in their own terms: Remonstrant writers confessed election conditioned on foreseen faith and resistible grace, while the Canons of Dort confessed unconditional election, effectual calling, and perseverance, and rejected the charge that God is author of sin. The governance element claimed here is the pairing of divine purpose with human responsibility and the non-authorship of evil; election and application as such stay in Salvation S2-S3. Decree as a system is a dated D formulation on both sides, paired, with no referee, and Dort was a synod of particular churches, not an ecumenical council. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Dort and the Remonstrance (1610-1619) - Decree and Responsibility Paired",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-dort-remonstrance-decree-responsibility-1610-1619-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-103-19",
+      "prov-16-1-9-33",
+      "acts-2-22-24"
+    ],
+    "citation": "Westminster Confession chapter V (1646) and Second London Baptist Confession chapter 5 (1689) cited by chapter/section only; PD quote candidate downgraded to paraphrase, no confessional wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1646,
+      "latest": 1689,
+      "note": "Packet date label: 1646-1689 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "westminster-v-baptist-providence-1646-1689",
+    "notes": "Paraphrase: PD confessional text exists but no edition pinned/proofread version-exact in this batch; quote upgrade candidate of first rank. authorIds []: corporate. Dedupe: acute overlap vs Imago Dei westminster-confession-iv-v-1646 (chapter V), God westminster-confession-ii-1646, Salvation westminster-confession-1646-chapter-xi, Atonement westminster-confession-1646, Ecclesiology westminster-confession-1646-chapters-xxv-xxxi, Eschatology westminster-confession-1646-chapters-xxxii-xxxiii; providence chapter element only here. Verification-pending. Passage links asserted at freeze: 1 asserted, 3 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee; Fullest confessional formulation in this timeline; still a particular-churches confession, not a council definition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-103-19, prov-16-1-9-33, acts-2-22-24.",
+    "passageIds": [
+      "providence-heb-1-3"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession V.1, proof text (a) Heb 1:3",
+        "note": "Explicit citation: Westminster Confession V.1 proof text (a) is Heb 1:3 for God upholding all things; Matt 10:29-31 proof text is non-frozen and was correctly pruned at freeze. [packet reference: Hebrews 1:3; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "providence-heb-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: kingdom rules over all element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 103:19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-103-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: plans, steps, and the lot element in means and ordering; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Proverbs 16:1-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-16-1-9-33"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: definite plan and lawless hands pairing; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Acts 2:22-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-2-22-24"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession chapter V (1646) and Second London Baptist Confession chapter 5 (1689) cited by chapter/section only; PD quote candidate downgraded to paraphrase, no confessional wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Westminster Confession ch. V (1646) and 1689 Baptist Confession ch. 5 cited by chapter/section only; PD quote candidate downgraded to paraphrase.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The Westminster Confession chapter on providence, paraphrased in own words, confesses that God upholds and governs all creatures and actions, ordinarily working through means while remaining free to work without, above, or against them, and that his ordering reaches even to sinful acts without making him the author of sin or removing creaturely responsibility; the Baptist confession parallels it.",
+      "text": "[Paraphrase in own words, not a quotation] The Westminster Confession chapter on providence, paraphrased in own words, confesses that God upholds and governs all creatures and actions, ordinarily working through means while remaining free to work without, above, or against them, and that his ordering reaches even to sinful acts without making him the author of sin or removing creaturely responsibility; the Baptist confession parallels it."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Westminster Confession devotes a full chapter to providence, confessing in its own terms that God upholds, directs, and governs all creatures and actions, ordinarily through means yet free to work without, above, or against them, and that his ordering extends even to falls and sins without God being author of sin or human responsibility being removed; the Baptist confession of 1689 parallels the chapter closely. This is the fullest confessional formulation in the timeline and is still a confession of particular churches, dated and paired with Remonstrant, Wesleyan, and other accounts in their own terms, with no referee. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Westminster Chapter V and Baptist Parallels (1646-1689) - Providence Chapter Formulation",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-v-baptist-providence-1646-1689-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "providence-acts-17-24-28",
+      "ps-104-10-30",
+      "gen-8-22"
+    ],
+    "citation": "Deist and natural-theology writers cited by locus only, each in own terms; PD quote candidate downgraded to paraphrase, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1690,
+      "latest": 1899,
+      "note": "Packet date label: 1690s-1800s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "deism-natural-theology-general-providence-1690s-1800s",
+    "notes": "Paraphrase: composite corpus, no excerpt pinned. authorIds []: diffuse. Dedupe: shared-node candidate vs God deism-enlightenment-1690s-1800s and Creation deism-natural-theology-1600s-1800s; general/particular providence element only here, coordinator to rule cross-reference vs distinct element and align date range. Verification-pending. Passage links asserted at freeze: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee; Spectrum node: writers between the poles recorded, no party reduced to a slogan Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): providence-acts-17-24-28, ps-104-10-30, gen-8-22.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: times and boundaries appointed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Acts 17:24-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-acts-17-24-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: springs, food in due season, and open hand element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 104:10-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-104-10-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seedtime and harvest not ceasing element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Genesis 8:22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-8-22"
+      }
+    ],
+    "primaryText": {
+      "citation": "Deist and natural-theology writers cited by locus only, each in own terms; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Deist and natural-theology writings cited by locus only; PD quote candidate downgraded to paraphrase.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Deist writers, paraphrased in own words, variously confessed a creator governing by general laws, many denying particular interventions while others retained a general providence; their orthodox respondents, paraphrased in own words, defended God's particular providence, answered prayer, and miracle alongside his ordinary ordering of the world.",
+      "text": "[Paraphrase in own words, not a quotation] Deist writers, paraphrased in own words, variously confessed a creator governing by general laws, many denying particular interventions while others retained a general providence; their orthodox respondents, paraphrased in own words, defended God's particular providence, answered prayer, and miracle alongside his ordinary ordering of the world."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Deist and natural-theology writers in their own terms variously confessed a creator who orders the world by general laws and does not intervene by particular providence, miracle, or revelation, while orthodox respondents in their own terms defended particular providence, prayer, and miracle within God's ordinary governance. Watchmaker, general versus special providence as a scheme, and natural-law systems are dated D formulations, paired across a spectrum that also includes writers between the poles; no party is reduced to a slogan, opponents' labels are reported and never adopted, and there is no referee. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Deism and Natural Theology (1690s-1800s) - Watchmaker and General Providence",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-deism-natural-theology-general-providence-1690s-1800s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "gen-8-22",
+      "ps-104-10-30",
+      "eccl-9-11-12",
+      "providence-matt-6-25-34"
+    ],
+    "citation": "Darwin and geological, theological, and philosophical respondents cited by locus only, each in own-literature terms; PD quote candidate downgraded to paraphrase, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1859,
+      "latest": 2026,
+      "note": "Packet date label: 1859- (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "darwin-geology-providence-chance-1859",
+    "notes": "Paraphrase: Darwin PD candidate downgraded, none pinned/proofread; modern respondents in copyright. authorIds []: diffuse. Open-ended latest 2026 is as-of-writing reception, not an end date. Dedupe: shared-node candidate vs Creation darwin-geology-human-origins-1859, Humanity darwin-geology-human-origins-1859-present, Sin darwin-human-origins-original-sin-1859-; providence/chance element only here. Verification-pending. Passage links asserted at freeze: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet milestone id darwin-geology-providence-chance-1859- trailing hyphen trimmed for schema id pattern. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee; Scientific and theological accounts each in own-literature terms; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): gen-8-22, ps-104-10-30, eccl-9-11-12, providence-matt-6-25-34.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: seasons not ceasing element beside deep-time questions; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Genesis 8:22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-8-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: creaturely provision and open hand element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 104:10-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-104-10-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: time and chance element, paired, neither referee; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Ecclesiastes 9:11-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eccl-9-11-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: birds and lilies provision element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Matthew 6:25-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-matt-6-25-34"
+      }
+    ],
+    "primaryText": {
+      "citation": "Darwin and geological, theological, and philosophical respondents cited by locus only, each in own-literature terms; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Darwin, On the Origin of Species (1859), natural-selection loci, and geological, theological, and philosophical respondents cited by locus only; PD quote candidate downgraded to paraphrase, modern material summary-level only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Darwin, paraphrased in own words, proposed natural selection acting on variation over long ages as the mechanism of species change; theological respondents, paraphrased in own words, variously located God's providence through that process, alongside it, or in tension with it, and disputed what chance in the process does and does not mean.",
+      "text": "[Paraphrase in own words, not a quotation] Darwin, paraphrased in own words, proposed natural selection acting on variation over long ages as the mechanism of species change; theological respondents, paraphrased in own words, variously located God's providence through that process, alongside it, or in tension with it, and disputed what chance in the process does and does not mean."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) From 1859, with geological deep time as antecedent, natural selection raised contested questions about chance, design, suffering in nature, and whether providence works through, alongside, or apart from evolutionary processes. Scientific accounts are stated in their own literature's terms, theological responses range across confessions and are paired in their own terms, and chance as a metaphysical system is a dated D formulation distinguished from chance as a statistical or epistemic term. Nothing here is adjudicated, no scientific account is settled by a passage record, and no passage record is settled by a scientific account in layer A. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Darwin, Geology, and Natural Selection (1859- ) - Providence and Chance Controversies",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-darwin-geology-providence-chance-1859-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-14-13-31",
+      "dan-3-16-28",
+      "providence-isa-46-9-11",
+      "ps-91-1-16"
+    ],
+    "citation": "Fundamentalist and modernist writings cited by locus only, each in own terms. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1920,
+      "latest": 1939,
+      "note": "Packet date label: 1920s-1930s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-providence-miracle-1920s-1930s",
+    "notes": "Summary-only: in-copyright risk, composite. authorIds []: diffuse. Dedupe: shared-node candidate vs Atonement fundamentalist-modernist-controversy-1910-1939, Creation fundamentalist-modernist-controversy-1900s-1920s, Scripture fundamentalist-modernist-controversy-1910-1925, Mission fundamentalist-modernist-mission-1920s-1930s; providence/miracle element only here. Verification-pending. Passage links asserted at freeze: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; In-copyright risk; period labels reported, never adopted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-14-13-31, dan-3-16-28, providence-isa-46-9-11, ps-91-1-16.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sea, wind, and means stated element in miracle debates; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Exodus 14:13-31; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-14-13-31"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: able to deliver, but if not, pairing; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Daniel 3:16-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-3-16-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: declaring the end and purpose standing element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Isaiah 46:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-isa-46-9-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: shelter and angels element, paired with counter-texts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 91:1-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-91-1-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Fundamentalist and modernist writings cited by locus only, each in own terms. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Fundamentalist and modernist writings cited by locus only; no English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite node with in-copyright material and no excerpt pinned or proofread version-exact; summary-only avoids unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Fundamentalist-Modernist Controversies (1920s-1930s) - Providence, Miracle, and History stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the fundamentalist-modernist controversies, providence was contested through miracle, biblical history, and God's action in the world: fundamentalist writers in their own terms defended supernatural intervention, particular providence, and the historical reliability of miracle accounts, while modernist writers in their own terms reinterpreted miracle and providence within immanent or evolutionary frameworks. Labels are the period's own and are reported, never adopted as classifications of living people; each side is stated from its own literature, paired, with no referee, and later party labels are dated, never projected back. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist Controversies (1920s-1930s) - Providence, Miracle, and History",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-providence-miracle-1920s-1930s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "providence-isa-46-9-11",
+      "jer-18-1-10",
+      "providence-dan-4-34-37",
+      "lam-3-31-38"
+    ],
+    "citation": "Process and open-future writings and classical respondents cited by locus only, each in own terms. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1929,
+      "latest": 2026,
+      "note": "Packet date label: 1929- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "process-open-future-formulations-1929",
+    "notes": "Summary-only: in copyright, composite. authorIds []: diffuse. Open-ended latest 2026 is as-of-writing reception. Dedupe: vs God modern-attribute-controversies-1900s (knowledge/power attributes stay there; governance-of-future element here), Salvation decree nodes; coordinator to check for an existing process/open node in God/Salvation before asserting distinctness. Verification-pending. Passage links asserted at freeze: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet milestone id process-open-future-formulations-1929- trailing hyphen trimmed for schema id pattern. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; In copyright; each formulation in own-literature terms, paired, no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): providence-isa-46-9-11, jer-18-1-10, providence-dan-4-34-37, lam-3-31-38.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: declaring the end from the beginning element at the centre of future-knowledge debates; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Isaiah 46:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-isa-46-9-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: potter and clay, nations plucked up or built, element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Jeremiah 18:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jer-18-1-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dominion and will element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Daniel 4:34-37; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-dan-4-34-37"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: grief, compassion, and good and bad pairing; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Lamentations 3:31-38; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "lam-3-31-38"
+      }
+    ],
+    "primaryText": {
+      "citation": "Process and open-future writings and classical respondents cited by locus only, each in own terms. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Process, open-future, Molinist, and classical writings cited by locus only; no English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: in-copyright composite node; summary-only, no quotation attempted.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Process and Open-Future Formulations (1929- ) - Divine Knowledge and Power stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Process formulations from Whitehead onward, and open-future or open-theism formulations from the late twentieth century, state in their own terms that God's power is persuasive rather than coercive, or that the future is partly open even to God, so that providence is responsive and risk-involving; classical respondents in their own terms confess exhaustive divine knowledge of the future and meticulous or general governance without risk. Middle knowledge and Molinism, a sixteenth-century formulation paired here for contrast and not a 1929 origin, are a further dated formulation of providence and future contingents. All are D systems, paired with no referee, described in terms their own literature uses, and none is projected back onto the passage records. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Process and Open-Future Formulations (1929- ) - Divine Knowledge and Power",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-process-open-future-formulations-1929-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-73-1-28",
+      "providence-ps-88-1-18",
+      "providence-matt-6-25-34",
+      "prov-30-7-9",
+      "hab-1-2-4-2-1-4"
+    ],
+    "citation": "Modern theodicy, prosperity, and guidance literature cited by locus only, each in own terms. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1970,
+      "latest": 2026,
+      "note": "Packet date label: 1970s- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-contested-disaster-prosperity-guidance-1970s",
+    "notes": "Summary-only: in copyright, composite. authorIds []: diffuse. Open-ended latest 2026 is as-of-writing reception. SPLIT RULING FLAGGED (scope 8.5): disaster/theodicy vs prosperity/guidance as separate nodes only if ruled; held as one combined node. Dedupe: vs God modern-attribute-controversies-1900s, Sin modern-structural-sin-psychology-contested-1900s-, Eschatology modern nodes; governance-classification element only here. Verification-pending. Passage links asserted at freeze: 0 asserted, 5 candidate-do-not-display; only frozen-80 ids retained, non-frozen references pruned. Packet milestone id modern-contested-disaster-prosperity-guidance-1970s- trailing hyphen trimmed for schema id pattern. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated; In copyright; combined node, split ruling flagged; No classification applied to any living person's suffering Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-73-1-28, providence-ps-88-1-18, providence-matt-6-25-34, prov-30-7-9, hab-1-2-4-2-1-4.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: prosperity of the wicked and sanctuary reframe element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 73:1-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-73-1-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: unresolved lament element, preserved unresolved; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Psalms 88:1-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-ps-88-1-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: daily provision element beside prosperity programmes, paired; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Matthew 6:25-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "providence-matt-6-25-34"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neither poverty nor riches element, paired both ways; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Proverbs 30:7-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-30-7-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: how long and delay element beside theodicy schemes; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display until the coordinator maps or prunes it against the frozen inventory. [packet reference: Habakkuk 1:2-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "hab-1-2-4-2-1-4"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern theodicy, prosperity, and guidance literature cited by locus only, each in own terms. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern theodicy, prosperity, and guidance writings cited by locus only; no English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: in-copyright composite node; summary-only, no quotation attempted.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Modern Contested Classifications (1970s- ) - Disaster and Theodicy, Prosperity, Guidance Techniques stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Modern contested classifications gather, from 1970s-onward literature with earlier roots, three live disputes in their own literature's terms: disaster, disease, and theodicy schemes (free-will, soul-making, greater-good, and protest or lament responses); prosperity and health-and-wealth programmes paired with neither-poverty-nor-riches and lament accounts; and guidance techniques (signs, impressions, open doors) paired with planning, counsel, and responsibility accounts. Theodicy as a named discipline and every scheme here is a dated D formulation, paired with no referee; no classification is applied in layer A to any living person's suffering, poverty, illness, or disaster, and lament stays unresolved where the texts leave it. Structural honesty: no ecumenical council defined a complete doctrine of providence; the creeds confess God maker and ruler and Christ coming to judge without canonising a concurrence, permission, or future-knowledge system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of providence.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications (1970s- ) - Disaster and Theodicy, Prosperity, Guidance Techniques",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-contested-disaster-prosperity-guidance-1970s-001"
+    ]
+  }
+]

@@ -1,0 +1,214 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating and unity are unsettled. The chapter names no king, attacker, or date; the superscription (1:1, outside this range) places the word in the days of Josiah son of Amon. Wikipedia's *Book of Zephaniah* article reports scholars divided between composition during Josiah's reign, early in that reign before the reforms it dates to 622 BC took full effect, and an original core expanded and edited in exilic or later times, with some portion argued to be postmonarchic. Barnes places the prophet probably before Josiah's twelfth year and the reformation measures, treats the prophecy as one whole, and argues at length against the Scythian-invasion occasion, holding that the Scythians passed along the coast without the desolations this chapter describes. Ellicott likewise argues for the period before Josiah's abolition of idolatry, weighs later-placement arguments from the remnant of Baal, the king's children, and Deuteronomy-like phrases without adopting them, rejects both the Scythian occasion and an exclusively Chaldean occasion, and reads Nineveh's fate in 2:13–15 as still future. Henry reads the nations sentences as foretelling destruction by Nebuchadnezzar and the Chaldees. Whether the nations oracles are a single Josianic composition, a core grown by later hands, or in part exilic or later, where the book sits within Josiah's reign, and whether the Scythian hypothesis explains the occasion remain debated among Wikipedia, Barnes, Ellicott, and Henry, and the date remains unknown.",
+      "evidence": "King James text of the range and of 1:1; positions from Wikipedia, Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The nation is summoned to gather before the decree brings forth, the day passes as chaff, and the fierce anger and day of the LORD's anger come: \"Gather yourselves together, yea, gather together, O nation not desired;\" \"Before the decree bring forth, before the day pass as the chaff, before the fierce anger of the LORD come upon you, before the day of the LORD's anger come upon you.\" The opening wording is divided in the readings. Barnes prefers a sifting image, gathering stubble or dry sticks piece by piece in self-examination, and reads the nation as having nothing desirable in itself. Ellicott offers sifting or bending in submission, preferring bending, and reads the nation as unabashed or shameless under God's threats. Henry records both not desiring God and not desirable to God, with a national assembly to humble themselves, fast, pray, and seek his face. The rendering of the gathering and of nation not desired remains debated among Barnes, Ellicott, and Henry; urgency before the decree is common to the Barnes, Ellicott, and Henry readings.",
+      "evidence": "King James text of the range; renderings from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The meek of the earth who have wrought his judgment are told to seek the LORD, seek righteousness, and seek meekness, with the guarded hope of being hid in the day of the LORD's anger: \"Seek ye the LORD, all ye meek of the earth, which have wrought his judgment; seek righteousness, seek meekness: it may be ye shall be hid in the day of the LORD's anger.\" Barnes, Ellicott, and Henry each read the call as addressed to the already meek, who must seek further what already marks them; the verse promises no certainty, only it may be.",
+      "evidence": "King James text of the range; addressees from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Gaza shall be forsaken, Ashkelon a desolation, Ashdod driven out at noon day, and Ekron rooted up: \"For Gaza shall be forsaken, and Ashkelon a desolation: they shall drive out Ashdod at the noon day, and Ekron shall be rooted up.\" Barnes and Ellicott both note wordplay in the sentence: the name Gaza sounds toward strength while its doom word sounds toward being forsaken or desolated, and Ekron's name is answered by uprooting. Barnes and Ellicott also note that four Philistine cities are named, Gath not among them; Henry suggests Gath may then have been subject to Judah. No attacker or date is named in the verse.",
+      "evidence": "King James text of the range; wordplay and four-city note from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Woe falls on the sea-coast inhabitants, the nation of the Cherethites, Canaan the land of the Philistines, to be destroyed with no inhabitant, and the coast becomes shepherds' dwellings and folds for flocks: \"Woe unto the inhabitants of the sea coast, the nation of the Cherethites! the word of the LORD is against you; O Canaan, the land of the Philistines, I will even destroy thee, that there shall be no inhabitant.\" \"And the sea coast shall be dwellings and cottages for shepherds, and folds for flocks.\" Who the Cherethites are is divided in the readings. Ellicott suggests perhaps Cretans and reads Canaan as the low maritime plain. Barnes takes Cherethites as equivalent to Philistines, probably originally a distinct immigration of the same people, with a further wordplay toward diggings or cuttings for shepherds. Henry joins the Cherethites with the Philistines as bordering on them and falling with them. The Cherethites' origin remains debated among Barnes, Ellicott, and Henry beyond the verse's own equation with the Philistine coast.",
+      "evidence": "King James text of the range; identifications from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The coast shall be for the remnant of the house of Judah, who feed there and lie down in Ashkelon's houses in the evening, for the LORD their God shall visit them and turn away their captivity: \"And the coast shall be for the remnant of the house of Judah; they shall feed thereupon: in the houses of Ashkelon shall they lie down in the evening: for the LORD their God shall visit them, and turn away their captivity.\" Ellicott reads visit as for relief, not punishment, and notes the coast word may also carry an apportioned-inheritance sense; Barnes likewise reads a portion or lot for the remnant. When or how the captivity is turned is not stated in the verse.",
+      "evidence": "King James text of the range; visit and portion from Barnes and Ellicott.",
+      "id": "clm-zephaniah-02-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Moab's reproach and Ammon's revilings are heard, whereby they reproached God's people and magnified themselves against their border, and their sentence is for pride: \"I have heard the reproach of Moab, and the revilings of the children of Ammon, whereby they have reproached my people, and magnified themselves against their border.\" \"This shall they have for their pride, because they have reproached and magnified themselves against the people of the LORD of hosts.\" Barnes, Ellicott, and Henry each read reproach as cutting or abusive speech against God's people that also defies God.",
+      "evidence": "King James text of the range; reproach from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Moab shall be as Sodom and the children of Ammon as Gomorrah, breeding of nettles, saltpits, and perpetual desolation, spoiled by the residue and possessed by the remnant: \"Therefore as I live, saith the LORD of hosts, the God of Israel, Surely Moab shall be as Sodom, and the children of Ammon as Gomorrah, even the breeding of nettles, and saltpits, and a perpetual desolation: the residue of my people shall spoil them, and the remnant of my people shall possess them.\" The verse names no agent, date, or means beyond the oath and the remnant.",
+      "evidence": "King James text of the range.",
+      "id": "clm-zephaniah-02-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The LORD will be terrible to them, famish all the gods of the earth, and be worshipped by everyone from his place, even all the isles of the heathen: \"The LORD will be terrible unto them: for he will famish all the gods of the earth; and men shall worship him, every one from his place, even all the isles of the heathen.\" How the famishing and the worship are pictured is divided in the readings. Ellicott reads famish as making lean or causing to disappear, and worship from each place as worship centres outside the Holy Land rather than nations coming up to Jerusalem. Barnes reads the gods starved of sacrifices and the isles as distant coastlands worshipping from their own place. Henry reads idols famished when offerings cease and worshippers no longer needing to go up to Jerusalem. Whether the verse pictures worship in place, gathering to Jerusalem, or a later age's worship remains debated among Barnes, Ellicott, and Henry beyond what the verse states.",
+      "evidence": "King James text of the range; readings from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Ethiopians also shall be slain by God's sword: \"Ye Ethiopians also, ye shall be slain by my sword.\" Who is meant and by what means is divided in the readings. Barnes treats Ethiopia as then including or allied with Egypt, possibly suffering through an Egyptian army's defeat. Ellicott treats Ethiopia as suffering by the sword, perhaps as Egypt's ally or under later invaders, in conjunction with Assyria. Henry reads Ethiopians or Arabians, with Nebuchadnezzar as God's sword. The identification and instrument remain debated among Barnes, Ellicott, and Henry; the verse names neither Egypt nor any king.",
+      "evidence": "King James text of the range; identifications from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] God's hand stretches against the north, destroys Assyria, and makes Nineveh a desolation dry like a wilderness, a beast-haunted ruin hissed at by passers-by: \"And he will stretch out his hand against the north, and destroy Assyria; and will make Nineveh a desolation, and dry like a wilderness.\" Whether this sentence is future prediction or accomplished desolation read back remains unsettled, and Nahum likewise leaves its dating and fall unsettled. Ellicott reads Nineveh's fate as still future when Zephaniah wrote and attributes a capture date to the Medes and Babylonians in his chapter note; Barnes likewise reads entire and lasting desolation foretold before the event and attributes his own capture reckoning in his introduction; Henry reads Nineveh's doom as foretold, lately and largely by Nahum, with Nebuchadnezzar as instrument. Wikipedia's *Book of Zephaniah* article instead reports a core expanded and edited in exilic or later times as a scholarly position, under which such a sentence could be read after the event. No fall date, attacker, or dependence on Nahum in either direction is settled; future versus accomplished remains debated among Wikipedia, Barnes, Ellicott, and Henry.",
+      "evidence": "King James text of the range; positions from Wikipedia, Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Flocks and all the beasts of the nations lie down in Nineveh's midst, cormorant and bittern lodge in the upper lintels, their voice sings in the windows, desolation is in the thresholds, and cedar work is uncovered: \"And flocks shall lie down in the midst of her, all the beasts of the nations: both the cormorant and the bittern shall lodge in the upper lintels of it; their voice shall sing in the windows; desolation shall be in the thresholds: for he shall uncover the cedar work.\" The creatures and architecture are divided in the readings. Ellicott suggests pelican and hedgehog lodging on fallen pillar capitals, with a songbird's voice in the windows. Barnes allows pelican, hedgehog, or the same creature twice, capitals of temples and palaces strewn on the ground, and cedar work laid open to wind and rain. Henry reads melancholy birds nesting in what remains of houses, lintels, windows, thresholds, and carved cedar exposed. Species and building identifications remain debated among Barnes, Ellicott, and Henry.",
+      "evidence": "King James text of the range; identifications from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The rejoicing city that dwelt carelessly and said in her heart, I am, and there is none beside me, becomes a desolation and a place for beasts, hissed at by everyone passing by who wags his hand: \"This is the rejoicing city that dwelt carelessly, that said in her heart, I am, and there is none beside me: how is she become a desolation, a place for beasts to lie down in! every one that passeth by her shall hiss, and wag his hand.\" Barnes and Ellicott each connect the self-saying with Isaiah's picture of a secure city saying the same in her heart, as they present it; dependence and direction are not settled by that resemblance.",
+      "evidence": "King James text of the range; Isaiah resemblance from Barnes and Ellicott.",
+      "id": "clm-zephaniah-02-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The nations oracles sweep the compass in ordered groups. Ellicott presents three strophes of four verses: Philistia (2:4–7), Moab and Ammon (2:8–11), and Ethiopia and Assyria (2:12–15). Barnes presents five nations west, east, south, and north including all mankind on all sides, resting at last on Assyria. Henry groups Philistines, Moabites and Ammonites, then Ethiopians and Assyrians. The grouping is a reading of the chapter's shape; it does not by itself settle single authorship or growth, which remains debated.",
+      "evidence": "Groupings from Barnes, Ellicott, and Henry.",
+      "id": "clm-zephaniah-02-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A remnant thread runs through the chapter: the meek who may be hid (2:3), the remnant of Judah feeding on the coast (2:7), and the residue and remnant spoiling and possessing Moab and Ammon (2:9). Wikipedia's *Book of Zephaniah* article reports a remnant surviving judgment by humbly seeking refuge as a theme of the book, and Barnes reads God's tenderness for the remnant as the book's characteristic note. This is a thematic reading; it identifies no dated remnant or event.",
+      "evidence": "King James text of the range; theme from Wikipedia and Barnes.",
+      "id": "clm-zephaniah-02-015"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-zephaniah-02-001",
+      "note": "Micah 6:8 reads, \"He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?\". Doing justly and walking humbly stands beside seek righteousness, seek meekness in Zephaniah 2:3 as a thematic parallel. It does not date Zephaniah or prove quotation in either direction.",
+      "startChapter": 6,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 31,
+      "id": "conn-zephaniah-02-002",
+      "note": "Isaiah 14:31 reads, \"Howl, O gate; cry, O city; thou, whole Palestina, art dissolved: for there shall come from the north a smoke, and none shall be alone in his appointed times.\". Palestina dissolved stands beside the Philistine cities sentenced in Zephaniah 2:4–5 as a parallel oracle. It names no shared event or date for Zephaniah 2.",
+      "startChapter": 14,
+      "startVerse": 31,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 47,
+      "endVerse": 5,
+      "id": "conn-zephaniah-02-003",
+      "note": "Jeremiah 47:5 reads, \"Baldness is come upon Gaza; Ashkelon is cut off with the remnant of their valley: how long wilt thou cut thyself?\". Gaza and Ashkelon under sentence stand beside Gaza forsaken and Ashkelon a desolation in Zephaniah 2:4. Dependence in either direction remains unestablished.",
+      "startChapter": 47,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 16,
+      "id": "conn-zephaniah-02-004",
+      "note": "Ezekiel 25:16 reads, \"Therefore thus saith the Lord GOD; Behold, I will stretch out mine hand upon the Philistines, and I will cut off the Cherethims, and destroy the remnant of the sea coast.\". Cherethims cut off and the sea-coast remnant destroyed stand beside the Cherethites and sea coast of Zephaniah 2:5–6. It does not settle who the Cherethites were.",
+      "startChapter": 25,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 34,
+      "endVerse": 11,
+      "id": "conn-zephaniah-02-005",
+      "note": "Isaiah 34:11 reads, \"But the cormorant and the bittern shall possess it; the owl also and the raven shall dwell in it: and he shall stretch out upon it the line of confusion, and the stones of emptiness.\". Cormorant and bittern possessing a ruin stand beside the same pair lodging in Nineveh in Zephaniah 2:14 as shared desolation imagery. It does not identify the species or date either oracle.",
+      "startChapter": 34,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Nahum",
+      "bookId": "nahum",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 19,
+      "id": "conn-zephaniah-02-006",
+      "note": "Nahum 3:19 reads, \"There is no healing of thy bruise; thy wound is grievous: all that hear the bruit of thee shall clap the hands over thee: for upon whom hath not thy wickedness passed continually?\". Hands clapped over Nineveh's wound stand beside passers-by hissing and wagging the hand in Zephaniah 2:15 as parallel derision. Dependence in either direction remains unestablished, and neither book's date is settled by the parallel.",
+      "startChapter": 3,
+      "startVerse": 19,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Zephaniah 2:1–15",
+    "note": "The nations chapter names no king, attacker, or date; dating and unity, the Scythian hypothesis, nations-oracle growth, and Nineveh future versus accomplished readings are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "zephaniah",
+  "fullRange": {
+    "book": "Zephaniah",
+    "bookId": "zephaniah",
+    "endChapter": 2,
+    "endVerse": 15,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "id": "category-zephaniah-seek-righteousness-seek-meekness",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Zephaniah",
+    "bookId": "zephaniah",
+    "endChapter": 2,
+    "endVerse": 15,
+    "startChapter": 2,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Category ZE02 (narrativeOrder 288) built from dossier 02_seek-righteousness-seek-meekness.md. 15 claims (1 established / 7 probable / 7 debated), 6 connection objects from 6 rows under exact-target splitting (all probable), coverage Zephaniah 2:1-15 (15 verses). primaryScripture Zephaniah 2:1-15 is the full range; fullRange 2:1-15. Sources 5, appendix-cited only, in first-citation order. Range text and Mechon Mamre numbering cited as the registered Mechon Mamre Zephaniah entry; the other-book King James key (6 appendix sites) stripped with no registry citation, prose already naming Micah, Jeremiah, Isaiah, Ezekiel, and Nahum at every site, no attribution insertion needed. Dating and unity, the gathering summons, the Cherethites and coast, the famished gods, the Ethiopians, and Nineveh future versus accomplished with its beast-haunted ruin preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-zephaniah-masoretic-text",
+    "source-barnes-notes-zephaniah",
+    "source-ellicott-commentary-zephaniah",
+    "source-henry-commentary-zephaniah",
+    "source-wikipedia-book-of-zephaniah"
+  ],
+  "status": "published",
+  "title": "Seek Righteousness, Seek Meekness",
+  "topics": []
+}

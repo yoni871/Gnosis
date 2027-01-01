@@ -1,0 +1,602 @@
+[
+  {
+    "authorIds": [
+      "marcion"
+    ],
+    "candidatePassageIds": [
+      "luke-24-25-27-44-49",
+      "2-pet-3-15-16",
+      "gal-1-11-12"
+    ],
+    "citation": "Marcion's Antitheses and collection as reported by Irenaeus, Against Heresies I.27, III.12, and Tertullian, Against Marcion I-V (Ante-Nicene Fathers translations, public domain). No English quoted; hostile transmission flagged.",
+    "date": {
+      "certainty": "range",
+      "earliest": 144,
+      "latest": 150,
+      "note": "Marcion's Roman activity and expulsion conventionally c.144; his collection is known through later opponents, no Marcionite canon list survives in his own hand."
+    },
+    "displayRole": "primary",
+    "id": "marcion-canon-c144",
+    "notes": "Hostile-witness caution: Marcion's own works are lost; collection contents reconstructed from opponents - flagged, never smoothed. Asserted passageIds [] - no displayed text cites a frozen passage; Luke/Paul links candidate-only. Author stub marcion to create/verify. No shared-node candidate identified. Packet certainty 'circa' (c.144) recorded as range 144-150. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Hostile-transmitted dissent; stated in milestone summary; Marcion's own works lost - reconstruction flagged Candidate passage links (not asserted; stored in candidatePassageIds): luke-24-25-27-44-49, 2-pet-3-15-16, gal-1-11-12.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Irenaeus, Against Heresies I.27, III.12; Tertullian, Against Marcion I-V (Ante-Nicene Fathers, public domain), transmitting Marcion in excerpt and refutation.",
+      "displayMode": "paraphrase",
+      "edition": "Irenaeus, Against Heresies I.27, III.12; Tertullian, Against Marcion I-V (Ante-Nicene Fathers, public domain), transmitting Marcion in excerpt and refutation.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; hostile transmission, so paraphrase retained even though public-domain opponent translations exist. Any future quote must name work/chapter and flag hostile transmission.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): opponents report Marcion receiving an edited Luke and ten letters of Paul, rejecting the Old Testament and other apostolic writings, and churches rejecting his teaching and collection. Marcion's own works are lost; his side is stated fairly in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Marcion taught that the God of Israel's Scriptures was a different, inferior deity from the Father revealed by Jesus, and he therefore received a reduced collection: an edited form of Luke and ten letters of Paul, without the Old Testament and without the other Gospels and apostolic writings. Roman and wider churches rejected the teaching and the reduced collection, and the controversy pressed churches to state which writings they received and on what apostolic grounds. It decided no formal canon list by itself; later lists are separate, dated acts. Dissent in its own terms: Marcionites presented their collection as the purified gospel of the good God, freed from what they regarded as Judaizing corruption of the text. Boundary: canon boundaries and editing claims are D, dated; no passage record states a closed list.",
+    "timelineSet": "councils",
+    "title": "Marcion's Canon (c. 144) - A Reduced Luke and Paul Collection",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-marcion-canon-c144-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "montanus",
+      "priscilla-montanist",
+      "maximilla",
+      "tertullian"
+    ],
+    "candidatePassageIds": [
+      "deut-18-15-22",
+      "jer-23-28-32",
+      "scripture-2-pet-1-20-21"
+    ],
+    "citation": "Eusebius, Ecclesiastical History V.16-19, trans. A. C. McGiffert, Nicene and Post-Nicene Fathers, Second Series, vol. 1 (1890; public domain), transmitting oracles and opponents' reports. No English quoted; paraphrase retained because oracles survive mainly through opponents.",
+    "date": {
+      "certainty": "range",
+      "earliest": 156,
+      "latest": 220,
+      "note": "Beginnings dated variously c.156 (Epiphanius) / c.172 (Eusebius); sortYear 165 is a conventional ordering point between them, not a claimed founding year; latest 220 conventional span end."
+    },
+    "displayRole": "primary",
+    "id": "montanism-new-prophecy-scripture-c165-220",
+    "notes": "SHARED-NODE CANDIDATE: Pneumatology montanism-new-prophecy-c165-220 and Eschatology montanism-new-prophecy-eschatology-c165-220 - one node, multiple displays default, coordinator dedupe required. Hostile-witness caution flagged. Asserted passageIds [] per Eschatology precedent; claimed-word testing links candidate-only. Authors in registry (verify). Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Hostile-transmitted dissent; stated in milestone summary; Shared-node candidate: Pneumatology/Eschatology Montanism nodes Candidate passage links (not asserted; stored in candidatePassageIds): deut-18-15-22, jer-23-28-32, scripture-2-pet-1-20-21. Packet sortYear 165 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Eusebius, Ecclesiastical History V.16-19, trans. A. C. McGiffert, Nicene and Post-Nicene Fathers, Second Series, vol. 1 (1890; public domain); Tertullian, Montanist-period works.",
+      "displayMode": "paraphrase",
+      "edition": "Eusebius, Ecclesiastical History V.16-19, trans. A. C. McGiffert, Nicene and Post-Nicene Fathers, Second Series, vol. 1 (1890; public domain); Tertullian, Montanist-period works.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; fragments through opponents, so paraphrase retained even though a public-domain Eusebius translation (McGiffert, 1890) is pinned.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Eusebius transmits short Montanist oracles presenting the Paraclete speaking through the prophets, and reports churches testing and rejecting the oracles and discipline. Tertullian later receives the New Prophecy as continuing discipline. The Montanist side survives mainly through hostile transmission and is stated fairly in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Montanus, Priscilla and Maximilla announced a New Prophecy in Phrygia: the Paraclete speaking now through prophets, with stricter fasting and discipline. For the doctrine of Scripture the question was whether new oracular speech stood alongside, corrected, or was tested by the received apostolic writings; churches in Asia Minor and beyond tested and rejected the oracles, while the movement endured for centuries and was later received by Tertullian as continuing discipline. It produced no conciliar canon definition; it drew a practical boundary in the testing of claimed prophecy. Dissent in its own terms: the prophets presented their speech as the Paraclete's present voice promised by Jesus, not as a rival Scripture. Boundary: continuing-prophecy element here; Paraclete/person element is Pneumatology's node - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Montanism / New Prophecy (c. 165-220) - Continuing Prophecy and Received Writings",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-montanism-new-prophecy-scripture-c165-220-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "2-pet-3-15-16",
+      "col-4-16",
+      "rev-22-18-19"
+    ],
+    "citation": "Muratorian Fragment (Latin, Codex Ambrosianus, 7th-8th c. copy of an earlier list), first published by Muratori 1740. No English quoted; no checked public-domain translation pinned in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 170,
+      "latest": 400,
+      "note": "Dating disputed: traditionally c.170 (internal reference to Pius I as recent); a 4th-century dating has been argued since the 1970s. Recorded as disputed, never settled by assertion; sortYear 170 follows the traditional dating for ordering only and must be revisited if verification adopts the later date."
+    },
+    "displayRole": "primary",
+    "id": "muratorian-fragment-c170",
+    "notes": "Dating controversy is load-bearing (scope 6.2 item 2): sortYear and placement depend on it - flagged for verification, not smoothed. Asserted passageIds [] - no displayed text; recognition links candidate-only. Corporate/anonymous author: authorIds []. No shared-node candidate identified. Packet certainty 'disputed' (c.170 vs 4th century) recorded as range 170-400; sortYear 170 traditional placement only, flagged for revisit if later dating adopted. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Dating disputed c.170 vs 4th century - see milestone date note; Opening lost; list contents partial Candidate passage links (not asserted; stored in candidatePassageIds): 2-pet-3-15-16, col-4-16, rev-22-18-19.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Muratorian Fragment (Latin; Codex Ambrosianus), published by Muratori 1740. No translation excerpt pinned in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Muratorian Fragment (Latin; Codex Ambrosianus), published by Muratori 1740. No translation excerpt pinned in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed. Upgrade only from a checked public-domain translation pinned by line/locus at verification, with the dating dispute stated; never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the fragment lists Gospels, Acts, Paul's letters, Jude, John's letters and Revelation as received and read in church, names Wisdom also, distinguishes the Shepherd of Hermas as recent and not apostolic, and rejects writings associated with Marcion and other teachers. Its opening is lost and its date is disputed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The fragment lists writings received and read in church - the four Gospels in part (the opening is lost), Acts, letters of Paul, Jude, letters of John, and Revelation, with the Wisdom of Solomon also named - and names writings rejected or not to be read publicly, including works associated with Marcion and other teachers, while noting the Shepherd of Hermas as recent and useful but not apostolic. It is evidence of list-making and of distinctions between received, disputed and rejected writings, whenever it is dated. It did not close the canon for all churches, and its own date remains disputed between a late 2nd-century and a 4th-century setting. Dissent fairly: the rejected writings had their own receiving communities, whose terms are known mainly through opponents. Boundary: list and recognition language are C/D, dated by the disputed range, never projected back as a passage's claim.",
+    "timelineSet": "councils",
+    "title": "Muratorian Fragment (c. 170 or 4th century) - An Early List of Received Books",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-muratorian-fragment-c170-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "deut-31-9-13",
+      "jer-36-1-32",
+      "rev-22-18-19"
+    ],
+    "citation": "Lactantius, On the Deaths of the Persecutors, and Eusebius, Ecclesiastical History VIII and Martyrs of Palestine (public-domain translations in Ante-Nicene / Nicene and Post-Nicene Fathers). No English quoted in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 303,
+      "latest": 305,
+      "note": "Diocletian's edicts from February 303 ordered churches destroyed and Scriptures surrendered and burned; enforcement varied by region through 305 and beyond in the East."
+    },
+    "displayRole": "primary",
+    "id": "diocletian-persecution-traditores-303-305",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology Donatist/traditores controversy node - one node, multiple displays default, coordinator dedupe required. Asserted passageIds [] - no displayed text cites a frozen passage; guarding-the-book links candidate-only. Corporate author: authorIds []. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Shared-node candidate: Ecclesiology Donatist/traditores node; Traditores is the critics' label, flagged in milestone summary Candidate passage links (not asserted; stored in candidatePassageIds): deut-31-9-13, jer-36-1-32, rev-22-18-19.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Lactantius, On the Deaths of the Persecutors; Eusebius, Ecclesiastical History VIII (public-domain translations). No excerpt pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Lactantius, On the Deaths of the Persecutors; Eusebius, Ecclesiastical History VIII (public-domain translations). No excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed. Upgrade only from a checked public-domain translation pinned by work/chapter at verification.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): imperial edicts ordered churches demolished and Scriptures surrendered for burning; some handed over books, others hid them or suffered rather than comply, and North African churches afterwards divided over the standing of traditores and those ordained by them.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Imperial edicts in 303 ordered Christian churches demolished and their Scriptures handed over for burning, under escalating penalties across the 303-304 edict sequence. Some clergy and laypeople surrendered books - the traditores, handers-over, in their critics' naming - while others hid copies, surrendered other writings, or suffered martyrdom rather than comply. After the persecution, North African churches divided over whether sacraments administered by traditores or by those ordained by them were valid, the Donatist controversy. For Scripture the episode shows the physical books treated by both persecutors and churches as the community's defining possession. It defined no canon or inspiration doctrine. Dissent in its own terms: Donatists presented themselves as the pure church of the martyrs refusing communion with traditores; their opponents held the church's holiness did not depend on the minister's purity. Boundary: surrender/recognition element here; church-purity element is Ecclesiology's - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Diocletian Persecution and the Traditores (303-305) - Surrender of the Scriptures",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-diocletian-persecution-traditores-303-305-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "luke-24-44",
+      "2-pet-3-15-16",
+      "rom-3-2"
+    ],
+    "citation": "Canons of Hippo (393) and Carthage (397, 419), canon on the Scriptures to be read in church, in Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900; public domain). No English quoted; paraphrase retained, no excerpt pinned and proofread in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 393,
+      "latest": 419,
+      "note": "Hippo 393; Carthage 397 restated the list; Carthage 419 restated it again in the code of canons sent to Rome. Acts survive through later canonical collections."
+    },
+    "displayRole": "primary",
+    "id": "hippo-carthage-canon-lists-393-419",
+    "notes": "Recognition-vs-conferral flag mandatory (scope 6.2 item 5). Asserted passageIds [] - list paraphrased, no excerpt pinned; grouping/recognition links candidate-only, never upgraded. Corporate author: authorIds []. Ecclesiology council element is a shared-node candidate - coordinator dedupe required. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Recognition-vs-conferral contested - stated both ways in milestone summary; Regional conciliar acts; later Western reception summarized, not displayed; Shared-node candidate: Ecclesiology canon-recognition element Candidate passage links (not asserted; stored in candidatePassageIds): luke-24-44, 2-pet-3-15-16, rom-3-2.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Canons of Hippo (393) and Carthage (397, 419), Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900; public domain). No excerpt pinned and proofread in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Canons of Hippo (393) and Carthage (397, 419), Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900; public domain). No excerpt pinned and proofread in this batch.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed. A checked public-domain translation is pinned by collection; paraphrase retained, quote upgrade possible from that edition only, canon by canon.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the Hippo and Carthage canons list the books to be read in church as canonical Scripture, including the deuterocanonical books and the full New Testament, and restate the list across 393, 397 and 419. Recognition-versus-conferral readings are stated in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) North African councils at Hippo and Carthage listed the books to be read in church as canonical Scripture, including the deuterocanonical books (Tobit, Judith and the two Maccabees named, Wisdom and Sirach within the five books of Solomon; Baruch not separately named) alongside the books of the Hebrew canon, and the full New Testament including Hebrews, James, 2 Peter, 2-3 John, Jude and Revelation. The lists were regional conciliar acts, later received widely in the West and cited at Trent. Whether such lists recognized a canon already received or conferred canonical status by conciliar act is itself contested between traditions and is recorded as contested, in each side's own terms: Catholic teaching receives the lists within the church's authoritative discernment of the canon; many Protestant accounts describe them as recognition of books already received on apostolic grounds, while not receiving the deuterocanonical books as canonical. Boundary: canon list is D, dated; recognition language in passage records stays layer A/C and is not upgraded by this node.",
+    "timelineSet": "councils",
+    "title": "Hippo (393) / Carthage (397, 419) - North African Canon Lists",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-hippo-carthage-canon-lists-393-419-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "john-wycliffe",
+      "thomas-arundel"
+    ],
+    "candidatePassageIds": [
+      "neh-8-1-10",
+      "acts-17-11",
+      "ps-1-1-3"
+    ],
+    "citation": "Wycliffe, On the Truth of Holy Scripture (1378) and related works; Oxford Constitutions of Thomas Arundel (1408), in David Wilkins, Concilia Magnae Britanniae (1737; public domain). No English quoted; no excerpt pinned in this batch.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1380,
+      "latest": 1408,
+      "note": "Wycliffe's later works and the first complete English Bible associated with his circle belong to the 1380s; Archbishop Arundel's Oxford Constitutions were issued 1407-1408."
+    },
+    "displayRole": "primary",
+    "id": "wycliffe-oxford-constitutions-1380-1408",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology Wycliffe node - one node, multiple displays default, coordinator dedupe required. Asserted passageIds [] - no displayed text; reading/teaching links candidate-only. Author stubs john-wycliffe (reuse Ecclesiology record), thomas-arundel to create/verify. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Shared-node candidate: Ecclesiology Wycliffe node; Both sides stated in milestone summary Candidate passage links (not asserted; stored in candidatePassageIds): neh-8-1-10, acts-17-11, ps-1-1-3.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Wycliffe, On the Truth of Holy Scripture (1378); Oxford Constitutions (1408) in Wilkins, Concilia Magnae Britanniae (1737; public domain). No excerpt pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Wycliffe, On the Truth of Holy Scripture (1378); Oxford Constitutions (1408) in Wilkins, Concilia Magnae Britanniae (1737; public domain). No excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed. Upgrade only from a checked public-domain edition pinned by work/constitution at verification; Middle English wording, if ever displayed, needs its edition named exactly.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Wycliffe taught Scripture's supreme authority and lay access in English, translators of his circle produced a complete English Bible, and the Oxford Constitutions of 1408 forbade English translation and unapproved ownership or reading of such translations alongside preaching restrictions.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) John Wycliffe taught that Scripture is the supreme authority for the church and that it should be available to laypeople in their own language; translators associated with his circle produced the first complete English Bible in the 1380s, and Lollard preachers carried English Scripture and criticism of clerical practice widely. The Oxford Constitutions of 1408 answered by forbidding translation of Scripture into English, and ownership or reading of such translations, without diocesan approval, alongside restrictions on preaching. The constitutions did not end English Scripture, which circulated in manuscript despite them, and the controversy anticipated Reformation-era translation disputes. Dissent in its own terms: Lollards presented vernacular Scripture as the ploughman's right and the test of clerical teaching; the hierarchy presented its restrictions as guarding the unlearned from heretical mistranslation and unauthorized preaching. Boundary: vernacular-access element here; church-authority element is Ecclesiology's - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Wycliffe, Lollard Translation and the Oxford Constitutions (1380s-1408) - Scripture in English",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-wycliffe-oxford-constitutions-1380-1408-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "martin-luther",
+      "johann-eck"
+    ],
+    "candidatePassageIds": [
+      "mark-7-1-13",
+      "2-thess-2-15",
+      "john-10-34-36"
+    ],
+    "citation": "Leipzig disputation acts and Luther's 1519-1521 writings as reported in contemporary records. No English quoted; summary/paraphrase per scope 6.2 item 7, no version-exact excerpt pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1519,
+      "latest": 1521,
+      "note": "Leipzig disputation June-July 1519 between Luther, Karlstadt and Johann Eck; the norm controversy continued through the 1520 papal bull and the Diet of Worms 1521."
+    },
+    "displayRole": "primary",
+    "id": "leipzig-disputation-1519",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology Leipzig/Reformation norm node - coordinator dedupe required. Asserted passageIds [] - no displayed text; tradition-text links candidate-only, paired both ways. Author stubs martin-luther (reuse), johann-eck to create/verify. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Shared-node candidate: Ecclesiology Leipzig/Reformation norm node; Sola scriptura is a later D label, dated in milestone summary Candidate passage links (not asserted; stored in candidatePassageIds): mark-7-1-13, 2-thess-2-15, john-10-34-36.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Leipzig disputation acts (1519) and Luther's 1519-1521 writings as reported. No version-exact excerpt pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Leipzig disputation acts (1519) and Luther's 1519-1521 writings as reported. No version-exact excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase per scope 6.2 item 7. Upgrade only from a checked public-domain translation pinned by locus; never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): at Leipzig Luther stated that councils can err and Scripture norms pope and council; Eck answered that this placed Luther with Hus against the church's settled judgment. The norm controversy continued through 1520-1521.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) At Leipzig in 1519, pressed by Johann Eck on papal primacy and the condemnation of Jan Hus, Luther stated that councils can err and have erred, and that Scripture stands as the norm by which pope and council alike are judged - the position later formulated as sola scriptura, a D label dated to this controversy and after, never a passage's own term. Eck answered that denying a council's authority in a matter of faith placed Luther with Hus and outside the church's settled judgment. The disputation settled nothing institutionally; it made the norm question - Scripture alone, or Scripture as received and interpreted within the church's tradition and magisterium - the explicit dividing issue of the Reformation controversies. Dissent in its own terms: Catholic controversialists presented the church's living teaching office as Scripture's authorized interpreter; Lutherans and Reformed presented Scripture as the final norm testing all teaching offices. Boundary: norm element here; church/office element is Ecclesiology's - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Leipzig Disputation (1519) - Scripture Against Council and Pope",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-leipzig-disputation-1519-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-23-35",
+      "rom-3-2"
+    ],
+    "citation": "Council of Trent, Session IV, Decree Concerning the Canonical Scriptures (1546), trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848), pp.17-19, via Hanover Historical Texts Project.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1546,
+      "latest": null,
+      "note": "Session IV, 8 April 1546: Decree Concerning the Canonical Scriptures and Decree Concerning the Edition and Use of the Sacred Books."
+    },
+    "displayRole": "primary",
+    "id": "trent-session-iv-1546",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology/Salvation Trent nodes, different sessions/elements - dedupe/labelling required. Quote is Waterworth 1848 (PD), excerpt of the canon list, verified against Hanover transcription 2026-12-26; tradition clause summarized in milestone, not displayed. Scope-basis links only; decree cites no frozen passage - scope never upgraded to citation. Corporate author: authorIds []. Primary-text flags: Excerpt only: Old Testament canon list; tradition clause, New Testament list and anathema summarized in milestone summary; Historical book names (Josue, Paralipomenon, Esdras, Machabees) are Waterworth's wording, retained; Shared-node candidate: Ecclesiology/Salvation Trent nodes, different sessions Candidate passage links (not asserted; stored in candidatePassageIds): matt-23-35, rom-3-2.",
+    "passageIds": [
+      "luke-24-44",
+      "2-thess-2-15"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Trent Session IV, displayed excerpt: list of sacred books received by the Synod",
+        "note": "Formulation scope (canon-list/recognition element); no Luke citation in the decree - scope, never upgraded",
+        "passageId": "luke-24-44"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Trent Session IV, tradition clause summarized in milestone summary (not displayed)",
+        "note": "Formulation scope (tradition element, paired with Mark 7 candidate); no Thessalonians citation claimed",
+        "passageId": "2-thess-2-15"
+      }
+    ],
+    "primaryText": {
+      "citation": "Council of Trent, Session IV, Decree Concerning the Canonical Scriptures (1546), trans. J. Waterworth (London: Dolman, 1848), pp.17-19, via Hanover Historical Texts Project",
+      "displayMode": "quote",
+      "edition": "Council of Trent, Session IV, Decree Concerning the Canonical Scriptures (1546), trans. J. Waterworth (London: Dolman, 1848), pp.17-19, via Hanover Historical Texts Project",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1848 translation, public domain; excerpt begins mid-decree at the tradition clause's close and gives the Old Testament list; version-exact to Waterworth as transmitted by Hanover, verified 2026-12-26. New Testament list and anathema summarized in milestone, not displayed.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "and preserved in the Catholic Church by a continuous succession. And it has thought it meet that a list of the sacred books be inserted in this decree, lest a doubt may arise in any one's mind, which are the books that are received by this Synod. They are as set down here below: of the Old Testament: the five books of Moses, to wit, Genesis, Exodus, Leviticus, Numbers, Deuteronomy; Josue, Judges, Ruth, four books of Kings, two of Paralipomenon, the first book of Esdras, and the second which is entitled Nehemias; Tobias, Judith, Esther, Job, the Davidical Psalter, consisting of a hundred and fifty psalms; the Proverbs, Ecclesiastes, the Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, with Baruch; Ezechiel, Daniel; the twelve minor prophets, to wit, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggaeus, Zacharias, Malachias; two books of the Machabees, the first and the second."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Trent decreed that the gospel's saving truth and moral discipline are contained in the written books and in unwritten traditions received from Christ and the apostles and preserved in the Catholic Church, receiving and venerating both with equal affection of piety and reverence, and it inserted a list of the sacred books - including Tobit, Judith, Wisdom, Sirach, Baruch and 1-2 Maccabees, and the full New Testament with Hebrews, James and Revelation - anathematizing rejection of any listed book entire with all its parts as read in the church and contained in the old Latin Vulgate, or knowing and deliberate contempt of the traditions. A companion decree required the Vulgate as the authentic edition for public use and regulated interpretation against the church's sense and the fathers' unanimous consent. Dissent in its own terms: Lutheran and Reformed confessions received the Hebrew-canon books and the New Testament as canonical Scripture and the deuterocanonical books, where retained, as useful human writings, and rejected unwritten tradition as a coordinate rule of faith. Boundary: canon/tradition element here; Trent's other sessions belong to Salvation/Ecclesiology nodes - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Trent, Session IV (1546) - Canon and Tradition Decrees",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-trent-session-iv-1546-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "deut-30-11-14",
+      "1-cor-4-6",
+      "mark-7-1-13"
+    ],
+    "citation": "Westminster Confession of Faith, Chapter I.1 (displayed) and I.2-10 (summarized), CCEL text, https://www.ccel.org/creeds/westminster.htm - CCEL edition only, Schaff variants flagged in prior batches.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Completed by the Westminster Assembly 1646; displayed text is Chapter I.1, CCEL edition only; I.2-10 summarized in milestone summary, not displayed."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-1646-chapter-i",
+    "notes": "SHARED-NODE CANDIDATE: Salvation/Ecclesiology/Pneumatology/Eschatology Westminster nodes, different chapters - dedupe/labelling required. CCEL text exactly for I.1, cited as that edition only; proof texts are not confession text, are not displayed, and ground no explicit links. Corporate author: authorIds []. Primary-text flags: I.1 displayed; I.2-10 summarized in milestone summary, not displayed; Proof texts are not confession text, not displayed, and ground no explicit passage links; Shared-node candidate: Salvation/Ecclesiology Westminster nodes, different chapters Candidate passage links (not asserted; stored in candidatePassageIds): deut-30-11-14, 1-cor-4-6, mark-7-1-13.",
+    "passageIds": [
+      "heb-1-1-2",
+      "2-tim-3-16-17"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit-allusion",
+        "locator": "Westminster I.1, displayed text: at sundry times, and in divers manners, to reveal himself",
+        "note": "Distinctive verbal echo of Hebrews 1:1 in the confession's own wording; allusion, not a printed citation - proof texts not displayed and not claimed",
+        "passageId": "heb-1-1-2"
+      },
+      {
+        "asserted": true,
+        "basis": "scope",
+        "locator": "Westminster I.2, summarized in milestone: all given by inspiration of God, rule of faith and life",
+        "note": "Formulation scope (inspiration element); scope, never upgraded to citation",
+        "passageId": "2-tim-3-16-17"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith, Chapter I.1, CCEL text, https://www.ccel.org/creeds/westminster.htm",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith, Chapter I.1, CCEL text, https://www.ccel.org/creeds/westminster.htm",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1646 confession text, public domain; displayed text follows CCEL edition exactly (including its punctuation and capitalization) and is cited as that edition only; Schaff variants flagged in prior batches.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "1. ALTHOUGH the light of nature and the works of creation and providence do so far manifest the goodness, wisdom, and power of God as to leave men inexcusable, yet they are not sufficient to give that knowledge of God and of his will which is necessary unto salvation; therefore it pleased the Lord, at sundry times, and in divers manners, to reveal himself, and to declare that his will unto his Church; and afterwards, for the better preserving and propagating of the truth, and for the more sure establishment and comfort of the Church against the corruption of the flesh, and the malice of Satan and of the world, to commit the same wholly unto writing: which maketh the Holy Scripture to be most necessary, those former ways of God's revealing his will unto his people being now ceased."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Chapter I formulated the Reformed doctrine of Scripture: revelation committed wholly to writing as most necessary now that former ways have ceased (I.1, displayed); the Old and New Testament books listed, all given by inspiration of God as the rule of faith and life (I.2); the Apocrypha excluded from the canon and from church authority (I.3); Scripture's authority resting wholly on God its author, not on any man or church (I.4); the whole counsel of God for his glory and human salvation, faith and life either expressly set down or deducible by good and necessary consequence, with nothing added by new revelations or traditions of men (I.6); clarity in things necessary to be known, believed and observed (I.7); Scripture interpreting Scripture (I.9); and the Holy Spirit speaking in Scripture as supreme judge of controversies (I.10). Dissent in its own terms: Catholic teaching receives the deuterocanonical books as canonical and unwritten tradition with Scripture as the church's rule, interpreted by the magisterium; Orthodox teaching likewise receives a wider canon and holy tradition. Boundary: Reformed formulation (D), dated; shared Salvation/Ecclesiology node candidate, different chapters.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession I (1646) - Of the Holy Scripture",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-confession-1646-chapter-i-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "pius-ix"
+    ],
+    "candidatePassageIds": [
+      "heb-1-1-2",
+      "scripture-2-pet-1-20-21",
+      "2-thess-2-15"
+    ],
+    "citation": "Vatican I, Dei Filius (1870), chapter 2 and canons, cited by document/chapter only. No English quoted; summary-only per scope 6.2 item 10, no version-exact public-domain translation pinned in this batch.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1870,
+      "latest": null,
+      "note": "Dei Filius, dogmatic constitution on the Catholic faith, promulgated 24 April 1870, chapter 2 on revelation with canons."
+    },
+    "displayRole": "primary",
+    "id": "vatican-i-dei-filius-1870",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology Vatican I node, different constitution/element - dedupe/labelling required. Summary-only: no text displayed; inspiration/revelation links candidate-only. Author stub pius-ix to create/verify; corporate conciliar act. Primary-text flags: SUMMARY-ONLY: no primary text displayed; Shared-node candidate: Ecclesiology Vatican I node, different element Candidate passage links (not asserted; stored in candidatePassageIds): heb-1-1-2, scripture-2-pet-1-20-21, 2-thess-2-15.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Vatican I, Dei Filius (1870), chapter 2 and canons, cited by document/chapter only.",
+      "displayMode": "summary-only",
+      "edition": "Vatican I, Dei Filius (1870), chapter 2 and canons, cited by document/chapter only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; summary-only per scope 6.2 item 10, no version-exact public-domain translation pinned. Never substitute unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): Dei Filius chapter 2 (1870) teaches natural knowledge of God and supernatural revelation contained in written books and unwritten traditions, the Trent-listed books in the old Latin Vulgate received as sacred and canonical because written under the Holy Spirit's inspiration with God as author, and interpretation bound to the church's sense and the fathers' unanimous consent.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Dei Filius taught that God can be known with certainty from created things by natural reason, and that it pleased him to reveal himself and the eternal decrees of his will by a supernatural way, this revelation contained in the written books and the unwritten traditions received by the apostles and transmitted in the Catholic Church; that the books of the Old and New Testaments, entire with all their parts as listed by Trent and contained in the old Latin Vulgate, are to be received as sacred and canonical because, written under the inspiration of the Holy Spirit, they have God as their author; and that interpretation must not depart from the sense held by the church or the unanimous consent of the fathers. Its canons anathematized denial of supernatural revelation, of God as author of the canonical books, or of their inspiration. Dissent in its own terms: Protestant confessions rejected tradition as a coordinate rule and the wider canon; Orthodox churches rejected the council's authority while affirming tradition and a wider canon in their own formulations. Boundary: revelation/inspiration element here; primacy/infallibility element is Ecclesiology's Vatican I node - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Vatican I, Dei Filius (1870) - Revelation and Inspiration",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-i-dei-filius-1870-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "2-tim-3-16-17",
+      "john-17-17",
+      "ps-119-160"
+    ],
+    "citation": "The Fundamentals (1910-1915) and contemporary denominational records, summarized only. No English quoted; paired dissent, summary-only per scope 6.2 item 11.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1910,
+      "latest": 1925,
+      "note": "The Fundamentals published 1910-1915; denominational battles through the 1920s, including the 1925 Scopes trial as a public flashpoint. 1925 is a scope bound, not an end of the debate."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-controversy-1910-1925",
+    "notes": "Summary-only: multiple holders, modern works in copyright; The Fundamentals are public domain but no excerpt was pinned/proofread - quote-upgrade path named, never unattributed online English. Asserted passageIds [] - no single pinned text; inspiration/truth links candidate-only. Corporate/multiple authors: authorIds []. Primary-text flags: SUMMARY-ONLY: no primary text displayed; Paired dissent; no adjudication of inerrancy formulations or critical conclusions Candidate passage links (not asserted; stored in candidatePassageIds): 2-tim-3-16-17, john-17-17, ps-119-160.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "The Fundamentals (1910-1915) and contemporary denominational records, summarized only.",
+      "displayMode": "summary-only",
+      "edition": "The Fundamentals (1910-1915) and contemporary denominational records, summarized only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; modern works in copyright. The Fundamentals are public domain - quote-upgrade path named, excerpt to be pinned/proofread at verification; never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): fundamentalist writers defended an inspired, errorless Scripture in its original writings against historical-critical conclusions; modernist and liberal theologians restated faith in light of modern historical and scientific knowledge, allowing historical error in a humanly mediated witness. No single text represents the controversy; both positions are stated in their own terms in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) In American Protestant churches, fundamentalists - in their own naming, defenders of the fundamentals of the faith - contended that Scripture is divinely inspired and without error in its original writings, and that historical-critical conclusions denying miracles, predictive prophecy, or traditional authorship and dating undermined the faith once delivered. Modernist and liberal theologians - in their own terms, seeking to restate Christian faith in the light of modern historical and scientific knowledge - held that Scripture is a humanly mediated witness to revelation whose historical and scientific statements could err while its religious truth endured. Denominational trials, seminary battles and separations followed; no council settled the question across churches, and the positions persist in named traditions. This record states both positions and does not adjudicate inerrancy formulations or critical conclusions. Boundary: modern-movement milestone/dissent treatment only (C/D, dated, own-confession terms).",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist Controversy (1910-1925) - Inerrancy and Criticism",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-controversy-1910-1925-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "neh-8-1-10",
+      "hab-2-2-3",
+      "acts-8-30-35"
+    ],
+    "citation": "Revised Standard Version reception (1952) and KJV-only movement literature (1970s- ), summarized only. No translation wording quoted anywhere in this record; no translation commended or condemned by the record.",
+    "date": {
+      "certainty": "approximate",
+      "earliest": 1952,
+      "latest": null,
+      "note": "Revised Standard Version New Testament 1946, complete Bible 1952; KJV-only movement organized from the 1970s onward. Open-ended node; latest null."
+    },
+    "displayRole": "primary",
+    "id": "translation-textual-basis-controversies-1952",
+    "notes": "Summary-only: modern works in copyright; never quote licensed or modern translation wording. Asserted passageIds [] - no text displayed; plain-reading/understanding links candidate-only. Corporate/multiple authors: authorIds []. Living movements stated in own terms; no adjudication. Packet certainty 'range' open-ended from 1952 recorded as approximate; latest null (open-ended node). Primary-text flags: SUMMARY-ONLY: no primary text displayed; No translation commended or condemned by the record; Living movements stated in own terms Candidate passage links (not asserted; stored in candidatePassageIds): neh-8-1-10, hab-2-2-3, acts-8-30-35.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Revised Standard Version reception (1952); KJV-only movement literature (1970s- ), summarized only.",
+      "displayMode": "summary-only",
+      "edition": "Revised Standard Version reception (1952); KJV-only movement literature (1970s- ), summarized only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; modern works and translations in copyright. Never quote licensed or modern translation wording in this record.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): the Revised Standard Version (1952) from critical texts was welcomed by many churches and rejected by others over renderings and textual basis; from the 1970s the KJV-only movement defended the King James Version and Received Text as God's preserved English word, while critical-text defenders contend earlier manuscript evidence recovers the original more exactly. No translation wording is quoted and none is commended or condemned.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Revised Standard Version (complete Bible 1952), translated from critical editions of the Hebrew and Greek texts, was received by many churches as a scholarly modern rendering and rejected by others, some objecting to particular renderings they regarded as doctrinally weakening and to the critical textual basis behind it. From the 1970s a KJV-only movement, in its own terms defending the King James Version and its underlying Received Text as God's preserved word in English, contended that modern versions resting on critical texts corrupt Scripture; defenders of critical texts and modern translations, in their own terms, contend that earlier and wider manuscript evidence recovers the original text more exactly and that translation into current English serves understanding. Textual-basis and translation-philosophy questions remain live and church-dividing in places. This record states the positions, quotes no translation's wording, and commends or condemns no translation. Boundary: transmission/translation as timeline material only (scope section 2); variant facts are flags in passage records, never settled by assertion here.",
+    "timelineSet": "councils",
+    "title": "Translation and Textual-Basis Controversies (1952- ) - RSV Reception and the KJV-Only Movement",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-translation-textual-basis-controversies-1952-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "paul-vi"
+    ],
+    "candidatePassageIds": [
+      "2-thess-2-15",
+      "mark-7-1-13",
+      "2-tim-3-16-17",
+      "heb-1-1-2"
+    ],
+    "citation": "Vatican II, Dei Verbum (1965), cited by document/chapter only. Official translations in copyright - summary-only per scope 6.2 item 12, never quoted.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1965,
+      "latest": null,
+      "note": "Dei Verbum, dogmatic constitution on divine revelation, promulgated 18 November 1965."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-dei-verbum-1965",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology Vatican II node, different document/element - dedupe/labelling required. Summary-only (copyright). Asserted passageIds [] - no text displayed; tradition/inspiration links candidate-only, paired both ways. Author paul-vi in registry (verify). Primary-text flags: SUMMARY-ONLY: no primary text displayed; Shared-node candidate: Ecclesiology Vatican II node, different document/element Candidate passage links (not asserted; stored in candidatePassageIds): 2-thess-2-15, mark-7-1-13, 2-tim-3-16-17, heb-1-1-2.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Vatican II, Dei Verbum (1965), cited by document/chapter only.",
+      "displayMode": "summary-only",
+      "edition": "Vatican II, Dei Verbum (1965), cited by document/chapter only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; official translations in copyright, summary-only per scope 6.2 item 12.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): Dei Verbum (1965) teaches revelation in deeds and words culminating in Christ, tradition and Scripture as one sacred deposit, the teaching office serving rather than standing above the word, Scripture's inspiration and freedom from error in the truth willed for salvation with true human authorship, and wider access to Scripture in translation.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Dei Verbum taught that God reveals himself in deeds and words bound together, culminating in Christ; that sacred tradition and sacred Scripture form one sacred deposit of the word of God committed to the church, flowing from the same divine wellspring and tending to the same end; that the task of authentically interpreting the word, written or handed on, is entrusted to the church's living teaching office, which is not above the word but serves it; that the books of Scripture, written under the inspiration of the Holy Spirit, have God as author and teach firmly, faithfully and without error the truth God willed to be recorded for the sake of salvation, with human authors as true authors in their own literary forms; and it urged wider access to Scripture, including translations, for all the faithful. Dissent in its own terms: Protestant confessions continue to hold Scripture alone as final norm and a narrower canon; Orthodox churches affirm holy tradition and a wider canon while rejecting the Roman magisterium's claims. Boundary: Scripture/tradition element here; church element is Ecclesiology's Vatican II node - shared-node candidate.",
+    "timelineSet": "councils",
+    "title": "Vatican II, Dei Verbum (1965) - Scripture and Tradition",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-dei-verbum-1965-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "2-tim-3-16-17",
+      "john-10-34-36",
+      "ps-119-160",
+      "prov-30-5-6"
+    ],
+    "citation": "Chicago Statement on Biblical Inerrancy (1978), cited by document/year only. Text in copyright - summary-only per scope 6.2 item 13, stated in the statement's own terms, never quoted.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1978,
+      "latest": null,
+      "note": "Chicago Statement on Biblical Inerrancy, adopted at the International Council on Biblical Inerrancy summit, Chicago, October 1978; companion hermeneutics statement 1982 is a separate document, not this node."
+    },
+    "displayRole": "primary",
+    "id": "chicago-statement-inerrancy-1978",
+    "notes": "Summary-only (copyright). Asserted passageIds [] - no text displayed; truth/inspiration links candidate-only, counter-readings paired in passage records. Corporate author: authorIds []. Companion 1982 hermeneutics statement excluded from this node, flagged to prevent conflation. Primary-text flags: SUMMARY-ONLY: no primary text displayed; Inerrancy/autographs are D vocabulary, dated, never layer A; 1982 hermeneutics statement is a separate document, excluded Candidate passage links (not asserted; stored in candidatePassageIds): 2-tim-3-16-17, john-10-34-36, ps-119-160, prov-30-5-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [],
+    "primaryText": {
+      "citation": "Chicago Statement on Biblical Inerrancy (1978), cited by document/year only.",
+      "displayMode": "summary-only",
+      "edition": "Chicago Statement on Biblical Inerrancy (1978), cited by document/year only.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; statement in copyright, summary-only per scope 6.2 item 13, stated in its own terms.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): the Chicago Statement (1978) formulates Scripture in its original manuscripts as without error or fault in all its teaching, copies and translations as God's word to the extent they faithfully represent the originals, and common textual phenomena as not negating inerrancy, presenting this as historic confession restated. Dissenting formulations are stated in their own terms in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Chicago Statement, signed by evangelical scholars and church leaders, formulated inerrancy as the position that Scripture, in its original manuscripts, is without error or fault in all its teaching, including history and science as well as faith and conduct, while affirming that copies and translations are the word of God to the extent they faithfully represent the originals, and denying that inerrancy is negated by phenomena such as non-technical language, round numbers, or differing parallel accounts. It presented itself as a restatement of the church's historic confession, not a new doctrine. Dissent in its own terms: other evangelical and mainline theologians hold Scripture infallible or authoritative in faith and practice without the statement's extension to every historical and scientific detail, or regard the autograph qualification as removing inerrancy from any text actually possessed; Catholic and Orthodox teaching locates the guarantee within the church's tradition and magisterium rather than in this formulation. This record states the positions and does not adjudicate them. Boundary: modern formulation (D), dated, own-statement terms; inerrancy and autographs are D vocabulary, never layer A.",
+    "timelineSet": "councils",
+    "title": "Chicago Statement on Biblical Inerrancy (1978) - A Modern Formulation",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-chicago-statement-inerrancy-1978-001"
+    ]
+  }
+]

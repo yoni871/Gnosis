@@ -15,7 +15,7 @@ is needed. Do not merge a PR merely to obtain a preview.
 
 ## Prerequisites and commands
 
-Install Node 22.x, npm, Git and Docker Desktop with Compose v2. Start Docker
+Install Node 24.x, npm, Git and Docker Desktop with Compose v2. Start Docker
 Desktop once; on macOS the updater opens it if its engine is stopped. Ports
 5000, 5173, 55432 and 8025 must be free. macOS AirPlay Receiver can occupy 5000;
 disable that receiver if necessary. Xcode Command Line Tools may be needed if npm cannot use a prebuilt native bcrypt

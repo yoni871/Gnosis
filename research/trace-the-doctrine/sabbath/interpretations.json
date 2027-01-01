@@ -1,0 +1,1435 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "ignatius-of-antioch",
+    "citation": null,
+    "explanation": "(C) Ignatius urges the Magnesians not to be deceived by Judaizing practice: those brought up in the ancient order have come to new hope, no longer sabbatising but living according to the Lord's day, on which life sprang up through Christ and his death; he also warns against professing Christ while Judaizing, in a letter chiefly about unity and obedience. Paired counter-readings: seventh-day readers note he addresses a particular Judaizing controversy and does not set out a Sunday Sabbath law with transferred sanctions, while Lord's-day readers take him as early evidence of a distinct first-day identity; the rendering of the key verb and the recension history are flagged, and he is not reduced to a day-system.",
+    "historicalContext": "c. AD 107",
+    "id": "sabbath-fathers-ignatius-of-antioch",
+    "notes": "Author id reused from audit-src; work stub needed (audit-src has only the Ephesians letter). Quote is a public-domain ANF fragment at the named locus; recension/rendering flags travel with it. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Ignatius of Antioch, Epistle to the Magnesians (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rev-1-10, exod-20-8-10, sabbath-matt-28-1-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Ignatius of Antioch, Epistle to the Magnesians (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Epistle to the Magnesians, ch. 9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "no longer observing the Sabbath, but living in the observance of the Lord's Day",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Lord's day named against sabbatising in a unity letter (Q7/Q8). (D) Later Sunday-Sabbath transfer systems and seventh-day systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rev-1-10",
+        "exod-20-8-10",
+        "sabbath-matt-28-1-10"
+      ],
+      "dateLabel": "c. AD 107",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Lord's day naming thematic",
+          "evidenceLocator": "Epistle to the Magnesians, ch. 9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-1-10",
+          "reference": "Revelation 1:10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Sabbath observance contrasted thematic",
+          "evidenceLocator": "Epistle to the Magnesians, ch. 9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "first-day life/resurrection element thematic",
+          "evidenceLocator": "Epistle to the Magnesians, ch. 9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-matt-28-1-10",
+          "reference": "Matthew 28:1-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-ignatius-of-antioch-001"
+    ],
+    "workId": "ignatius-of-antioch-epistle-to-the-magnesians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": null,
+    "explanation": "(C) In Justin's authored dialogue, Trypho presses the fair question why Christians who profess to follow God do not keep the law's Sabbath, circumcision, and feasts; Justin answers that Sabbaths and feasts were enjoined on Israel because of transgressions and hardness of heart, as signs pointing beyond themselves, that righteous people before Moses pleased God without them, and that Christians keep a perpetual Sabbath by turning from sin. Trypho's voice is mediated by Justin and is recorded as such, not as an independent Jewish source; Jewish readings of Sabbath as covenant sign and delight stand as the paired counter-reading in their own terms, and Justin is not reduced to a no-day system label.",
+    "historicalContext": "c. AD 155-160",
+    "id": "sabbath-fathers-justin-martyr",
+    "notes": "Author and work ids reused from audit-src. Quote is a public-domain ANF fragment (ch. 11) already used in the Law/covenants timeline; Sabbath locus chs. 10-29. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 1 asserted, 4 candidate-do-not-display; only frozen ids retained. Isaiah 1:13-17 demoted at verification: ch. 27 records Trypho's mediated appeal to Isaiah 58:13-14, and no Isaiah 1 locus was pinned. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Justin Martyr, Dialogue with Trypho, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): isa-1-13-17, exod-20-8-10, gen-2-1-3, col-2-16-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 11 (Sabbath argument chs. 10-29)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "law placed against law has abrogated that which is before it, and a covenant which comes after in like manner has put an end to the previous one",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Sabbath as sign enjoined on Israel, debated with a Jewish interlocutor (Q4/Q8). (D) Later abolition and observance systems are dated, never projected back; no council defined a complete Sabbath doctrine.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "isa-1-13-17",
+        "exod-20-8-10",
+        "gen-2-1-3",
+        "col-2-16-17"
+      ],
+      "dateLabel": "c. AD 155-160",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [
+        "ezek-20-12"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Sabbaths given as a sign, cited in argument",
+          "evidenceLocator": "Dialogue with Trypho, chs. 19 and 21",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ezek-20-12",
+          "reference": "Ezekiel 20:12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Sabbath assembly rebuked, cited in argument thematic",
+          "evidenceLocator": "Scope element — no pinned locus claimed",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-1-13-17",
+          "reference": "Isaiah 1:13-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "command debated thematic",
+          "evidenceLocator": "Dialogue with Trypho, ch. 11 (Sabbath argument chs. 10-29)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "pre-Mosaic righteous element thematic",
+          "evidenceLocator": "Dialogue with Trypho, ch. 11 (Sabbath argument chs. 10-29)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "shadow element thematic",
+          "evidenceLocator": "Dialogue with Trypho, ch. 11 (Sabbath argument chs. 10-29)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-16-17",
+          "reference": "Colossians 2:16-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-justin-martyr-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": null,
+    "explanation": "Sabbaths given as a sign, cited in argument",
+    "historicalContext": "c. AD 155-160",
+    "id": "justin-martyr-ezek-20-12",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-justin-martyr); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "ezek-20-12",
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 11 (Sabbath argument chs. 10-29)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "law placed against law has abrogated that which is before it, and a covenant which comes after in like manner has put an end to the previous one",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Sabbath as sign enjoined on Israel, debated with a Jewish interlocutor (Q4/Q8). (D) Later abolition and observance systems are dated, never projected back; no council defined a complete Sabbath doctrine.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-justin-martyr-ezek-20-12-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": null,
+    "explanation": "(C) Irenaeus distinguishes the Decalogue, which he treats as enduring moral instruction implanted and then spoken, from circumcision, Sabbaths, sacrifices, and other signs given to Israel for a time and as types; the same God gives both, against Gnostic severance of law from gospel, and Christ fulfils rather than annuls the commandments' righteousness. Paired counter-readings: seventh-day readers press his high view of the Decalogue toward continuing seventh-day obligation, while first-day and no-day readers press the sign/type distinction the other way; his recapitulation frame is fenced to Christology and he is not reduced to either system.",
+    "historicalContext": "c. AD 180",
+    "id": "sabbath-fathers-irenaeus",
+    "notes": "Author and work ids reused from audit-src. Quote-null: no Sabbath sentence at IV.15-16 is pinned here to exact ANF wording with confidence; honesty over padding. Quote-null reason stated above; summary carries the reading. Passage links: 0 asserted, 4 candidate-do-not-display; only frozen ids retained. Exodus 20:8-10 demoted at verification: IV.16.1 cites Ezekiel 20:12 and Exodus 31:13 as sign texts and the Decalogue is treated generally, with no pinned treatment of Exodus 20:8-10 itself. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Irenaeus, Against Heresies, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): exod-20-8-10, exod-31-13, gen-2-1-3, matt-12-1-8.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Sabbath among signs given to Israel, Decalogue distinguished (Q2/Q4/Q8). (D) Moral/ceremonial sorting as a settled system is a later formulation, never projected back as his complete account.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-20-8-10",
+        "exod-31-13",
+        "gen-2-1-3",
+        "matt-12-1-8"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Decalogue command distinctively treated thematic",
+          "evidenceLocator": "Scope element — no pinned locus claimed",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sign element thematic",
+          "evidenceLocator": "Against Heresies IV.15-16 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-31-13",
+          "reference": "Exodus 31:13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "creation/rest element thematic",
+          "evidenceLocator": "Against Heresies IV.15-16 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "mercy/lordship element thematic",
+          "evidenceLocator": "Against Heresies IV.15-16 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-12-1-8",
+          "reference": "Matthew 12:1-8"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Tertullian argues the Sabbath observance was temporary: Adam, Noah, and Abraham were righteous without sabbatising, the command came with Moses for Israel, and Christians keep the Sabbath spiritually by ceasing from sin; against Marcion elsewhere he insists the same Creator gave law and gospel, and his rigor about idolatry and prayer shows observance questions were live boundary matters for him. Paired counter-readings: Jewish and seventh-day readers answer that a creation-grounded, covenant-sign command is not shown temporary by pre-Mosaic silence, while his anti-Marcionite insistence on one God cuts against any simple law-versus-gospel dismissal; authorship/composition of this treatise is debated and flagged, and he is not reduced to a rigorist or no-day label.",
+    "historicalContext": "c. AD 198-206",
+    "id": "sabbath-fathers-tertullian",
+    "notes": "Author id reused from audit-src; work stub needed. Quote-null: exact Thelwall wording at chs. 2-4 not pinned with confidence in this batch. Quote-null reason stated above; summary carries the reading. Passage links: 2 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Tertullian, An Answer to the Jews, trans. Sydney Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): exod-31-13, col-2-16-17, sabbath-heb-4-9-11.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Temporary-sign argument and spiritual Sabbath (Q2/Q4/Q8). (D) Later Sabbatarian and abolition systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-31-13",
+        "col-2-16-17",
+        "sabbath-heb-4-9-11"
+      ],
+      "dateLabel": "c. AD 198-206",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "gen-2-1-3",
+        "exod-20-8-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Adam and pre-Mosaic righteous distinctively treated",
+          "evidenceLocator": "An Answer to the Jews, chs. 2 and 4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Sabbath command distinctively treated",
+          "evidenceLocator": "An Answer to the Jews, ch. 4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sign element thematic",
+          "evidenceLocator": "An Answer to the Jews, chs. 2-4 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-31-13",
+          "reference": "Exodus 31:13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "shadow element thematic",
+          "evidenceLocator": "An Answer to the Jews, chs. 2-4 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-16-17",
+          "reference": "Colossians 2:16-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest remaining element thematic",
+          "evidenceLocator": "An Answer to the Jews, chs. 2-4 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-heb-4-9-11",
+          "reference": "Hebrews 4:9-11"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-an-answer-to-the-jews"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "Adam and pre-Mosaic righteous distinctively treated",
+    "historicalContext": "c. AD 198-206",
+    "id": "tertullian-gen-2-1-3",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-tertullian); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gen-2-1-3",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Temporary-sign argument and spiritual Sabbath (Q2/Q4/Q8). (D) Later Sabbatarian and abolition systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-gen-2-1-3-001"
+    ],
+    "workId": "tertullian-an-answer-to-the-jews"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "Sabbath command distinctively treated",
+    "historicalContext": "c. AD 198-206",
+    "id": "tertullian-exod-20-8-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-tertullian); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-8-10",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Temporary-sign argument and spiritual Sabbath (Q2/Q4/Q8). (D) Later Sabbatarian and abolition systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-exod-20-8-10-001"
+    ],
+    "workId": "tertullian-an-answer-to-the-jews"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Preaching on the manna, Origen reads the sixth-day double portion and seventh-day rest spiritually: Christians keep Sabbath by ceasing from worldly works and sin and feeding on the word, with the letter's rest for Israel neither denied as history nor left as the whole meaning. Paired counter-readings: literal-observance readers, Jewish and seventh-day, resist dissolving a commanded day into an interior disposition, while critics of allegory and defenders of his pastoral aim both claim the homily; the Rufinus Latin transmission is flagged, and he is not reduced to an allegorist system label.",
+    "historicalContext": "c. AD 238-244",
+    "id": "sabbath-fathers-origen",
+    "notes": "Author id reused from audit-src; work stub needed. Quote-null: Rufinus Latin transmission, no public-domain English wording pinned with confidence; homily numbering pinned at verification (Homily 7, headed on Exodus 15:22-27, sections 4-8 on Exodus 16). Quote-null reason stated above; summary carries the reading. Passage links: 2 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Origen, Homilies on Exodus (Greek lost; Rufinus Latin translation), Homily 7.4-8 on the manna and Sabbath (homily headed on Exodus 15:22-27) — no public-domain English edition pinned; summary in own words, quote-null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): sabbath-heb-4-9-11, col-2-16-17, matt-11-28-30.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Spiritual Sabbath rest from manna preaching (Q1/Q2/Q9). (D) Later interiorised-rest and observance systems are dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "sabbath-heb-4-9-11",
+        "col-2-16-17",
+        "matt-11-28-30"
+      ],
+      "dateLabel": "c. AD 238-244",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "exod-16-4-21",
+        "exod-16-22-30"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "manna and Sabbath instruction distinctively treated",
+          "evidenceLocator": "Homilies on Exodus, Homily 7.4-8",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-16-4-21",
+          "reference": "Exodus 16:4-21"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "double portion and holy rest distinctively treated",
+          "evidenceLocator": "Homilies on Exodus, Homily 7.4-8",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-16-22-30",
+          "reference": "Exodus 16:22-30"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest remaining element thematic",
+          "evidenceLocator": "Homilies on Exodus, Homily 7 (on Exodus 16) — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-heb-4-9-11",
+          "reference": "Hebrews 4:9-11"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "shadow element thematic",
+          "evidenceLocator": "Homilies on Exodus, Homily 7 (on Exodus 16) — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-16-17",
+          "reference": "Colossians 2:16-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest given element thematic",
+          "evidenceLocator": "Homilies on Exodus, Homily 7 (on Exodus 16) — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-11-28-30",
+          "reference": "Matthew 11:28-30"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-origen-001"
+    ],
+    "workId": "origen-homilies-on-exodus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "manna and Sabbath instruction distinctively treated",
+    "historicalContext": "c. AD 238-244",
+    "id": "origen-exod-16-4-21",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-origen); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-16-4-21",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Spiritual Sabbath rest from manna preaching (Q1/Q2/Q9). (D) Later interiorised-rest and observance systems are dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-exod-16-4-21-001"
+    ],
+    "workId": "origen-homilies-on-exodus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "double portion and holy rest distinctively treated",
+    "historicalContext": "c. AD 238-244",
+    "id": "origen-exod-16-22-30",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-origen); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-16-22-30",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Spiritual Sabbath rest from manna preaching (Q1/Q2/Q9). (D) Later interiorised-rest and observance systems are dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-exod-16-22-30-001"
+    ],
+    "workId": "origen-homilies-on-exodus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "eusebius-of-caesarea",
+    "citation": null,
+    "explanation": "(C) Eusebius reports the Ebionites as observing the Sabbath and other Jewish customs while also celebrating the Lord's day in memory of the resurrection, and he treats them as holding a low view of Christ; his history elsewhere narrates first-day practice as the church's custom. His report is source-criticised, not taken as a neutral census: paired counter-readings note that seventh-day observance evidently persisted among some Jesus-followers and was not everywhere treated as apostasy, while Eusebius's heresiological framing pairs it with defective Christology; he is not reduced to a Sunday-system witness.",
+    "historicalContext": "c. AD 313-325",
+    "id": "sabbath-fathers-eusebius-of-caesarea",
+    "notes": "Author/work ids are established in other doctrine timelines but absent from audit-src — registry stub/reconciliation needed there; not invented as audit-src presence. Quote-null: exact McGiffert wording at III.27 not pinned with confidence. Quote-null reason stated above; summary carries the reading. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Eusebius of Caesarea, Church History, trans. Arthur Cushman McGiffert, in Nicene and Post-Nicene Fathers, Second Series, vol. 1, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1890; public domain) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rev-1-10, acts-20-7, exod-20-8-10.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Seventh-day and Lord's-day observance reported together (Q7/Q8). (D) Later heresy/observance system labels are dated, never projected back; no ecumenical council defined a complete Sabbath doctrine.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rev-1-10",
+        "acts-20-7",
+        "exod-20-8-10"
+      ],
+      "dateLabel": "c. AD 313-325",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Lord's day element thematic",
+          "evidenceLocator": "Church History III.27 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-1-10",
+          "reference": "Revelation 1:10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "first-day gathering thematic",
+          "evidenceLocator": "Church History III.27 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-20-7",
+          "reference": "Acts 20:7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Sabbath observance reported thematic",
+          "evidenceLocator": "Church History III.27 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-eusebius-of-caesarea-001"
+    ],
+    "workId": "eusebius-of-caesarea-church-history"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine reads Genesis' seventh day toward the eternal Sabbath: God's rest is not weariness but the promise that his people will rest in him, the weekly Sabbath signifying a rest from servile works and sin that is fulfilled in the age to come, when God himself is the rest of his saints. Paired counter-readings: seventh-day readers hold that sign-and-fulfilment need not cancel the commanded day, while Sunday and no-day readers draw opposite practical conclusions from the same sign language; his anti-Manichaean and pastoral settings are kept in view and he is not reduced to a sign-theory system.",
+    "historicalContext": "AD 397-401",
+    "id": "sabbath-fathers-augustine",
+    "notes": "Author id reused from audit-src; work stub needed there (Confessions established in other timelines). Quote is a public-domain Pusey fragment at the named locus. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, Confessions, trans. Edward Bouverie Pusey (Oxford: John Henry Parker, 1838; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): sabbath-heb-4-9-11, sabbath-rev-21-1-8, exod-20-8-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, Confessions, trans. Edward Bouverie Pusey (Oxford: John Henry Parker, 1838; public domain)",
+      "language": "English",
+      "location": "Confessions XIII.36 (Pusey)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the seventh day is without any evening, and it has no setting",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Seventh-day rest as sign of eternal rest (Q1/Q9/Q10). (D) Later Sunday-transfer and abolition systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "sabbath-heb-4-9-11",
+        "sabbath-rev-21-1-8",
+        "exod-20-8-10"
+      ],
+      "dateLabel": "AD 397-401",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "gen-2-1-3"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "seventh day distinctively treated",
+          "evidenceLocator": "Confessions XIII.35-38",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest remaining element thematic",
+          "evidenceLocator": "Confessions XIII.36 (Pusey)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-heb-4-9-11",
+          "reference": "Hebrews 4:9-11"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "eternal rest element thematic",
+          "evidenceLocator": "Confessions XIII.36 (Pusey)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-rev-21-1-8",
+          "reference": "Revelation 21:1-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "command/sign element thematic",
+          "evidenceLocator": "Confessions XIII.36 (Pusey)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-augustine-001"
+    ],
+    "workId": "augustine-confessions"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "seventh day distinctively treated",
+    "historicalContext": "AD 397-401",
+    "id": "augustine-gen-2-1-3",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gen-2-1-3",
+    "quotation": {
+      "edition": "Augustine, Confessions, trans. Edward Bouverie Pusey (Oxford: John Henry Parker, 1838; public domain)",
+      "language": "English",
+      "location": "Confessions XIII.36 (Pusey)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the seventh day is without any evening, and it has no setting",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Seventh-day rest as sign of eternal rest (Q1/Q9/Q10). (D) Later Sunday-transfer and abolition systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-gen-2-1-3-001"
+    ],
+    "workId": "augustine-confessions"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "(C) Aquinas sorts the Sabbath precept as moral in its root — time set apart for God and rest from servile work — and ceremonial in its determination to the seventh day, which he holds was fittingly changed to the Lord's day in memory of the resurrection, with works of necessity and mercy allowed. Paired counter-readings: seventh-day readers dispute that the day-determination is ceremonial and changeable, stricter Sabbatarians dispute his allowances, and looser readers dispute retaining a binding day at all; the moral/ceremonial sorting is recorded as his thirteenth-century formulation, not as a passage's own claim, and he is not reduced to that sorting alone.",
+    "historicalContext": "AD 1265-1274",
+    "id": "sabbath-fathers-thomas-aquinas",
+    "notes": "Author and work ids reused from audit-src. Quote-null: no single Dominican-translation sentence at q.100 a.5 / q.122 a.4 is pinned here with exact-wording confidence. Quote-null reason stated above; summary carries the reading. Passage links: 1 asserted, 4 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Thomas Aquinas, Summa Theologiae, trans. Fathers of the English Dominican Province (London: Burns Oates and Washbourne, 1911-1925; public domain) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-2-1-3, deut-5-12-15, col-2-16-17, sabbath-heb-4-9-11.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Moral root and ceremonial day-determination, Sunday observance (Q2/Q7). (D) The sorting itself and later Sabbatarian systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-2-1-3",
+        "deut-5-12-15",
+        "col-2-16-17",
+        "sabbath-heb-4-9-11"
+      ],
+      "dateLabel": "AD 1265-1274",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "exod-20-8-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Sabbath command distinctively treated",
+          "evidenceLocator": "Summa Theologiae I-II q.100 a.5; II-II q.122 a.4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "creation rest element thematic",
+          "evidenceLocator": "Summa Theologiae I-II q.100 a.5; II-II q.122 a.4 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "exodus ground thematic",
+          "evidenceLocator": "Summa Theologiae I-II q.100 a.5; II-II q.122 a.4 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "deut-5-12-15",
+          "reference": "Deuteronomy 5:12-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "shadow element thematic",
+          "evidenceLocator": "Summa Theologiae I-II q.100 a.5; II-II q.122 a.4 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-16-17",
+          "reference": "Colossians 2:16-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest remaining thematic",
+          "evidenceLocator": "Summa Theologiae I-II q.100 a.5; II-II q.122 a.4 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-heb-4-9-11",
+          "reference": "Hebrews 4:9-11"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "Sabbath command distinctively treated",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-exod-20-8-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-8-10",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Moral root and ceremonial day-determination, Sunday observance (Q2/Q7). (D) The sorting itself and later Sabbatarian systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-exod-20-8-10-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(C) Luther teaches the commandment (third in his numbering) chiefly as hallowing the holy day by gladly hearing and learning God's word: the day itself, he argues elsewhere, is not binding on Christians as a Mosaic ceremony, yet a set day for assembly, rest for servants and labourers, and Christian liberty ordered by love remain good and needed. Paired counter-readings: Sabbatarian and seventh-day critics charge him with dissolving a creation ordinance, while stricter Sunday readers and looser no-day readers each claim parts of his liberty teaching; he is not reduced to an antinomian or a Sabbatarian label.",
+    "historicalContext": "AD 1529",
+    "id": "sabbath-fathers-martin-luther",
+    "notes": "Author id reused from audit-src; work stub needed. Quote is the public-domain Triglot explanation at the named locus; commandment numbering (third vs fourth) flagged. Quote basis: public-domain fragment at named locus, verification-pending. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, Small Catechism (1529), Ten Commandments, Third Commandment explanation, trans. in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): deut-5-12-15, col-2-16-17, matt-11-28-30.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, Small Catechism (1529), Ten Commandments, Third Commandment explanation, trans. in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain)",
+      "language": "English",
+      "location": "Small Catechism, section on the Third Commandment (Ten Commandments explanation)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We should fear and love God that we may not despise preaching and His Word, but hold it sacred, and gladly hear and learn it.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Holy day hallowed by the word, liberty and assembly (Q2/Q7/Q8). (D) Later Lutheran, Sabbatarian, and no-day systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "deut-5-12-15",
+        "col-2-16-17",
+        "matt-11-28-30"
+      ],
+      "dateLabel": "AD 1529",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [
+        "exod-20-8-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Sabbath command distinctively treated",
+          "evidenceLocator": "Small Catechism, Third Commandment",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "exodus ground/servant rest thematic",
+          "evidenceLocator": "Small Catechism, Third Commandment explanation",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "deut-5-12-15",
+          "reference": "Deuteronomy 5:12-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "shadow/liberty element thematic",
+          "evidenceLocator": "Small Catechism, Third Commandment explanation",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-16-17",
+          "reference": "Colossians 2:16-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest given element thematic",
+          "evidenceLocator": "Small Catechism, Third Commandment explanation",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-11-28-30",
+          "reference": "Matthew 11:28-30"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-small-catechism"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "Sabbath command distinctively treated",
+    "historicalContext": "AD 1529",
+    "id": "martin-luther-exod-20-8-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-martin-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-8-10",
+    "quotation": {
+      "edition": "Martin Luther, Small Catechism (1529), Ten Commandments, Third Commandment explanation, trans. in Triglot Concordia (St. Louis: Concordia Publishing House, 1921; public domain)",
+      "language": "English",
+      "location": "Small Catechism, section on the Third Commandment (Ten Commandments explanation)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We should fear and love God that we may not despise preaching and His Word, but hold it sacred, and gladly hear and learn it.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Holy day hallowed by the word, liberty and assembly (Q2/Q7/Q8). (D) Later Lutheran, Sabbatarian, and no-day systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-exod-20-8-10-001"
+    ],
+    "workId": "martin-luther-small-catechism"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(C) Calvin expounds the fourth commandment (his numbering) in three parts: the Sabbath was a shadow of spiritual rest in Christ, a day for solemn assembly and hearing the word, and rest for servants and labourers; Christians are not bound to the seventh day or to Judaistic superstition about the first, yet the church's ordered Lord's-day assembly is to be kept without making the day itself a snare to conscience. Paired counter-readings: stricter Sabbatarians press him toward binding Sunday Sabbath-keeping, seventh-day readers press the creation ground, and looser readers press his liberty against any binding day; he is not reduced to a Sabbatarian or liberty system label.",
+    "historicalContext": "AD 1559",
+    "id": "sabbath-fathers-john-calvin",
+    "notes": "Author and work ids reused from audit-src. Quote-null: no Beveridge sentence at II.8.28-34 is pinned here with exact-wording confidence. Quote-null reason stated above; summary carries the reading. Passage links: 1 asserted, 4 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion (1559), trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845-1846; public domain) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-2-1-3, deut-5-12-15, col-2-16-17, sabbath-heb-4-9-11.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Shadow, assembly, and servant rest under the fourth commandment (Q2/Q3/Q7/Q8). (D) Westminster Sabbatarianism and later liberty systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-2-1-3",
+        "deut-5-12-15",
+        "col-2-16-17",
+        "sabbath-heb-4-9-11"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [
+        "exod-20-8-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "fourth commandment distinctively treated",
+          "evidenceLocator": "Institutes II.8.28-34",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "creation ground thematic",
+          "evidenceLocator": "Institutes II.8.28-34 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "servant rest/exodus ground thematic",
+          "evidenceLocator": "Institutes II.8.28-34 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "deut-5-12-15",
+          "reference": "Deuteronomy 5:12-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "shadow element thematic",
+          "evidenceLocator": "Institutes II.8.28-34 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-16-17",
+          "reference": "Colossians 2:16-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest remaining thematic",
+          "evidenceLocator": "Institutes II.8.28-34 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-heb-4-9-11",
+          "reference": "Hebrews 4:9-11"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "fourth commandment distinctively treated",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-exod-20-8-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-john-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-8-10",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Shadow, assembly, and servant rest under the fourth commandment (Q2/Q3/Q7/Q8). (D) Westminster Sabbatarianism and later liberty systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-exod-20-8-10-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(C) Wesley treats the Sabbath command as part of the moral law that does not pass away, kept by Christians on the Lord's day in assembly, rest from ordinary labour, and works of necessity and mercy, with the day honoured rather than idled away; his sermons on the law likewise insist grace establishes rather than dissolves the commandments. Paired counter-readings: seventh-day readers ask why a moral-law command changed its day, antinomian and no-day readers ask why it binds at all, and strict Sabbatarians dispute his mercy allowances; he is not reduced to a Methodist day-system.",
+    "historicalContext": "AD 1765",
+    "id": "sabbath-fathers-john-wesley",
+    "notes": "Author id established in other timelines but absent from audit-src — registry stub/reconciliation needed there; work stub needed. Quote-null: exact 1765 note wording on Exodus 20 not pinned with confidence. Quote-null reason stated above; summary carries the reading. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen ids retained. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): John Wesley, Explanatory Notes upon the Old Testament (Bristol: William Pine, 1765; public domain), on Exodus 20 Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-12-9-14, sabbath-mark-2-23-28, rev-1-10.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Moral-law Sabbath kept as Lord's day, mercy and necessity (Q2/Q6/Q7). (D) Later Methodist, Sabbatarian, and seventh-day systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-12-9-14",
+        "sabbath-mark-2-23-28",
+        "rev-1-10"
+      ],
+      "dateLabel": "AD 1765",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [
+        "exod-20-8-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Sabbath command distinctively treated",
+          "evidenceLocator": "Explanatory Notes, on Exodus 20:8-11",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "works of mercy element thematic",
+          "evidenceLocator": "Explanatory Notes upon the Old Testament, on Exodus 20:8-11 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-12-9-14",
+          "reference": "Matthew 12:9-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "lordship/mercy element thematic",
+          "evidenceLocator": "Explanatory Notes upon the Old Testament, on Exodus 20:8-11 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-mark-2-23-28",
+          "reference": "Mark 2:23-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Lord's day element thematic",
+          "evidenceLocator": "Explanatory Notes upon the Old Testament, on Exodus 20:8-11 — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rev-1-10",
+          "reference": "Revelation 1:10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-explanatory-notes-old-testament"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "Sabbath command distinctively treated",
+    "historicalContext": "AD 1765",
+    "id": "john-wesley-exod-20-8-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-john-wesley); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-8-10",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Moral-law Sabbath kept as Lord's day, mercy and necessity (Q2/Q6/Q7). (D) Later Methodist, Sabbatarian, and seventh-day systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-exod-20-8-10-001"
+    ],
+    "workId": "john-wesley-explanatory-notes-old-testament"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "ellen-white",
+    "citation": null,
+    "explanation": "(C) In her own seventh-day voice, White presents the Sabbath as the memorial of creation instituted before the fall, the sign of God's authority and of loyalty to his law, changed — she argues — by human tradition to Sunday without scriptural warrant, and to be restored as a test of obedience in the final controversy, kept as rest, worship, and delight rather than burden. Paired counter-readings: Sunday-keeping readers answer with first-day assembly and resurrection, no-day readers with shadow and conscience texts, and historians dispute her account of the change of the day; those disputes are recorded beside her own terms, and she is not reduced to a denominational system label.",
+    "historicalContext": "AD 1888-1911",
+    "id": "sabbath-fathers-ellen-white",
+    "notes": "Author and work stubs needed (absent from audit-src; scope §6.3 expected White stub). Quote-null: public-domain status is not in doubt, but no sentence is pinned here to exact wording with confidence; honesty over padding. Quote-null reason stated above; summary carries the reading. Passage links: 2 asserted, 5 candidate-do-not-display; only frozen ids retained. Asserted Exodus links pinned at verification to ch. 25 (1888 and 1911), which explicitly quotes Exodus 20:8-11; Genesis 2:1-3 demoted, no pinned Genesis locus verified. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Ellen G. White, The Great Controversy between Christ and Satan (1888; revised edition, Mountain View, CA: Pacific Press, 1911; public domain in the United States), ch. 25 for the asserted Exodus links Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-2-1-3, isa-58-13-14, sabbath-matt-5-17-20, col-2-16-17, sabbath-rev-14-12-13.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Seventh-day Sabbath as creation memorial, sign, and test (Q1/Q2/Q4). (D) Adventist and opposing day-systems are dated formulations; her historical claims are attributed, never recorded as passage claims.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-2-1-3",
+        "isa-58-13-14",
+        "sabbath-matt-5-17-20",
+        "col-2-16-17",
+        "sabbath-rev-14-12-13"
+      ],
+      "dateLabel": "AD 1888-1911",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [
+        "exod-20-8-10",
+        "exod-20-11"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Sabbath command distinctively treated",
+          "evidenceLocator": "The Great Controversy, ch. 25 (1888; 1911)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "creation ground distinctively treated",
+          "evidenceLocator": "The Great Controversy, ch. 25 (1888; 1911)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-11",
+          "reference": "Exodus 20:11"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "creation memorial distinctively treated thematic",
+          "evidenceLocator": "Scope element — no pinned locus claimed",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "delight element thematic",
+          "evidenceLocator": "The Great Controversy, Sabbath chapters — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-58-13-14",
+          "reference": "Isaiah 58:13-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "law not abolished element thematic",
+          "evidenceLocator": "The Great Controversy, Sabbath chapters — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-matt-5-17-20",
+          "reference": "Matthew 5:17-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "shadow counter-text thematic",
+          "evidenceLocator": "The Great Controversy, Sabbath chapters — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "col-2-16-17",
+          "reference": "Colossians 2:16-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "commandments/endurance element thematic",
+          "evidenceLocator": "The Great Controversy, Sabbath chapters — quote-null, see notes",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-rev-14-12-13",
+          "reference": "Revelation 14:12-13"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-ellen-white-001"
+    ],
+    "workId": "ellen-white-the-great-controversy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "ellen-white",
+    "citation": null,
+    "explanation": "Sabbath command distinctively treated",
+    "historicalContext": "AD 1888-1911",
+    "id": "ellen-white-exod-20-8-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-ellen-white); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-8-10",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Seventh-day Sabbath as creation memorial, sign, and test (Q1/Q2/Q4). (D) Adventist and opposing day-systems are dated formulations; her historical claims are attributed, never recorded as passage claims.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-ellen-white-exod-20-8-10-001"
+    ],
+    "workId": "ellen-white-the-great-controversy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "ellen-white",
+    "citation": null,
+    "explanation": "creation ground distinctively treated",
+    "historicalContext": "AD 1888-1911",
+    "id": "ellen-white-exod-20-11",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-ellen-white); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-11",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Seventh-day Sabbath as creation memorial, sign, and test (Q1/Q2/Q4). (D) Adventist and opposing day-systems are dated formulations; her historical claims are attributed, never recorded as passage claims.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-ellen-white-exod-20-11-001"
+    ],
+    "workId": "ellen-white-the-great-controversy"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(C) Barth treats the Sabbath command within the ethics of creation: God grants human beings a holy day of rest, worship, and freedom from work as gift and limit, so that life is received from God rather than secured by ceaseless labour; the day is ordered to hearing God and to human fellowship, not to anxious observance or to mere recovery for more work. Paired counter-readings: seventh-day readers ask whether gift-and-limit honours the stated seventh day, Sabbatarians whether his freedom weakens obligation, and no-day readers whether any commanded day remains; summary-only, and he is not reduced to a rest-ethics system.",
+    "historicalContext": "AD 1951",
+    "id": "sabbath-fathers-karl-barth",
+    "notes": "Author/work ids established in other timelines but absent from audit-src — registry stub/reconciliation needed there. Quote-null by scope: summary-only, in-copyright text, no pinned public-domain wording. Quote-null reason stated above; summary carries the reading. Passage links: 2 asserted, 3 candidate-do-not-display; only frozen ids retained. Asserted loci pinned at verification to III/4 §53.1. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics, vol. III/4, The Doctrine of Creation (German 1951; English translation Edinburgh: T&T Clark) — summary-only, in copyright Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): deut-5-12-15, sabbath-heb-4-9-11, matt-11-28-30.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Sabbath command as gift, limit, and holy day (Q1/Q2/Q3). (D) Later rest-ethics and day-systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "deut-5-12-15",
+        "sabbath-heb-4-9-11",
+        "matt-11-28-30"
+      ],
+      "dateLabel": "AD 1951",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [
+        "gen-2-1-3",
+        "exod-20-8-10"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "seventh day distinctively treated",
+          "evidenceLocator": "Church Dogmatics III/4, §53.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "Sabbath command distinctively treated",
+          "evidenceLocator": "Church Dogmatics III/4, §53.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "servant rest/exodus ground thematic",
+          "evidenceLocator": "Church Dogmatics III/4, §53 (the holy day) — summary-only, quote-null",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "deut-5-12-15",
+          "reference": "Deuteronomy 5:12-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest remaining thematic",
+          "evidenceLocator": "Church Dogmatics III/4, §53 (the holy day) — summary-only, quote-null",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sabbath-heb-4-9-11",
+          "reference": "Hebrews 4:9-11"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rest given thematic",
+          "evidenceLocator": "Church Dogmatics III/4, §53 (the holy day) — summary-only, quote-null",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-11-28-30",
+          "reference": "Matthew 11:28-30"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-karl-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "seventh day distinctively treated",
+    "historicalContext": "AD 1951",
+    "id": "karl-barth-gen-2-1-3",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-karl-barth); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gen-2-1-3",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Sabbath command as gift, limit, and holy day (Q1/Q2/Q3). (D) Later rest-ethics and day-systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-karl-barth-gen-2-1-3-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "Sabbath command distinctively treated",
+    "historicalContext": "AD 1951",
+    "id": "karl-barth-exod-20-8-10",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-karl-barth); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "exod-20-8-10",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Sabbath command as gift, limit, and holy day (Q1/Q2/Q3). (D) Later rest-ethics and day-systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-karl-barth-exod-20-8-10-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "abraham-joshua-heschel",
+    "citation": null,
+    "explanation": "(C) In his own Jewish voice, Heschel presents the Sabbath as sanctity in time rather than space: a palace in time built of soul, joy, and rest, where the seventh day is blessed and made holy, work and acquisition cease, and human beings receive the day as gift and delight in fellowship with God and one another, against a civilisation of ceaseless production. Paired counter-readings: Christian Sunday and no-day readings and secular rest-as-recovery readings are recorded beside his account without making his book a proof-text for any of them, and he is not reduced to a wellness or spirituality system label.",
+    "historicalContext": "AD 1951",
+    "id": "sabbath-fathers-abraham-joshua-heschel",
+    "notes": "Author and work stubs needed (absent from audit-src; scope §6.3 expected Heschel stub). Quote-null by scope: summary-only, in-copyright text. Quote-null reason stated above; summary carries the reading. Passage links: 1 asserted, 4 candidate-do-not-display; only frozen ids retained. Genesis link pinned at verification to ch. I, A Palace in Time (explicit Genesis 2:2-3 citation); Exodus 20:8-10 demoted, the pinned discussion citing v. 11, outside the asserted range. No ecumenical council defined a complete doctrine of the Sabbath or canonised a day-transfer; this entry records a holder's reading (C), not a conciliar definition. Packet entryKind: father. Citation (no URL in packet; recorded null): Abraham Joshua Heschel, The Sabbath: Its Meaning for Modern Man (New York: Farrar, Straus and Young, 1951) — summary-only, in copyright Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): exod-20-8-10, isa-58-13-14, ps-92-1-5, exod-31-13.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Sabbath as sanctity of time, delight, and gift (Q1/Q4). (D) Later wellness/productivity rest programmes are dated formulations, never projected back onto his account or the passages.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "exod-20-8-10",
+        "isa-58-13-14",
+        "ps-92-1-5",
+        "exod-31-13"
+      ],
+      "dateLabel": "AD 1951",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [
+        "gen-2-1-3"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "asserted: explicit citation/quotation/distinctive treatment",
+          "evidence": "seventh day blessed and holy distinctively treated",
+          "evidenceLocator": "The Sabbath (1951), ch. I, A Palace in Time",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-2-1-3",
+          "reference": "Genesis 2:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Sabbath command distinctively treated thematic",
+          "evidenceLocator": "Scope element — no pinned locus claimed",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-20-8-10",
+          "reference": "Exodus 20:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "delight element thematic",
+          "evidenceLocator": "The Sabbath (1951), whole work — summary-only, quote-null",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-58-13-14",
+          "reference": "Isaiah 58:13-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Sabbath song element thematic",
+          "evidenceLocator": "The Sabbath (1951), whole work — summary-only, quote-null",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-92-1-5",
+          "reference": "Psalms 92:1-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sign/sanctifying element thematic",
+          "evidenceLocator": "The Sabbath (1951), whole work — summary-only, quote-null",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "exod-31-13",
+          "reference": "Exodus 31:13"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sabbath-fathers-abraham-joshua-heschel-001"
+    ],
+    "workId": "abraham-joshua-heschel-the-sabbath"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "abraham-joshua-heschel",
+    "citation": null,
+    "explanation": "seventh day blessed and holy distinctively treated",
+    "historicalContext": "AD 1951",
+    "id": "abraham-joshua-heschel-gen-2-1-3",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sabbath-fathers-abraham-joshua-heschel); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gen-2-1-3",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Sabbath as sanctity of time, delight, and gift (Q1/Q4). (D) Later wellness/productivity rest programmes are dated formulations, never projected back onto his account or the passages.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-abraham-joshua-heschel-gen-2-1-3-001"
+    ],
+    "workId": "abraham-joshua-heschel-the-sabbath"
+  }
+]

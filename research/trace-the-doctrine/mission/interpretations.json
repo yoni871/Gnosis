@@ -1,0 +1,1169 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": null,
+    "explanation": "(C) Justin reads the apostles' going out from Jerusalem to every race as the fulfilment of the prophetic word about the law and word going forth from Zion, and elsewhere speaks of a seed of the Word among the nations, so that truth known outside Israel is neither simply alien nor simply identical with Christian confession. The nations are addressed and taught; the same apology presents Christians willing to die rather than lie before examiners, joining proclamation to witness under pressure.",
+    "historicalContext": "c. AD 150-160",
+    "id": "mission-fathers-justin-martyr",
+    "notes": "FLAG: apologetic address to imperial readers; hagiographic martyr framing in later tradition is not the work itself. Scripture wording in his citation is not reproduced; locus only. Author/work ids reused. Packet entryKind: father. Citation (no URL in packet; recorded null): Justin Martyr, First Apology 39, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): mission-acts-1-6-8, matt-28-16-20.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Justin Martyr, First Apology 39, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "First Apology 39",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they proclaimed to every race of men that they were sent by Christ to teach to all the word of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Apostles sent to every race and prophetic word to the nations element (M2/M4/M9). (D) 'Seed of the Word' system labels and later natural-theology or inclusivism formulations are dated when used, never projected back as his party label.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "mission-acts-1-6-8",
+        "matt-28-16-20"
+      ],
+      "dateLabel": "c. AD 150-160",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "isa-2-1-5"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "prophetic word from Zion quoted and applied to apostles going out",
+          "evidenceLocator": "First Apology 39",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-2-1-5",
+          "reference": "Isaiah 2:1-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "witnesses from Jerusalem outward element thematic",
+          "evidenceLocator": "First Apology 39",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-acts-1-6-8",
+          "reference": "Acts 1:6-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sent to teach all element thematic",
+          "evidenceLocator": "First Apology 39",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-justin-martyr-001"
+    ],
+    "workId": "justin-martyr-first-apology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies I.10.2, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103110.htm",
+    "explanation": "(C) Irenaeus presents one apostolic preaching and faith received, proclaimed, taught and handed down by churches scattered through the whole world in dissimilar languages, including peoples beyond the imperial centre. Unity is not uniformity of language or place: the same tradition is confessed in Germany, Spain, Gaul, the East, Egypt and Libya, and Gentiles once despaired of are made fellow-heirs. The record is of churches planted and preserving the faith, not of a later sending agency or strategy.",
+    "historicalContext": "c. AD 180",
+    "id": "mission-fathers-irenaeus",
+    "notes": "FLAG: Greek largely lost; ANF English rests substantially on the ancient Latin version. Honest zero asserted links: the quote locus cites no frozen passage explicitly. Author/work ids reused. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): mission-eph-2-11-22, mission-acts-2-1-21, mission-rev-7-9-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies I.10.2, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103110.htm",
+      "language": "English",
+      "location": "Against Heresies I.10.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the Churches which have been planted in Germany do not believe or hand down anything different, nor do those in Spain, nor those in Gaul, nor those in the East, nor those in Egypt, nor those in Libya",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Apostolic preaching to the nations and churches among diverse peoples element (M4/M6/M10). (D) 'Church planting' as a named modern strategy is a later formulation, dated when used, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "mission-eph-2-11-22",
+        "mission-acts-2-1-21",
+        "mission-rev-7-9-17"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Gentiles fellow-heirs element thematic",
+          "evidenceLocator": "Against Heresies I.10.2-3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-eph-2-11-22",
+          "reference": "Ephesians 2:11-22"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "many languages, one proclamation element thematic",
+          "evidenceLocator": "Against Heresies I.10.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-acts-2-1-21",
+          "reference": "Acts 2:1-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "peoples gathered in one faith element thematic",
+          "evidenceLocator": "Against Heresies I.10.2",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-rev-7-9-17",
+          "reference": "Revelation 7:9-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Answering Celsus, Origen insists Christians actively disseminate their doctrine through the whole world: some itinerate through cities, villages and country houses to make converts, often refusing sustenance beyond need, and teachers incur danger and discredit. He rejects the charge that Christians would not desire all people to become Christians. His wider universal-scope hopes are flagged as his reading, paired with other attested readings, and are not settled here.",
+    "historicalContext": "c. AD 248",
+    "id": "mission-fathers-origen",
+    "notes": "FLAG: Rufinus-mediation applies to Rufinus-transmitted works, not asserted for this Greek-preserved locus; ANF translation mediation remains. Universal-scope element flagged, not settled. Honest zero asserted links at quote locus. New work stub needed: origen-against-celsus; author id reused. Packet entryKind: father. Citation (no URL in packet; recorded null): Origen, Against Celsus III.9, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): luke-10-1-16, rom-10-14-17, matt-10-1-15.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, Against Celsus III.9, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Celsus III.9",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Christians do not neglect, as far as in them lies, to take measures to disseminate their doctrine throughout the whole world",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Teachers sent/itinerating and universal-scope element (M4/M7/M8). (D) Later universalist or missionary-movement system labels are dated formulations, never projected back as a party label.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "luke-10-1-16",
+        "rom-10-14-17",
+        "matt-10-1-15"
+      ],
+      "dateLabel": "c. AD 248",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "itinerating teachers element thematic",
+          "evidenceLocator": "Against Celsus III.9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-10-1-16",
+          "reference": "Luke 10:1-16"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "preaching so hearers may believe element thematic",
+          "evidenceLocator": "Against Celsus III.9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-10-14-17",
+          "reference": "Romans 10:14-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sent teachers element thematic",
+          "evidenceLocator": "Against Celsus III.9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-10-1-15",
+          "reference": "Matthew 10:1-15"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-origen-001"
+    ],
+    "workId": "origen-against-celsus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "eusebius-of-caesarea",
+    "citation": null,
+    "explanation": "(C) Eusebius the historian records successors of the apostles building on foundations laid in every place, preaching more widely and scattering seed throughout the world; evangelists distribute goods, travel to those who have not heard, lay foundations in foreign places, appoint pastors for recent converts, and move on to other countries and nations. He admits he cannot enumerate all shepherds and evangelists of the post-apostolic age. This is retrospective church history, not a neutral census.",
+    "historicalContext": "c. AD 313-325",
+    "id": "mission-fathers-eusebius-of-caesarea",
+    "notes": "FLAG: hagiography/history boundary — Eusebius selects celebrated figures and edifying succession; numbers and motives are his account, verification-pending. Honest zero asserted links: no frozen passage explicitly cited at locus. New author/work stubs needed: eusebius-of-caesarea, eusebius-of-caesarea-church-history. Packet entryKind: father. Citation (no URL in packet; recorded null): Eusebius of Caesarea, Church History III.37, trans. Arthur Cushman McGiffert, in Nicene and Post-Nicene Fathers, Second Series, vol. 1, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1890; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-28-16-20, acts-13-1-5, rom-15-20-21.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Eusebius of Caesarea, Church History III.37, trans. Arthur Cushman McGiffert, in Nicene and Post-Nicene Fathers, Second Series, vol. 1, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1890; public domain)",
+      "language": "English",
+      "location": "Church History III.37.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "starting out upon long journeys they performed the office of evangelists, being filled with the desire to preach Christ to those who had not yet heard the word of faith",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Evangelists succeeding apostles and foundations among nations element (M4/M8). (D) 'Evangelist' as a later office/strategy system is dated when used, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-28-16-20",
+        "acts-13-1-5",
+        "rom-15-20-21"
+      ],
+      "dateLabel": "c. AD 313-325",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "command fulfilled by going element thematic",
+          "evidenceLocator": "Church History III.37",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sent evangelists element thematic",
+          "evidenceLocator": "Church History III.37",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-13-1-5",
+          "reference": "Acts 13:1-5"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "preach where not yet heard element thematic",
+          "evidenceLocator": "Church History III.37",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-15-20-21",
+          "reference": "Romans 15:20-21"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-eusebius-of-caesarea-001"
+    ],
+    "workId": "eusebius-of-caesarea-church-history"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine reads Pentecost tongues as signifying a catholic unity embracing all nations and speaking all tongues, the church spreading from Jerusalem through Judea and Samaria into other nations by announcers of the gospel, with reprobate and elect mixed in this age. Paired and fenced: in the Donatist controversy he also came to accept imperial coercion against schismatics as corrective discipline. That coercion element is recorded, neither celebrated nor hidden, and is not converted into a general sending method; critics and defenders of his position are paired with no referee.",
+    "historicalContext": "c. AD 413-426",
+    "id": "mission-fathers-augustine",
+    "notes": "FLAG: colonial/imperial power — catholic expansion is narrated inside the Roman Empire and coercion was exercised by imperial law; receiving peoples' own voices are largely absent from this locus. Scripture wording in his citations not reproduced. Author/work ids reused. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, The City of God XVIII.49, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): mission-acts-2-1-21, matt-13-31-33-36-43.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, The City of God XVIII.49, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "The City of God XVIII.49",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the unity of the catholic Church would embrace all nations, and would in like manner speak in all tongues",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Church among all nations and catholicity element (M5/M6/M10); coercion element fenced to its controversy. (D) Later just-war, establishment or mission-by-state formulations are dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "mission-acts-2-1-21",
+        "matt-13-31-33-36-43"
+      ],
+      "dateLabel": "c. AD 413-426",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "isa-2-1-5",
+        "luke-24-44-49",
+        "mission-acts-1-6-8"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "word from Zion/Jerusalem quoted as fulfilled",
+          "evidenceLocator": "City of God XVIII.49",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-2-1-5",
+          "reference": "Isaiah 2:1-5"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "repentance preached among all nations quoted",
+          "evidenceLocator": "City of God XVIII.49",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "luke-24-44-49",
+          "reference": "Luke 24:44-49"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "witnesses to ends of earth quoted in sequence",
+          "evidenceLocator": "City of God XVIII.49",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "mission-acts-1-6-8",
+          "reference": "Acts 1:6-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "tongues of all nations element thematic",
+          "evidenceLocator": "City of God XVIII.49",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-acts-2-1-21",
+          "reference": "Acts 2:1-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "drag-net mixture element thematic",
+          "evidenceLocator": "City of God XVIII.49",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-13-31-33-36-43",
+          "reference": "Matthew 13:31-33, 36-43"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-augustine-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "patrick",
+    "citation": null,
+    "explanation": "(C) Patrick presents himself as a former captive in Ireland called back to the Irish people to preach the gospel, endure insults, scandal, persecution and possible imprisonment, and give up free birthright for others' advantage. He frames his labour with the risen Christ's commission to disciple and baptize all nations and with witness to the places beyond which no one lives. The Irish are recipients and also the people among whom he expects to spend his life; later Patrick legend is distinguished from his own two surviving writings.",
+    "historicalContext": "5th century AD",
+    "id": "mission-fathers-patrick",
+    "notes": "FLAG: hagiography — later lives accrete miracles and institutional claims absent from the Confession; date and biography details verification-pending. Quote null sustained: translation provenance not checked to a named PD edition. New author/work stubs needed: patrick, patrick-confession. Packet entryKind: father. Citation (no URL in packet; recorded null): Patrick, Confession (5th c.) — summary-only in this batch, quote null: no checked public-domain English edition pinned (online translation provenance unverified) Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): mission-acts-1-6-8, isa-49-1-6.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Called to a people, witness under opposition element (M4/M9). (D) Later national-apostle hagiography and 'Celtic mission' system labels are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "mission-acts-1-6-8",
+        "isa-49-1-6"
+      ],
+      "dateLabel": "5th century AD",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "matt-28-16-20"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "commission to disciple/baptize all nations quoted and applied",
+          "evidenceLocator": "Confession 40",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ends-of-earth witness element thematic",
+          "evidenceLocator": "Confession 1, 34",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-acts-1-6-8",
+          "reference": "Acts 1:6-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "light/witness to nations element thematic",
+          "evidenceLocator": "Confession 34-40",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-49-1-6",
+          "reference": "Isaiah 49:1-6"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-patrick-001"
+    ],
+    "workId": "patrick-confession"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-the-great",
+    "citation": "Gregory the Great, Register of Epistles XI.76, trans. James Barmby, in Nicene and Post-Nicene Fathers, Second Series, vol. 13, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1898; public domain); https://www.newadvent.org/fathers/360211076.htm",
+    "explanation": "(C) Sending reinforcements to Augustine among the English, Gregory instructs that idol temples not be destroyed but idols removed, temples sprinkled, altars and relics placed, and accustomed feasting redirected to Christian solemnities, because everything cannot be cut away at once from hard hearts. The letter revises harsher direction and adapts practice to time and place while keeping worship redirected to the true God. English recipients' own voices are not preserved in the letter.",
+    "historicalContext": "AD 601",
+    "id": "mission-fathers-gregory-the-great",
+    "notes": "FLAG: colonial/imperial power is ecclesial and royal rather than colonial here — conversion proceeds with kingly and episcopal authority; hagiographic Bede transmission also preserves the letter. Honest zero asserted links: no frozen passage cited in the letter. Author id reused; new work stub needed: gregory-the-great-register-of-epistles. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): acts-15-1-21, 1-cor-9-1-18, acts-17-22-31.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Gregory the Great, Register of Epistles XI.76, trans. James Barmby, in Nicene and Post-Nicene Fathers, Second Series, vol. 13, ed. Philip Schaff and Henry Wace (Buffalo, NY: Christian Literature Publishing Co., 1898; public domain); https://www.newadvent.org/fathers/360211076.htm",
+      "language": "English",
+      "location": "Register of Epistles XI.76",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the temples of idols in that nation should not be destroyed, but that the idols themselves that are in them should be",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Sending church, accommodation instructions element (M6/M8). (D) 'Accommodation', 'inculturation' and 'contextualization' as named programmes are later formulations, dated when used, never projected back as Gregory's theory.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-15-1-21",
+        "1-cor-9-1-18",
+        "acts-17-22-31"
+      ],
+      "dateLabel": "AD 601",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "no unnecessary burden element thematic",
+          "evidenceLocator": "Register XI.76",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-15-1-21",
+          "reference": "Acts 15:1-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "adaptation for hearers element thematic",
+          "evidenceLocator": "Register XI.76",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-9-1-18",
+          "reference": "1 Corinthians 9:1-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "address within hearers' places element thematic",
+          "evidenceLocator": "Register XI.76",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-17-22-31",
+          "reference": "Acts 17:22-31"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-gregory-the-great-001"
+    ],
+    "workId": "gregory-the-great-register-of-epistles"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "boniface",
+    "citation": null,
+    "explanation": "(C) Boniface's letters show a sent worker sustained and corrected by a sending network: English bishops, abbesses, monks and kings send books, gifts, counsel and prayers; he asks for Bede's commentaries for preaching, reports scandal among clergy, and states plainly that without Frankish royal protection he can neither govern the church nor check idol worship in Germany. His later martyrdom in Frisia belongs to the record, paired with this dependence on political power rather than told as solitary heroism.",
+    "historicalContext": "AD 716-754",
+    "id": "mission-fathers-boniface",
+    "notes": "FLAG: hagiography in later lives; colonial/imperial power — Frankish protection and coercion are named in his own letter, and German/Frisian peoples' own voices are largely mediated through Latin correspondence. Honest zero asserted links at quote locus. New author/work stubs needed: boniface, boniface-letters. Packet entryKind: father. Citation (no URL in packet; recorded null): Boniface, Letter XXVI to Daniel of Winchester (742-746), in The English Correspondence of Saint Boniface, trans. Edward Kylie (London: Chatto & Windus, 1911; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): phil-4-10-20, acts-14-21-28, matt-10-16-39.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Boniface, Letter XXVI to Daniel of Winchester (742-746), in The English Correspondence of Saint Boniface, trans. Edward Kylie (London: Chatto & Windus, 1911; public domain)",
+      "language": "English",
+      "location": "Letter XXVI (Kylie)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Without the protection of the King of the Franks I can neither rule the people of the Church nor defend the priests and clergy, the monks and nuns of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Sent one and sending church, martyrdom element (M8/M9). (D) 'Apostle of the Germans' and later national-mission labels are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "phil-4-10-20",
+        "acts-14-21-28",
+        "matt-10-16-39"
+      ],
+      "dateLabel": "AD 716-754",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "support, gifts and books from senders element thematic",
+          "evidenceLocator": "Letters XXVI, XXX-XXXII",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "phil-4-10-20",
+          "reference": "Philippians 4:10-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "report and counsel with sending churches element thematic",
+          "evidenceLocator": "Letters",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-14-21-28",
+          "reference": "Acts 14:21-28"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "witness under opposition element thematic",
+          "evidenceLocator": "Letters; martyrdom 754",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-10-16-39",
+          "reference": "Matthew 10:16-39"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-boniface-001"
+    ],
+    "workId": "boniface-letters"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "francis-xavier",
+    "citation": null,
+    "explanation": "(C) Xavier's letters report preaching, catechizing and baptizing in India, the Moluccas, Malacca and Japan, learning through interpreters and local converts, debating Buddhist monks, seeking rulers' permission, and planning entry to China, where he died at its threshold. He also writes dismissively of Indian peoples and despairs of the Society perpetuating itself through local recruits, asking for continual European supplies — paired with his admiration for Japanese hearers and reliance on Japanese Christians. Portuguese sea power frames his access throughout.",
+    "historicalContext": "AD 1542-1552",
+    "id": "mission-fathers-francis-xavier",
+    "notes": "FLAG: hagiography in Coleridge's life-and-letters framing; colonial power — Portuguese patronage, shipping and forts condition the mission, and Indian/Japanese own voices are mediated through his letters and converts' reports. Quote null sustained: modernized text not quoted as verbatim. New author/work stubs needed: francis-xavier, francis-xavier-letters. Packet entryKind: father. Citation (no URL in packet; recorded null): Francis Xavier, Letters from India and Japan (1542-1552), in Henry James Coleridge, The Life and Letters of St. Francis Xavier (London: Burns and Oates, 1872; public domain) — summary-only in this batch, quote null: checked online text is modernized, not verbatim to the edition Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-28-16-20, rom-15-20-21, acts-17-22-31.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Sent one among nations, accommodation element (M4/M7/M8). (D) 'Accommodation'/'inculturation' as named Jesuit programmes are later formulations, dated when used, never projected back as a settled theory in the letters.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-28-16-20",
+        "rom-15-20-21",
+        "acts-17-22-31"
+      ],
+      "dateLabel": "AD 1542-1552",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "disciple nations element thematic",
+          "evidenceLocator": "Letters 1542-1552",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "preach where Christ not named element thematic",
+          "evidenceLocator": "Letters 1549-1551",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-15-20-21",
+          "reference": "Romans 15:20-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "reasoning with hearers element thematic",
+          "evidenceLocator": "Letters from Japan 1551",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-17-22-31",
+          "reference": "Acts 17:22-31"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-francis-xavier-001"
+    ],
+    "workId": "francis-xavier-letters"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "bartolome-de-las-casas",
+    "citation": null,
+    "explanation": "(C) Las Casas, once an encomendero who freed the people granted to him, argues Indigenous peoples are rational, free and rightful owners and rulers of their lands; conquest, enslavement, forced labour and forced conversion are unlawful, and evangelization must proceed by peaceful instruction and persuasion. He catalogues Spanish massacres and abuses to press royal reform. Paired record: he earlier suggested African enslaved labour as a substitute, a position he later repudiated in writing — recorded, not hidden, with no referee.",
+    "historicalContext": "AD 1552",
+    "id": "mission-fathers-bartolome-de-las-casas",
+    "notes": "FLAG: colonial power is the subject — his defence still operates inside Spanish crown and papal claims, and Indigenous peoples' own voices reach this record largely through his advocacy; numbers in the Short Account are contested and verification-pending. Quote null sustained. New author/work stubs needed: bartolome-de-las-casas, bartolome-de-las-casas-short-account. Packet entryKind: father. Citation (no URL in packet; recorded null): Bartolomé de las Casas, Brevísima relación de la destrucción de las Indias and Thirty Propositions (Seville, 1552) — summary-only in this batch, quote null: no checked public-domain English edition of the locus pinned Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 2-cor-5-18-21, luke-10-1-16, matt-28-16-20.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Peaceful evangelization against conquest element (M6/M7). (D) 'Colonialism'/'decolonization' frameworks and liberation labels applied to him are later formulations, dated when used, never projected back as his vocabulary.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "2-cor-5-18-21",
+        "luke-10-1-16",
+        "matt-28-16-20"
+      ],
+      "dateLabel": "AD 1552",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ambassadors appealing, not coercing element thematic",
+          "evidenceLocator": "Short Account; Thirty Propositions",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "2-cor-5-18-21",
+          "reference": "2 Corinthians 5:18-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sent ones received/refused without conquest element thematic",
+          "evidenceLocator": "Thirty Propositions",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-10-1-16",
+          "reference": "Luke 10:1-16"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "teach nations element thematic",
+          "evidenceLocator": "Thirty Propositions",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-bartolome-de-las-casas-001"
+    ],
+    "workId": "bartolome-de-las-casas-short-account"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "william-carey",
+    "citation": null,
+    "explanation": "(C) Carey argues the commission to teach all nations still binds Christians and is not restricted to the apostles — otherwise baptizing and Christ's promised presence would lapse too — surveys former undertakings and the religious state of the nations in tables, answers objections of distance, danger, support and language, and proposes united prayer and a voluntary society with committee and subscriptions to send and sustain workers. His period vocabulary for peoples and religions, and his confidence in commerce and British access, are part of the record.",
+    "historicalContext": "AD 1792",
+    "id": "mission-fathers-william-carey",
+    "notes": "FLAG: colonial power — the Enquiry assumes British trade, shipping and eventual India access; receiving peoples appear chiefly in his tables, not in their own voice. Scripture epigraph wording not reproduced. New author/work stubs needed: william-carey, william-carey-enquiry. Packet entryKind: father. Citation (no URL in packet; recorded null): William Carey, An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (Leicester, 1792; public domain; Project Gutenberg eBook 11449) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-9-37-38, phil-4-10-20.",
+    "passageId": null,
+    "quotation": {
+      "edition": "William Carey, An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (Leicester, 1792; public domain; Project Gutenberg eBook 11449)",
+      "language": "English",
+      "location": "Enquiry, Introduction section",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it becomes us not only to express our desires of that event by words, but to use every lawful method to spread the knowledge of his name",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Commission still binding, voluntary-society sending element (M4/M8). (D) 'Great Commission' as system label and 'modern missions movement' are later formulations, dated when used, never projected back as Carey's party label.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-9-37-38",
+        "phil-4-10-20"
+      ],
+      "dateLabel": "AD 1792",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [
+        "matt-28-16-20",
+        "rom-10-14-17"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "commission to teach all nations argued as still binding",
+          "evidenceLocator": "Enquiry, Introduction and Section I",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "sent preacher chain cited as motto",
+          "evidenceLocator": "Enquiry, title-page epigraph",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-10-14-17",
+          "reference": "Romans 10:14-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "prayer for labourers element thematic",
+          "evidenceLocator": "Enquiry, Section V",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-9-37-38",
+          "reference": "Matthew 9:37-38"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "society support element thematic",
+          "evidenceLocator": "Enquiry, Section V",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "phil-4-10-20",
+          "reference": "Philippians 4:10-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-william-carey-001"
+    ],
+    "workId": "william-carey-enquiry"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "samuel-ajayi-crowther",
+    "citation": null,
+    "explanation": "(C) Crowther — Yoruba, enslaved as a boy, freed and educated in Sierra Leone — records in his own journals the Niger expeditions, preaches and teaches at Abeokuta, builds written Yoruba grammar and vocabulary, translates Scripture and prayer book with African and European collaborators, works on Igbo and Nupe primers, leads a Niger mission staffed largely by Africans including John Christopher Taylor at Onitsha, and is consecrated bishop in 1864. Receiving peoples here speak and lead in their own voice; finance and oversight nevertheless remained entangled with British societies and expanding colonial interests, and later CMS conflict over his authority is part of the record.",
+    "historicalContext": "AD 1841-1864",
+    "id": "mission-fathers-samuel-ajayi-crowther",
+    "notes": "FLAG: receiving peoples' own voice — Crowther's journals and Taylor's work are primary, not illustrations of European sending; hagiographic 'first African bishop' framing and colonial entanglement both flagged. Quote null sustained. New author/work stubs needed: samuel-ajayi-crowther, samuel-ajayi-crowther-journals. Packet entryKind: father. Citation (no URL in packet; recorded null): Samuel Ajayi Crowther, journals of the 1841 and 1854 Niger expeditions and Gospel on the Banks of the Niger (London, 1859) — summary-only in this batch, quote null: no checked public-domain edition locus pinned Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): acts-8-26-40, mission-rom-16-1-16, mission-rev-7-9-17.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Indigenous agency, translation and African-led sending element (M6/M7/M8). (D) 'Indigenous agency', 'three-self' and 'contextualization' labels are later formulations, dated when used, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "acts-8-26-40",
+        "mission-rom-16-1-16",
+        "mission-rev-7-9-17"
+      ],
+      "dateLabel": "AD 1841-1864",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "African hearer/leader element thematic",
+          "evidenceLocator": "Journals 1841-1857",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-8-26-40",
+          "reference": "Acts 8:26-40"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "named fellow workers element thematic",
+          "evidenceLocator": "Gospel on the Banks of the Niger (1859)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-rom-16-1-16",
+          "reference": "Romans 16:1-16"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "every tongue worship element thematic",
+          "evidenceLocator": "Journals; Yoruba translation work",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-rev-7-9-17",
+          "reference": "Revelation 7:9-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-samuel-ajayi-crowther-001"
+    ],
+    "workId": "samuel-ajayi-crowther-journals"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "v-s-azariah",
+    "citation": null,
+    "explanation": "(C) Azariah, an Indian Christian leader who helped found Indian-funded missionary societies and later became first Indian Anglican bishop of Dornakal, tells the Edinburgh conference that race relationships are among the church's most serious problems: European missionaries and Indian workers are divided by aloofness and lack of frank friendship, cooperation requires right personal, official and spiritual relationship, and responsibility must transfer from foreigners to Indians. Gratitude for missionary sacrifice is paired with his plea for friendship over benefaction — the receiving church speaking in its own voice.",
+    "historicalContext": "AD 1910",
+    "id": "mission-fathers-v-s-azariah",
+    "notes": "FLAG: receiving peoples' own voice is primary; colonial power — British mission societies held salaries and authority he asks them to share. Period vocabulary in title retained in citation only. New author/work stubs needed: v-s-azariah, v-s-azariah-edinburgh-address-1910. Packet entryKind: father. Citation (no URL in packet; recorded null): V. S. Azariah, The Problem of Co-operation Between Foreign and Native Workers, address 20 June 1910, in World Missionary Conference 1910: History and Records of the Conference (Edinburgh and London: Oliphant, Anderson & Ferrier, 1910; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): john-17-18-21, gal-2-1-14, mission-eph-2-11-22.",
+    "passageId": null,
+    "quotation": {
+      "edition": "V. S. Azariah, The Problem of Co-operation Between Foreign and Native Workers, address 20 June 1910, in World Missionary Conference 1910: History and Records of the Conference (Edinburgh and London: Oliphant, Anderson & Ferrier, 1910; public domain)",
+      "language": "English",
+      "location": "Edinburgh address, opening section",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Co-operation between the foreign and native workers can only result from proper relationship",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Indian church, mission and unity, partnership element (M6/M8). (D) 'Partnership', 'indigenous church' and postcolonial labels as systems are later formulations, dated when used, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-17-18-21",
+        "gal-2-1-14",
+        "mission-eph-2-11-22"
+      ],
+      "dateLabel": "AD 1910",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sent ones' unity element thematic",
+          "evidenceLocator": "Edinburgh address 1910",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-17-18-21",
+          "reference": "John 17:18, 20-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "table fellowship across peoples element thematic",
+          "evidenceLocator": "Edinburgh address 1910",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gal-2-1-14",
+          "reference": "Galatians 2:1-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "dividing wall element thematic",
+          "evidenceLocator": "Edinburgh address 1910",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-eph-2-11-22",
+          "reference": "Ephesians 2:11-22"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-v-s-azariah-001"
+    ],
+    "workId": "v-s-azariah-edinburgh-address-1910"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "david-j-bosch",
+    "citation": null,
+    "explanation": "(C/D) Bosch, a South African missiologist, traces New Testament models in Matthew, Luke-Acts and Paul and historical paradigms — Eastern, medieval Roman Catholic, Protestant Reformation, Enlightenment — toward an emerging ecumenical paradigm, arguing mission is God's mission in which the church participates rather than a church possession, and includes evangelism, justice, contextualization, liberation, inculturation and witness among people of other faiths. The paradigm scheme and missio Dei framing are modern formulations, contested and paired with other accounts, never ancient labels.",
+    "historicalContext": "AD 1991",
+    "id": "mission-fathers-david-j-bosch",
+    "notes": "FLAG: summary-only modern work, quote null, in copyright per scope; colonial/apartheid-era South African context of authorship flagged, receiving peoples' voices mediated through his survey. New author/work stubs needed: david-j-bosch, david-j-bosch-transforming-mission. Packet entryKind: father. Citation (no URL in packet; recorded null): David J. Bosch, Transforming Mission: Paradigm Shifts in Theology of Mission (Maryknoll, NY: Orbis Books, 1991) — in copyright, summary-only, quote null Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): luke-24-44-49, mission-acts-1-6-8, rom-15-20-21.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Paradigm account, missio Dei framework and contextualization/integral elements are 1991 formulations, dated and never projected back onto passages or earlier writers. (C) His historical claims about earlier periods are attributed to him.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "luke-24-44-49",
+        "mission-acts-1-6-8",
+        "rom-15-20-21"
+      ],
+      "dateLabel": "AD 1991",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [
+        "matt-28-16-20"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "Matthew commission treated as a mission paradigm",
+          "evidenceLocator": "Transforming Mission, Part 1 (Matthew model)",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-28-16-20",
+          "reference": "Matthew 28:16-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Luke-Acts witness element thematic",
+          "evidenceLocator": "Transforming Mission, Part 1 (Luke-Acts model)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-24-44-49",
+          "reference": "Luke 24:44-49"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "witness to ends of earth element thematic",
+          "evidenceLocator": "Transforming Mission, Part 1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "mission-acts-1-6-8",
+          "reference": "Acts 1:6-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Paul model element thematic",
+          "evidenceLocator": "Transforming Mission, Part 1 (Paul model)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-15-20-21",
+          "reference": "Romans 15:20-21"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-mission-fathers-david-j-bosch-001"
+    ],
+    "workId": "david-j-bosch-transforming-mission"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": null,
+    "explanation": "prophetic word from Zion quoted and applied to apostles going out",
+    "historicalContext": "c. AD 150-160",
+    "id": "justin-martyr-isa-2-1-5",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry mission-fathers-justin-martyr); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "isa-2-1-5",
+    "quotation": {
+      "edition": "Justin Martyr, First Apology 39, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts and James Donaldson (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "First Apology 39",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they proclaimed to every race of men that they were sent by Christ to teach to all the word of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Apostles sent to every race and prophetic word to the nations element (M2/M4/M9). (D) 'Seed of the Word' system labels and later natural-theology or inclusivism formulations are dated when used, never projected back as his party label.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-justin-martyr-isa-2-1-5-001"
+    ],
+    "workId": "justin-martyr-first-apology"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "word from Zion/Jerusalem quoted as fulfilled",
+    "historicalContext": "c. AD 413-426",
+    "id": "augustine-isa-2-1-5",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry mission-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "isa-2-1-5",
+    "quotation": {
+      "edition": "Augustine, The City of God XVIII.49, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "The City of God XVIII.49",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the unity of the catholic Church would embrace all nations, and would in like manner speak in all tongues",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Church among all nations and catholicity element (M5/M6/M10); coercion element fenced to its controversy. (D) Later just-war, establishment or mission-by-state formulations are dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-isa-2-1-5-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "repentance preached among all nations quoted",
+    "historicalContext": "c. AD 413-426",
+    "id": "augustine-luke-24-44-49",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry mission-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "luke-24-44-49",
+    "quotation": {
+      "edition": "Augustine, The City of God XVIII.49, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "The City of God XVIII.49",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the unity of the catholic Church would embrace all nations, and would in like manner speak in all tongues",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Church among all nations and catholicity element (M5/M6/M10); coercion element fenced to its controversy. (D) Later just-war, establishment or mission-by-state formulations are dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-luke-24-44-49-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "witnesses to ends of earth quoted in sequence",
+    "historicalContext": "c. AD 413-426",
+    "id": "augustine-acts-1-6-8",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry mission-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "mission-acts-1-6-8",
+    "quotation": {
+      "edition": "Augustine, The City of God XVIII.49, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "The City of God XVIII.49",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the unity of the catholic Church would embrace all nations, and would in like manner speak in all tongues",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Church among all nations and catholicity element (M5/M6/M10); coercion element fenced to its controversy. (D) Later just-war, establishment or mission-by-state formulations are dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-acts-1-6-8-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "patrick",
+    "citation": null,
+    "explanation": "commission to disciple/baptize all nations quoted and applied",
+    "historicalContext": "5th century AD",
+    "id": "patrick-matt-28-16-20",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry mission-fathers-patrick); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL. Quote-null sustained per packet; summary only.",
+    "passageId": "matt-28-16-20",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Called to a people, witness under opposition element (M4/M9). (D) Later national-apostle hagiography and 'Celtic mission' system labels are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-patrick-matt-28-16-20-001"
+    ],
+    "workId": "patrick-confession"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "william-carey",
+    "citation": null,
+    "explanation": "commission to teach all nations argued as still binding",
+    "historicalContext": "AD 1792",
+    "id": "william-carey-matt-28-16-20",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry mission-fathers-william-carey); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "matt-28-16-20",
+    "quotation": {
+      "edition": "William Carey, An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (Leicester, 1792; public domain; Project Gutenberg eBook 11449)",
+      "language": "English",
+      "location": "Enquiry, Introduction section",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it becomes us not only to express our desires of that event by words, but to use every lawful method to spread the knowledge of his name",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Commission still binding, voluntary-society sending element (M4/M8). (D) 'Great Commission' as system label and 'modern missions movement' are later formulations, dated when used, never projected back as Carey's party label.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-william-carey-matt-28-16-20-001"
+    ],
+    "workId": "william-carey-enquiry"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "william-carey",
+    "citation": null,
+    "explanation": "sent preacher chain cited as motto",
+    "historicalContext": "AD 1792",
+    "id": "william-carey-rom-10-14-17",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry mission-fathers-william-carey); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "rom-10-14-17",
+    "quotation": {
+      "edition": "William Carey, An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (Leicester, 1792; public domain; Project Gutenberg eBook 11449)",
+      "language": "English",
+      "location": "Enquiry, Introduction section",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it becomes us not only to express our desires of that event by words, but to use every lawful method to spread the knowledge of his name",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Commission still binding, voluntary-society sending element (M4/M8). (D) 'Great Commission' as system label and 'modern missions movement' are later formulations, dated when used, never projected back as Carey's party label.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-william-carey-rom-10-14-17-001"
+    ],
+    "workId": "william-carey-enquiry"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "david-j-bosch",
+    "citation": null,
+    "explanation": "Matthew commission treated as a mission paradigm",
+    "historicalContext": "AD 1991",
+    "id": "david-j-bosch-matt-28-16-20",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry mission-fathers-david-j-bosch); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL. Quote-null sustained per packet; summary only.",
+    "passageId": "matt-28-16-20",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Paradigm account, missio Dei framework and contextualization/integral elements are 1991 formulations, dated and never projected back onto passages or earlier writers. (C) His historical claims about earlier periods are attributed to him.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-david-j-bosch-matt-28-16-20-001"
+    ],
+    "workId": "david-j-bosch-transforming-mission"
+  }
+]

@@ -1,0 +1,1003 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "god-gen-1-1",
+      "god-deut-6-4-9",
+      "isa-45-5-7",
+      "1-cor-8-4-6"
+    ],
+    "citation": "Marcion and second-century Gnostic teachers as reported by Irenaeus, Against Heresies, and Tertullian, Against Marcion; no complete work by Marcion survives. Ante-Nicene Fathers translations are public-domain candidates, none pinned for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 140,
+      "latest": 180,
+      "note": "Packet date label: c. 140-180 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "marcion-gnostic-dualism-c140-180",
+    "notes": "HOSTILE/FRAGMENTARY transmission flag mandatory. Shared-node dedupe candidate: Angels aeons/Marcion node (one node, multiple displays, coordinator decision). Dissent pairing: Marcionite/Gnostic distinction as reported, paired with Irenaeus/Tertullian one-Creator response, no referee. AuthorIds []: no author stub asserted; stub/reuse candidates marcion, irenaeus, tertullian. PassageIds/candidatePassageIds []: no passage ids invented in this batch; references stored in passageLinkEvidence, scope never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Hostile/fragmentary transmission; dissent stated only as far as witnesses allow; Shared-node dedupe candidate: Angels; No licensed-translation wording; passages by reference only Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): god-gen-1-1, god-deut-6-4-9, isa-45-5-7, 1-cor-8-4-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Creator element in the reported controversy",
+        "note": "Scope element: God as Creator, the element Marcion's reported distinction divides; no citation by Marcion is claimed [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Oneness element",
+        "note": "Scope element: one LORD confessed in Israel's Scripture, rejected as the Creator's book in Marcion's reported system; scope only [packet reference: Deuteronomy 6:4-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-deut-6-4-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "None-beside-him element",
+        "note": "Scope element: none beside him, light and darkness element, read against dualist distinction by later writers; scope only, calamity pairing flag travels [packet reference: Isaiah 45:5-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-45-5-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "One God element",
+        "note": "Scope element: one God and one Lord element as later read against dualism; scope only [packet reference: 1 Corinthians 8:4-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-8-4-6"
+      }
+    ],
+    "primaryText": {
+      "citation": "Irenaeus, Against Heresies, and Tertullian, Against Marcion, as named in the milestone citation; public-domain Ante-Nicene Fathers translations are candidates, none pinned.",
+      "displayMode": "summary-only",
+      "edition": "Irenaeus, Against Heresies, and Tertullian, Against Marcion, as named in the milestone citation; public-domain Ante-Nicene Fathers translations are candidates, none pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: hostile and fragmentary transmission; a single excerpt would display the opponents' voice only and risk unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: a reported distinction between the Creator of Israel's Scriptures and a higher supreme God, answered by Irenaeus and Tertullian with confession of one God who is both Creator and Father. No text is displayed because Marcion's own work does not survive complete and the witnesses are opponents.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Marcion taught, as his opponents report him, that the Creator and lawgiver of Israel's Scriptures was a lesser, just deity distinct from the previously unknown supreme God of goodness revealed in Christ, and he rejected the Old Testament as that Creator's book. Various Gnostic systems likewise, in their own surviving and reported terms, placed the maker of the material world below a higher divine fullness. Irenaeus and Tertullian answered in their own terms that the one God is both Creator and Father of Christ, and that the Scriptures of Israel and the gospel confess the same God. Because Marcion's own writings survive only through opponents, his position is stated only as far as those witnesses allow and is flagged as such; the record does not referee the Creator question. Boundary: oneness and Creator element here; aeon systems cross-referenced to Angels.",
+    "timelineSet": "councils",
+    "title": "Marcion and Gnostic Dualism (c. 140-180) - Creator and Supreme God",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-marcion-gnostic-dualism-c140-180-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "god-deut-6-4-9",
+      "mark-12-28-34",
+      "1-cor-8-4-6",
+      "jas-1-17"
+    ],
+    "citation": "Tertullian, Against Praxeas; Hippolytus, Against Noetus; reports of Paul of Samosata and the synods at Antioch (264-268, adjacent reception). Ante-Nicene Fathers translations are public-domain candidates, none pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 190,
+      "latest": 260,
+      "note": "Packet date label: c. 190-260 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "monarchianism-modalism-c190-260",
+    "notes": "PAIRED DISSENT in own terms; labels modalism/monarchianism are D terminology. Shared-node dedupe candidate: Trinity monarchian node (dedupe default, coordinator decision). Antioch 264-268 is adjacent reception beyond the span, flagged not merged. AuthorIds []: stub/reuse candidates praxeas, noetus, paul-of-samosata, tertullian, hippolytus. Passage links: scope candidates only, scope never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Paired dissent in own terms; no referee; D labels modalism/monarchianism dated, never layer A; Shared-node dedupe candidate: Trinity Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): god-deut-6-4-9, mark-12-28-34, 1-cor-8-4-6, jas-1-17.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Oneness element",
+        "note": "Scope element: one LORD, the oneness element pressed by monarchian teachers; no specific citation locus pinned [packet reference: Deuteronomy 6:4-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-deut-6-4-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "One God element",
+        "note": "Scope element: one God in Jesus' teaching as read by both sides; scope only [packet reference: Mark 12:28-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mark-12-28-34"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "One God, one Lord element",
+        "note": "Scope element: one God the Father and one Lord element, referent claim travels; scope only [packet reference: 1 Corinthians 8:4-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-8-4-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "No-variation element",
+        "note": "Scope element: Father of lights, no variation element, paired against mode-change readings as scope only [packet reference: James 1:17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-1-17"
+      }
+    ],
+    "primaryText": {
+      "citation": "Tertullian, Against Praxeas, and Hippolytus, Against Noetus, as named in the citation; public-domain translations are candidates, none pinned.",
+      "displayMode": "summary-only",
+      "edition": "Tertullian, Against Praxeas, and Hippolytus, Against Noetus, as named in the citation; public-domain translations are candidates, none pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: one side survives through opponents; displaying only the response would present one confession's text without its pair.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: oneness pressed as modes of one God or as a uniquely empowered man, answered by confession of one monarchy with real distinction of Father, Son, and Spirit. No text is displayed because the modalist teachers survive largely through opponents and no excerpt was pinned and proofread.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Monarchian teachers pressed the oneness of God in differing ways: modalist or patripassian teaching, in its own reported terms, held that Father, Son, and Spirit are modes or manifestations of the one God rather than distinct persons, while dynamic monarchian teaching held Jesus to be a man uniquely empowered by God. Tertullian and Hippolytus answered in their own terms that the one divine monarchy is confessed together with real distinction of Father, Son, and Spirit, and later synods rejected Paul of Samosata's teaching. Modalism and monarchianism are later labels (D), dated and never projected back onto the passages. The record pairs the oneness concern and the distinction response in their own terms and does not referee. Boundary: oneness/personhood element here; per-person claims stay Trinity.",
+    "timelineSet": "councils",
+    "title": "Monarchianism and Modalism Controversies (c. 190-260) - Oneness and Personhood",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-monarchianism-modalism-c190-260-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-43-10-13",
+      "heb-1-10-12",
+      "ps-102-24-28",
+      "god-deut-6-4-9"
+    ],
+    "citation": "Arius, Thalia fragments and letters as transmitted by opponents; Athanasius, Discourses Against the Arians (genuine loci only); Nicene Creed and anathemas (325). Percival, Nicene and Post-Nicene Fathers series 2 vol. 14 (1900, public domain) is a candidate edition, not pinned or proofread for display.",
+    "date": {
+      "certainty": "range",
+      "earliest": 318,
+      "latest": 325,
+      "note": "Packet date label: 318-325 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "arian-controversy-nicaea-318-325",
+    "notes": "PAIRED DISSENT: Arius survives fragmentarily and largely through opponents, flagged. Shared-node dedupe candidates: Trinity and Christology Nicaea nodes (dedupe default). SortYear 318 is the conventional controversy opening; council 325. AuthorIds []: conciliar act and multiple hands; reuse candidates arius, athanasius, alexander-of-alexandria. Passage links: scope candidates only; creed wording is D formulation, never layer A. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Proofread-against-edition flag travels with any future quote; Paired dissent in milestone summary in own terms; paraphrase displays the council's settlement only, no referee; Shared-node dedupe candidates: Trinity, Christology Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-43-10-13, heb-1-10-12, ps-102-24-28, god-deut-6-4-9.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "No god formed element",
+        "note": "Scope element: before him no god formed and none after, read in the uncreated debate; scope only [packet reference: Isaiah 43:10-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-43-10-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Remains-the-same element",
+        "note": "Scope element: heavens perish, he remains the same, stated of the Son in context; referent claim mandatory, scope only [packet reference: Hebrews 1:10-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "heb-1-10-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Years-no-end element",
+        "note": "Scope element: years without end element as read with Hebrews 1; scope only [packet reference: Psalms 102:24-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-102-24-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Oneness element",
+        "note": "Scope element: oneness confessed by both sides in differing formulations; scope only [packet reference: Deuteronomy 6:4-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-deut-6-4-9"
+      }
+    ],
+    "primaryText": {
+      "citation": "Nicene Creed (325) as in Percival, NPNF2-14 (1900), public-domain candidate edition; no excerpt pinned or proofread for display in this batch.",
+      "displayMode": "paraphrase",
+      "edition": "Nicene Creed (325) as in Percival, NPNF2-14 (1900), public-domain candidate edition; no excerpt pinned or proofread for display in this batch.",
+      "gloss": null,
+      "language": "English (editorial paraphrase)",
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained because no excerpt was pinned and proofread version-exact against the named public-domain edition. Upgrade path: pin the creed text from Percival (1900) and proofread against a scan or a second reproduction of the same edition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Nicaea confesses one Creator God and the Son as eternally generated, not created, and of one essence with the Father, rejecting the Arian propositions named in the milestone summary.",
+      "text": "[Paraphrase in own words, not a quotation] The Nicene confession of 325 holds that there is one God, the Father almighty, maker of all things visible and invisible, and one Lord Jesus Christ, God's Son, generated from the Father's essence rather than created, true God from true God, through whom all things were made; it rejects claims that the Son once did not exist or was made from nothing or from another essence."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Arius taught, in his own reported terms, that the Son was generated by the Father's will before the ages and was not eternal or of the same essence as the unbegotten Father, so that there was a time when the Son was not. Alexander of Alexandria and Athanasius answered in their own terms that the Son is eternally generated, truly God from God, and not a creature. The Council of Nicaea (325) confessed the Son as generated rather than created and of one essence with the Father, and anathematised the Arian propositions. Churches receiving Nicaea confess that settlement in those terms; Arian and later non-Nicene traditions dissent in their own terms. The record states each position and does not referee. Boundary: uncreated/eternal attribute element here; per-person and incarnation claims stay Trinity/Christology.",
+    "timelineSet": "councils",
+    "title": "Arian Controversy and Nicaea (318-325) - Begotten and Uncreated",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-arian-controversy-nicaea-318-325-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-3-13-15",
+      "isa-40-13-14",
+      "rom-11-33-36",
+      "job-37-16"
+    ],
+    "citation": "Eunomius, Apology (c. 360) and later writings; Basil of Caesarea, Against Eunomius (c. 364-365); Gregory of Nyssa, Against Eunomius (380s). Public-domain translations are candidates, none pinned; Gregory of Nyssa work-record gap flagged in the father-link packet.",
+    "date": {
+      "certainty": "range",
+      "earliest": 360,
+      "latest": 389,
+      "note": "Packet date label: 360s-380s (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "eunomian-essence-controversy-360s-380s",
+    "notes": "PAIRED DISSENT in own-confession terms. Shared-node dedupe candidate: Trinity Cappadocian/Eunomian material. AuthorIds []: reuse candidates eunomius, basil-of-caesarea, gregory-of-nyssa. Passage links: scope candidates only, scope never upgraded to citation; essence terminology is D formulation. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent in milestone summary in own terms; no referee; Essence/energies terminology is D formulation, dated; Shared-node dedupe candidate: Trinity Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-3-13-15, isa-40-13-14, rom-11-33-36, job-37-16.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Name-revealed element",
+        "note": "Scope element: name revealed, I AM element, read in essence and naming debates; rendering flag stated neutrally, scope only [packet reference: Exodus 3:13-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-3-13-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Untaught-knowledge element",
+        "note": "Scope element: none taught God knowledge or counsel; scope only [packet reference: Isaiah 40:13-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-40-13-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Unsearchable-judgments element",
+        "note": "Scope element: depth of wisdom and knowledge, judgments unsearchable; scope only [packet reference: Romans 11:33-36; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-11-33-36"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Knowledge element",
+        "note": "Scope element: perfect in knowledge in Elihu speech; speaker/reliability flag mandatory, scope only [packet reference: Job 37:16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "job-37-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Basil of Caesarea, Against Eunomius (c. 364-365), with Gregory of Nyssa, Against Eunomius; no public-domain excerpt pinned or proofread for display.",
+      "displayMode": "paraphrase",
+      "edition": "Basil of Caesarea, Against Eunomius (c. 364-365), with Gregory of Nyssa, Against Eunomius; no public-domain excerpt pinned or proofread for display.",
+      "gloss": null,
+      "language": "English (editorial paraphrase)",
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained because no excerpt was pinned and proofread version-exact against a named public-domain edition, and Eunomius's own text survives in part through the responses.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the Cappadocian response denies that unbegottenness defines a fully knowable essence, holding God's essence incomprehensible and known through his activities, against Eunomius's knowable-essence claim.",
+      "text": "[Paraphrase in own words, not a quotation] Basil's answer to Eunomius holds that human beings do not comprehend God's essence itself; the names applied to God are formed from his activities and from negations of creaturely limits, so calling God unbegotten does not define his essence or make the generated Son unlike him in essence."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Eunomius taught, in his own terms, that God's essence is fully knowable and is rightly named by unbegottenness, so that the Son, being generated, is unlike the Father in essence. Basil and Gregory of Nyssa answered in their own terms that God's essence is beyond human comprehension, that names such as unbegotten describe what God is not or how he is known from his activities, and that the Son is of one essence with the Father. The Cappadocian response also distinguishes essence from energies or operations, an element later taken up in the hesychast controversy (node 9). The record pairs the knowability claims in their own terms and does not referee the essence question. Boundary: incomprehensibility/knowledge element here; per-person claims stay Trinity.",
+    "timelineSet": "councils",
+    "title": "Eunomian Essence Controversy (360s-380s) - Essence Knowable and Unknowable",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-eunomian-essence-controversy-360s-380s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "god-deut-6-4-9",
+      "rev-4-8",
+      "god-isa-6-1-8",
+      "rom-11-33-36"
+    ],
+    "citation": "Creed associated with Constantinople (381), received at Chalcedon (451); Cappadocian writings as in node 4. Percival, NPNF2-14 (1900, public domain) is a candidate edition, not pinned or proofread for display.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 381,
+      "latest": null,
+      "note": "Packet date label: 381 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "constantinople-381",
+    "notes": "PAIRED DISSENT and reception flags: creed attribution to 381 and the later procession-clause difference are reception matters, distinguished from the 381 settlement. Shared-node dedupe candidate: Trinity Constantinople node (dedupe default). AuthorIds []: conciliar act, corporate; reuse candidates basil-of-caesarea, gregory-of-nazianzus, gregory-of-nyssa. Passage links: scope candidates only. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Creed attribution and procession-clause reception flagged; Paired dissent in milestone summary in own terms; no referee; Shared-node dedupe candidate: Trinity Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): god-deut-6-4-9, rev-4-8, god-isa-6-1-8, rom-11-33-36.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Oneness element",
+        "note": "Scope element: oneness confessed within the settlement; scope only [packet reference: Deuteronomy 6:4-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-deut-6-4-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Holy and eternal element",
+        "note": "Scope element: holy, was and is and is to come element as confessed; scope only [packet reference: Revelation 4:8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rev-4-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Thrice-holy element",
+        "note": "Scope element: holy, holy, holy and glory filling earth, read in Spirit and holiness debates; scope only [packet reference: Isaiah 6:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-isa-6-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Incomprehensibility element",
+        "note": "Scope element: unsearchable judgments paired with confession; scope only [packet reference: Romans 11:33-36; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-11-33-36"
+      }
+    ],
+    "primaryText": {
+      "citation": "Creed associated with Constantinople (381) as in Percival, NPNF2-14 (1900), public-domain candidate; no excerpt pinned or proofread for display. Procession-clause wording difference is reception, flagged in notes.",
+      "displayMode": "paraphrase",
+      "edition": "Creed associated with Constantinople (381) as in Percival, NPNF2-14 (1900), public-domain candidate; no excerpt pinned or proofread for display. Procession-clause wording difference is reception, flagged in notes.",
+      "gloss": null,
+      "language": "English (editorial paraphrase)",
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained because no excerpt was pinned and proofread version-exact against the named edition, and creed wording variants require version-exact discipline.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the 381 settlement confesses one God in Father, Son, and Holy Spirit, the Spirit fully divine and co-worshipped, while God's essence remains incomprehensible as argued in node 4.",
+      "text": "[Paraphrase in own words, not a quotation] The creed associated with Constantinople confesses one God, Father almighty, maker of heaven and earth; one Lord Jesus Christ, generated not created and of one essence with the Father; and the Holy Spirit, Lord and giver of life, who proceeds from the Father and is worshipped and glorified together with Father and Son."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Council of Constantinople (381) and the Cappadocian theologians around it consolidated the Nicene confession: one God confessed as Father, Son, and Holy Spirit, the Spirit confessed as Lord and giver of life and worshipped together with Father and Son, against teachings that made the Spirit a creature or the Son unlike the Father in essence. In the same settlement God's essence remains incomprehensible while God is truly confessed and known, an element carried from node 4. Eastern Orthodox and Roman Catholic traditions receive the council and creed in their own terms, with later East-West difference over the procession clause flagged as reception; non-Nicene traditions dissent in their own terms. The record states the positions and does not referee. Boundary: oneness, eternity, and incomprehensibility elements here; procession and per-person claims stay Trinity/Pneumatology.",
+    "timelineSet": "councils",
+    "title": "Constantinople and the Cappadocian Settlement (381) - Incomprehensible yet Confessed",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-constantinople-381-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ezek-18-25-32",
+      "gen-50-19-20",
+      "isa-46-9-11"
+    ],
+    "citation": "Augustine, On the Spirit and the Letter (412), On Nature and Grace (415), On Grace and Free Will (426), On the Predestination of the Saints (428-429); Pelagius and Caelestius as transmitted and in surviving writings; councils of Carthage (411, 418) and papal rulings. Nicene and Post-Nicene Fathers series 1 translations are public-domain candidates, none pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 411,
+      "latest": 430,
+      "note": "Packet date label: 411-430 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "augustinian-sovereignty-pelagian-411-430",
+    "notes": "PAIRED DISSENT in own terms; Pelagius partly through opponents, flagged. Shared-node dedupe candidate: Salvation Augustinian/Pelagian node. AuthorIds []: reuse candidates augustine, pelagius, caelestius. Asserted link: Romans 9 distinctive treatment by Augustine; responsibility counter-texts paired as scope candidates, no referee. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Paired dissent in milestone summary in own terms; no referee; Sovereignty/predestination systems are D formulations, dated; Shared-node dedupe candidate: Salvation Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ezek-18-25-32, gen-50-19-20, isa-46-9-11.",
+    "passageIds": [
+      "rom-9-14-24"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Augustine, On the Predestination of the Saints ch. 15; anti-Pelagian works on Romans 9 element",
+        "note": "Explicit distinctive treatment: Augustine's anti-Pelagian writings (e.g. On the Predestination of the Saints ch. 15) distinctively treat the mercy, hardening, and potter element of Romans 9:11,18-23, inside frozen 9:14-24 in part (vv.18-23); reference only, the reading is C/D never layer A [packet reference: Romans 9:14-24; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-9-14-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Responsibility element",
+        "note": "Scope element: ways just, no pleasure in death, responsibility element paired against sovereignty readings; scope only [packet reference: Ezekiel 18:25-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ezek-18-25-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Governance element",
+        "note": "Scope element: evil meant, God meant good; governance and responsibility paired, scope only [packet reference: Genesis 50:19-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-50-19-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Purpose element",
+        "note": "Scope element: purpose stands, accomplishes what he pleases; scope only [packet reference: Isaiah 46:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-46-9-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augustine, On Grace and Free Will (426) and related anti-Pelagian works; NPNF1 translations are public-domain candidates, no excerpt pinned or proofread.",
+      "displayMode": "paraphrase",
+      "edition": "Augustine, On Grace and Free Will (426) and related anti-Pelagian works; NPNF1 translations are public-domain candidates, no excerpt pinned or proofread.",
+      "gloss": null,
+      "language": "English (editorial paraphrase)",
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained because no excerpt was pinned and proofread version-exact against a named public-domain edition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Augustine holds that fallen willing needs preceding, effective grace under God's governance, against Pelagian teaching that free will, assisted by grace and example, can choose good.",
+      "text": "[Paraphrase in own words, not a quotation] Augustine's anti-Pelagian position holds that grace is not merely teaching or example: God inwardly gives the willing and the doing of good, so that human merit does not precede grace, while the human will truly wills and remains responsible."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Pelagius and Caelestius taught, in their own terms, that human beings retain free will to choose good, that Adam's sin harmed his descendants chiefly by example, and that grace assists rather than replaces human willing. Augustine answered in his own terms that fallen human willing is bound and wounded, that grace precedes and effects good willing, and that God's governance and predestination stand behind salvation, while human responsibility remains. African councils and later Western reception largely followed Augustine on grace, with continuing debate over predestination and the extent of grace; Eastern traditions state the synergy of grace and freedom in their own terms. Sovereignty and predestination systems are D formulations, dated and never projected back onto the passages. The record pairs the positions and does not referee. Boundary: governance/grace attribute element here; election as applied to believers stays Salvation.",
+    "timelineSet": "councils",
+    "title": "Augustinian Sovereignty and the Pelagian Controversy (411-430) - Grace, Will, Governance",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-augustinian-sovereignty-pelagian-411-430-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "god-gen-1-1",
+      "god-deut-6-4-9",
+      "mal-3-6",
+      "isa-66-1-2"
+    ],
+    "citation": "Fourth Lateran Council (1215), constitution 1, Firmiter; H. J. Schroeder, Disciplinary Decrees of the General Councils (1937) is the public-domain candidate translation, with proofread-against-scan flag mandatory before any display (Angels precedent).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1215,
+      "latest": null,
+      "note": "Packet date label: 1215 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lateran-iv-firmiter-1215",
+    "notes": "SCHROEDER PROOFREAD FLAG: Schroeder (1937) English is public domain in the US (copyright not renewed, confirmed by TAN Books as B. Herder successor, per Internet Medieval Sourcebook); no wording displayed until an excerpt is pinned and proofread against a scan of that edition. Shared-node dedupe candidates: Ecclesiology and Angels Lateran IV nodes. AuthorIds []: conciliar act, corporate. No asserted passage links: Genesis 1:1 is scope candidate only. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; PROOFREAD FLAG: Schroeder (1937) public domain in US by non-renewal; proofread against scan required before quote; Paired dissent/context in milestone summary in own terms; no referee; Shared-node dedupe candidates: Ecclesiology, Angels Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): god-gen-1-1, god-deut-6-4-9, mal-3-6, isa-66-1-2.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Firmiter, constitution 1, Creator element",
+        "note": "Scope element: Creator of all things visible and invisible in Firmiter is a conciliar/Nicene-formula element, not a distinctive allusion to Genesis 1:1 specifically; scope only, never upgraded to citation or allusion [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Oneness element",
+        "note": "Scope element: oneness confessed in the constitution; scope only [packet reference: Deuteronomy 6:4-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-deut-6-4-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Unchanging element",
+        "note": "Scope element: does not change element paired with the unchangeable confession; scope only, relenting pairing travels [packet reference: Malachi 3:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mal-3-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Not-contained element",
+        "note": "Scope element: heaven throne, earth footstool, not contained element; scope only [packet reference: Isaiah 66:1-2; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-66-1-2"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lateran IV, constitution 1 (1215); Schroeder, Disciplinary Decrees of the General Councils (1937), public-domain candidate translation, not pinned or proofread for display.",
+      "displayMode": "paraphrase",
+      "edition": "Lateran IV, constitution 1 (1215); Schroeder, Disciplinary Decrees of the General Councils (1937), public-domain candidate translation, not pinned or proofread for display.",
+      "gloss": null,
+      "language": "English (editorial paraphrase)",
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained under the Schroeder proofread-against-scan flag. Schroeder (1937) is public domain in the US (copyright not renewed; TAN Books, successor to B. Herder, confirmed, per Internet Medieval Sourcebook). Upgrade path: pin an excerpt from Schroeder (1937), proofread it against a scan of that edition, and record the locus before any quote display.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Firmiter confesses one eternal, almighty, unchangeable, incomprehensible Creator God, three persons and one essence, maker of all visible and invisible things from nothing.",
+      "text": "[Paraphrase in own words, not a quotation] The opening constitution of Lateran IV confesses one true God, eternal, almighty, unchangeable, beyond comprehension and expression, Father, Son, and Holy Spirit as three persons of one essence, who created all things visible and invisible and made spiritual and bodily creatures from nothing."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Fourth Lateran Council opened its confession, in Roman Catholic conciliar terms, with one true God, eternal and immeasurable, almighty, unchangeable, incomprehensible and ineffable, Father, Son, and Holy Spirit, three persons but one essence, Creator of all things visible and invisible, who made both spiritual and corporeal creatures from nothing. The constitution was directed in its context against Cathar dualism and other teachings the council judged erroneous, including a Trinitarian formulation it rejected. Eastern Orthodox, Protestant, and other traditions state their agreements and differences with the council's claims and authority in their own confessional terms. The record states the confession and its context and does not referee conciliar authority. Boundary: oneness, eternity, unchangeability, and Creator elements here; angel and church-order elements cross-referenced.",
+    "timelineSet": "councils",
+    "title": "Lateran IV, Firmiter (1215) - One True God, Creator of All",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-lateran-iv-firmiter-1215-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "dan-4-34-37",
+      "ps-90-1-4",
+      "exod-3-13-15",
+      "isa-46-9-11"
+    ],
+    "citation": "Paris condemnations of 1277 under Bishop Stephen Tempier (219 propositions); Thomas Aquinas, Summa Theologiae I (1265-1274, adjacent formulation); Duns Scotus on univocity of being (c. 1300s); William of Ockham on divine power (1300s). Latin originals are public domain; English translations vary and none is pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1277,
+      "latest": 1399,
+      "note": "Packet date label: 1277-1300s (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "paris-condemnations-scholastic-attributes-1277-1300s",
+    "notes": "SPLIT RULING FLAGGED: univocity may need its own node if the coordinator so rules (scope 6.2). Spectrum node: condemnations, Aquinas, Scotus, and Ockham are distinct strands. Shared-node dedupe candidate: none asserted; scholastic material cross-referenced where other doctrines carry it. AuthorIds []: stub/reuse candidates stephen-tempier, thomas-aquinas, duns-scotus, william-of-ockham. Passage links: scope candidates only. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Spectrum: distinct schools not flattened; split ruling flagged for univocity; Attribute systems are D formulations, dated, never layer A; Paired dissent in own terms; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): dan-4-34-37, ps-90-1-4, exod-3-13-15, isa-46-9-11.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Power element",
+        "note": "Scope element: dominion everlasting, none can stay his hand, read in divine-power debates; scope only [packet reference: Daniel 4:34-37; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-4-34-37"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Eternity element",
+        "note": "Scope element: everlasting to everlasting, thousand years element in eternity debates; scope only [packet reference: Psalms 90:1-4; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-90-1-4"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Name element",
+        "note": "Scope element: name revealed element in naming and univocity debates; rendering flag neutral, scope only [packet reference: Exodus 3:13-15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-3-13-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Purpose element",
+        "note": "Scope element: purpose stands element paired with divine-freedom debates; scope only [packet reference: Isaiah 46:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-46-9-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Paris condemnations (1277) and scholastic works as named in the citation; Latin originals public domain, no English excerpt pinned.",
+      "displayMode": "summary-only",
+      "edition": "Paris condemnations (1277) and scholastic works as named in the citation; Latin originals public domain, no English excerpt pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: spectrum node with paired schools; a single excerpt would display one school only, and available English translations were not pinned version-exact.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: condemnations defending divine freedom against necessary-world claims, alongside scholastic accounts of attribute naming by analogy, univocity, and formal distinction. No text is displayed because the node spans distinct schools and no excerpt was pinned and proofread.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Paris condemnations of 1277 rejected, in the bishop's own terms, propositions judged to limit God's absolute power, including claims that God could not do otherwise than he does or that the world must be eternal. Scholastic theologians debated in their own terms how attribute names apply to God: Aquinas by analogy, holding God simple and eternal with attributes identical to his essence; Scotus by univocity of the concept of being, with a formal distinction among attributes; Ockham with emphasis on divine freedom and power. These systems, simplicity, analogy, univocity, and absolute versus ordained power, are D formulations, dated and never projected back onto the passages. The record pairs the schools in their own terms and does not referee. Boundary: power, eternity, and naming-of-God elements here; philosophical argument as such is timeline material, never a passage record.",
+    "timelineSet": "councils",
+    "title": "Paris Condemnations and Scholastic Attribute Debates (1277-1300s) - Power, Eternity, Univocity",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-paris-condemnations-scholastic-attributes-1277-1300s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "exod-33-12-23",
+      "god-isa-6-1-8",
+      "ps-139-7-12",
+      "hab-1-12-13"
+    ],
+    "citation": "Gregory Palamas, Triads in Defence of the Holy Hesychasts (c. 1338-1341); synodal tomos of Constantinople (1351); Barlaam of Calabria and Gregory Akindynos as opposing witnesses. Modern English translations are in copyright; Greek originals are public domain with no English excerpt pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1337,
+      "latest": 1351,
+      "note": "Packet date label: 1330s-1351 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "hesychast-essence-energies-1330s-1351",
+    "notes": "PAIRED DISSENT in own-confession terms; experiential claims recorded, not verified. Shared-node dedupe candidate: Prayer/Worship hesychast node (different element: prayer method there, essence-energies here). SortYear 1337 is the conventional span opening. AuthorIds []: stub candidates gregory-palamas, barlaam-of-calabria, gregory-akindynos. Asserted link: Exodus 33 distinctive treatment in the glory/face argument; other links scope candidates. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Modern translation copyright; Greek original not displayed; Experiential claims recorded, not verified; Essence-energies in Orthodox confessional terms; dissent paired, no referee; Shared-node dedupe candidate: Prayer/Worship Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): exod-33-12-23, god-isa-6-1-8, ps-139-7-12, hab-1-12-13.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Palamite argument on Exodus 33 element (locus unpinned)",
+        "note": "Scope element: glory-passing and face-not-seen element of Exodus 33 in hesychast argument over seeing God; no Triads/tomos locus pinned at verification (timeline partial), downgraded asserted->candidate/scope at assembly, never upgraded to citation [packet reference: Exodus 33:12-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-33-12-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Glory element",
+        "note": "Scope element: glory filling earth and holiness element; scope only [packet reference: Isaiah 6:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-isa-6-1-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Presence element",
+        "note": "Scope element: presence and darkness-not-dark element paired with light claims; scope only [packet reference: Psalms 139:7-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-139-7-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Holiness element",
+        "note": "Scope element: Holy One, eyes too pure element, complaint context preserved; scope only [packet reference: Habakkuk 1:12-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "hab-1-12-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "Gregory Palamas, Triads (c. 1338-1341), and the 1351 synodal tomos; English translations in copyright, Greek originals public domain with no pinned excerpt.",
+      "displayMode": "paraphrase",
+      "edition": "Gregory Palamas, Triads (c. 1338-1341), and the 1351 synodal tomos; English translations in copyright, Greek originals public domain with no pinned excerpt.",
+      "gloss": null,
+      "language": "English (editorial paraphrase)",
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained because available English translations are in copyright and no public-domain English excerpt was pinned. Never lift unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Palamas distinguishes unknowable essence from uncreated energies in which believers truly participate, against Barlaam's denial that uncreated light could be seen bodily.",
+      "text": "[Paraphrase in own words, not a quotation] Palamas defends the hesychasts by holding that God remains beyond knowledge in essence while truly giving himself in his uncreated energies, so that the light reported in stillness is God's own activity and not a created effect, and participation in the energies is not comprehension of the essence."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Athonite monks practised stillness and repeated invocation of Jesus' name and reported experience of divine light. Barlaam charged in his own terms that uncreated light could not be seen with bodily eyes and that the hesychast claims divided God; Akindynos continued the opposition. Palamas answered in Eastern Orthodox terms by distinguishing God's unknowable essence from his uncreated energies, in which believers truly participate without comprehending or becoming the essence, and Constantinopolitan councils (1341, 1347, 1351) upheld his teaching, which remains normative in Eastern Orthodox confession. Western reception has varied from rejection to sympathetic study, stated in each tradition's own terms. Experiential claims are recorded as claims, never verified or refuted, and the record does not referee the essence-energies distinction. Boundary: incomprehensibility and participation elements here; prayer method cross-referenced to Prayer/Worship.",
+    "timelineSet": "councils",
+    "title": "Hesychast Controversy and Essence-Energies (1330s-1351) - Unknowable Essence, Uncreated Energies",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-hesychast-essence-energies-1330s-1351-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-46-9-11",
+      "ezek-18-25-32",
+      "gen-50-19-20"
+    ],
+    "citation": "Martin Luther, On the Bondage of the Will (1525) and the hidden/revealed God distinction; John Calvin, Institutes I.16-18 and III.21-24 (1559); Augsburg Confession and Apology (1530-1531); Council of Trent, Session VI on justification (1547) as paired response; Heidelberg Catechism (1563) on providence. Triglot Concordia (1921, public domain) is a candidate edition, none pinned for this element.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1520,
+      "latest": 1563,
+      "note": "Packet date label: 1520s-1563 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-sovereignty-1520s-1563",
+    "notes": "PAIRED DISSENT in own-confession terms; internal Protestant diversity not flattened; Arminian reception beyond span flagged. Shared-node dedupe candidate: Salvation Reformation sovereignty node. AuthorIds []: reuse candidates martin-luther, john-calvin, philip-melanchthon. Asserted link: Romans 9 distinctive treatment by Luther and Calvin; responsibility counter-texts paired as scope candidates. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Paired dissent in own-confession terms; no referee; Sovereignty/providence systems are D formulations, dated; Shared-node dedupe candidate: Salvation Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-46-9-11, ezek-18-25-32, gen-50-19-20.",
+    "passageIds": [
+      "rom-9-14-24"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Calvin, Institutes III.21-24 and Luther, On the Bondage of the Will (1525), on Romans 9 element",
+        "note": "Explicit distinctive treatment: Luther and Calvin distinctively treat the mercy, hardening, and potter element of Romans 9 in sovereignty argument; reference only, readings are C/D [packet reference: Romans 9:14-24; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-9-14-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Purpose element",
+        "note": "Scope element: purpose stands element in providence confession; scope only [packet reference: Isaiah 46:9-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-46-9-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Responsibility element",
+        "note": "Scope element: responsibility and no-pleasure-in-death element paired as counter-text; scope only [packet reference: Ezekiel 18:25-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ezek-18-25-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Governance element",
+        "note": "Scope element: evil meant, God meant good, governance paired with responsibility; scope only [packet reference: Genesis 50:19-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-50-19-20"
+      }
+    ],
+    "primaryText": {
+      "citation": "Luther, Calvin, Augsburg Confession, Trent Session VI, and Heidelberg Catechism as named in the citation; public-domain candidates exist, none pinned for this element.",
+      "displayMode": "summary-only",
+      "edition": "Luther, Calvin, Augsburg Confession, Trent Session VI, and Heidelberg Catechism as named in the citation; public-domain candidates exist, none pinned for this element.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: spectrum node with paired confessions; a single excerpt would display one confession only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: providence and predestination confessed in differing Lutheran and Reformed terms, answered by Trent on grace and free will and by other dissent in its own terms. No text is displayed because the node spans distinct confessions and no excerpt for this element was pinned and proofread.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Reformers confessed in differing confessional terms that God governs all things by providence and that salvation rests on God's gracious election rather than human merit: Luther distinguishing the hidden God from God revealed in Christ and denying free will in spiritual matters, Calvin teaching providence and predestination in his own terms, Lutheran confessions retaining election as comfort while rejecting speculation beyond the revealed word. Roman Catholic teaching at Trent answered in its own terms on grace, free will, and cooperation, and Anabaptist and later Arminian traditions dissented in their own terms on predestination and human response, the latter as reception beyond the span. Sovereignty, providence, and predestination systems are D formulations, dated and never projected back onto the passages. The record pairs the confessions and does not referee. Boundary: governance element here; election as applied stays Salvation.",
+    "timelineSet": "councils",
+    "title": "Reformation Sovereignty Controversies (1520s-1563) - Providence, Predestination, Hidden and Revealed",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-reformation-sovereignty-1520s-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "god-ps-13",
+      "gen-18-20-21"
+    ],
+    "citation": "Racovian Catechism: first Polish edition 1605; expanded Latin edition 1680; English translation by Thomas Rees (1818). Version-exact dating discipline: sortYear 1605, displayed wording if any must be dated 1680 Latin or Rees 1818, never dated 1605. Socinian writings of Fausto Sozzini and successors as background.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1605,
+      "latest": 1680,
+      "note": "Packet date label: 1605-1680 (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "socinian-racovian-1605-1680",
+    "notes": "VERSION-EXACT DATING DISCIPLINE mandatory: sortYear 1605 (first Polish edition); wording 1680 Latin / Rees 1818 English, never dated 1605. Shared-node dedupe candidates: Salvation and Ecclesiology Racovian nodes. AuthorIds []: stub candidates fausto-sozzini, racovian-catechism-compilers. Asserted links: Deuteronomy 6 and 1 Corinthians 8 distinctive treatment in Racovian unity argument; knowledge counter-texts paired as scope candidates. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; DATING DISCIPLINE: sortYear 1605; wording 1680 Latin / Rees 1818, never dated 1605; Paired dissent in own-confession terms; no referee; Shared-node dedupe candidates: Salvation, Ecclesiology Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): god-ps-13, gen-18-20-21.",
+    "passageIds": [
+      "god-deut-6-4-9",
+      "1-cor-8-4-6"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Racovian Catechism, Of the Knowledge of God, unity element (1680 Latin / Rees 1818)",
+        "note": "Explicit distinctive treatment: Racovian unity argument (Of the Knowledge of God, expanded 1680 Latin / Rees 1818 form; wording never dated 1605) distinctively treats the one LORD element of Deuteronomy 6:4; reference only, the reading is C/D [packet reference: Deuteronomy 6:4-9; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "god-deut-6-4-9"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Racovian Catechism, Of the Knowledge of God (1680 Latin / Rees 1818)",
+        "note": "Explicit distinctive treatment: 1 Corinthians 8:4-6 cited in Racovian argument for one God the Father (Rees 1818 form of 1680 Latin; wording never dated 1605); referent claim travels, reference only [packet reference: 1 Corinthians 8:4-6; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "1-cor-8-4-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Knowledge element",
+        "note": "Scope element: searched and known element paired against open-future readings; scope only [packet reference: Psalms 139:1-6,13-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-ps-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Go-down-and-see element",
+        "note": "Scope element: go down and see element read in foreknowledge debate; scope only, pairing flag travels [packet reference: Genesis 18:20-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-18-20-21"
+      }
+    ],
+    "primaryText": {
+      "citation": "Racovian Catechism, expanded Latin edition (1680), English translation by Thomas Rees (1818, public domain); first Polish edition 1605. No excerpt pinned or proofread; any future quote must be dated 1680 Latin or Rees 1818, never 1605.",
+      "displayMode": "paraphrase",
+      "edition": "Racovian Catechism, expanded Latin edition (1680), English translation by Thomas Rees (1818, public domain); first Polish edition 1605. No excerpt pinned or proofread; any future quote must be dated 1680 Latin or Rees 1818, never 1605.",
+      "gloss": null,
+      "language": "English (editorial paraphrase)",
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained because no excerpt was pinned and proofread version-exact, under the 1605/1680/Rees-1818 dating discipline.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Socinian/Racovian teaching confesses one God the Father, denies Trinitarian formulation in its own terms, and in developed form denies exhaustive definite foreknowledge of future free actions.",
+      "text": "[Paraphrase in own words, not a quotation] The Racovian confession, in its expanded form, holds that there is one God, the Father, and that Jesus is God's Son by office and exaltation rather than by eternal deity; developed Socinian teaching on God's knowledge holds that God knows all that is knowable while future free choices are not known as already determinate."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Socinian teaching, in its own confessional terms as stated in the Racovian Catechism, confesses one God the Father, denies the Trinity and the pre-existence and deity of Christ as later formulated by the churches, and holds in its developed form that God's knowledge of future free actions is not exhaustive definite foreknowledge, since such actions are not yet determinate. Trinitarian churches, Reformed, Lutheran, Roman Catholic, and Orthodox, answered in their own confessional terms, confessing one God in three persons and God's eternal knowledge of all things. Open-future and exhaustive-foreknowledge systems are D formulations, dated and never projected back onto the passages. The record pairs the confessions in their own terms and does not referee. Boundary: unity and knowledge elements here; per-person claims stay Trinity.",
+    "timelineSet": "councils",
+    "title": "Socinian and Racovian Formulations (1605-1680) - Unity, Knowledge, Foreknowledge",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-socinian-racovian-1605-1680-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [],
+    "citation": "Westminster Confession of Faith, chapter II, Of God and of the Holy Trinity (1646). Restored-1646/CCEL text discipline (Ecclesiology precedent): any displayed wording must be pinned to the restored 1646 text as in CCEL, with later American revisions distinguished and never silently substituted.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Packet date label: 1646 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-ii-1646",
+    "notes": "RESTORED-1646/CCEL DISCIPLINE: proofread flag travels; American revision wording distinguished. Proof-text apparatus annexed 1647 (Dec 1646 printing had no Scripture proofs); asserted links rest on that apparatus and are dated accordingly. Shared-node dedupe candidates: Trinity and Salvation Westminster nodes. AuthorIds []: assembly act, corporate. Scope links never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; PROOFREAD FLAG: restored-1646/CCEL discipline; American revisions distinguished; Attribute list is D formulation dated 1646, never layer A; Paired dissent in milestone summary in own terms; no referee; Shared-node dedupe candidates: Trinity, Salvation",
+    "passageIds": [
+      "god-deut-6-4-9",
+      "exod-3-13-15",
+      "mal-3-6",
+      "ps-90-1-4"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession II.1 proof-text apparatus (1647)",
+        "note": "Explicit treatment: chapter II proof-text apparatus (annexed 1647, not in the Dec 1646 printing) distinctively cites the oneness element for one God in three persons; reference only, formulation is D [packet reference: Deuteronomy 6:4-9; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "god-deut-6-4-9"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession II.1 proof-text apparatus (1647)",
+        "note": "Explicit treatment: chapter II proof-text apparatus (annexed 1647, not in the Dec 1646 printing) cites the name/I AM element for self-existence and immutability; rendering flag neutral, reference only [packet reference: Exodus 3:13-15; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "exod-3-13-15"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession II.1 proof-text apparatus (1647)",
+        "note": "Explicit treatment: chapter II proof-text apparatus (annexed 1647, not in the Dec 1646 printing) cites the does-not-change element for immutability; relenting pairing travels, reference only [packet reference: Malachi 3:6; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "mal-3-6"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession II.1 proof-text apparatus (1647)",
+        "note": "Explicit treatment: chapter II proof-text apparatus (annexed 1647, not in the Dec 1646 printing) cites the everlasting element within Psalms 90:1-4 for eternity; reference only [packet reference: Psalms 90:1-4; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "ps-90-1-4"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith II (1646), restored-1646 text as in CCEL; no excerpt pinned or proofread for display in this batch, later American revisions distinguished.",
+      "displayMode": "paraphrase",
+      "edition": "Westminster Confession of Faith II (1646), restored-1646 text as in CCEL; no excerpt pinned or proofread for display in this batch, later American revisions distinguished.",
+      "gloss": null,
+      "language": "English (editorial paraphrase)",
+      "publicDomainBasis": "No verbatim text displayed: paraphrase retained under restored-1646/CCEL discipline. Upgrade path: pin chapter II wording from the restored 1646/CCEL text, proofread it, and flag any American-revision differences before quote display.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Westminster II confesses one infinite, immutable, eternal, almighty, wise, holy, loving, and just God in three persons of one substance, power, and eternity.",
+      "text": "[Paraphrase in own words, not a quotation] Chapter II confesses one living and true God, infinite, pure spirit, invisible and without parts, unchanging, immense, eternal, beyond comprehension, almighty and most wise, holy, free, working all things by his righteous will, loving, gracious, merciful and forgiving, and most just; and three persons, Father, Son, and Holy Spirit, of one substance, power, and eternity."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Westminster Confession confesses in Reformed confessional terms that there is one living and true God, infinite in being and perfection, a most pure spirit, invisible, without body or parts, immutable, immense, eternal, incomprehensible, almighty, most wise, most holy, most free and absolute, working all things according to his unchangeable and righteous will, most loving, gracious, merciful, long-suffering, abundant in goodness and truth, forgiving iniquity, and most just in judgment; and that in the unity of the Godhead there are three persons of one substance, power, and eternity. Other traditions, Roman Catholic, Orthodox, Lutheran, Baptist, and non-Trinitarian, state agreement and difference in their own confessional terms. The attribute list is a D formulation, dated 1646 and never projected back onto the passages. The record states the confession and does not referee. Boundary: attribute element here; per-person claims stay Trinity, election application stays Salvation.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession II (1646) - God and the Holy Trinity, Attributes Confessed",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-confession-ii-1646-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "god-gen-1-1",
+      "acts-17-24-28",
+      "ps-19-1-6",
+      "deut-4-7"
+    ],
+    "citation": "John Toland, Christianity Not Mysterious (1696); Matthew Tindal, Christianity as Old as the Creation (1730); Thomas Paine, The Age of Reason (1794-1795); paired responses including Joseph Butler, Analogy of Religion (1736), and confessional replies. Public-domain originals; no single excerpt pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1690,
+      "latest": 1899,
+      "note": "Packet date label: 1690s-1800s (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "deism-enlightenment-1690s-1800s",
+    "notes": "Spectrum node: Toland, Tindal, Paine, and continental writers differ; not flattened. Shared-node dedupe candidate: Scripture natural-religion material if carried there. AuthorIds []: stub candidates john-toland, matthew-tindal, thomas-paine, joseph-butler. Passage links: scope candidates only; natural-theology argument is C/D timeline material, never a passage record. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Spectrum: deist writers differ, not flattened; Paired dissent from own literature; no referee; Natural-theology argument is C/D, never layer A Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): god-gen-1-1, acts-17-24-28, ps-19-1-6, deut-4-7.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Creator element",
+        "note": "Scope element: Creator element affirmed in deist terms while providence and revelation are denied; scope only [packet reference: Genesis 1:1; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-gen-1-1"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Creator and nearness element",
+        "note": "Scope element: made the world, gives life and breath, not far element read by both sides; scope only [packet reference: Acts 17:24-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-17-24-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Glory in creation element",
+        "note": "Scope element: heavens declare glory element in natural-knowledge debate; scope only [packet reference: Psalms 19:1-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-19-1-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Nearness element",
+        "note": "Scope element: God near whenever called, paired against non-providential readings; scope only [packet reference: Deuteronomy 4:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-4-7"
+      }
+    ],
+    "primaryText": {
+      "citation": "Toland, Tindal, Paine, and Butler as named in the citation; public-domain originals, none pinned.",
+      "displayMode": "summary-only",
+      "edition": "Toland, Tindal, Paine, and Butler as named in the citation; public-domain originals, none pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: spectrum node with paired dissent; a single excerpt would display one writer only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: one Creator known by reason and nature, with revelation, miracles, and particular providence rejected in varying deist terms, answered by confessions of a provident, revealing God. No text is displayed because the node spans a spectrum and no excerpt was pinned and proofread.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Deist writers argued in their own terms that reason and nature disclose one Creator God and moral duties, while rejecting revealed Scripture, miracles, incarnation, and particular providence as priestcraft or superstition, in varying degrees across writers. Christian respondents answered in their own terms that the Creator is also provident ruler and revealer, that natural knowledge is real but insufficient or distorted, and that revelation and providence belong to the confession of God. Enlightenment natural religion is a spectrum, not one system, and deism as a label is a D formulation, dated and never projected back onto the passages. The record pairs the positions from their own literature and does not referee. Boundary: Creator, providence, and revelation elements here; Scripture authority as such stays Scripture.",
+    "timelineSet": "councils",
+    "title": "Deism and Enlightenment Natural Religion (1690s-1800s) - Creator without Providence or Revelation",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-deism-enlightenment-1690s-1800s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "mal-3-6",
+      "gen-6-5-7",
+      "exod-32-9-14",
+      "1-sam-15-29",
+      "1-sam-15-10-11-35",
+      "god-ps-13",
+      "rom-9-14-24",
+      "ezek-18-25-32"
+    ],
+    "citation": "Modern literature in copyright, described from each movement's own books and statements: process theology (Whitehead, Hartshorne, Cobb), open theism (Pinnock, Sanders, Boyd), impassibility debates (including passibilist and impassibilist writers), and classical-theism responses (including Thomist and Reformed restatements). No text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 2026,
+      "note": "Packet date label: 1900s-  (packet certainty range, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-attribute-controversies-1900s",
+    "notes": "SUMMARY-ONLY own-literature node; split ruling flagged if process/open/impassibility/classical need separate nodes (scope 6.2). Living traditions described from their own literature, never opponents' summaries. Latest year 2026 is as-of-writing, not an end date. AuthorIds []: diffuse modern literature, no author asserted. Passage links: scope candidates only, both sides' key texts paired, scope never upgraded to citation. Status verification-pending; researcher does not verify own work. Primary-text flags: SUMMARY-ONLY: no text displayed; Process/open/impassibility/classical paired; split ruling flagged; Living schools: own-literature terms, no disparagement, no referee; Party labels are D formulations, dated, never layer A Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): mal-3-6, gen-6-5-7, exod-32-9-14, 1-sam-15-29, 1-sam-15-10-11-35, god-ps-13, rom-9-14-24, ezek-18-25-32.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Unchanging element",
+        "note": "Scope element: does-not-change element paired with relenting texts in modern debate; scope only [packet reference: Malachi 3:6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mal-3-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Grieving element",
+        "note": "Scope element: regretted and grieved element paired with unchanging texts; scope only [packet reference: Genesis 6:5-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-6-5-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Relenting element",
+        "note": "Scope element: relented from disaster element in open and classical readings; scope only [packet reference: Exodus 32:9-14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-32-9-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Does-not-repent element",
+        "note": "Scope element: does not lie or repent element, same chapter as relenting element below; scope only [packet reference: 1 Samuel 15:29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-sam-15-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Regretted element",
+        "note": "Scope element: regretted making Saul king element, same chapter pairing preserved; scope only [packet reference: 1 Samuel 15:10-11,35; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-sam-15-10-11-35"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Knowledge element",
+        "note": "Scope element: searched and known element in foreknowledge debate; scope only [packet reference: Psalms 139:1-6,13-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "god-ps-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Sovereignty element",
+        "note": "Scope element: mercy, hardening, potter element paired with responsibility element; scope only [packet reference: Romans 9:14-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-9-14-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Responsibility element",
+        "note": "Scope element: responsibility and no-pleasure-in-death element paired as counter-text; scope only [packet reference: Ezekiel 18:25-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ezek-18-25-32"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern movement literature in copyright, described from its own books and statements; no excerpt displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern movement literature in copyright, described from its own books and statements; no excerpt displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern copyright and living, diverse schools; summary from their own literature, never disparaged and never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: process, open, passibilist, impassibilist, and classical-theism schools paired from their own literature on change, suffering, foreknowledge, simplicity, and sovereignty. No text is displayed because the literature is modern, in copyright, and diverse.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Modern schools state the attribute questions in their own terms. Process theology holds that God is dipolar, eternally related to a world God persuades rather than coerces, and genuinely affected by creaturely becoming. Open theism holds that God knows all that is knowable, that future free choices are not yet determinate, and that God genuinely responds and relents in time. Passibilist writers argue that divine love entails real suffering with creatures, while impassibilist and classical-theism writers answer that God is immutable, impassible, simple, and eternal, that relenting and grief language is analogical, and that exhaustive definite foreknowledge and sovereign governance stand. Theistic personalism and panentheism appear as adjacent modern formulations. All party labels, process, open, classical theism, theistic personalism, are D formulations, dated and never projected back onto the passages. The record pairs the schools from their own literature, never disparages them, and does not referee. Boundary: modern formulation element here; experiential and philosophical claims recorded as claims.",
+    "timelineSet": "councils",
+    "title": "Modern Attribute Controversies (1900s- ) - Process, Open, Impassibility, Classical Paired",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-attribute-controversies-1900s-001"
+    ]
+  }
+]

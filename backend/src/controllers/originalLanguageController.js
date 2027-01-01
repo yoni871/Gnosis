@@ -18,6 +18,11 @@ const MAX_VERSES_PER_REQUEST = 50;
 const MAX_CHAPTER = 150;
 const MAX_VERSE = 176;
 const MAX_OCCURRENCES_LIMIT = 100;
+// Phase 4 resource bound: offset was unbounded, so a caller could force
+// PostgreSQL to scan/skip an arbitrary number of occurrence rows. The
+// most frequent lemmas occur in the tens of thousands, so 100,000 keeps
+// every real occurrence reachable while bounding the OFFSET work.
+const MAX_OCCURRENCES_OFFSET = 100000;
 const DEFAULT_OCCURRENCES_LIMIT = 20;
 const CONTEXT_WORDS = 3;
 
@@ -214,8 +219,8 @@ const getLemmaOccurrences = async (req, res) => {
         const limit = parsePositiveInt(req.query.limit, DEFAULT_OCCURRENCES_LIMIT);
         const offset = req.query.offset === undefined ? 0 : Number(req.query.offset);
         if (Number.isNaN(limit) || limit > MAX_OCCURRENCES_LIMIT ||
-            !Number.isInteger(offset) || offset < 0) {
-            return res.status(400).json({ error: `limit must be 1–${MAX_OCCURRENCES_LIMIT} and offset a non-negative integer.` });
+            !Number.isInteger(offset) || offset < 0 || offset > MAX_OCCURRENCES_OFFSET) {
+            return res.status(400).json({ error: `limit must be 1–${MAX_OCCURRENCES_LIMIT} and offset an integer between 0 and ${MAX_OCCURRENCES_OFFSET}.` });
         }
         const entry = await originalLanguageService.getLexicalEntry(strong);
         if (!entry) {

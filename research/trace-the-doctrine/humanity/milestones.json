@@ -1,0 +1,1012 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-eccl-12-7",
+      "humanity-dan-12-1-3",
+      "humanity-isa-26-19",
+      "job-19-23-27"
+    ],
+    "citation": "Wisdom, Sirach, 2 Maccabees, and Qumran writings cited by locus only; described from the traditions that receive them. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 70,
+      "note": "Packet date label: c. 200 BC-AD 70 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-soul-body-resurrection-c200bc-ad70",
+    "notes": "BACKGROUND/DISSENT only per scope 6.2 node 1. Summary-only: no single PD text. authorIds []: diffuse/accreted. Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 4 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-eccl-12-7, humanity-dan-12-1-3, humanity-isa-26-19, job-19-23-27.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dust and spirit return element in Second Temple reception background; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ecclesiastes 12:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-eccl-12-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: sleepers in dust awake element in resurrection background; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Daniel 12:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-dan-12-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dead live and bodies rise element in resurrection background; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Isaiah 26:19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-isa-26-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: flesh seeing God element in mortality background; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Job 19:23-27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "job-19-23-27"
+      }
+    ],
+    "primaryText": {
+      "citation": "Wisdom, Sirach, 2 Maccabees, and Qumran writings cited by locus only; described from the traditions that receive them. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Wisdom, Sirach, 2 Maccabees, and Qumran writings cited by locus only; described from the traditions that receive them. No English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite background node with no single primary text; summary-only per scope, not a copyright bar. Any future quote requires one pinned, proofread, version-exact public-domain excerpt named by edition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Second Temple Soul, Body, and Resurrection Traditions (c. 200 BC-AD 70) - Background and Dissent stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background/dissent only, never passage records. Second Temple traditions did not speak with one voice about the human creature: Wisdom commends the righteous dead to God's hand and hope of immortality, Sirach dwells on dust, mortality, and the limits of human knowledge, 2 Maccabees narrates martyrs expecting the Creator to restore breath and life and raise the dead, and Qumran writings order human life under opposed spirits and the frailty of flesh. Jewish traditions receiving these writings, and Roman Catholic and Orthodox traditions receiving Wisdom, Sirach, and 2 Maccabees as Scripture, are described from their own sources, never as a foil, and none of these accounts is flattened into a single soul-body system. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Second Temple Soul, Body, and Resurrection Traditions (c. 200 BC-AD 70) - Background and Dissent",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-soul-body-resurrection-c200bc-ad70-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-1-26-28",
+      "humanity-gen-2-7",
+      "humanity-john-1-14",
+      "humanity-1-cor-6-19-20",
+      "rom-8-10-11"
+    ],
+    "citation": "Gnostic and Manichaean writings and their church respondents cited by locus only; both sides from own texts where preserved. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 100,
+      "latest": 400,
+      "note": "Packet date label: 2nd-4th c. (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "gnostic-manichaean-anthropologies-2nd-4th-c",
+    "notes": "Scope 6.2 node 2. Summary-only (PD quote candidate downgraded: no excerpt pinned/proofread). authorIds []: diffuse. Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 5 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-1-26-28, humanity-gen-2-7, humanity-john-1-14, humanity-1-cor-6-19-20, rom-8-10-11.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: humanity made male and female element contested in creation accounts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dust and breath formation element contested in rival readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Word became flesh element contested over true embodiment; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: John 1:14; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-john-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: body as temple element against escape-from-body accounts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: 1 Corinthians 6:19-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-1-cor-6-19-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: mortal bodies quickened element against matter-as-prison accounts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Romans 8:10-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-8-10-11"
+      }
+    ],
+    "primaryText": {
+      "citation": "Gnostic and Manichaean writings and their church respondents cited by locus only; both sides from own texts where preserved. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Gnostic and Manichaean writings and their church respondents cited by locus only; both sides from own texts where preserved. No English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite node across diverse Gnostic and Manichaean corpora; no public-domain English excerpt was pinned and proofread in this batch, so the scope quote candidate is downgraded to summary-only; not quoted from unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Gnostic and Manichaean Anthropologies (2nd-4th c.) - Spirit Against Matter Contested stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Varied Gnostic systems, in their own surviving texts, variously traced a divine element in some human beings trapped in a material order made or ruled by lesser powers, with salvation as awakening and escape; Manichaean teaching, in its own sources, set light imprisoned in darkness and matter at the centre of human life and deliverance. Church writers such as Irenaeus and Tertullian answered in their own terms that the one Creator made flesh good, that Christ truly took flesh, and that the body is raised, while opponents' labels for these movements are reported, never adopted as neutral description. No single Gnostic or Manichaean anthropology is manufactured from diverse sources. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Gnostic and Manichaean Anthropologies (2nd-4th c.) - Spirit Against Matter Contested",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-gnostic-manichaean-anthropologies-2nd-4th-c-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-2-7",
+      "humanity-eccl-12-7",
+      "humanity-matt-10-28",
+      "humanity-dan-12-1-3"
+    ],
+    "citation": "Origen as mediated by Rufinus, Evagrian and anti-Origenist writings, and the 553 anathemas cited by locus only. No English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 399,
+      "latest": 553,
+      "note": "Packet date label: 4th-6th c. (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "origenist-controversy-4th-6th-c",
+    "notes": "Scope 6.2 node 3. Summary-only (paraphrase candidate downgraded). Shared-node candidate vs Imago Dei and Eschatology/Angels: one node, doctrine-specific element, coordinator ruling. Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 4 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-2-7, humanity-eccl-12-7, humanity-matt-10-28, humanity-dan-12-1-3.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: formation and breath element in pre-existence debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: spirit returns to God element in soul-origin debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ecclesiastes 12:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-eccl-12-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: body and soul element in constitution debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Matthew 10:28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-matt-10-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: everlasting life and contempt element in restoration debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Daniel 12:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-dan-12-1-3"
+      }
+    ],
+    "primaryText": {
+      "citation": "Origen as mediated by Rufinus, Evagrian and anti-Origenist writings, and the 553 anathemas cited by locus only. No English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Origen as mediated by Rufinus, Evagrian and anti-Origenist writings, and the 553 anathemas cited by locus only. No English wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite, mediated corpus (Rufinus transmission, Evagrian and anti-Origenist writings, 553 anathemas) with no single pinned primary text; summary-only stands, not a blanket copyright claim over period writings.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Origenist Controversy (4th-6th c.) - Pre-existence, Body, and Restoration stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Readings associated with Origen and later Evagrian Origenism proposed, in forms preserved and mediated by others, pre-existent rational beings, embodiment as consequence of a fall, and eventual restoration; critics from Theophilus and Jerome to the anathemas associated with 553 answered that souls are created with bodies, that resurrection is of this flesh, and that punishment is not simply remedial, while defenders disputed whether the condemned propositions were Origen's own. Attribution and mediation flags travel with every claim, and no party's account is taken as the record of the other. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Origenist Controversy (4th-6th c.) - Pre-existence, Body, and Restoration",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-origenist-controversy-4th-6th-c-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-51-1-9",
+      "ezek-18-1-32",
+      "humanity-eph-2-1-3",
+      "rom-7-15-25"
+    ],
+    "citation": "Pelagian and Augustinian writings and the canons of Carthage (418) and Orange (529) cited by locus only; PD quote candidate downgraded to paraphrase, no canon wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 411,
+      "latest": 529,
+      "note": "Packet date label: 411-529 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "humanity-pelagian-controversy-carthage-orange-411-529",
+    "notes": "Scope 6.2 node 4. Paraphrase only. Shared-node candidate vs Sin/Salvation: one node, doctrine-specific element, coordinator ruling. Verification-pending. Passage links asserted at freeze: 1 asserted (explicit only), 4 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-51-1-9, ezek-18-1-32, humanity-eph-2-1-3, rom-7-15-25.",
+    "passageIds": [
+      "humanity-rom-5-12-19"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Council of Orange (529), canon 2",
+        "note": "Explicit citation at Council of Orange (529), canon 2: death through one and many made sinners element at the centre of the controversy; reference lies inside the frozen range and the link is asserted. Scripture wording not reproduced. [packet reference: Romans 5:12-19; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "humanity-rom-5-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: conceived in sin element in fallenness debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Psalm 51:1-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: soul who sins dies and responsibility element paired against inherited-guilt readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ezekiel 18:1-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ezek-18-1-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dead in trespasses element in ability debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ephesians 2:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-eph-2-1-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: willing and doing divided element in will debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Romans 7:15-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-7-15-25"
+      }
+    ],
+    "primaryText": {
+      "citation": "Pelagian and Augustinian writings and the canons of Carthage (418) and Orange (529) cited by locus only; PD quote candidate downgraded to paraphrase, no canon wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Pelagian and Augustinian writings and the canons of Carthage (418) and Orange (529) cited by locus only; PD quote candidate downgraded to paraphrase, no canon wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: The canons of Carthage and Orange, paraphrased in own words, confess that human beings cannot begin or complete any good apart from God's preceding grace, that Adam's fall harmed his descendants and not himself alone, and that God does not predestine anyone to evil, while Pelagian writers in their own terms defended created ability and personal responsibility.",
+      "text": "[Paraphrase in own words, not a quotation] The canons of Carthage and Orange, paraphrased in own words, confess that human beings cannot begin or complete any good apart from God's preceding grace, that Adam's fall harmed his descendants and not himself alone, and that God does not predestine anyone to evil, while Pelagian writers in their own terms defended created ability and personal responsibility."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Pelagius and Caelestius, in their own surviving words, defended created human ability, responsibility for one's own sins, and grace as teaching, example, and forgiveness; Augustine answered that humanity is fallen in Adam, that the will is bound apart from grace, and that even infants need regeneration. Carthage in 418 condemned Pelagian propositions and Orange in 529 confessed grace preceding and enabling every good act while rejecting predestination to evil, a settlement received differently in Western and Eastern traditions, whose own accounts of ancestral sin, synergy, and grace are stated in their own terms. The node records fallenness and ability as contested, and settles no transmission mechanism. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Pelagian Controversy, Carthage, and Orange (411-529) - Fallenness, Grace, and Human Ability",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-humanity-pelagian-controversy-carthage-orange-411-529-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-2-7",
+      "humanity-gen-1-26-28",
+      "humanity-eccl-12-7",
+      "humanity-matt-10-28",
+      "1-thess-5-23"
+    ],
+    "citation": "Lateran IV Firmiter element (Schroeder basis, proofread flag travels) and medieval school writings cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1215,
+      "latest": 1277,
+      "note": "Packet date label: 1215-1277 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lateran-iv-medieval-constitution-1215-1277",
+    "notes": "Scope 6.2 node 5. Paraphrase only; Schroeder proofread flag travels. Shared-node candidate vs Imago Dei. Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 5 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-2-7, humanity-gen-1-26-28, humanity-eccl-12-7, humanity-matt-10-28, 1-thess-5-23.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dust and breath formation element in constitution accounts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female created element in medieval formation accounts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: spirit returns to God element in soul accounts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ecclesiastes 12:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-eccl-12-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: body and soul element in rational-soul accounts; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Matthew 10:28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-matt-10-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: spirit soul and body list element in constitution debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: 1 Thessalonians 5:23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-thess-5-23"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lateran IV Firmiter element (Schroeder basis, proofread flag travels) and medieval school writings cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Lateran IV Firmiter element (Schroeder basis, proofread flag travels) and medieval school writings cited by locus only; PD quote candidate downgraded to paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Lateran IV, paraphrased in own words, confesses one God, Creator of all things visible and invisible, spiritual and corporeal, who by his power made both orders from nothing and then the human creature, composed as it were of spirit and body together.",
+      "text": "[Paraphrase in own words, not a quotation] Lateran IV, paraphrased in own words, confesses one God, Creator of all things visible and invisible, spiritual and corporeal, who by his power made both orders from nothing and then the human creature, composed as it were of spirit and body together."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Lateran IV in 1215 confessed, in its own terms, one Creator of spiritual and corporeal creatures and the human creature composed of spirit and body, against dualist accounts of two principles. Medieval schools then contested the constitution that confession left open: Aquinas taught the rational soul as the one substantial form of the body, Franciscan and other masters defended plurality of forms or a distinct corporeal form, and the Paris condemnations of 1277 censured propositions on both sides of related questions. Lateran IV is a council of the Western church, not an ecumenical definition of humanity's constitution, and the school debate is recorded paired, with no referee. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Lateran IV and Medieval Constitution Accounts (1215-1277) - Rational Soul and Form of the Body",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-lateran-iv-medieval-constitution-1215-1277-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-1-26-28",
+      "humanity-rom-5-12-19"
+    ],
+    "citation": "Augsburg Confession (1530), Thirty-nine Articles (1563), and Heidelberg Catechism (1563) cited by article/question locus only; PD quote candidate downgraded to paraphrase, version not pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1530,
+      "latest": 1563,
+      "note": "Packet date label: 1530-1563 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-confessions-humanity-1530-1563",
+    "notes": "Scope 6.2 node 6. Paraphrase only. Paired with node 7, no referee. Verification-pending. Passage links asserted at freeze: 1 asserted (explicit only), 2 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-1-26-28, humanity-rom-5-12-19.",
+    "passageIds": [
+      "ps-51-1-9"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: created male and female element in confessional creation articles; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-1-26-28"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Heidelberg Catechism (1563), Q7 proof reference",
+        "note": "Explicit citation at Heidelberg Catechism (1563), Q7 proof reference: conceived in sin element cited in confessional fallenness articles; reference lies inside the frozen range and the link is asserted. Scripture wording not reproduced. [packet reference: Psalm 51:1-9; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "ps-51-1-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Adam and Christ element in confessional fall articles; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Romans 5:12-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-rom-5-12-19"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg Confession (1530), Thirty-nine Articles (1563), and Heidelberg Catechism (1563) cited by article/question locus only; PD quote candidate downgraded to paraphrase, version not pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Augsburg Confession (1530), Thirty-nine Articles (1563), and Heidelberg Catechism (1563) cited by article/question locus only; PD quote candidate downgraded to paraphrase, version not pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: These confessions, paraphrased in own words, teach that human beings were created good and upright, that since the fall all are conceived and born in sin and cannot turn to God by their own strength, and that renewal comes by God's grace in Christ alone.",
+      "text": "[Paraphrase in own words, not a quotation] These confessions, paraphrased in own words, teach that human beings were created good and upright, that since the fall all are conceived and born in sin and cannot turn to God by their own strength, and that renewal comes by God's grace in Christ alone."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Reformation confessions, each of its own communion and in its own terms, confessed humanity created good in God's image, fallen so that all are born with a corrupt nature and unable to free themselves, and renewed only by grace through Christ: Augsburg on original sin and free will, the Thirty-nine Articles on original sin and free will, Heidelberg on creation, fall, and misery. Anabaptist, Roman Catholic, and Orthodox accounts of the same texts differed and are paired at Trent and in their own literature, not summarised by their opponents; no confession here is presented as an ecumenical definition. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Reformation Confessions on Humanity (1530-1563) - Created, Fallen, Renewed",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-reformation-confessions-humanity-1530-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-3-1-13",
+      "ps-51-1-9",
+      "rom-7-15-25",
+      "humanity-ezek-36-26-27"
+    ],
+    "citation": "Trent Session 5 (1546) and Session 6 (1547) cited by locus only (Waterworth basis candidate); PD quote candidate downgraded to paraphrase, no decree wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1546,
+      "latest": 1547,
+      "note": "Packet date label: 1546-1547 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "trent-original-sin-justification-1546-1547",
+    "notes": "Scope 6.2 node 7. Paraphrase only. Paired with node 6, no referee. Shared-node candidate vs Sin/Salvation. Verification-pending. Passage links asserted at freeze: 1 asserted (explicit only), 4 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-3-1-13, ps-51-1-9, rom-7-15-25, humanity-ezek-36-26-27.",
+    "passageIds": [
+      "humanity-rom-5-12-19"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Council of Trent, Session 5 (1546), Decree Concerning Original Sin, para. 2",
+        "note": "Explicit citation at Council of Trent, Session 5 (1546), Decree Concerning Original Sin, para. 2: death through one element cited in the Session 5 decree; reference lies inside the frozen range and the link is asserted. Scripture wording not reproduced. [packet reference: Romans 5:12-19; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "humanity-rom-5-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fall narrative element in original-sin decree; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 3:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-3-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: conceived in sin element in transmission debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Psalm 51:1-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: divided willing element in concupiscence debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Romans 7:15-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-7-15-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: new heart and new spirit element in renewal debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ezekiel 36:26-27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-ezek-36-26-27"
+      }
+    ],
+    "primaryText": {
+      "citation": "Trent Session 5 (1546) and Session 6 (1547) cited by locus only (Waterworth basis candidate); PD quote candidate downgraded to paraphrase, no decree wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Trent Session 5 (1546) and Session 6 (1547) cited by locus only (Waterworth basis candidate); PD quote candidate downgraded to paraphrase, no decree wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Trent, paraphrased in own words, decrees that Adam's transgression harmed his whole posterity and is passed on by propagation, that baptism truly remits original sin though concupiscence remains for struggle, and that the justified are inwardly renewed by grace with free will cooperating and not destroyed.",
+      "text": "[Paraphrase in own words, not a quotation] Trent, paraphrased in own words, decrees that Adam's transgression harmed his whole posterity and is passed on by propagation, that baptism truly remits original sin though concupiscence remains for struggle, and that the justified are inwardly renewed by grace with free will cooperating and not destroyed."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Council of Trent, in its own terms, decreed that Adam's sin is transmitted to all by propagation, that baptism remits original sin while concupiscence remains as an inclination and not sin in the baptised, and that justification is God's renewal of the inner person, with human cooperation under grace and free will not extinguished by the fall. Protestant confessions at node 6 and Orthodox accounts state fallenness, grace, and renewal differently; each is described from its own confession, paired, with no referee, and Trent is a council of the Roman Catholic communion, not an ecumenical definition of humanity. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Trent on Original Sin and Justification (1546-1547) - Own-Confession Account",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-trent-original-sin-justification-1546-1547-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-2-7",
+      "humanity-matt-10-28",
+      "humanity-eccl-12-7",
+      "1-thess-5-23",
+      "rom-7-15-25"
+    ],
+    "citation": "Descartes Meditations (1641) and Locke Essay (1689-1690) cited by locus only; PD quote candidate downgraded to paraphrase, translation not pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1641,
+      "latest": 1690,
+      "note": "Packet date label: 1641-1690 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "early-modern-philosophy-of-mind-1641-1690",
+    "notes": "Scope 6.2 node 9. Paraphrase only (summary-only fallback if locus unpinned at verification). Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 5 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Sorts before node 8 (1646) by sortYear; scope order retained in file, build sorts by sortYear. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-2-7, humanity-matt-10-28, humanity-eccl-12-7, 1-thess-5-23, rom-7-15-25.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: living being element read through later constitution systems; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: body and soul element in dualist reception; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Matthew 10:28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-matt-10-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: spirit returns to God element in soul-substance debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ecclesiastes 12:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-eccl-12-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: spirit soul and body list element in system debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: 1 Thessalonians 5:23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-thess-5-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: inner willing element in mind and will debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Romans 7:15-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-7-15-25"
+      }
+    ],
+    "primaryText": {
+      "citation": "Descartes Meditations (1641) and Locke Essay (1689-1690) cited by locus only; PD quote candidate downgraded to paraphrase, translation not pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Descartes Meditations (1641) and Locke Essay (1689-1690) cited by locus only; PD quote candidate downgraded to paraphrase, translation not pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Descartes, paraphrased in own words, holds that he can conceive himself existing without a body but not without thinking, so mind and body are distinct substances; Locke, paraphrased in own words, makes sameness of person rest on sameness of consciousness rather than on substance alone.",
+      "text": "[Paraphrase in own words, not a quotation] Descartes, paraphrased in own words, holds that he can conceive himself existing without a body but not without thinking, so mind and body are distinct substances; Locke, paraphrased in own words, makes sameness of person rest on sameness of consciousness rather than on substance alone."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Descartes, in his own terms, argued that mind as thinking substance is really distinct from body as extended substance, while Locke argued that personal identity consists in continuity of consciousness and questioned whether the soul must always think or be immaterial. Materialist, occasionalist, and scholastic respondents contested both accounts from their own writings, and church traditions received, adapted, or resisted each system differently. Dichotomy, dualism, and personhood as named systems are dated formulations here, never projected back onto the biblical vocabulary. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Early-Modern Philosophy of Mind (1641-1690) - Descartes, Locke, and Body-Soul Systems",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-early-modern-philosophy-of-mind-1641-1690-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-1-26-28",
+      "humanity-gen-2-7",
+      "humanity-eccl-12-7",
+      "humanity-rom-5-12-19",
+      "humanity-eph-2-1-3"
+    ],
+    "citation": "Westminster Confession (1646) and Second London Baptist Confession (1689) cited by chapter locus only (CCEL basis candidate); PD quote candidate downgraded to paraphrase, version not pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1646,
+      "latest": 1689,
+      "note": "Packet date label: 1646-1689 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "westminster-baptist-confessions-1646-1689",
+    "notes": "Scope 6.2 node 8. Paraphrase only. Shared-node candidate vs Sin. Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 5 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-1-26-28, humanity-gen-2-7, humanity-eccl-12-7, humanity-rom-5-12-19, humanity-eph-2-1-3.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female created element in creation chapters; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dust and breath element in soul chapters; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: spirit returns to God element in immortal-soul formulation; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ecclesiastes 12:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-eccl-12-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Adam and Christ element in fall chapters; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Romans 5:12-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-rom-5-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: dead in trespasses element in free-will chapters; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ephesians 2:1-3; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-eph-2-1-3"
+      }
+    ],
+    "primaryText": {
+      "citation": "Westminster Confession (1646) and Second London Baptist Confession (1689) cited by chapter locus only (CCEL basis candidate); PD quote candidate downgraded to paraphrase, version not pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Westminster Confession (1646) and Second London Baptist Confession (1689) cited by chapter locus only (CCEL basis candidate); PD quote candidate downgraded to paraphrase, version not pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: These confessions, paraphrased in own words, teach that God created human beings male and female with reasonable and immortal souls, that Adam's fall corrupted his whole posterity and bound the will toward evil, and that God alone renews the will in regeneration.",
+      "text": "[Paraphrase in own words, not a quotation] These confessions, paraphrased in own words, teach that God created human beings male and female with reasonable and immortal souls, that Adam's fall corrupted his whole posterity and bound the will toward evil, and that God alone renews the will in regeneration."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) The Westminster Confession and, following it closely, the Second London Baptist Confession confessed in their own terms humanity created male and female with reasonable and immortal souls, endowed with knowledge, righteousness, and holiness, fallen in Adam so that all descending from him by ordinary generation are corrupted and unable to will spiritual good, with free will restored only in regeneration. Arminian, Quaker, and other contemporary accounts of fallenness, ability, and the inner light differed and stand in their own literature; these are confessions of particular communions, paired, with no referee. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Westminster and Baptist Confessions (1646-1689) - Creation, Fall, and Free Will",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-westminster-baptist-confessions-1646-1689-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-acts-17-26-28",
+      "humanity-gal-3-26-29",
+      "humanity-exod-22-21-27"
+    ],
+    "citation": "Pro-slavery, abolitionist, enslaved, and racial-classification writings cited by locus only; composite node, no single text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1700,
+      "latest": 1899,
+      "note": "Packet date label: 1700s-1800s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "slavery-race-humanity-of-peoples-1700s-1800s",
+    "notes": "Scope 6.2 node 10. Summary-only; composite-node flag travels. Shared-node candidate vs Imago Dei. Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 3 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-acts-17-26-28, humanity-gal-3-26-29, humanity-exod-22-21-27.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: every nation from one element in one-origin debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Acts 17:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-acts-17-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neither slave nor free element in abolitionist readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Galatians 3:26-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gal-3-26-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: stranger widow orphan element in neighbour debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Exodus 22:21-27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-exod-22-21-27"
+      }
+    ],
+    "primaryText": {
+      "citation": "Pro-slavery, abolitionist, enslaved, and racial-classification writings cited by locus only; composite node, no single text displayed.",
+      "displayMode": "summary-only",
+      "edition": "Pro-slavery, abolitionist, enslaved, and racial-classification writings cited by locus only; composite node, no single text displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite node; no pro-slavery, abolitionist, enslaved-voice, or classification excerpt was pinned and proofread in this batch, so the scope quote candidate is downgraded to summary-only; the bar is pinning and proofreading, not a blanket copyright claim over period writings.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Slavery, Race, and the Humanity of Peoples (1700s-1800s) - Classifications Contested stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the eighteenth and nineteenth centuries, defenders of slavery and theorists of racial classification argued in their own texts that peoples differed in origin, capacity, or created rank, some appealing to curse and household passages; abolitionists answered from one-origin, image, and neighbour texts, and enslaved and formerly enslaved writers such as Equiano and Douglass testified in their own literature to their full humanity against the classifications imposed on them. Churches and confessions were divided on both sides of the Atlantic. Race as a biological classification system is a dated formulation, the accounts stand paired from own texts with no referee, and no living person or people is classified by this node. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Slavery, Race, and the Humanity of Peoples (1700s-1800s) - Classifications Contested",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-slavery-race-humanity-of-peoples-1700s-1800s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-1-26-28",
+      "humanity-gen-2-7",
+      "eccl-3-19-21",
+      "humanity-acts-17-24-28"
+    ],
+    "citation": "Darwin Origin of Species (1859) and Descent of Man (1871) and church-response literature cited by locus only; PD quote candidate downgraded to paraphrase, excerpt not pinned.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1859,
+      "latest": 2026,
+      "note": "Packet date label: 1859- (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "darwin-geology-human-origins-1859-present",
+    "notes": "Scope 6.2 node 11. Paraphrase only. Latest 2026 is as-of-writing reception, not an end date. Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 4 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-1-26-28, humanity-gen-2-7, eccl-3-19-21, humanity-acts-17-24-28.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: humanity made male and female element in origins debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 1:26-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: formed from ground element in origins debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: humans and beasts dust element in origins debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Ecclesiastes 3:19-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eccl-3-19-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: life breath and offspring element in origins debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Acts 17:24-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-acts-17-24-28"
+      }
+    ],
+    "primaryText": {
+      "citation": "Darwin Origin of Species (1859) and Descent of Man (1871) and church-response literature cited by locus only; PD quote candidate downgraded to paraphrase, excerpt not pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Darwin Origin of Species (1859) and Descent of Man (1871) and church-response literature cited by locus only; PD quote candidate downgraded to paraphrase, excerpt not pinned.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Darwin, paraphrased in own words, argues that species descend with modification from common ancestors through natural selection, and that human beings share ancestry with other animals in body and in mental faculties differing in degree, a claim church and scientific respondents have accepted, revised, or rejected in their own terms ever since.",
+      "text": "[Paraphrase in own words, not a quotation] Darwin, paraphrased in own words, argues that species descend with modification from common ancestors through natural selection, and that human beings share ancestry with other animals in body and in mental faculties differing in degree, a claim church and scientific respondents have accepted, revised, or rejected in their own terms ever since."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Geological deep time and Darwin's accounts of descent with modification, extended to human beings in 1871, were received in sharply different ways, each stated from its own literature: some theologians and churches rejected common descent for humanity as incompatible with creation and fall texts, some accepted evolution as the mode of creation while retaining fall and image accounts in revised forms, and later creation-science and intelligent-design movements formulated their own dated positions. Scientific, theological, and movement accounts stand paired and are never adjudicated here, and no origins system is recorded as what a biblical passage itself teaches. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Darwin, Geology, and Human Origins (1859- ) - Origins Accounts and Church Responses",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-darwin-geology-human-origins-1859-present-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-gen-3-1-13",
+      "humanity-rom-5-12-19",
+      "humanity-matt-10-28",
+      "humanity-gen-2-7",
+      "ps-51-1-9"
+    ],
+    "citation": "Fundamentalist and modernist writings, board and school records cited by locus only; summary-only, in-copyright risk.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1920,
+      "latest": 1939,
+      "note": "Packet date label: 1920s-1930s (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "fundamentalist-modernist-anthropology-1920s-1930s",
+    "notes": "Scope 6.2 node 12. Summary-only (in-copyright risk). Shared-node candidate vs Salvation. Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 5 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-gen-3-1-13, humanity-rom-5-12-19, humanity-matt-10-28, humanity-gen-2-7, ps-51-1-9.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fall narrative element in historical-fall debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 3:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-3-1-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Adam and Christ element in fall debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Romans 5:12-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-rom-5-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: body and soul element in immortal-soul debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Matthew 10:28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-matt-10-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: formation element in origins debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 2:7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-2-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: conceived in sin element in fallenness debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Psalm 51:1-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-51-1-9"
+      }
+    ],
+    "primaryText": {
+      "citation": "Fundamentalist and modernist writings, board and school records cited by locus only; summary-only, in-copyright risk.",
+      "displayMode": "summary-only",
+      "edition": "Fundamentalist and modernist writings, board and school records cited by locus only; summary-only, in-copyright risk.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: 1920s-1930s board, school, and movement literature carries in-copyright risk and no excerpt was pinned or proofread; summary-only per scope rests on that risk plus diffuse paired literature.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Fundamentalist-Modernist Anthropology Debates (1920s-1930s) - Fall, Soul, and Origins Contested stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) In the 1920s and 1930s, fundamentalist writers and institutions defended in their own terms a historical fall, an immortal soul, and special creation of humanity against evolutionary accounts, while modernist theologians and educators in their own terms reinterpreted fall, soul, and origins in light of historical criticism and science; mission boards, seminaries, and denominations divided, and the Scopes trial made human origins a public contest. Opponents' labels are reported, never adopted, and neither side is summarised by the other. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Fundamentalist-Modernist Anthropology Debates (1920s-1930s) - Fall, Soul, and Origins Contested",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-fundamentalist-modernist-anthropology-1920s-1930s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "humanity-rom-2-14-16",
+      "humanity-gen-2-18-25",
+      "humanity-1-cor-15-45-49"
+    ],
+    "citation": "Gaudium et Spes cited by section locus only; paraphrase candidate, translation copyright flagged, no conciliar wording displayed.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1965,
+      "latest": null,
+      "note": "Packet date label: 1965 (packet certainty certain, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-gaudium-et-spes-1965",
+    "notes": "Scope 6.2 node 13. Paraphrase only; translation copyright flagged, displayMode fallback travels. Shared-node candidate vs Imago Dei (modern dignity). Verification-pending. Passage links asserted at freeze: 1 asserted (explicit only), 3 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: PARAPHRASE: own-words paraphrase in text, labelled, never in quotation marks; Quote upgrade only with version-exact PD excerpt pinned and proofread; Paired accounts from own sources; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): humanity-rom-2-14-16, humanity-gen-2-18-25, humanity-1-cor-15-45-49.",
+    "passageIds": [
+      "humanity-gen-1-26-28"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Gaudium et Spes, para. 12",
+        "note": "Explicit citation at Gaudium et Spes, para. 12: male and female created element cited in the constitution's creation account; reference lies inside the frozen range and the link is asserted. Scripture wording not reproduced. [packet reference: Genesis 1:26-28; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "humanity-gen-1-26-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: conscience bearing witness element in conscience account; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Romans 2:14-16; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-rom-2-14-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: helper and one flesh element in marriage and family account; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 2:18-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gen-2-18-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: first Adam and last Adam element in new-Adam account; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: 1 Corinthians 15:45-49; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-1-cor-15-45-49"
+      }
+    ],
+    "primaryText": {
+      "citation": "Gaudium et Spes cited by section locus only; paraphrase candidate, translation copyright flagged, no conciliar wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Gaudium et Spes cited by section locus only; paraphrase candidate, translation copyright flagged, no conciliar wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: no excerpt pinned or proofread version-exact for display in this batch (PD quote candidates downgraded to paraphrase); paraphrase avoids unattributed online English and any licensed Bible wording.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase only, in own words: Gaudium et Spes, paraphrased in own words, teaches that human beings are created in God's image and called to communion, that sin wounds but does not erase their dignity, conscience, and freedom, and that Christ, the new Adam, reveals humanity to itself.",
+      "text": "[Paraphrase in own words, not a quotation] Gaudium et Spes, paraphrased in own words, teaches that human beings are created in God's image and called to communion, that sin wounds but does not erase their dignity, conscience, and freedom, and that Christ, the new Adam, reveals humanity to itself."
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Gaudium et Spes, the Second Vatican Council's pastoral constitution, teaches in its own communion's terms that the human person is created in God's image, wounded by sin, endowed with conscience, freedom, and dignity, ordered to community and marriage and family, and fulfilled only in Christ the new Adam, addressing atheism, culture, and social life from that account. Protestant, Orthodox, and other respondents received, welcomed, or contested its dignity and community formulations in their own literature; dignity and personhood as systems are dated formulations, paired, with no referee, and Vatican II is a council of the Roman Catholic communion, not an ecumenical definition of humanity. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Vatican II: Gaudium et Spes (1965) - Human Person, Dignity, and Community",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-gaudium-et-spes-1965-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "1-thess-5-23",
+      "gen-1-27-28",
+      "humanity-gal-3-26-29",
+      "ps-139-13-18"
+    ],
+    "citation": "Modern theological, philosophical, clinical, scientific, and own-voice literature cited by locus only; summary-only, never adjudicated.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1970,
+      "latest": 2026,
+      "note": "Packet date label: 1970s- (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-contested-classifications-1970s-present",
+    "notes": "Scope 6.2 node 14. Summary-only. Split ruling flagged: constitution debates vs identity/personhood debates as separate nodes only if ruled; held as one. Latest 2026 is as-of-writing reception. Shared-node candidate vs Ecclesiology (office element). Verification-pending. Passage links asserted at freeze: 0 asserted (explicit only), 4 candidate-do-not-display (scope only, never citation); only frozen-80 ids retained. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Paired accounts from own literature; no referee; never adjudicated Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 1-thess-5-23, gen-1-27-28, humanity-gal-3-26-29, ps-139-13-18.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: spirit soul and body list element in constitution debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: 1 Thessalonians 5:23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-thess-5-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: male and female created element in sex and office debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Genesis 1:27-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gen-1-27-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neither male nor female element in identity and office debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Galatians 3:26-29; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "humanity-gal-3-26-29"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: formed inwardly element in personhood and bioethics debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display after freeze. [packet reference: Psalm 139:13-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-139-13-18"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern theological, philosophical, clinical, scientific, and own-voice literature cited by locus only; summary-only, never adjudicated.",
+      "displayMode": "summary-only",
+      "edition": "Modern theological, philosophical, clinical, scientific, and own-voice literature cited by locus only; summary-only, never adjudicated.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: modern theological, philosophical, clinical, scientific, and own-voice literature is in copyright and diffuse; summary-only per scope, never adjudicated. No single pinned primary text exists for this node.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Modern Contested Classifications (1970s- ) - Constitution, Identity, Disability, and Personhood stated in the milestone summary from own sources where extant, with no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) From the 1970s onward, contested classifications of the human creature have multiplied, each described from its own literature and never adjudicated: constitution debates among dichotomy, trichotomy, monism, physicalism, and emergentism; sex, gender, marriage, and office debates under complementarian and egalitarian party labels; disability, mental-health, and personhood accounts, including the own-voice literature of the people described; bioethics at life's beginning and end; psychology and neuroscience accounts of mind and will; and artificial-intelligence and transhumanist personhood frameworks. Every system term here is a dated formulation, none is projected back onto the texts, and no living person or group is classified by this node. Structural honesty: no ecumenical council ever defined a complete doctrine of humanity; the creeds confess Christ truly human and the resurrection of the body without canonising a constitution system, and this node records background, controversy, or a confessional, philosophical, or modern formulation, not a conciliar definition of humanity.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications (1970s- ) - Constitution, Identity, Disability, and Personhood",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-contested-classifications-1970s-present-001"
+    ]
+  }
+]

@@ -1,0 +1,367 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The heading attributes the collection to Solomon and its copying to the men of Hezekiah: \"These are also proverbs of Solomon, which the men of Hezekiah king of Judah copied out\" (25:1). Readings reported in excerpts divide: face-value Solomonic sayings transcribed or collected under Hezekiah, implying an earlier Solomonic collection already existed; Solomonic attribution as collection authority with sayings of varied date gathered and arranged by Hezekiah's scribes, the copying word allowing collect or arrange as well as transcribe; and later editorial framing of the heading itself. Authorship of individual sayings, the date of each saying, and the extent of Hezekiah-era editing are not settled.",
+      "evidence": "Stored KJV text, Proverbs 25:1, read in full; the heading is stored verse text and citable as such. The readings rest on search-result excerpts only. The heading does not by itself prove Solomonic authorship of every saying or a single editing event, and traditional and critical positions are both stated without settling.",
+      "id": "clm-proverbs-05-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Divine concealment and royal searching, the unsearchable king's heart, and throne establishment by removing dross and the wicked: \"It is the glory of God to conceal a thing: but the honour of kings is to search out a matter\" (25:2); \"The heaven for height, and the earth for depth, and the heart of kings is unsearchable\" (25:3); \"Take away the wicked from before the king, and his throne shall be established in righteousness\" (25:5).",
+      "evidence": "Stored KJV text, Proverbs 25:2–5, read in full. The king sayings are ideals and principles; no king after the heading is named. Concealment and searching are not turned into a general secrecy doctrine.",
+      "id": "clm-proverbs-05-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Self-advancement before the king risks demotion; waiting to be called up is better: \"Put not forth thyself in the presence of the king, and stand not in the place of great men\" (25:6); \"For better it is that it be said unto thee, Come up hither; than that thou shouldest be put lower in the presence of the prince whom thine eyes have seen\" (25:7).",
+      "evidence": "Stored KJV text, Proverbs 25:6–7, read in full. Court etiquette carrying a humility principle; any later banquet application is the later text's own use.",
+      "id": "clm-proverbs-05-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hasty strife, public secret-disclosure, and over-visiting a neighbour all recoil on the actor: \"Go not forth hastily to strive, lest thou know not what to do in the end thereof, when thy neighbour hath put thee to shame\" (25:8); \"Debate thy cause with thy neighbour himself; and discover not a secret to another\" (25:9); \"Withdraw thy foot from thy neighbour's house; lest he be weary of thee, and so hate thee\" (25:17).",
+      "evidence": "Stored KJV text, Proverbs 25:8–10 and 25:17, read in full. Neighbour is a keyword of the collection. Private debate is counsel for the case in view, not a bar on all public justice, as the impartial-judgment and plead-for-the-poor sayings elsewhere in the book show.",
+      "id": "clm-proverbs-05-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Apt speech, reproof received, faithful messaging, empty boasting, and patient softness: \"A word fitly spoken is like apples of gold in pictures of silver\" (25:11); \"so is a wise reprover upon an obedient ear\" (25:12); \"Whoso boasteth himself of a false gift is like clouds and wind without rain\" (25:14); \"By long forbearing is a prince persuaded, and a soft tongue breaketh the bone\" (25:15).",
+      "evidence": "Stored KJV text, Proverbs 25:11–15, read in full. A simile cluster commending timing and receptivity, not flattery, as the lying-tongue and flattering-mouth sayings of the same collection show by contrast.",
+      "id": "clm-proverbs-05-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Sufficiency governs honey, glory-seeking, and self-rule: \"Hast thou found honey? eat so much as is sufficient for thee, lest thou be filled therewith, and vomit it\" (25:16); \"It is not good to eat much honey: so for men to search their own glory is not glory\" (25:27); \"He that hath no rule over his own spirit is like a city that is broken down, and without walls\" (25:28).",
+      "evidence": "Stored KJV text, Proverbs 25:16 and 25:27–28, read in full. Honey sayings across the neighbouring units differ in direction by context, commendation in one place and moderation here; both are reported and neither is flattened into the other.",
+      "id": "clm-proverbs-05-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "False witness wounds like weapons, unfaithful confidence fails under pressure, and ill-timed mirth harms the heavy heart: \"A man that beareth false witness against his neighbour is a maul, and a sword, and a sharp arrow\" (25:18); \"Confidence in an unfaithful man in time of trouble is like a broken tooth, and a foot out of joint\" (25:19); \"so is he that singeth songs to an heavy heart\" (25:20).",
+      "evidence": "Stored KJV text, Proverbs 25:18–20, read in full. A speech-harm cluster continuing the honest-witness saying of the preceding unit and anticipating the talebearer sayings that follow in this collection.",
+      "id": "clm-proverbs-05-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The hungry and thirsty enemy is to be fed and given drink, with coals of fire and the LORD's reward: \"If thine enemy be hungry, give him bread to eat; and if he be thirsty, give him water to drink\" (25:21); \"For thou shalt heap coals of fire upon his head, and the LORD shall reward thee\" (25:22).",
+      "evidence": "Stored KJV text, Proverbs 25:21–22, read in full. The act, the image, and the reward stand as quoted. The precise sense of the coals — shame, burning conscience, judgment, or kindness melting enmity — is debated in interpretation [D] and is not explained by the saying or settled by its later quotation, so no sense is claimed here and the image carries no claim by itself.",
+      "id": "clm-proverbs-05-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D in part] Wind, tongue, brawling woman, good news, and the falling righteous: \"The north wind driveth away rain: so doth an angry countenance a backbiting tongue\" (25:23); \"It is better to dwell in the corner of the housetop, than with a brawling woman and in a wide house\" (25:24); \"As cold waters to a thirsty soul, so is good news from a far country\" (25:25); \"A righteous man falling down before the wicked is as a troubled fountain, and a corrupt spring\" (25:26).",
+      "evidence": "Stored KJV text, Proverbs 25:23–26, read in full; the wording is certain. Verse 23 is a substantiated crux: excerpts note that rain is expected from another quarter and that editorial choices differ on whether the wind drives rain away or brings it forth and on which term produces the angry countenance, reported in paraphrase only. The stored text is quoted as written and the crux is flagged; no weather or speech claim rests on one resolution. Verse 24 is a near-duplicate of 21:9, with direction not settled.",
+      "id": "clm-proverbs-05-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Honour misfits the fool, the causeless curse does not land, the fool needs the rod, and answering a fool is governed by two opposite motive clauses: \"As snow in summer, and as rain in harvest, so honour is not seemly for a fool\" (26:1); \"so the curse causeless shall not come\" (26:2); \"Answer not a fool according to his folly, lest thou also be like unto him\" (26:4); \"Answer a fool according to his folly, lest he be wise in his own conceit\" (26:5). Excerpts read the pair as situational or manner wisdom rather than editorial contradiction.",
+      "evidence": "Stored KJV text, Proverbs 26:1–5, read in full. The situational reading rests on excerpt-level analysis and is interpretation, not stored text [D]; the tension between the two verses is carried, and neither verse is deleted or absolutised. The assessment is probable because the pair's governing reading, not its wording, is what is claimed.",
+      "id": "clm-proverbs-05-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Using, honouring, or quoting a fool injures the user: \"He that sendeth a message by the hand of a fool cutteth off the feet, and drinketh damage\" (26:6); \"The legs of the lame are not equal: so is a parable in the mouth of fools\" (26:7); \"As he that bindeth a stone in a sling, so is he that giveth honour to a fool\" (26:8); \"As a thorn goeth up into the hand of a drunkard, so is a parable in the mouth of fools\" (26:9).",
+      "evidence": "Stored KJV text, Proverbs 26:6–9, read in full. The parable in fools' mouths is repeated with two images; a proverb's misuse is itself a theme of the collection.",
+      "id": "clm-proverbs-05-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] As stored, the verse reads: \"The great God that formed all things both rewardeth the fool, and rewardeth transgressors\" (26:10). Excerpted translator notes call the verse difficult and often considered textually defective, and report other editorial choices in paraphrase: an indiscriminate archer wounding all, compared with hiring a fool or passersby, with alternative senses reported for the key words of both lines.",
+      "evidence": "Stored KJV text, Proverbs 26:10, read in full; the stored wording is certain. The difficulty assessment and the alternative senses rest on search-result excerpts only, paraphrased and never quoted from any other rendering; no Hebrew text was consulted directly. The archer-and-hiring sense is named as an editorial choice, and no claim rests on either reading alone.",
+      "id": "clm-proverbs-05-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The fool repeats folly, self-conceit is worse, and the sluggard rationalises inaction: \"As a dog returneth to his vomit, so a fool returneth to his folly\" (26:11); \"Seest thou a man wise in his own conceit? there is more hope of a fool than of him\" (26:12); \"The slothful man saith, There is a lion in the way; a lion is in the streets\" (26:13); \"The sluggard is wiser in his own conceit than seven men that can render a reason\" (26:16).",
+      "evidence": "Stored KJV text, Proverbs 26:11–16, read in full. The conceit saying has a near-parallel in the haste saying at 29:20, and the lion excuse parallels 22:13 with different wording; direction is not settled for either pair.",
+      "id": "clm-proverbs-05-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Meddling, deceptive sport, talebearing, dissembling hatred, and recoil: \"He that passeth by, and meddleth with strife belonging not to him, is like one that taketh a dog by the ears\" (26:17); \"Where no wood is, there the fire goeth out: so where there is no talebearer, the strife ceaseth\" (26:20); \"Burning lips and a wicked heart are like a potsherd covered with silver dross\" (26:23); \"Whoso diggeth a pit shall fall therein: and he that rolleth a stone, it will return upon him\" (26:27); \"A lying tongue hateth those that are afflicted by it; and a flattering mouth worketh ruin\" (26:28).",
+      "evidence": "Stored KJV text, Proverbs 26:17–28, read in full. Verse 22 is an exact duplicate of 18:8, as parsed from the stored text, with direction not settled. The seven abominations in the hater's heart (26:25) echo numerical patterning without listing them; no list is supplied.",
+      "id": "clm-proverbs-05-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Tomorrow, praise, wrath and envy, rebuke and friendship, appetite, wandering, counsel, and the near neighbour: \"Boast not thyself of to morrow; for thou knowest not what a day may bring forth\" (27:1); \"Let another man praise thee, and not thine own mouth; a stranger, and not thine own lips\" (27:2); \"Open rebuke is better than secret love\" (27:5); \"Faithful are the wounds of a friend; but the kisses of an enemy are deceitful\" (27:6); \"better is a neighbour that is near than a brother far off\" (27:10).",
+      "evidence": "Stored KJV text, Proverbs 27:1–10, read in full. The friendship sayings assume rebuke can be faithful; they do not commend wounding as such.",
+      "id": "clm-proverbs-05-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wise son, prudent foresight, surety, ill-timed blessing, contentious woman, and mutual sharpening: \"A prudent man foreseeth the evil, and hideth himself; but the simple pass on, and are punished\" (27:12); \"Take his garment that is surety for a stranger, and take a pledge of him for a strange woman\" (27:13); \"A continual dropping in a very rainy day and a contentious woman are alike\" (27:15); \"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend\" (27:17).",
+      "evidence": "Stored KJV text, Proverbs 27:11–17, read in full. Verses 12 and 13 are near-duplicates of 22:3 and 20:16, differing in punctuation only as parsed; direction is not settled. The ointment half-verse of 27:16 has reported alternative senses and carries no claim by itself.",
+      "id": "clm-proverbs-05-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Service rewarded, heart mirroring heart, insatiable eyes, praise as furnace, and incorrigible folly: \"Whoso keepeth the fig tree shall eat the fruit thereof: so he that waiteth on his master shall be honoured\" (27:18); \"Hell and destruction are never full; so the eyes of man are never satisfied\" (27:20); \"As the fining pot for silver, and the furnace for gold; so is a man to his praise\" (27:21); \"Though thou shouldest bray a fool in a mortar among wheat with a pestle, yet will not his foolishness depart from him\" (27:22).",
+      "evidence": "Stored KJV text, Proverbs 27:18–22, read in full. Verse 21 parallels 17:3, where the LORD tries hearts; here praise tests the man, and the tester difference is kept visible. Hell and destruction language is the saying's image for insatiability, not a mapped afterlife.",
+      "id": "clm-proverbs-05-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Diligent knowledge of flocks and herds is urged because riches and crown do not endure, with seasonal provision for household and maidens: \"Be thou diligent to know the state of thy flocks, and look well to thy herds\" (27:23); \"For riches are not for ever: and doth the crown endure to every generation\" (27:24); \"And thou shalt have goats' milk enough for thy food, for the food of thy household, and for the maintenance for thy maidens\" (27:27).",
+      "evidence": "Stored KJV text, Proverbs 27:23–27, read in full. A rare sustained husbandry unit in this collection; its household and maidens language links forward to the closing poem of the book without proving dependence.",
+      "id": "clm-proverbs-05-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Righteous boldness, law-keeping, poor and rich, usury, and prayer: \"The wicked flee when no man pursueth: but the righteous are bold as a lion\" (28:1); \"They that forsake the law praise the wicked: but such as keep the law contend with them\" (28:4); \"Better is the poor that walketh in his uprightness, than he that is perverse in his ways, though he be rich\" (28:6); \"He that turneth away his ear from hearing the law, even his prayer shall be abomination\" (28:9).",
+      "evidence": "Stored KJV text, Proverbs 28:1–9, read in full. Law in this chapter is not further defined there; no code is specified beyond the text. Verse 6 parallels 19:1 with wording variations; direction is not settled.",
+      "id": "clm-proverbs-05-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Recoil, conceit searched, confession and mercy, fearing always, and oppressive rule: \"Whoso causeth the righteous to go astray in an evil way, he shall fall himself into his own pit\" (28:10); \"He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy\" (28:13); \"As a roaring lion, and a ranging bear; so is a wicked ruler over the poor people\" (28:15); \"The prince that wanteth understanding is also a great oppressor\" (28:16).",
+      "evidence": "Stored KJV text, Proverbs 28:10–17, read in full. Confession here is confess-and-forsake; neither half may be dropped. The ruler sayings judge rule by treatment of the poor and name no ruler.",
+      "id": "clm-proverbs-05-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Upright walking, tilling, faithfulness, respect of persons, and hasty riches: \"Whoso walketh uprightly shall be saved: but he that is perverse in his ways shall fall at once\" (28:18); \"He that tilleth his land shall have plenty of bread: but he that followeth after vain persons shall have poverty enough\" (28:19); \"To have respect of persons is not good: for for a piece of bread that man will transgress\" (28:21); \"He that hasteth to be rich hath an evil eye, and considereth not that poverty shall come upon him\" (28:22).",
+      "evidence": "Stored KJV text, Proverbs 28:18–22, read in full. Saved and fall language is the saying's own, in a context of conduct and consequence, not a full doctrine of salvation. Evil eye here is a grasping or stingy outlook, as in the stingy-host saying of the preceding unit.",
+      "id": "clm-proverbs-05-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Rebuke over flattery, robbing parents, pride and strife, self-trust, and giving to the poor: \"He that rebuketh a man afterwards shall find more favour than he that flattereth with the tongue\" (28:23); \"Whoso robbeth his father or his mother, and saith, It is no transgression; the same is the companion of a destroyer\" (28:24); \"He that trusteth in his own heart is a fool: but whoso walketh wisely, he shall be delivered\" (28:26); \"He that giveth unto the poor shall not lack: but he that hideth his eyes shall have many a curse\" (28:27).",
+      "evidence": "Stored KJV text, Proverbs 28:23–27, read in full. The giving saying is a proverbial assertion, reported as written with the genre limit: general wisdom, not an audited guarantee.",
+      "id": "clm-proverbs-05-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reproof hardened against, righteous and wicked rule, king by judgment, the poor's cause, scorners, fool contention, and bloodthirsty hatred: \"He, that being often reproved hardeneth his neck, shall suddenly be destroyed, and that without remedy\" (29:1); \"When the righteous are in authority, the people rejoice: but when the wicked beareth rule, the people mourn\" (29:2); \"The king by judgment establisheth the land: but he that receiveth gifts overthroweth it\" (29:4); \"The righteous considereth the cause of the poor: but the wicked regardeth not to know it\" (29:7).",
+      "evidence": "Stored KJV text, Proverbs 29:1–10, read in full. Gifts in 29:4 are corrupting receipts in context; the verse does not define every gift as bribery. No ruler in the passage is named.",
+      "id": "clm-proverbs-05-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "The fool's mind uttered, the lying ruler, poor and deceitful before the LORD, the king judging the poor, rod and reproof, multiplied wicked, and the corrected son: \"A fool uttereth all his mind: but a wise man keepeth it in till afterwards\" (29:11); \"If a ruler hearken to lies, all his servants are wicked\" (29:12); \"The poor and the deceitful man meet together: the LORD lighteneth both their eyes\" (29:13); \"The king that faithfully judgeth the poor, his throne shall be established for ever\" (29:14); \"The rod and reproof give wisdom: but a child left to himself bringeth his mother to shame\" (29:15).",
+      "evidence": "Stored KJV text, Proverbs 29:11–17, read in full. The throne established for ever is conditioned in the saying on faithfully judging the poor and is not detached as an unconditional dynastic promise. The rod saying is quoted as written, neither edited out nor presented as modern policy.",
+      "id": "clm-proverbs-05-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "Vision and law, servant correction, hasty words, anger, pride and humility, thief partnership, fear of man, the ruler's favour, and mutual abomination: \"Where there is no vision, the people perish: but he that keepeth the law, happy is he\" (29:18); \"A servant will not be corrected by words: for though he understand he will not answer\" (29:19); \"A man's pride shall bring him low: but honour shall uphold the humble in spirit\" (29:23); \"The fear of man bringeth a snare: but whoso putteth his trust in the LORD shall be safe\" (29:25); \"Many seek the ruler's favour; but every man's judgment cometh from the LORD\" (29:26).",
+      "evidence": "Stored KJV text, Proverbs 29:18–27, read in full. Vision in 29:18 and the delicately raised servant becoming a son in 29:21 are sense-cruxes [D]: the stored wording is reported, vision is not modernised into organisational planning or a private dream, and the servant saying's tone is left as the text leaves it. The servant sayings describe the household order the text assumes.",
+      "id": "clm-proverbs-05-025"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "After the heading, no person, place, or datable event is named in the 137 sayings, and wine vocabulary is absent from this collection as a whole, in contrast to the neighbouring units.",
+      "evidence": "Stored KJV text, Proverbs 25:2–29:27, read in full and parsed; the absences are established by that full read. No saying may be attached to Hezekiah's reign events, to Solomon's court incidents, or to named fools or rulers without evidence outside the text, marked as such.",
+      "id": "clm-proverbs-05-026"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 11,
+      "id": "conn-proverbs-05-001",
+      "note": "Targets Luke 14:10–11 (\"go and sit down in the lowest room; that when he that bade thee cometh, he may say unto thee, Friend, go up higher\"; \"For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted\"). The court humility of 25:6–7, waiting to be called up rather than put lower, is taken up in a banquet setting. Limits: the later application is its own; the saying speaks of the king's and prince's presence, and the wording is not a direct quotation.",
+      "startChapter": 14,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "established",
+      "endChapter": 12,
+      "endVerse": 20,
+      "id": "conn-proverbs-05-002",
+      "note": "Targets Romans 12:20 (\"Therefore if thine enemy hunger, feed him; if he thirst, give him drink: for in so doing thou shalt heap coals of fire on his head\"). The enemy-feeding saying of 25:21–22 is quoted directly in the later letter, without the reward clause. Limits: the coals image remains unexplained in both places, and its sense is not settled from the quotation.",
+      "startChapter": 12,
+      "startVerse": 20,
+      "type": "direct-account"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 21,
+      "endVerse": 9,
+      "id": "conn-proverbs-05-003",
+      "note": "Targets Proverbs 21:9 (\"It is better to dwell in a corner of the housetop, than with a brawling woman in a wide house\"). The housetop saying of 25:24 recurs inside Proverbs with small wording differences. Limits: direction between the two places is not settled, and the saying is a better-than comparison of its stated alternatives, not a housing instruction.",
+      "startChapter": 21,
+      "startVerse": 9,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Peter",
+      "bookId": "2-peter",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 22,
+      "id": "conn-proverbs-05-004",
+      "note": "Targets 2 Peter 2:22 (\"The dog is turned to his own vomit again; and the sow that was washed to her wallowing in the mire\"). The dog saying of 26:11 is applied in the later letter as a true proverb, joined with a second animal image. Limits: the application to its addressees is the later writer's claim, and the wording adapts rather than quotes exactly.",
+      "startChapter": 2,
+      "startVerse": 22,
+      "type": "direct-account"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "established",
+      "endChapter": 18,
+      "endVerse": 8,
+      "id": "conn-proverbs-05-005",
+      "note": "Targets Proverbs 18:8 (\"The words of a talebearer are as wounds, and they go down into the innermost parts of the belly\"). The talebearer saying of 26:22 repeats the sentence-collection saying exactly, as parsed from the stored text. Limits: direction between the two places is not settled, and the saying is not presented as unique to either collection.",
+      "startChapter": 18,
+      "startVerse": 8,
+      "type": "direct-account"
+    },
+    {
+      "book": "Ecclesiastes",
+      "bookId": "ecclesiastes",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 8,
+      "id": "conn-proverbs-05-006",
+      "note": "Targets Ecclesiastes 10:8 (\"He that diggeth a pit shall fall into it; and whoso breaketh an hedge, a serpent shall bite him\"). The pit-recoil image of 26:27 is shared between the wisdom books. Limits: the pairing differs, hedge and serpent in one place and the returning stone in the other, and no quotation is claimed.",
+      "startChapter": 10,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 14,
+      "id": "conn-proverbs-05-007",
+      "note": "Targets James 4:13–14 (\"To day or to morrow we will go into such a city, and continue there a year, and buy and sell, and get gain\"; \"Whereas ye know not what shall be on the morrow\"). The tomorrow saying of 27:1 is echoed against presumptuous planning in the later letter. Limits: the later writing adds vapour imagery of its own; the saying states the tomorrow principle, and the echo is reception.",
+      "startChapter": 4,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 3,
+      "id": "conn-proverbs-05-008",
+      "note": "Targets Proverbs 22:3 (\"A prudent man foreseeth the evil, and hideth himself: but the simple pass on, and are punished\"). The prudent-man saying of 27:12 recurs across the sentence collection and this collection, differing in punctuation only as parsed. Limits: direction between the two places is not settled, and repetition proves neither date nor authorship.",
+      "startChapter": 22,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 16,
+      "id": "conn-proverbs-05-009",
+      "note": "Targets Proverbs 20:16 (\"Take his garment that is surety for a stranger: and take a pledge of him for a strange woman\"). The surety-garment saying of 27:13 recurs inside Proverbs, differing in punctuation only as parsed. Limits: the garment-pledge practice is assumed, not explained, in both places, and direction is not settled.",
+      "startChapter": 20,
+      "startVerse": 16,
+      "type": "direct-account"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 17,
+      "endVerse": 3,
+      "id": "conn-proverbs-05-010",
+      "note": "Targets Proverbs 17:3 (\"The fining pot is for silver, and the furnace for gold: but the LORD trieth the hearts\"). The refining image of 27:21 recurs inside Proverbs with a different tester: praise in this collection, the LORD in the sentence collection. Limits: the difference is the point, and the second lines are not harmonised.",
+      "startChapter": 17,
+      "startVerse": 3,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 32,
+      "endVerse": 5,
+      "id": "conn-proverbs-05-011",
+      "note": "Targets Psalms 32:5 (\"I acknowledged my sin unto thee, and mine iniquity have I not hid\"; \"I said, I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin\"). The confess-and-forsake saying of 28:13 and the psalm's confession share the movement from uncovered sin to forgiveness. Limits: the psalm is first-person testimony and the saying is a general assertion; neither is quoted by the other.",
+      "startChapter": 32,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 17,
+      "id": "conn-proverbs-05-012",
+      "note": "Targets Proverbs 19:17 (\"He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again\"). The poor-giving saying of 28:27 recurs inside Proverbs with a different motive image: lack and curse here, lending to the LORD and repayment there. Limits: neither saying is an audited guarantee, and direction between the collections is not settled.",
+      "startChapter": 19,
+      "startVerse": 17,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 72,
+      "endVerse": 4,
+      "id": "conn-proverbs-05-013",
+      "note": "Targets Psalms 72:4 (\"He shall judge the poor of the people, he shall save the children of the needy, and shall break in pieces the oppressor\"). The king who faithfully judges the poor (29:14) and the psalm's royal ideal are judged by the same standard of poor and needy justice. Limits: the psalm's king is not identified with any king in this collection, where none is named after the heading.",
+      "startChapter": 72,
+      "startVerse": 4,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Proverbs 25–29",
+    "note": "The heading attributes the sayings to Solomon and their copying to the men of Hezekiah, but authorship, editing, and dating are debated and no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "proverbs",
+  "fullRange": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 29,
+    "endVerse": 27,
+    "startChapter": 25,
+    "startVerse": 1
+  },
+  "id": "category-proverbs-the-hezekiah-collection",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 27,
+    "endVerse": 27,
+    "startChapter": 25,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-17",
+    "notes": "Category PV05 (narrativeOrder 195) built from dossier 05_the_hezekiah_collection.md. 26 claims (21 established / 1 probable / 3 debated / 1 unknown), 13 connection objects from 13 §11 rows, coverage Proverbs 25:1–29:27 (138 verses). Sources[] 8, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Proverbs entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. §12 has no Needs-checking rows. Established-with-caveat claims (coals of fire; vision/servant-son) and the '[D in part]' claim preserved exactly as graded, debated points never upgraded. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-proverbs-masoretic-text",
+    "source-usccb-proverbs-25-notes",
+    "source-mainline-christian-proverbs-guide",
+    "source-wikipedia-book-of-proverbs",
+    "source-net-bible-notes-proverbs",
+    "source-reformed-homiletics-proverbs-26-1-12",
+    "source-evidence-unseen-proverbs",
+    "source-bible-study-tools-proverbs-summary"
+  ],
+  "status": "published",
+  "title": "The Hezekiah Collection",
+  "topics": []
+}

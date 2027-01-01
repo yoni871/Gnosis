@@ -1,0 +1,882 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "2-pet-2-4",
+      "jude-6"
+    ],
+    "citation": "1 Enoch (Book of the Watchers and related booklets) and Tobit as timeline/background material only; R. H. Charles, The Book of Enoch (1917, public domain) is a candidate edition, not pinned or proofread for display, so no English is quoted. Jubilees and Testaments background likewise summarized, not displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 100,
+      "note": "Composite span: Book of the Watchers material conventionally 3rd-2nd century BC, other Enochic booklets later, reception into the 1st century AD and beyond; sortYear -200 is the span opening, not a single dated event. Booklet-by-booklet dating disputed and to verify."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-angelology-1-enoch-reception-c200bc-ad100",
+    "notes": "BACKGROUND NODE, not a council and not a passage source (scope sections 2, 6.2). Named-archangel lists and watcher schemes are D, dated, never projected back onto Genesis 6 or Daniel. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Jude 14-15 explicit (Enoch tradition invoked in the passage itself, reference only); Genesis 6:1-4 scope; Jude 6 scope; 2 Peter 2:4 scope. No shared-node candidate identified in Eschatology/Ecclesiology/Pneumatology timelines; coordinator to confirm. AuthorIds []: composite/pseudepigraphal, no author stub asserted. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['2-pet-2-4', 'jude-6']; unresolved evidence-only references ['Jude 14-15', 'Genesis 6:1-4']. Scope/candidate links are never upgraded to citation. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Background/pseudepigraphal material: never a passage record, never layer A; Composite dating and Ethiopic transmission flagged Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): 2-pet-2-4, jude-6.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels who sinned and are kept in chains, read against watcher tradition",
+        "note": "Scope element only; Enochic background attributed, never layer A [packet reference: Jude 6; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "jude-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels who sinned, chains of darkness element",
+        "note": "Scope element only, paired with Jude 6 [packet reference: 2 Peter 2:4; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "2-pet-2-4"
+      }
+    ],
+    "primaryText": {
+      "citation": "1 Enoch and Tobit, background only; Charles 1917 (public domain) named as candidate edition, not pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "1 Enoch and Tobit, background only; Charles 1917 (public domain) named as candidate edition, not pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase retained because no excerpt was pinned and proofread against a named edition, and because these writings are background, never passage records. Any future quote must name booklet, chapter, and edition.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Enochic booklets tell of Watchers who descend, corrupt, and are bound awaiting judgment, and name archangels with assigned charges; Tobit presents Raphael as guide and healer. Composite dating and translation history (Ethiopic transmission for complete 1 Enoch) make a pinned excerpt a verification task, so paraphrase is retained.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D/background) In Second Temple Jewish writings angels acquire elaborated names, ranks, and histories that the 66-book canon does not itself systematize: the Watchers who descend and are bound, named archangels beyond Michael and Gabriel such as Raphael and Uriel, and angelic mediation of judgment and healing. These writings are not passage-inventory sources here; they are the background against which Jude and 2 Peter use Enochic tradition and against which later archangel lists and fallen-angel schemes (D) developed. Traditions that receive Tobit or 1 Enoch as Scripture or authoritative tradition are described in their own terms; the record neither canonizes nor disparages these writings. Boundary: background element only, never layer-A doctrine and never a passage record.",
+    "timelineSet": "councils",
+    "title": "Second Temple Angelology and 1 Enoch Reception (c. 200 BC-AD 100) - Watchers and Named Archangels",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-angelology-1-enoch-reception-c200bc-ad100-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "col-1-16"
+    ],
+    "citation": "Colossians 2:18 with 1:16 and 2:15 (references only, no translation wording quoted); the opposing practice is known only from the letter's own polemic, so its content is stated as disputed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 50,
+      "latest": 70,
+      "note": "Letter conventionally dated to the 50s-60s AD; authorship and exact occasion disputed in scholarship and flagged, not settled here. SortYear 60 is a conventional ordering point."
+    },
+    "displayRole": "primary",
+    "id": "colossian-angel-worship-controversy-1st-century",
+    "notes": "HOSTILE-WITNESS CAUTION: opponents known only through the letter. Practice reconstruction disputed - flagged, never smoothed. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Colossians 2:18 explicit (the node is this text's controversy); Colossians 1:16 scope; Colossians 2:15 scope. No shared-node candidate identified. AuthorIds []: letter authorship disputed, no author asserted in this node. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['col-1-16']; unresolved evidence-only references ['Colossians 2:18', 'Colossians 2:15']. Scope/candidate links are never upgraded to citation. Packet certainty 'circa' (50s-60s AD) recorded as range 50-70. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Hostile-witness only: opponents' practice disputed, reconstruction flagged; No Bible wording quoted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): col-1-16. Packet sortYear 60 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Thrones/dominions/rulers/authorities created element",
+        "note": "Scope element; no hierarchy rank order stated in layer A [packet reference: Colossians 1:16; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "col-1-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Colossians 1:16; 2:15, 18 by reference only; no translation displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Colossians 1:16; 2:15, 18 by reference only; no translation displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; the primary text is a biblical passage cited by reference, and licensed-translation wording is never quoted. Paraphrase retained.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the letter warns its readers not to be disqualified by insistence on asceticism and the worship of angels with visionary claims, and insists the powers are created and disarmed in Christ. No opponent text survives.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The letter to the Colossians warns against a spirituality involving the worship of angels, visions, and ascetic rules, and answers by placing thrones, dominions, rulers, and authorities among created things subjected to Christ. What was actually being practised at Colossae is disputed: readings range from literal angel worship or invocation, through participation in angelic liturgy, to a local syncretistic philosophy in which angels mediated access to God. The record states the dispute and does not reconstruct the opponents beyond the letter's polemic. Dissent element: no Colossian opponent text survives, so the other side cannot be stated from its own confession and is flagged as hostile-witness only. Boundary: the angel-worship element is here; Christological supremacy claims are cross-referenced, not restated.",
+    "timelineSet": "councils",
+    "title": "Colossian Angel-Worship Controversy (1st Century) - Worship of Angels Disputed",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-colossian-angel-worship-controversy-1st-century-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "col-1-16"
+    ],
+    "citation": "Systems as reported by Irenaeus, Against Heresies I (Ante-Nicene Fathers, public domain), and fragmentary Nag Hammadi texts in modern translation (copyright); no English quoted, hostile/fragmentary transmission flagged.",
+    "date": {
+      "certainty": "range",
+      "earliest": 100,
+      "latest": 200,
+      "note": "Second-century span for the classic systems and their refutations; sortYear 150 is a conventional ordering point, not a founding date. Individual teachers' dates disputed."
+    },
+    "displayRole": "primary",
+    "id": "gnostic-aeons-emanations-2nd-century",
+    "notes": "HOSTILE/FRAGMENTARY TRANSMISSION flagged; summary-only per scope. Systems plural - never flattened into one. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Colossians 1:16 scope; Colossians 2:18 scope (mediation/worship element, thematic continuity claimed by later writers, not direct historical dependence asserted). No shared-node candidate identified. AuthorIds []: multiple teachers, no stubs asserted. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['col-1-16']; unresolved evidence-only references ['Colossians 2:18']. Scope/candidate links are never upgraded to citation. Primary-text flags: SUMMARY-ONLY: no text displayed; Hostile/fragmentary transmission; dissent stated fairly in milestone summary; Systems plural and differing - no single system asserted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): col-1-16. Packet sortYear 150 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Created thrones/dominions element as later writers' counter-claim",
+        "note": "Scope only; no aeon system is stated in the passage [packet reference: Colossians 1:16; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "col-1-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "Irenaeus, Against Heresies I (Ante-Nicene Fathers, public domain) transmitting opponents; Nag Hammadi texts in modern copyright translation, not displayed.",
+      "displayMode": "summary-only",
+      "edition": "Irenaeus, Against Heresies I (Ante-Nicene Fathers, public domain) transmitting opponents; Nag Hammadi texts in modern copyright translation, not displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: hostile transmission for the refutations and copyright for modern translations of the fragments; summary-only is the honest fallback, never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: graded aeons/emanations mediating creation and salvation in several differing second-century systems, answered by church writers with created, ministering angels and one Creator. Sources hostile or fragmentary; no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Several second-century teachers described graded emanations or aeons between the supreme God and the material world, with angelic or aeonic beings mediating creation and salvation, and in some systems a fall within the divine realm explaining evil. Church writers answered that angels are created ministers, not emanated mediators of salvation, and that the Creator and the Father of Jesus are one. The systems differ sharply from one another and survive largely through opponents and fragmentary codices, so no single Gnostic angelology is asserted. Dissent in its own terms where recoverable: these teachers presented aeonic mediation as explaining how a good God relates to a flawed world and how knowledge liberates. Boundary: emanation/mediation element only.",
+    "timelineSet": "councils",
+    "title": "Gnostic Aeons and Emanations (2nd Century) - Angelic Systems and Church Response",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-gnostic-aeons-emanations-2nd-century-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "pseudo-dionysius"
+    ],
+    "candidatePassageIds": [
+      "isa-6-2-4-7",
+      "isa-6-3",
+      "ezek-1-4-28",
+      "col-1-16",
+      "heb-1-14"
+    ],
+    "citation": "Pseudo-Dionysius, Celestial Hierarchy, in later public-domain translation candidates (e.g. Parker 1897) not pinned or proofread for display; reception via John of Scythopolis, Maximus the Confessor, and Eriugena summarized, not quoted.",
+    "date": {
+      "certainty": "range",
+      "earliest": 532,
+      "latest": 900,
+      "note": "Corpus conventionally c.500 under Dionysius the Areopagite's name (pseudonymity flag mandatory); cited from the 530s, scholia and transmission through the 9th century including Eriugena's Latin translation c.862. SortYear 600 is a conventional ordering point for the reception span, not a dated event."
+    },
+    "displayRole": "primary",
+    "id": "dionysian-hierarchy-reception-6th-9th-century",
+    "notes": "PSEUDONYMITY FLAG MANDATORY: corpus c.500, not apostolic-age Dionysius. Ninefold order is D wherever it appears. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Isaiah 6:1-4 scope; Ezekiel 1:4-28 scope; Colossians 1:16 scope; Ephesians 1:20-21 scope; Hebrews 1:14 scope - all scope, since the system assembles names no one passage ranks. No shared-node candidate identified in Eschatology/Ecclesiology/Pneumatology. Author stub pseudo-dionysius to create/verify, never duplicated. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['isa-6-2-4-7', 'isa-6-3', 'ezek-1-4-28', 'col-1-16', 'heb-1-14']; unresolved evidence-only references ['Ephesians 1:20-21']. Scope/candidate links are never upgraded to citation. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Pseudonymity flag: corpus c.500 under an apostolic name; Ninefold hierarchy is D, never projected back onto passages Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-6-2-4-7, isa-6-3, ezek-1-4-28, col-1-16, heb-1-14. Packet sortYear 600 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Seraphim element assembled into the system",
+        "note": "Scope only; Isaiah states no ninefold order [packet reference: Isaiah 6:1-4; linkStatus candidate; originalLinkStatus pending-freeze] Partial overlap: evidence reference extends beyond the frozen range(s); resolved to the frozen record(s) it overlaps, element-level only. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "isa-6-2-4-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Seraphim element assembled into the system",
+        "note": "Scope only; Isaiah states no ninefold order [packet reference: Isaiah 6:1-4; linkStatus candidate; originalLinkStatus pending-freeze] Partial overlap: evidence reference extends beyond the frozen range(s); resolved to the frozen record(s) it overlaps, element-level only. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "isa-6-3"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Living creatures/cherubim element",
+        "note": "Scope only [packet reference: Ezekiel 1:4-28; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "ezek-1-4-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Thrones/dominions/rulers/authorities names element",
+        "note": "Scope only; names inventoried, rank order is D [packet reference: Colossians 1:16; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "col-1-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Ministering spirits element",
+        "note": "Scope only [packet reference: Hebrews 1:14; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "heb-1-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Pseudo-Dionysius, Celestial Hierarchy; public-domain translation candidates exist but none pinned/proofread for display.",
+      "displayMode": "paraphrase",
+      "edition": "Pseudo-Dionysius, Celestial Hierarchy; public-domain translation candidates exist but none pinned/proofread for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase retained because no version-exact excerpt was pinned and proofread, and pseudonymity/reception flags must travel with any future quote.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the Celestial Hierarchy orders nine choirs in three triads, each receiving and transmitting illumination according to rank, and later scholia and translations carried that order through East and West. Pseudonymous attribution flagged.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Celestial Hierarchy arranged seraphim, cherubim, thrones, dominions, virtues, powers, principalities, archangels, and angels into three triads of ranked choirs mediating illumination downward. Received in the East with scholia defending its apostolic attribution and translated in the West by Eriugena, the ninefold order became the standard medieval angelology and was preached, systematized, and eventually questioned as a biblical scheme. The hierarchy is a later formulation (D): no single biblical passage states the ninefold rank order, and kinds/names texts are never recorded as stating it. Dissent element: traditions receiving the hierarchy as sacred tradition and readers treating it as speculative ordering are both stated; the pseudonymous attribution is flagged, not smoothed.",
+    "timelineSet": "councils",
+    "title": "Dionysian Hierarchy Reception (6th-9th Centuries) - The Ninefold Order Transmitted East and West",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-dionysian-hierarchy-reception-6th-9th-century-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "origen"
+    ],
+    "candidatePassageIds": [
+      "col-1-16"
+    ],
+    "citation": "Origen, On First Principles (ante-Nicene translation tradition, public domain candidates not pinned for display) and the 543/553 anathema lists as transmitted; no English quoted.",
+    "date": {
+      "certainty": "range",
+      "earliest": 543,
+      "latest": 553,
+      "note": "Justinian's edict and anathemas 543; Constantinople II 553. Attribution and conciliar status of the anti-Origenist anathemas disputed and flagged, not asserted as a straightforward 553 decree."
+    },
+    "displayRole": "primary",
+    "id": "origenist-controversy-condemnations-angels-543-553",
+    "notes": "SHARED-NODE CANDIDATE: Eschatology origenist-apokatastasis-condemnations-543-553 - one node, multiple displays default, coordinator dedupe required; angel element here, apokatastasis element there. Anathema attribution/conciliar status disputed. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Matthew 25:41 scope; Revelation 20:10 scope; Colossians 1:16 scope (created powers element). Author origen reused/verify. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['col-1-16']; unresolved evidence-only references ['Matthew 25:41', 'Revelation 20:10']. Scope/candidate links are never upgraded to citation. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Anathema attribution/conciliar status disputed - flagged; Shared-node candidate: Eschatology Origenist/apokatastasis node; Origen distinguished from later Origenism Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): col-1-16.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angelic orders as created element",
+        "note": "Scope only [packet reference: Colossians 1:16; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "col-1-16"
+      }
+    ],
+    "primaryText": {
+      "citation": "543 edict/553 anathema lists as transmitted; Origen, On First Principles in public-domain translation candidates, none pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "543 edict/553 anathema lists as transmitted; Origen, On First Principles in public-domain translation candidates, none pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase retained because anathema attribution and conciliar status are disputed and no excerpt was pinned and proofread.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the anathema lists condemn pre-existence of rational creatures, their fall into bodies, and restoration extending to demons, in propositions attributed to Origenist teaching. Origen's own exploratory statements are distinguished from the condemned propositions in the milestone summary.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Origen had taught that rational creatures, including angels, pre-existed their present state, fell in differing degrees, and might finally be restored. In 543 and again around Constantinople II in 553, propositions associated with that scheme - pre-existence of souls, a fall of rational beings into bodies, and universal restoration extending even to demons - were condemned. For angels the element is whether angelic fall is final and whether demons share in restoration. Origen's own position is more qualified and exploratory than the condemned propositions, and his works survive partly in translation and excerpt; the record distinguishes Origen from later Origenism. Dissent stated fairly: defenders read restoration as the triumph of divine goodness; opponents read the condemnations as guarding judgment's finality.",
+    "timelineSet": "councils",
+    "title": "Origenist Controversy and Condemnations (543/553) - Pre-existence and Restoration of Rational Creatures",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-origenist-controversy-condemnations-angels-543-553-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "innocent-iii"
+    ],
+    "candidatePassageIds": [
+      "neh-9-6",
+      "ps-148-2-5",
+      "col-1-16"
+    ],
+    "citation": "Lateran IV, constitution 1, trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook; excerpt verified against that transcription 2026-12-26.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1215,
+      "latest": null,
+      "note": "Fourth Lateran Council, constitution 1 (Firmiter), 1215."
+    },
+    "displayRole": "primary",
+    "id": "lateran-iv-1215-angels",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology lateran-iv-1215-ecclesiology and Eschatology lateran-iv-1215-eschatology (same constitution, different elements; also Trinity/Salvation Lateran nodes) - one node, multiple displays default, coordinator dedupe required. Displayed excerpt is the creation/fall sentences only; Trinity and judgment elements summarized, not displayed here. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Colossians 1:16 scope; Nehemiah 9:6 scope; Psalm 148:2-5 scope; Matthew 25:41 scope - formulation scope, no explicit citation claimed in the constitution. Author innocent-iii reused. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['neh-9-6', 'ps-148-2-5', 'col-1-16']; unresolved evidence-only references ['Matthew 25:41']. Scope/candidate links are never upgraded to citation. Primary-text flags: Excerpt only: creation/fall sentences of constitution 1, beginning mid-sentence at the Creator clause; Trinity, incarnation, and judgment elements summarized in milestone, not displayed; Version-exact to Schroeder 1937 as transmitted by Fordham, including its punctuation; proofread-against-scan flag for verification; Shared-node candidate: Ecclesiology/Eschatology Lateran IV nodes, different elements; Quote and Schroeder US non-renewal PD basis SUSTAINED (Fordham/TAN note, US-specific). Proofread flag travels: excerpt verified against Fordham transcription only; Schroeder scan exists (Wikimedia Commons djvu) but Lateran chapter not yet proofread against it. Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): neh-9-6, ps-148-2-5, col-1-16.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Constitution 1 creation element: angelic creatures made from nothing",
+        "note": "Scope: created-hosts element; no Colossians citation claimed [packet reference: Colossians 1:16; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "col-1-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Host of heaven created element",
+        "note": "Scope only [packet reference: Nehemiah 9:6; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "neh-9-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels/hosts commanded and created element",
+        "note": "Scope only [packet reference: Psalm 148:2-5; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "ps-148-2-5"
+      }
+    ],
+    "primaryText": {
+      "citation": "H. J. Schroeder, Disciplinary Decrees of the General Councils (B. Herder, 1937), Fourth Lateran Council section pp. 236-296, constitution 1; via Fordham Internet Medieval Sourcebook transcription",
+      "displayMode": "quote",
+      "edition": "H. J. Schroeder, Disciplinary Decrees of the General Councils (B. Herder, 1937), Fourth Lateran Council section pp. 236-296, constitution 1; via Fordham Internet Medieval Sourcebook transcription",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "Schroeder 1937 translation: Fordham Internet Medieval Sourcebook records that TAN Books, which bought B. Herder's list, confirmed US copyright was not renewed after the statutory 28 years and the text is public domain in the US. Excerpt verified verbatim against the Fordham transcription 2026-12-26; basis US-specific.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "who from the beginning of time and by His omnipotent power made from nothing creatures both spiritual and corporeal, angelic, namely, and mundane, and then human, as it were, common, composed of spirit and body. The devil and the other demons were indeed created by God good by nature but they became bad through themselves; man, however, sinned at the suggestion of the devil."
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Lateran IV's confession of faith defined that God created spiritual and corporeal creatures from nothing at the beginning of time - angelic and earthly, then human - and that the devil and other demons were created good by nature and became bad through themselves, while man sinned at the devil's suggestion. For angels this settled, in Western conciliar form, createdness against emanation schemes and a fall by the demons' own act against any evil-creator dualism. It defined no hierarchy rank order, no guardian system, and no named-archangel list beyond Scripture. Dissent element: dualist movements the council opposed are described from conciliar and inquisitorial sources with hostile-witness caution; Eastern reception of Lateran IV differs and is not assumed.",
+    "timelineSet": "councils",
+    "title": "Lateran IV (1215) - Firmiter on Angels Created Good and Demons Fallen",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-lateran-iv-1215-angels-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "etienne-tempier"
+    ],
+    "candidatePassageIds": [
+      "dan-10-13-20-21",
+      "luke-1-19",
+      "heb-1-7",
+      "heb-1-14"
+    ],
+    "citation": "Condemned propositions list (Chartularium Universitatis Parisiensis) in Latin; modern English translations not pinned for display, so no English quoted. Angelology articles summarized by topic, article numbering to verify.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1277,
+      "latest": null,
+      "note": "Bishop Etienne Tempier's condemnation of 219 propositions, 7 March 1277, Paris."
+    },
+    "displayRole": "primary",
+    "id": "paris-condemnations-1277-angelology",
+    "notes": "Article-level numbering and Aquinas-targeting disputed - flagged for verification, not asserted. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Hebrews 1:7, 14 scope; Luke 1:19 scope; Daniel 10:13, 21 scope (angelic presence/movement element) - all scope, scholastic questions are D. No shared-node candidate identified. Author stub etienne-tempier to create/verify. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['dan-10-13-20-21', 'luke-1-19', 'heb-1-7', 'heb-1-14']; unresolved evidence-only references []. Scope/candidate links are never upgraded to citation. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Article numbering and Aquinas-targeting disputed - verification flags Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): dan-10-13-20-21, luke-1-19, heb-1-7, heb-1-14.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels as winds/ministering spirits element behind location questions",
+        "note": "Scope only; scholastic location/knowledge schemes are D [packet reference: Hebrews 1:7, 14; linkStatus candidate; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "heb-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels as winds/ministering spirits element behind location questions",
+        "note": "Scope only; scholastic location/knowledge schemes are D [packet reference: Hebrews 1:7, 14; linkStatus candidate; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "heb-1-14"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Gabriel standing in God's presence element",
+        "note": "Scope only [packet reference: Luke 1:19; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "luke-1-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angelic prince withstood/helped element behind movement questions",
+        "note": "Scope only [packet reference: Daniel 10:13, 21; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "dan-10-13-20-21"
+      }
+    ],
+    "primaryText": {
+      "citation": "Paris condemnations 1277, proposition list in Latin (Chartularium); no English translation pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Paris condemnations 1277, proposition list in Latin (Chartularium); no English translation pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase retained because no version-exact public-domain English excerpt was pinned and proofread.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): the 1277 list condemns propositions on angelic knowledge, location, motion, and the limits of separate substances, as part of a wider policing of scholastic theses. Article numbering to verify before any excerpt is displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Among the 219 propositions condemned at Paris in 1277 were theses limiting God's power and specifying how angels know, where they can be, whether an angel can be in several places or several angels in one place, and how separate substances move and act. The condemnations did not define a positive angelology; they policed scholastic speculation by anathematizing propositions held to constrain divine omnipotence or contradict faith. Aquinas's recently systematized angelology stood near the controversy, and which propositions targeted his positions remains disputed. Dissent element: masters of arts and theologians who held the condemned theses as philosophy are stated as holding them in that register, not as confessing a rival doctrine of angels.",
+    "timelineSet": "councils",
+    "title": "Paris Condemnations (1277) - Angelic Knowledge, Location, and Scholastic Limits",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-paris-condemnations-1277-angelology-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "philip-melanchthon"
+    ],
+    "candidatePassageIds": [
+      "heb-1-14",
+      "rev-19-10-22-8-9"
+    ],
+    "citation": "Augsburg Confession XXI and Apology XXI, Triglot Concordia (1921, public domain); Trent Session XXV, Decree on Invocation, trans. J. Waterworth (1848, public domain). Both pinned by work/locus; neither quoted, so the paired dissent is not displayed from one side only.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1530,
+      "latest": 1563,
+      "note": "Augsburg Confession XXI and Apology XXI 1530-1531; Trent Session XXV invocation decree December 1563. SortYear 1530 is the span opening."
+    },
+    "displayRole": "primary",
+    "id": "reformation-invocation-controversy-1530-1563",
+    "notes": "PAIRED DISSENT, own-confession terms; Trent decree text names saints - angel invocation is Catholic practice extending the decree's principle, flagged as such, never presented as the decree's wording. SHARED-NODE CANDIDATE: Ecclesiology augsburg-confession-1530-articles-vii-viii-xiii-xiv and council-of-trent-eucharist-orders-1551-1563 (different articles/sessions) - coordinator dedupe. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Zechariah 1:12 explicit (cited in Apology XXI); Revelation 19:10 scope; Revelation 22:8-9 scope; Colossians 2:18 scope; Hebrews 1:14 scope. Author philip-melanchthon reused; Trent corporate. Freeze resolution (2026-12-26): passageIds ['zech-1-7-17']; candidatePassageIds ['heb-1-14', 'rev-19-10-22-8-9']; unresolved evidence-only references ['Colossians 2:18']. Scope/candidate links are never upgraded to citation. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Paired dissent: both confessions paraphrased, neither quoted alone; Trent decree names saints; angel invocation flagged as practice extending its principle; Shared-node candidate: Ecclesiology Augsburg/Trent nodes, different articles/sessions Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): heb-1-14, rev-19-10-22-8-9.",
+    "passageIds": [
+      "zech-1-7-17"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Apology XXI.8 cites Zechariah 1:12 for angels praying (reference only)",
+        "note": "Asserted-partial: Apology XXI.8-9 explicitly cites Zechariah 1:12 (the angel praying for Jerusalem) as proof angels pray; only v. 12 of frozen zech-1-7-17 treated. [packet reference: Zechariah 1:12; linkStatus asserted; originalLinkStatus pending-freeze]",
+        "passageId": "zech-1-7-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angel refuses worship element, paired both ways",
+        "note": "Scope only [packet reference: Revelation 19:10; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "rev-19-10-22-8-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Fellow-servant, worship God element",
+        "note": "Scope only [packet reference: Revelation 22:8-9; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "rev-19-10-22-8-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Ministering spirits element",
+        "note": "Scope only [packet reference: Hebrews 1:14; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "heb-1-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Augsburg XXI / Apology XXI, Triglot Concordia 1921 (public domain); Trent Session XXV, Waterworth 1848 (public domain).",
+      "displayMode": "paraphrase",
+      "edition": "Augsburg XXI / Apology XXI, Triglot Concordia 1921 (public domain); Trent Session XXV, Waterworth 1848 (public domain).",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed although both sides have public-domain editions pinned: a single left-column quote would display one confession only, so paired paraphrase is retained. Any future quote must display or flag both sides.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): Augsburg XXI remembers and imitates saints without invoking them, and the Apology grants angels pray for the church while denying invocation follows; Trent XXV teaches saints pray for men and invocation of them is good and useful, condemning denial. Angel invocation in Catholic practice extends the decree's principle; the decree text names saints.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) The Augsburg Confession taught that saints are remembered and imitated but not invoked, since Scripture presents Christ as the one Mediator; the Apology granted that angels pray for the church, citing Zechariah 1:12, while denying that prayer by angels or saints makes invocation of them necessary or commanded. Trent's Session XXV decree taught the opposite practice for saints: they reign with Christ, pray for men, and it is good and useful to invoke them, condemning denial of invocation; Catholic practice likewise invokes angels, though the decree's own text names saints. Each side is stated from its own confession: invocation as honouring God's gifts through Christ the alone Redeemer, and non-invocation as guarding Christ's sole mediation and conscience's certainty. Boundary: invocation element only; the record adjudicates neither practice.",
+    "timelineSet": "councils",
+    "title": "Reformation Invocation Controversy (1530-1563) - Angels Praying, Saints and Angels Invoked or Not",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-reformation-invocation-controversy-1530-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "acts-19-11-20",
+      "eph-6-10-11-13-18",
+      "eph-6-12"
+    ],
+    "citation": "Demonological treatises and trial records in Latin and vernaculars; modern editions/translations largely copyright and records fragmentary, so no text displayed. Recorded factually; no experiential claim verified or refuted.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1580,
+      "latest": 1699,
+      "note": "Span from Bodin's Demonomanie (1580) through the Salem trials (1692-1693) as conventional markers; Malleus Maleficarum (1487) is background. SortYear 1580 is the span opening, not a single event."
+    },
+    "displayRole": "primary",
+    "id": "early-modern-demonology-witchcraft-controversies-1580s-1690s",
+    "notes": "Summary-only per scope. Human cost stated; no sensational detail; accused persons never described by their accusers' charges as fact. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Ephesians 6:10-18 scope; 1 Peter 5:8-9 scope; Acts 19:13-16 scope - thematic element only, historical proof-texting not endorsed or upgraded. No shared-node candidate identified. AuthorIds []: many writers/courts, no stubs asserted. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['acts-19-11-20', 'eph-6-10-11-13-18', 'eph-6-12']; unresolved evidence-only references ['1 Peter 5:8-9']. Scope/candidate links are never upgraded to citation. Primary-text flags: SUMMARY-ONLY: no text displayed; Accused never described by accusers' charges as fact; Experiential claims neither verified nor refuted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-19-11-20, eph-6-10-11-13-18, eph-6-12.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Struggle against powers element",
+        "note": "Scope only; demonology system is D, dated [packet reference: Ephesians 6:10-18; linkStatus candidate; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "eph-6-10-11-13-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Struggle against powers element",
+        "note": "Scope only; demonology system is D, dated [packet reference: Ephesians 6:10-18; linkStatus candidate; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "eph-6-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Itinerant exorcists caution element",
+        "note": "Scope only [packet reference: Acts 19:13-16; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "acts-19-11-20"
+      }
+    ],
+    "primaryText": {
+      "citation": "Treatises and trial records, fragmentary and in modern copyright editions; none pinned for display.",
+      "displayMode": "summary-only",
+      "edition": "Treatises and trial records, fragmentary and in modern copyright editions; none pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: fragmentary records, copyright editions, and the scope's summary-only direction for this node.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: demonological treatises and witchcraft trials treated demonic pacts and harmful magic as punishable realities, critics disputed evidence and procedure, and thousands were executed. No treatise or trial text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) In early-modern Europe and colonial America, demonological treatises, preaching, law, and trials treated alleged pacts with demons, harmful magic, and possession as real and punishable, and thousands were executed, the majority women. Critics within the same centuries disputed the evidence, the procedures, and in some cases the reality of witchcraft as charged, while most still affirmed demons and spiritual conflict in some form. For angels the element is the demonology system (D) built around Satan and demons and the resistance practices it licensed, not any passage's own claim. The record states the history factually, names the human cost, and neither verifies nor refutes experiential claims; proof-texts used at the time ground no explicit passage links here.",
+    "timelineSet": "councils",
+    "title": "Early-Modern Demonology and Witchcraft Controversies (1580s-1690s)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-early-modern-demonology-witchcraft-controversies-1580s-1690s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-91-11-12",
+      "matt-18-10",
+      "heb-1-14"
+    ],
+    "citation": "Enlightenment and nineteenth-century critical writings in public-domain originals, none pinned or proofread for display; orthodox and revival responses likewise summarized, not quoted.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1700,
+      "latest": 1899,
+      "note": "Eighteenth-to-nineteenth-century span; sortYear 1750 is a conventional ordering point, not a dated event. Individual writers' positions vary and are not flattened."
+    },
+    "displayRole": "primary",
+    "id": "enlightenment-demythologisation-angels-1700s-1800s",
+    "notes": "Spectrum, not a single position - flagged. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Psalm 91:11-12 scope; Matthew 18:10 scope; Hebrews 1:14 scope (guardian/ministry texts whose status was disputed) - scope only. No shared-node candidate identified. AuthorIds []: many writers, no stubs asserted. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['ps-91-11-12', 'matt-18-10', 'heb-1-14']; unresolved evidence-only references []. Scope/candidate links are never upgraded to citation. Primary-text flags: PARAPHRASE: editorial paraphrase in summary, never in quotation marks; Spectrum of positions - no single Enlightenment view asserted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-91-11-12, matt-18-10, heb-1-14. Packet sortYear 1750 (display sorts by earliest).",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels guarding element disputed in status",
+        "note": "Scope only [packet reference: Psalm 91:11-12; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "ps-91-11-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels of the little ones element",
+        "note": "Scope only [packet reference: Matthew 18:10; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "matt-18-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Ministering spirits element",
+        "note": "Scope only [packet reference: Hebrews 1:14; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "heb-1-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Eighteenth/nineteenth-century writings, public-domain originals exist; none pinned for display.",
+      "displayMode": "paraphrase",
+      "edition": "Eighteenth/nineteenth-century writings, public-domain originals exist; none pinned for display.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed; paraphrase retained because no single excerpt represents the spectrum and none was pinned and proofread.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase (not a quotation): critical writers variously denied angels and demons, reduced them to symbols or accommodation, or retained spirits on rational grounds, while confessional and revival responses reaffirmed ministering angels and a personal adversary and guardian devotion expanded.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Many Enlightenment and later critical writers denied angels and demons as real beings or reduced them to symbols of good and evil, accommodation to ancient cosmology, or personifications in poetry and myth, while others retained a rational belief in good and evil spirits without biblical particulars. Churches and revival movements answered by reaffirming ministering angels and a personal adversary, and popular devotion to guardian angels in fact expanded in the same centuries. Positions form a spectrum - denial, symbolic reduction, rational retention, confessional reaffirmation - and the record states each in its own terms without adjudicating. Boundary: the reality/status element only; demythologisation as a programme is D, dated, never read back into passage records.",
+    "timelineSet": "councils",
+    "title": "Enlightenment Demythologisation (1700s-1800s) - Angels and Demons Denied or Reduced to Symbols",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-enlightenment-demythologisation-angels-1700s-1800s-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "joseph-smith"
+    ],
+    "candidatePassageIds": [
+      "rev-19-10-22-8-9"
+    ],
+    "citation": "Restorationist scriptures and church statements in modern editions (copyright/terms vary); described from the tradition's own claims, summary-only, no text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1830,
+      "latest": 2026,
+      "note": "From the 1830 publication and organization associated with Joseph Smith to the present; latest 2026 is as-of-writing for a living tradition, not an end date."
+    },
+    "displayRole": "primary",
+    "id": "modern-restorationist-angel-claims-1830s",
+    "notes": "Living tradition, own-confession terms, summary-only per scope. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Galatians 1:8 scope (used in the controversy both ways, scope never upgraded); Revelation 14:6-7 scope; Revelation 22:8-9 scope. No shared-node candidate identified in Ecclesiology restoration node (Stone-Campbell, different movement) - coordinator to confirm no merge. Author stub joseph-smith to create/verify. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['rev-19-10-22-8-9']; unresolved evidence-only references ['Galatians 1:8', 'Revelation 14:6-7']. Scope/candidate links are never upgraded to citation. Primary-text flags: SUMMARY-ONLY: no text displayed; Living tradition in own-confession terms; claims recorded, not verified or refuted Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rev-19-10-22-8-9.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angel refusing worship element in counter-readings",
+        "note": "Scope only [packet reference: Revelation 22:8-9; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "rev-19-10-22-8-9"
+      }
+    ],
+    "primaryText": {
+      "citation": "Restorationist scriptures/statements in modern editions; none displayed.",
+      "displayMode": "summary-only",
+      "edition": "Restorationist scriptures/statements in modern editions; none displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: modern editions and living-tradition summary-only direction; never unattributed online English.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: Latter-day Saint tradition teaches angelic visitation by Moroni and restoration of authority through angelic messengers; other churches dispute the claims, with Galatians 1:8 cited on both sides. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Latter-day Saint tradition teaches that the angel Moroni visited Joseph Smith, directed him to buried plates, and that angelic messengers restored priesthood authority and keys; angels continue to minister and the resurrected Moroni stands as a symbol of the restored gospel. Other restorationist and mainstream churches dispute these claims, some citing Galatians 1:8's warning about an angel preaching a contrary gospel, while Latter-day Saints read that text as condemning a different message, not their restoration. Each side is stated in its own terms; experiential and historical claims are recorded as claims, neither verified nor refuted by the record. Boundary: angelic-restoration element only.",
+    "timelineSet": "councils",
+    "title": "Modern Restorationist Angel Claims (1830s- ) - Angel Moroni and Restored Authority",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-restorationist-angel-claims-1830s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "heb-1-4-6-8-13",
+      "heb-1-7",
+      "heb-1-14"
+    ],
+    "citation": "Watch Tower publications in modern copyright editions; described from the tradition's own teaching, summary-only, no text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1879,
+      "latest": 2026,
+      "note": "Movement from 1879; Michael-as-Jesus formulation taught through the 20th century to the present. Exact first-formulation dating to verify; sortYear 1900 is a conventional ordering point, latest 2026 as-of-writing. First-formulation date of the Michael identification still to verify: movement publishing from 1879, name Jehovah's Witnesses adopted 1931, sortYear 1900 is an ordering point only."
+    },
+    "displayRole": "primary",
+    "id": "jehovahs-witnesses-michael-identification-20th-century",
+    "notes": "Living tradition, own-confession terms, summary-only per scope; first-formulation date flagged to verify. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Daniel 12:1 explicit; Jude 9 explicit; Revelation 12:7 explicit; 1 Thessalonians 4:16 explicit (distinctive treatment in the tradition's publications, references only); Hebrews 1:4-14 scope (paired counter-reading). No shared-node candidate identified. AuthorIds []: corporate formulation. Freeze resolution (2026-12-26): passageIds ['dan-12-1-3', '1-thess-4-16', 'jude-9', 'rev-12-7-12']; candidatePassageIds ['heb-1-4-6-8-13', 'heb-1-7', 'heb-1-14']; unresolved evidence-only references []. Scope/candidate links are never upgraded to citation. Primary-text flags: SUMMARY-ONLY: no text displayed; Living tradition in own-confession terms; paired counter-reading stated; Identification is D, never layer A Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): heb-1-4-6-8-13, heb-1-7, heb-1-14. Packet sortYear 1900 (display sorts by earliest).",
+    "passageIds": [
+      "angels-dan-12-1-3",
+      "1-thess-4-16",
+      "jude-9",
+      "rev-12-7-12"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Michael the great prince element in the tradition's teaching",
+        "note": "Asserted-partial each: Daniel 12:1 element of dan-12-1-3 and Revelation 12:7 element of rev-12-7-12 are the distinctively treated verses in the Michael identification; Jude 9 and 1 Thessalonians 4:16 exact. [packet reference: Daniel 12:1; linkStatus asserted; originalLinkStatus pending-freeze]",
+        "passageId": "angels-dan-12-1-3"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Michael the archangel element",
+        "note": "Explicit distinctive treatment [packet reference: Jude 9; linkStatus asserted; originalLinkStatus pending-freeze]",
+        "passageId": "jude-9"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Michael and his angels fight the dragon element",
+        "note": "Asserted-partial each: Daniel 12:1 element of dan-12-1-3 and Revelation 12:7 element of rev-12-7-12 are the distinctively treated verses in the Michael identification; Jude 9 and 1 Thessalonians 4:16 exact. [packet reference: Revelation 12:7; linkStatus asserted; originalLinkStatus pending-freeze]",
+        "passageId": "rev-12-7-12"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Archangel voice element",
+        "note": "Explicit distinctive treatment [packet reference: 1 Thessalonians 4:16; linkStatus asserted; originalLinkStatus pending-freeze]",
+        "passageId": "1-thess-4-16"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Superiority-to-angels counter-reading element",
+        "note": "Scope: paired dissent, no referee [packet reference: Hebrews 1:4-14; linkStatus candidate; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "heb-1-4-6-8-13"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Superiority-to-angels counter-reading element",
+        "note": "Scope: paired dissent, no referee [packet reference: Hebrews 1:4-14; linkStatus candidate; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "heb-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Superiority-to-angels counter-reading element",
+        "note": "Scope: paired dissent, no referee [packet reference: Hebrews 1:4-14; linkStatus candidate; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "heb-1-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Watch Tower publications, modern copyright editions; none displayed.",
+      "displayMode": "summary-only",
+      "edition": "Watch Tower publications, modern copyright editions; none displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: copyright and living-tradition summary-only direction.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: Jehovah's Witnesses teach Michael the archangel is Jesus in his heavenly role, from Daniel, Jude, Revelation, and 1 Thessalonians; other churches read Michael as a created archangel distinct from the Son, from Hebrews 1. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Jehovah's Witnesses teach that Michael the archangel is Jesus Christ in his heavenly role: the chief angel who led Israel, disputed with the devil, fights the dragon, and whose archangel voice accompanies Christ's descent - the same person before, during, and after his earthly life, in their confession. Other churches read Michael as a created archangel distinct from the Son, citing Hebrews 1's superiority argument and the worship angels refuse and the Son receives. Each side is stated in its own terms with its key texts; the identification is a later formulation (D) and is never recorded as any passage's layer-A claim. Boundary: Michael-identity element only, paired with A7 counter-readings.",
+    "timelineSet": "councils",
+    "title": "Jehovah's Witnesses Michael Identification (20th Century) - Michael as Jesus",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-jehovahs-witnesses-michael-identification-20th-century-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "william-j-seymour",
+      "charles-f-parham",
+      "clara-e-lum"
+    ],
+    "candidatePassageIds": [
+      "acts-19-11-20",
+      "jas-4-7"
+    ],
+    "citation": "Pentecostal/Charismatic and spiritual-warfare literature in modern copyright editions; described from its own writers and its critics, summary-only, no text displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1906,
+      "latest": 1999,
+      "note": "Azusa Street revival 1906 as movement marker; deliverance ministries mid-century; territorial-spirits formulation dated to the 1980s-1990s spiritual-warfare literature. SortYear 1906 is the span opening."
+    },
+    "displayRole": "primary",
+    "id": "pentecostal-charismatic-spiritual-warfare-territorial-spirits-1906-1990s",
+    "notes": "SHARED-NODE CANDIDATE: Ecclesiology azusa-street-pentecostal-revival-1906 and Pneumatology azusa-street-pentecostal-1906-pneumatology (Azusa element; territorial formulation is Angels-specific and later) - one node, multiple displays default, coordinator dedupe required. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Ephesians 6:10-18 explicit; Daniel 10:13, 20-21 explicit (distinctive territorial treatment); Acts 16:16-18 scope; James 4:7 scope; Acts 19:13-16 scope (paired caution). Authors reused from Azusa nodes; territorial writers' stubs not asserted. Freeze resolution (2026-12-26): passageIds ['dan-10-13-20-21', 'eph-6-10-11-13-18', 'eph-6-12']; candidatePassageIds ['acts-19-11-20', 'jas-4-7']; unresolved evidence-only references ['Acts 16:16-18']. Scope/candidate links are never upgraded to citation. Primary-text flags: SUMMARY-ONLY: no text displayed; Shared-node candidate: Ecclesiology/Pneumatology Azusa nodes; Territorial scheme is D, dated 1980s-1990s; experiential claims recorded, not verified Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): acts-19-11-20, jas-4-7.",
+    "passageIds": [
+      "dan-10-13-20-21",
+      "eph-6-10-11-13-18",
+      "eph-6-12"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Armour/struggle-against-powers element in warfare literature",
+        "note": "Explicit distinctive treatment; programme extension is D [packet reference: Ephesians 6:10-18; linkStatus asserted; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "eph-6-10-11-13-18"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Armour/struggle-against-powers element in warfare literature",
+        "note": "Explicit distinctive treatment; programme extension is D [packet reference: Ephesians 6:10-18; linkStatus asserted; originalLinkStatus pending-freeze] Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record. Evidence reference spans more than one frozen record after freeze range trims; resolved to each overlapped record.",
+        "passageId": "eph-6-12"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Prince of Persia/Greece element in territorial reading",
+        "note": "Explicit distinctive treatment; territorial scheme dated 1980s-1990s [packet reference: Daniel 10:13, 20-21; linkStatus asserted; originalLinkStatus pending-freeze]",
+        "passageId": "dan-10-13-20-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Resist the devil element",
+        "note": "Scope only [packet reference: James 4:7; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "jas-4-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Itinerant exorcists caution, paired dissent element",
+        "note": "Scope only [packet reference: Acts 19:13-16; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "acts-19-11-20"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern Pentecostal/Charismatic and spiritual-warfare literature, copyright; none displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern Pentecostal/Charismatic and spiritual-warfare literature, copyright; none displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: copyright and summary-only direction for this node.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: Pentecostal/Charismatic teaching on authority over demons and deliverance from 1906, with territorial-spirits mapping formulated in 1980s-1990s literature from Daniel 10 and Ephesians 6; critics within and beyond those movements dispute the mapping and programmes. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) Pentecostal and Charismatic movements taught present-day authority over demons, exorcism and deliverance practice, and spiritual conflict as part of Christian life; from the 1980s some writers formulated territorial spirits - demonic powers assigned to cities and regions, discerned and resisted through strategic prayer - reading Daniel 10's princes and Ephesians 6's powers as a present map. Other Pentecostals, Charismatics, and churches across traditions affirm exorcism or resistance while disputing territorial mapping, deliverance programmes, or both, citing Acts 19's caution and the disciples' failure in Matthew 17. Each position is stated in its own terms; experiential claims are recorded as claims. Boundary: conflict/practice element; territorial scheme is D, dated 1980s-1990s, never a passage's layer A.",
+    "timelineSet": "councils",
+    "title": "Pentecostal/Charismatic Spiritual Warfare and Territorial Spirits (1906-1990s)",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-pentecostal-charismatic-spiritual-warfare-territorial-spirits-1906-1990s-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ps-91-11-12",
+      "matt-18-10",
+      "heb-1-14"
+    ],
+    "citation": "Popular angel literature in modern copyright editions; described from its own literature, summary-only, never disparaged by the record.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1970,
+      "latest": 2026,
+      "note": "Popular angel literature and practice from the 1970s, expanding in the 1980s-1990s; latest 2026 as-of-writing for an ongoing popular spirituality. SortYear 1970 is the span opening."
+    },
+    "displayRole": "primary",
+    "id": "new-age-angel-spirituality-1970s",
+    "notes": "Living popular spirituality, own-literature terms, summary-only per scope; never disparaged. Passage links resolved at freeze (2026-12-26) into passageIds/candidatePassageIds (see freeze resolution below); evidenced references with basis explicit/scope are stored in passageLinkEvidence; scope is never upgraded to citation and unresolved references remain evidence-only, no passageId invented. Scope is never upgraded to citation. References: Psalm 91:11-12 scope; Matthew 18:10 scope; Hebrews 1:14 scope (texts popularly cited, scope only, no citation upgraded). No shared-node candidate identified. AuthorIds []: diffuse literature, no stubs asserted. Freeze resolution (2026-12-26): passageIds []; candidatePassageIds ['ps-91-11-12', 'matt-18-10', 'heb-1-14']; unresolved evidence-only references []. Scope/candidate links are never upgraded to citation. Primary-text flags: SUMMARY-ONLY: no text displayed; Described from its own literature, never disparaged; experiential claims recorded, not verified Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ps-91-11-12, matt-18-10, heb-1-14.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels guarding element in popular citation",
+        "note": "Scope only; guardian system is D [packet reference: Psalm 91:11-12; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "ps-91-11-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Angels of the little ones element",
+        "note": "Scope only [packet reference: Matthew 18:10; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "matt-18-10"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Ministering spirits element",
+        "note": "Scope only [packet reference: Hebrews 1:14; linkStatus candidate; originalLinkStatus pending-freeze]",
+        "passageId": "heb-1-14"
+      }
+    ],
+    "primaryText": {
+      "citation": "Popular angel literature, modern copyright editions; none displayed.",
+      "displayMode": "summary-only",
+      "edition": "Popular angel literature, modern copyright editions; none displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No text displayed: copyright and summary-only direction for this node.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary only: popular angel spirituality teaches personal guardian angels/guides communicating and invocable for protection and guidance, drawing on biblical language outside biblical confession; church responses range from confessional guardian affirmation without invocation to questioning guardian systems. No text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(D) New Age and popular angel spirituality teaches that guardian angels or spirit guides accompany each person, communicate through intuition, dreams, signs, and channelled messages, and can be invoked for protection, healing, and guidance, often drawing on biblical angel language while detaching it from biblical confession. Churches respond variously: reaffirming ministering and guardian angels within Christian confession while rejecting invocation, channelling, and guide practices, or questioning guardian systems altogether. The record describes the popular teaching from its own literature, states church responses in their own terms, and neither verifies nor refutes experiential claims. Boundary: guardian/guide element only; guardian-angel system language is D wherever it appears.",
+    "timelineSet": "councils",
+    "title": "New Age Angel Spirituality (1970s- ) - Guardian and Guide Claims",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-new-age-angel-spirituality-1970s-001"
+    ]
+  }
+]

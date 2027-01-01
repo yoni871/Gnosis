@@ -1,0 +1,189 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating and editing are debated. The superscription frames the words in the days of Uzziah and Jeroboam son of Joash, two years before the earthquake, and Wikipedia's *Book of Amos* article places Amos in the first half of the eighth century, active about 750 BC; Ellicott finds the exact date extremely difficult, preferring activity after about 780 BC, and Smith puts the bulk toward the middle of the eighth century. Against simple unity, later editing is proposed for some material, recent scholarship, as Wikipedia's *Book of Amos* article reports it, is more sceptical of the biography's presentation. Neither an exact year nor a settled editorial history is assigned here.",
+      "evidence": "Stored text; positions paraphrased from Wikipedia Composition, Ellicott introduction, and Smith chapter V as read.",
+      "id": "clm-amos-01-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "The text presents the words of Amos, among the herdmen of Tekoa, as seen concerning Israel in the days of Uzziah king of Judah and Jeroboam son of Joash king of Israel, two years before the earthquake: \"The words of Amos, who was among the herdmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah, and in the days of Jeroboam the son of Joash king of Israel, two years before the earthquake.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The earthquake is unknown beyond the text's frame. Zechariah later recalls flight from the earthquake in Uzziah's days, and an eighth-century earthquake layer in Jerusalem is reported in Wikipedia's *Book of Amos* article, but Smith states we do not know where to place its year and Ellicott states its date is not known. No geological date or identification is asserted here.",
+      "evidence": "Stored text; Zechariah wording checked; positions paraphrased from Wikipedia Archaeology, Ellicott introduction, Smith.",
+      "id": "clm-amos-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD will roar from Zion and utter his voice from Jerusalem; shepherds' habitations mourn and the top of Carmel withers: \"The LORD will roar from Zion, and utter his voice from Jerusalem; and the habitations of the shepherds shall mourn, and the top of Carmel shall wither.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-01-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Damascus is charged with threshing Gilead with threshing instruments of iron; fire devours the house of Hazael and palaces of Benhadad, the bar of Damascus is broken, and Syria goes captive to Kir: \"because they have threshed Gilead with threshing instruments of iron\" \"and the people of Syria shall go into captivity unto Kir, saith the LORD.\" The three-and-four formula, repeated eight times, is read by Ellicott as an idiom of multiplied delinquency, not arithmetic.",
+      "evidence": "Stored KJV text, read in full; formula paraphrased from Ellicott on 1:3; gloss limb capped at probable, single-commentary source.",
+      "id": "clm-amos-01-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "Gaza carried away the whole captivity to deliver them to Edom; fire falls on Gaza, inhabitants and sceptre-holders are cut off from Ashdod, Ashkelon, and Ekron, and the Philistine remnant perishes: \"because they carried away captive the whole captivity, to deliver them up to Edom\" \"and the remnant of the Philistines shall perish, saith the Lord GOD.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-01-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Tyrus delivered the whole captivity to Edom and remembered not the brotherly covenant, and Edom pursued his brother with the sword, cast off pity, and kept wrath for ever; fire falls on Tyrus, Teman, and Bozrah: \"because they delivered up the whole captivity to Edom, and remembered not the brotherly covenant\" \"because he did pursue his brother with the sword, and did cast off all pity, and his anger did tear perpetually, and he kept his wrath for ever\". Whether the Tyre and Edom oracles (1:9–12) are original or later clauses reflecting a later stage is debated; Smith lists them among suspected passages while treating the book's bulk as genuine. Neither side is settled here.",
+      "evidence": "Stored KJV text, read in full; suspicion paraphrased from Smith; covenant paraphrased from Ellicott on 1:9.",
+      "id": "clm-amos-01-007"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Ammon ripped up the women with child of Gilead to enlarge their border; fire is kindled in Rabbah's wall with shouting and tempest, and king and princes go captive together: \"because they have ripped up the women with child of Gilead, that they might enlarge their border\" \"And their king shall go into captivity, he and his princes together, saith the LORD.\" Ellicott notes the precise event is not mentioned in the historical books.",
+      "evidence": "Stored KJV text, read in full; note paraphrased from Ellicott on 1:13; gloss limb capped at probable, single-commentary source.",
+      "id": "clm-amos-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Moab burned the bones of the king of Edom into lime; fire falls on Moab and Kirioth, Moab dies with tumult and trumpet, judge and princes are slain: \"because he burned the bones of the king of Edom into lime\" \"and Moab shall die with tumult, with shouting, and with the sound of the trumpet\".",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-01-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Judah despised the law of the LORD, kept not his commandments, and lies caused them to err after their fathers; fire falls on Judah and Jerusalem's palaces: \"because they have despised the law of the LORD, and have not kept his commandments, and their lies caused them to err, after the which their fathers have walked\" \"But I will send a fire upon Judah, and it shall devour the palaces of Jerusalem.\" Whether the Judah oracle is Amos's own or a later reference added in editing is debated; Smith lists the Judah references among suspected interpolations, while the oracle's place in the ring is integral to the received structure. Neither side is settled here.",
+      "evidence": "Stored KJV text, read in full; suspicion paraphrased from Smith.",
+      "id": "clm-amos-01-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Israel sold the righteous for silver and the poor for a pair of shoes, pant after the dust on the poor's head, turn aside the meek, profane the holy name, lie on pledge clothes by every altar, and drink the wine of the condemned in their god's house: \"because they sold the righteous for silver, and the poor for a pair of shoes\" \"And they lay themselves down upon clothes laid to pledge by every altar, and they drink the wine of the condemned in the house of their god.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-01-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "God destroyed the Amorite, brought Israel from Egypt through forty years to possess his land, and raised prophets and Nazarites, but Israel gave Nazarites wine and commanded prophets not to prophesy: \"Also I brought you up from the land of Egypt, and led you forty years through the wilderness, to possess the land of the Amorite.\" \"But ye gave the Nazarites wine to drink; and commanded the prophets, saying, Prophesy not.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "God is pressed as a cart full of sheaves; flight perishes from the swift, strong and mighty cannot deliver themselves, bowman, swift-footed, horseman, and courageous flee naked: \"Behold, I am pressed under you, as a cart is pressed that is full of sheaves.\" \"And he that is courageous among the mighty shall flee away naked in that day, saith the LORD.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-amos-01-013"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 16,
+      "id": "conn-amos-01-001",
+      "note": "Targets Joel 3:16 (\"The LORD also shall roar out of Zion, and utter his voice from Jerusalem; and the heavens and the earth shall shake: but the LORD will be the hope of his people, and the strength of the children of Israel.\"). The same roar-from-Zion opening as Amos 1:2, turned to hope in Joel. Limits: shared formula; direction and dating dependence not settled.",
+      "startChapter": 3,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 5,
+      "id": "conn-amos-01-002",
+      "note": "Targets Zechariah 14:5 (\"ye shall flee, like as ye fled from before the earthquake in the days of Uzziah king of Judah\"). Later memory of the earthquake Amos 1:1 dates by. Limits: Zechariah gives no year; identification remains unknown.",
+      "startChapter": 14,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 27,
+      "id": "conn-amos-01-003",
+      "note": "Targets Jeremiah 49:27 (\"And I will kindle a fire in the wall of Damascus, and it shall consume the palaces of Benhadad.\"). Fire on Damascus/Benhadad language repeated from Amos 1:4. Limits: later oracle; no fulfilment claim made here.",
+      "startChapter": 49,
+      "startVerse": 27,
+      "type": "thematic"
+    },
+    {
+      "book": "Joel",
+      "bookId": "joel",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 4,
+      "id": "conn-amos-01-004",
+      "note": "Targets Joel 3:4 (\"Yea, and what have ye to do with me, O Tyre, and Zidon, and all the coasts of Palestine?\"). Tyre and Palestine charged together, beside Amos 1:6–10 slave-delivery charges. Limits: different charges; Joel's date debated.",
+      "startChapter": 3,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Obadiah",
+      "bookId": "obadiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 10,
+      "id": "conn-amos-01-005",
+      "note": "Targets Obadiah 1:10 (\"For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever.\"). Edom's brother-violence beside Amos 1:11. Limits: shared Edom tradition; direction not settled.",
+      "startChapter": 1,
+      "startVerse": 10,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Amos 1:1–2:16)",
+    "note": "The superscription frames an eighth-century setting in the days of Uzziah and Jeroboam, but dating and editing are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "amos",
+  "fullRange": {
+    "book": "Amos",
+    "bookId": "amos",
+    "endChapter": 2,
+    "endVerse": 16,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-amos-for-three-transgressions-and-for-four",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Amos",
+    "bookId": "amos",
+    "endChapter": 2,
+    "endVerse": 16,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-22",
+    "notes": "Amos category 01 (narrativeOrder 269) built from the approved research after source registration. 13 claims ({'debated': 4, 'established': 7, 'probable': 2}), 5 connection objects from 5 connection rows (exact-target), coverage Amos 1:1–2:16. Sources list 4 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-ellicott-commentary-amos",
+    "source-mechon-mamre-amos-masoretic-text",
+    "source-smith-twelve-prophets-amos",
+    "source-wikipedia-book-of-amos"
+  ],
+  "status": "published",
+  "title": "For Three Transgressions and for Four",
+  "topics": []
+}

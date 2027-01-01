@@ -1,0 +1,7 @@
+# ecclesiology-fathers-martin-luther
+
+Status: editorially-approved. Fathers & Interpretations timeline entry, AD 1520.
+
+In one of the three reforming treatises of 1520, Luther denies there are seven sacraments and holds for the present to three - baptism, penance, and the bread - all subjected, in his charge, to a miserable captivity by the Roman curia, the church deprived of her liberty; by the treatise's close, applying his test of a divinely instituted sign with the promise of forgiveness, strictly two remain, baptism and the bread. Withholding the cup from the laity, transubstantiation as a required dogma, the mass as a sacrifice and good work, and ordination as a sacrament conferring an indelible priestly character distinct from the baptized are each attacked; the companion Address to the German Nobility of the same year argues all Christians are priests by baptism, office being a matter of function and call. The Roman counter-position - seven sacraments, priestly orders, eucharistic sacrifice - is recorded at the Aquinas and Bellarmine entries in its own terms. Candidate passage references for later asserted linking only: Matthew 26:26-29, 1 Corinthians 11:23-26, 1 Peter 2:9, Acts 2:38-42.
+
+Citation: Martin Luther, The Babylonian Captivity of the Church (1520), introduction, trans. Albert T. W. Steinhaeuser, in Works of Martin Luther, vol. 2 (Philadelphia: A. J. Holman Company, 1915; public domain); http://www.truthontheweb.org/luther.htm

@@ -1,0 +1,1181 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies III.18.2, 6-7, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103318.htm",
+    "explanation": "(C) Irenaeus reads Adam's disobedience and Christ's obedience as one recapitulated history: humanity conquered and destroyed through disobedience, fallen under the power of sin and death reigning from Adam to Moses, cannot reform itself; the incarnate Word commences afresh the long line of human beings, destroys sin, and recovers what was lost in Adam. His is a second-century anti-Gnostic reading, recorded as reception.",
+    "historicalContext": "c. AD 180-200",
+    "id": "sin-fathers-irenaeus",
+    "notes": "FLAG: ANF text follows the old Latin version; Greek fragments preserved elsewhere. Scripture wording in his citations not reproduced. Date circa. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-3-1-7, 1-cor-15-21-22.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies III.18.2, 6-7, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103318.htm",
+      "language": "English",
+      "location": "Against Heresies III.18.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it was not possible that the man who had once for all been conquered, and who had been destroyed through disobedience, could reform himself",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fall, disobedience, death, and recapitulation element (N2/N3/N9). (D) Later original-sin transmission systems must not be projected back onto his Adam-Christ pattern.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-3-1-7",
+        "1-cor-15-21-22"
+      ],
+      "dateLabel": "c. AD 180-200",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [
+        "rom-5-12-14",
+        "rom-5-15-19"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Rom 5:14, death reigning from Adam to Moses element",
+          "evidenceLocator": "Against Heresies III.18.7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-5-12-14",
+          "reference": "Romans 5:12-14"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Rom 5:19 element, disobedience/obedience contrast",
+          "evidenceLocator": "Against Heresies III.18.7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-5-15-19",
+          "reference": "Romans 5:15-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Adam disobedience element, no verse citation in checked locus",
+          "evidenceLocator": "Against Heresies III.18",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-1-7",
+          "reference": "Genesis 3:1-7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "death/life through man element thematic",
+          "evidenceLocator": "Against Heresies III.18",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-15-21-22",
+          "reference": "1 Corinthians 15:21-22"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Tertullian holds that every soul, propagated from Adam as its root, has its nature in Adam until born again in Christ, and is meanwhile unclean and actively sinful; beneath the evil spirit's supervening work lies an antecedent, quasi-natural evil from the soul's corrupt origin, yet a portion of original good remains, obscured rather than extinguished, on which regeneration works.",
+    "historicalContext": "c. AD 210-213",
+    "id": "sin-fathers-tertullian",
+    "notes": "FLAG: traducian element is his own soul-origin theory, flagged per scope; ANF chapter headings are editors', not Tertullian's. No explicit shortlist verse citation in checked locus; honest zero asserted. Packet entryKind: father. Citation (no URL in packet; recorded null): Tertullian, A Treatise on the Soul 40-41, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-5-12-14, ps-51-1-9-13-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, A Treatise on the Soul 40-41, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "A Treatise on the Soul 41",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "There is, then, besides the evil which supervenes on the soul from the intervention of the evil spirit, an antecedent, and in a certain sense natural, evil which arises from its corrupt origin.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Inherited corruption and soul-propagation element (N3/N4/N7). (D) 'Traducianism' as a named system and later original-sin schemes are dated labels; his corporeal-soul account is not renamed as a later system.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-5-12-14",
+        "ps-51-1-9-13-17"
+      ],
+      "dateLabel": "c. AD 210-213",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Adam and all element thematic",
+          "evidenceLocator": "De anima 40-41",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-5-12-14",
+          "reference": "Romans 5:12-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sin from origin element thematic",
+          "evidenceLocator": "De anima 40-41",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-51-1-9-13-17",
+          "reference": "Psalm 51:1-9, 13-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-on-the-soul"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": "Origen, On First Principles III.1.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04123.htm",
+    "explanation": "(C) Origen argues from the church's preaching of a just judgment that praise and blame lie within our own power: rational creatures are not fixed natures that must perish or be saved, and the soul's fall and recovery are bound to its own movement, with God's providential remedies extending beyond the short present life. In his wider account rational beings fell from an earlier state through satiety and negligence; that pre-existence element is his speculative reading, recorded as reception.",
+    "historicalContext": "c. AD 220-240",
+    "id": "sin-fathers-origen",
+    "notes": "FLAG: transmission/Rufinus mediation mandatory — quote is Rufinus's Latin in Crombie's English, never unmediated Origen; Greek Philocalia parallel exists for III.1. Pre-existence element flagged. Honest zero asserted from checked locus. Packet entryKind: father. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): sin-rom-2-5-11, ezek-18-1-20, gen-3-1-7.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Origen, On First Principles III.1.1, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain), from the Latin of Rufinus; https://www.newadvent.org/fathers/04123.htm",
+      "language": "English",
+      "location": "On First Principles III.1.1 (Rufinus Latin)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it is within our own power to devote ourselves either to a life that is worthy of praise, or to one that is worthy of censure",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Free will, fall, and responsibility element (N2/N4/N7), paired against later inability systems with no referee. (D) Later labels for his system must not be projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "sin-rom-2-5-11",
+        "ezek-18-1-20",
+        "gen-3-1-7"
+      ],
+      "dateLabel": "c. AD 220-240",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "judgment according to works element treated in the Greek parallel; candidate only in this batch",
+          "evidenceLocator": "De Principiis III.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sin-rom-2-5-11",
+          "reference": "Romans 2:5-11"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "personal responsibility element thematic",
+          "evidenceLocator": "De Principiis III.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ezek-18-1-20",
+          "reference": "Ezekiel 18:1-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fall element thematic, speculative framing flagged",
+          "evidenceLocator": "De Principiis II.8-9; III.1",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-1-7",
+          "reference": "Genesis 3:1-7"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "(C) Athanasius argues that humanity, made to abide in incorruption and secured by command and garden, transgressed, turned back toward its natural state, and incurred corruption, death's mastery, and the dissolution of the image; because death had gained a legal hold through the transgression, the Word himself came to renew the image and undo corruption. His emphasis falls on corruption and death more than on inherited guilt as later Western writers framed it.",
+    "historicalContext": "c. AD 318-335 (scope c. 318-360; date disputed)",
+    "id": "sin-fathers-athanasius",
+    "notes": "FLAG: date disputed (traditional c. 318-323, later dating proposed); Robertson NPNF wording only — the widely circulated Lawson translation is in copyright and was not used. Packet entryKind: father. Citation (no URL in packet; recorded null): Athanasius, On the Incarnation 3-4, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-3-14-19, sin-rom-1-18-32.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 3-4, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation 4.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "men, having despised and rejected the contemplation of God, and devised and contrived evil for themselves",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Transgression, corruption, death, and image-renewal element (N2/N3/N7/N9). (D) Later guilt-transmission systems must not be projected back; East/West emphases paired, no referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-3-14-19",
+        "sin-rom-1-18-32"
+      ],
+      "dateLabel": "c. AD 318-335 (scope c. 318-360; date disputed)",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "gen-2-15-17"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit treatment and citation of the Gen 2 command and death warning element",
+          "evidenceLocator": "On the Incarnation 3.4-5",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-2-15-17",
+          "reference": "Genesis 2:15-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "curse/corruption element thematic",
+          "evidenceLocator": "On the Incarnation 4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-14-19",
+          "reference": "Genesis 3:14-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "turning from God element thematic",
+          "evidenceLocator": "On the Incarnation 4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sin-rom-1-18-32",
+          "reference": "Romans 1:18-32"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "pelagius",
+    "citation": null,
+    "explanation": "(C) In his own terms, Pelagius teaches that the Creator gave human nature a real capacity to choose good or evil, so that obedience is voluntary rather than compelled by necessity; sin spreads by habit, imitation, and bad example long practised, not by a corrupted nature transmitted at birth, and grace is present in created ability, the law's teaching, and Christ's example and instruction, which encourage and assist the will. He urges Demetrias first to know what her nature can achieve, lest despair of the task make effort slack. Recorded as paired dissent against Augustine, in the terms his own letter uses.",
+    "historicalContext": "c. AD 413-414",
+    "id": "sin-fathers-pelagius",
+    "notes": "QUOTE-NULL sustained: no public-domain English edition checked (Rees 1991 in copyright); never quote him through Augustine's hostile summaries. FLAG: much of his corpus survives fragmentarily or through opponents; this letter is his own extant voice. Honest zero asserted — no checked locus with explicit shortlist citation in a PD edition. Packet entryKind: father. Citation (no URL in packet; recorded null): Pelagius, Letter to Demetrias 2-3, 8 (Latin text in Patrologia Latina 30; standard English translation by B. R. Rees, The Letters of Pelagius and His Followers, 1991, in copyright). Summary only; no quotation. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ezek-18-1-20, gen-4-6-7, rom-5-12-14.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Ability, imitation, habit, and responsibility element (N3/N4/N8), paired with Augustine and Cassian, no referee. (D) 'Pelagianism' as a system label and later party uses are dated formulations; his position is not stated in his opponents' summary.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ezek-18-1-20",
+        "gen-4-6-7",
+        "rom-5-12-14"
+      ],
+      "dateLabel": "c. AD 413-414",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "personal responsibility element thematic",
+          "evidenceLocator": "Letter to Demetrias 2-3 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ezek-18-1-20",
+          "reference": "Ezekiel 18:1-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "mastery over sin element thematic",
+          "evidenceLocator": "Letter to Demetrias 8 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-4-6-7",
+          "reference": "Genesis 4:6-7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Adam and imitation element thematic, candidate only",
+          "evidenceLocator": "Letter to Demetrias (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-5-12-14",
+          "reference": "Romans 5:12-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-pelagius-001"
+    ],
+    "workId": "pelagius-letter-to-demetrias"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Writing against Pelagius and Caelestius, Augustine argues that human nature was corrupted in the first Adam, that sin and death passed to all, and that the whole mass of nature fell into its destroyer's possession, from which no one is delivered except by the Redeemer's grace; concupiscence, arising from sin and producing sin when consented to, transmits the bond of original sin by natural birth, though in the regenerate without consent it is not itself counted sin. Infants therefore need regeneration and remission, not merely sanctification.",
+    "historicalContext": "AD 418",
+    "id": "sin-fathers-augustine",
+    "notes": "FLAG: anti-Pelagian polemical setting; opponents paired from own sources (Pelagius and Cassian entries). Scripture wording in his citations not reproduced. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, On the Grace of Christ, and on Original Sin II.34 [XXIX], trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-7-7-25, ps-51-1-9-13-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, On the Grace of Christ, and on Original Sin II.34 [XXIX], trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Grace of Christ, and on Original Sin II.34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "whoever maintains that human nature at any period required not the second Adam for its physician, because it was not corrupted in the first Adam, is convicted as an enemy to the grace of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Original sin, concupiscence, and grace element (N3/N4/N7/N9), paired with Pelagius and Cassian in their own terms, no referee. (D) Later systems built on him — medieval, Reformation, Jansenist — and terms such as 'total depravity' in later senses are dated formulations, not his vocabulary projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-7-7-25",
+        "ps-51-1-9-13-17"
+      ],
+      "dateLabel": "AD 418",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "rom-5-12-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Rom 5:12, sin and death through one man element",
+          "evidenceLocator": "On the Grace of Christ II.34",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-5-12-14",
+          "reference": "Romans 5:12-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "concupiscence/law of sin element thematic",
+          "evidenceLocator": "On the Grace of Christ I.25-27",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-7-7-25",
+          "reference": "Romans 7:7-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sin from birth element thematic",
+          "evidenceLocator": "On the Grace of Christ II",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-51-1-9-13-17",
+          "reference": "Psalm 51:1-9, 13-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-augustine-001"
+    ],
+    "workId": "augustine-on-the-grace-of-christ-and-on-original-sin"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-cassian",
+    "citation": null,
+    "explanation": "(C) In the mouth of Abbot Chaeremon, Cassian holds at full strength both that without God's help no good can be begun, continued, or completed, and that the will remains free to neglect or delight in grace: sometimes grace precedes and stirs a cold will, as with Paul and Matthew drawn unseeking; sometimes God, seeing beginnings of good will, meets, enlightens, and strengthens them, as with Zacchaeus and the thief. The completion never belongs to the human being alone, and no labour earns grace by desert; he condemned Pelagius by name and did not teach salvation by unaided effort.",
+    "historicalContext": "c. AD 426-428",
+    "id": "sin-fathers-john-cassian",
+    "notes": "FLAG: dialogue genre — Chaeremon is Cassian's speaker. Checked locus treats Phil 2 and 1 Tim 2 elements outside the Sin shortlists; honest zero asserted. Packet entryKind: father. Citation (no URL in packet; recorded null): John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-7-7-25, ezek-18-1-20.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Cassian, Conferences, Conference XIII, ch. 11, trans. Edgar C. S. Gibson, in Nicene and Post-Nicene Fathers, Second Series, vol. 11, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1894; public domain)",
+      "language": "English",
+      "location": "Conferences XIII.11",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "These two then; viz., the grace of God and free will seem opposed to each other, but really are in harmony, and we gather from the system of goodness that we ought to have both alike, lest if we withdraw one of them from man, we may seem to have broken the rule of the Church's faith",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Grace and will element (N4/N7/N10), paired dissent with Augustine and Pelagius in own-source terms, no referee. (D) 'Semi-Pelagian' is a later polemical label (sixteenth century) and must be dated whenever used.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-7-7-25",
+        "ezek-18-1-20"
+      ],
+      "dateLabel": "c. AD 426-428",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "willing and performing element thematic",
+          "evidenceLocator": "Conferences XIII.11-12",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-7-7-25",
+          "reference": "Romans 7:7-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "responsibility element thematic",
+          "evidenceLocator": "Conferences XIII.11",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ezek-18-1-20",
+          "reference": "Ezekiel 18:1-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-john-cassian-001"
+    ],
+    "workId": "john-cassian-conferences"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "anselm-of-canterbury",
+    "citation": null,
+    "explanation": "(D) In dialogue with Boso, Anselm defines sin as not rendering God his due: the honour taken away must be repaid or punishment follow, and satisfaction must exceed the obligation — which no mere human being can render, since everything already owed cannot pay the debt and even one look against God's will carries a burden beyond measure. Hence only one who is both God and man can make the satisfaction by which human beings are reconciled.",
+    "historicalContext": "AD 1094-1098",
+    "id": "sin-fathers-anselm-of-canterbury",
+    "notes": "FLAG: dialogue genre; Boso is Anselm's interlocutor. Honest zero asserted — checked locus gives no explicit shortlist verse citation. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Anselm of Canterbury, Cur Deus Homo I.21, trans. Sidney Norton Deane, in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-3-1-7, rom-5-15-19.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Anselm of Canterbury, Cur Deus Homo I.21, trans. Sidney Norton Deane, in Saint Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo (Chicago: Open Court Publishing Co., 1903; public domain)",
+      "language": "English",
+      "location": "Cur Deus Homo I.21",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Therefore you make no satisfaction unless you restore something greater than the amount of that obligation, which should restrain you from committing the sin.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Sin as withheld honour and satisfaction element (N1/N7/N9), a dated medieval formulation never projected back. (C) 'Satisfaction theory' and 'penal substitution' as named models are later taxonomic labels; Anselm's category is honour restored.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-3-1-7",
+        "rom-5-15-19"
+      ],
+      "dateLabel": "AD 1094-1098",
+      "entryKind": "later-formulation",
+      "order": 7,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "first disobedience element thematic",
+          "evidenceLocator": "Cur Deus Homo I.21",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-1-7",
+          "reference": "Genesis 3:1-7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "debt/condemnation element thematic",
+          "evidenceLocator": "Cur Deus Homo I.21",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-5-15-19",
+          "reference": "Romans 5:15-19"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-anselm-of-canterbury-001"
+    ],
+    "workId": "anselm-of-canterbury-cur-deus-homo"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I-II, q. 81, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/2081.htm",
+    "explanation": "(D) Aquinas systematises original sin as transmitted by way of origin: all born of Adam are considered as one man with one common nature received from the first parent, so the disorder in each is voluntary not by his own will but by the will of his first parent, as the soul's will moves the members; Christ alone excepted, all descended from Adam contract original sin and need redemption. In the surrounding questions he distinguishes original from actual sin, treats concupiscence as its material element, and classifies mortal and venial sin — a dated scholastic scheme, recorded as formulation.",
+    "historicalContext": "AD 1265-1274 (I-II c. 1271)",
+    "id": "sin-fathers-thomas-aquinas",
+    "notes": "FLAG: scholastic disputed-question genre — objections state opponents' arguments, not Aquinas's position; Ezek 18 link rests on objection-and-reply treatment, flagged as such. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-51-1-9-13-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I-II, q. 81, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/2081.htm",
+      "language": "English",
+      "location": "Summa Theologiae I-II, q. 81, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "According to the Catholic Faith we are bound to hold that the first sin of the first man is transmitted to his descendants, by way of origin.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Original/actual, concupiscence, and mortal/venial classification element (N1/N3/N4/N7), never projected back onto the passages. Paired with Pelagian and later dissent, no referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-51-1-9-13-17"
+      ],
+      "dateLabel": "AD 1265-1274 (I-II c. 1271)",
+      "entryKind": "later-formulation",
+      "order": 8,
+      "passageIds": [
+        "rom-5-12-14",
+        "ezek-18-1-20"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation",
+          "evidence": "explicit citation of Rom 5:12 element, sin entering through one man",
+          "evidenceLocator": "Summa I-II q.81 a.1, sed contra",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-5-12-14",
+          "reference": "Romans 5:12-14"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "explicit citation of Ezek 18:20 in objection, answered in reply — treatment, not endorsement of the objection",
+          "evidenceLocator": "Summa I-II q.81 a.1, obj. 1 and reply",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ezek-18-1-20",
+          "reference": "Ezekiel 18:1-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "conceived in sin element thematic in checked locus",
+          "evidenceLocator": "Summa I-II q.81-83",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-51-1-9-13-17",
+          "reference": "Psalm 51:1-9, 13-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-thomas-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(D) Answering Erasmus's Diatribe on free will, Luther argues that the fallen will is bound: it cannot choose its rider, and in matters of salvation can do nothing but will evil apart from grace; original sin so destroys us that even in the godly led by the Spirit it strives against the good, so remaining sin is a lifelong molestation, and Christ's redemption must be of the whole man or he is made superfluous. Recorded as a dated Reformation formulation, paired with Erasmus's and later dissent in own terms.",
+    "historicalContext": "AD 1525",
+    "id": "sin-fathers-martin-luther",
+    "notes": "FLAG: polemical treatise against Erasmus; Erasmus's Diatribe dissent is not a node in this timeline and remains a residual pairing gap, not coverage in councils material. Cole 1823 wording only; Packer/Johnston 1957 translation in copyright, not used. Honest zero asserted from checked conclusion locus. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): Martin Luther, On the Bondage of the Will, Conclusion, sect. CLXVII, trans. Henry Cole (London: printed by T. Bensley for W. Simpkin and R. Marshall, 1823; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-7-7-25, john-8-31-36, rom-6-15-23.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Martin Luther, On the Bondage of the Will, Conclusion, sect. CLXVII, trans. Henry Cole (London: printed by T. Bensley for W. Simpkin and R. Marshall, 1823; public domain)",
+      "language": "English",
+      "location": "On the Bondage of the Will, Conclusion, sect. CLXVII (Cole)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If we believe that original sin has so destroyed us, that even in the godly who are led by the Spirit, it causes the utmost molestation by striving against that which is good; it is manifest, that there can be nothing left in a man devoid of the Spirit, which can turn itself towards good, but which must turn towards evil!",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Bondage of the will and remaining-sin element (N4/N7/N8), never projected back. (C) Later 'total depravity' party uses are dated labels beyond Luther's own wording here.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-7-7-25",
+        "john-8-31-36",
+        "rom-6-15-23"
+      ],
+      "dateLabel": "AD 1525",
+      "entryKind": "later-formulation",
+      "order": 9,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "remaining sin striving against good element thematic",
+          "evidenceLocator": "Bondage of the Will, Conclusion",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-7-7-25",
+          "reference": "Romans 7:7-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "bound will/slavery element thematic",
+          "evidenceLocator": "Bondage of the Will",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-8-31-36",
+          "reference": "John 8:31-36"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "slavery to sin element thematic",
+          "evidenceLocator": "Bondage of the Will",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-6-15-23",
+          "reference": "Romans 6:15-23"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-martin-luther-001"
+    ],
+    "workId": "martin-luther-on-the-bondage-of-the-will"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(D) Calvin defines original sin as hereditary corruption and depravity extending to all parts of the soul, communicated not merely by imitation but by propagation, so that even infants bring condemnation with them, suffering not for another's but for their own defect; all parts of the soul were possessed by sin since Adam revolted from the fountain of righteousness, yet this corruption is adventitious, not nature as created, and God is not its author. Recorded as a dated Reformation formulation.",
+    "historicalContext": "AD 1559 (final Latin edition)",
+    "id": "sin-fathers-john-calvin",
+    "notes": "FLAG: Beveridge 1845 wording only; Battles translation in copyright, not used. Paired dissent (Pelagius, Cassian, Remonstrant formulations) recorded elsewhere, no referee. Honest zero asserted after frozen-80 pruning: the Gal 5:19 works-of-the-flesh citation is explicit in II.1.8 but Gal 5:19-21 is not in the frozen 80, so no asserted or candidate link is stored for it. Packet entryKind: later-formulation. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion II.1.8, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): rom-5-12-14, ps-51-1-9-13-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Calvin, Institutes of the Christian Religion II.1.8, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain)",
+      "language": "English",
+      "location": "Institutes II.1.8 (Beveridge)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Original sin, then, may be defined a hereditary corruption and depravity of our nature, extending to all the parts of the soul, which first makes us obnoxious to the wrath of God, and then produces in us works which in Scripture are termed works of the flesh.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Inherited corruption extending to all faculties element (N3/N4/N7), never projected back. (C) 'Total depravity' as a named party term is a later label for this element and must be dated when used.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "rom-5-12-14",
+        "ps-51-1-9-13-17"
+      ],
+      "dateLabel": "AD 1559 (final Latin edition)",
+      "entryKind": "later-formulation",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Adam and posterity element thematic in checked locus",
+          "evidenceLocator": "Institutes II.1.5-8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "rom-5-12-14",
+          "reference": "Romans 5:12-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sin from birth element thematic",
+          "evidenceLocator": "Institutes II.1.5-8",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-51-1-9-13-17",
+          "reference": "Psalm 51:1-9, 13-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-john-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, The Great Christian Doctrine of Original Sin Defended, Author's Preface (Boston: S. Kneeland, 1758; public domain), in Works of Jonathan Edwards, vol. 1; https://www.ccel.org/ccel/edwards/works1.vi.ii.html",
+    "explanation": "(D) Edwards defends original sin against John Taylor and other opposers: all mankind are by nature in total ruin, moral and afflictive, so that salvation by Christ stands as remedy to disease; God, in his constitution of Adam as head and root, looked on his posterity as one with him, so guilt and depravity of heart came upon them as upon him, the guilt at first existence being one and simple — the guilt of the original apostasy — rather than a double guilt. His constituted-identity account is a dated eighteenth-century formulation.",
+    "historicalContext": "AD 1758 (preface Stockbridge, 26 May 1757; published posthumously)",
+    "id": "sin-fathers-jonathan-edwards",
+    "notes": "FLAG: posthumous publication (Edwards died March 1758); polemical reply to Taylor, whose own-work dissent is not a node in this timeline and remains a residual pairing gap. Asserted links rest on his distinctive section treating Rom 5:12 and following, not on the preface quote locus. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-51-1-9-13-17, gen-6-5-12.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Jonathan Edwards, The Great Christian Doctrine of Original Sin Defended, Author's Preface (Boston: S. Kneeland, 1758; public domain), in Works of Jonathan Edwards, vol. 1; https://www.ccel.org/ccel/edwards/works1.vi.ii.html",
+      "language": "English",
+      "location": "Original Sin Defended, Author's Preface (preface section)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "all mankind are by nature in a state of total ruin, both with respect to the moral evil of which they are the subjects, and the afflictive evil to which they are exposed",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Original sin defended, constituted oneness with Adam element (N3/N7), never projected back. (C) 'Federal headship' as a system term is a later label and must be dated when used.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-51-1-9-13-17",
+        "gen-6-5-12"
+      ],
+      "dateLabel": "AD 1758 (preface Stockbridge, 26 May 1757; published posthumously)",
+      "entryKind": "later-formulation",
+      "order": 11,
+      "passageIds": [
+        "rom-5-12-14",
+        "rom-5-15-19"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive treatment of Rom 5:12 and following paragraph, derivation of sin and death from Adam element",
+          "evidenceLocator": "Original Sin Defended, Part II, sect. II",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-5-12-14",
+          "reference": "Romans 5:12-14"
+        },
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "distinctive treatment of the Rom 5:12-19 paragraph, trespass/condemnation element",
+          "evidenceLocator": "Original Sin Defended, Part II, sect. II",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-5-15-19",
+          "reference": "Romans 5:15-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sin from birth element thematic",
+          "evidenceLocator": "Original Sin Defended",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-51-1-9-13-17",
+          "reference": "Psalm 51:1-9, 13-17"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "universal corruption element thematic",
+          "evidenceLocator": "Original Sin Defended",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-6-5-12",
+          "reference": "Genesis 6:5-12"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-jonathan-edwards-001"
+    ],
+    "workId": "jonathan-edwards-the-great-christian-doctrine-of-original-sin-defended"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, Original Sin, Sermon 44, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://www.ccel.org/ccel/wesley/sermons.v.xliv.html",
+    "explanation": "(D) Preaching on the Genesis account of universal wickedness, Wesley argues that Scripture's account of man — by one man's disobedience all constituted sinners, in Adam all dead, by nature children of wrath, none righteous — is irreconcilable with flattering pictures of human nature, and that denying original sin, by whatever title, leaves a person heathen still in the fundamental point distinguishing heathenism from Christianity; yet grace renews wholly what nature corrupted wholly, and his wider teaching pairs original sin with prevenient grace and entire sanctification. Recorded as a dated Methodist formulation.",
+    "historicalContext": "AD 1759 (Sermon 44; Jackson Works text 1872)",
+    "id": "sin-fathers-john-wesley",
+    "notes": "FLAG: sermon genre; Jackson 1872 wording only. Scripture wording in the sermon text and citations not reproduced. Entire-sanctification and prevenient-grace elements are from his wider corpus, flagged as such, not this sermon's checked locus. Asserted link is the Gen 6:5 sermon text inside frozen gen-6-5-12. Packet entryKind: later-formulation. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ps-14-1-3, sin-rom-3-9-18, ps-51-1-9-13-17.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, Original Sin, Sermon 44, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://www.ccel.org/ccel/wesley/sermons.v.xliv.html",
+      "language": "English",
+      "location": "Sermon 44, conclusion (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "By nature ye are wholly corrupted. By grace ye shall be wholly renewed.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Original sin, prevenient grace, and entire-sanctification element (N3/N4/N10), never projected back; paired with remaining-sin readings, no referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ps-14-1-3",
+        "sin-rom-3-9-18",
+        "ps-51-1-9-13-17"
+      ],
+      "dateLabel": "AD 1759 (Sermon 44; Jackson Works text 1872)",
+      "entryKind": "later-formulation",
+      "order": 12,
+      "passageIds": [
+        "gen-6-5-12"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "distinctive-treatment",
+          "evidence": "sermon text Gen 6:5, inside the frozen Gen 6:5-12 range, with distinctive exposition, wickedness/heart element",
+          "evidenceLocator": "Sermon 44, text and Part I",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "gen-6-5-12",
+          "reference": "Genesis 6:5-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "none righteous element paraphrased in introduction, candidate only",
+          "evidenceLocator": "Sermon 44, introduction",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-14-1-3",
+          "reference": "Psalms 14:1-3"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "all under sin element thematic",
+          "evidenceLocator": "Sermon 44, introduction",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sin-rom-3-9-18",
+          "reference": "Romans 3:9-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "conceived in sin element thematic",
+          "evidenceLocator": "Sermon 44, introduction",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-51-1-9-13-17",
+          "reference": "Psalm 51:1-9, 13-17"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-john-wesley-001"
+    ],
+    "workId": "john-wesley-original-sin-sermon"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "karl-barth",
+    "citation": null,
+    "explanation": "(D) Summary only, in his own literature's terms: Barth treats sin christologically, known from Jesus Christ the true man, in three interrelated forms answering Christ's threefold office — pride, the human attempt to be one's own lord and justify oneself, against the Lord who became servant; sloth, refusal to be truly human and to answer God's call, against the servant exalted as Lord; and falsehood, living in denial of the truth about God and oneself, against Christ the true witness. Sin is thus not first an inherited substance to be catalogued but the human contradiction of grace, judged and overcome in reconciliation.",
+    "historicalContext": "AD 1953-1959 (Church Dogmatics IV/1-IV/3, German)",
+    "id": "sin-fathers-karl-barth",
+    "notes": "QUOTE-NULL sustained: in copyright — summary-only per scope. Primary text not checked verbatim; honest zero asserted, candidates thematic only. Packet entryKind: modern. Mapped to schema entryKind later-formulation (schema enum is father/later-formulation); modern label kept here. Citation (no URL in packet; recorded null): Karl Barth, Church Dogmatics IV/1, section 60; IV/2, section 65; IV/3, section 70 (German 1953-1959; English translation in copyright). Summary only; no quotation. Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): gen-3-1-7, sin-rom-1-18-32, 1john-1-5-10.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Sin as pride, sloth, and falsehood element (N1/N4/N5), a dated twentieth-century formulation never projected back; paired with inherited-corruption and ability readings, no referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "gen-3-1-7",
+        "sin-rom-1-18-32",
+        "1john-1-5-10"
+      ],
+      "dateLabel": "AD 1953-1959 (Church Dogmatics IV/1-IV/3, German)",
+      "entryKind": "later-formulation",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "pride/desire element thematic, summary-only",
+          "evidenceLocator": "Church Dogmatics IV/1 section 60 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "gen-3-1-7",
+          "reference": "Genesis 3:1-7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "truth suppressed/falsehood element thematic",
+          "evidenceLocator": "Church Dogmatics IV/3 section 70 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "sin-rom-1-18-32",
+          "reference": "Romans 1:18-32"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "self-deception element thematic",
+          "evidenceLocator": "Church Dogmatics IV/3 section 70 (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1john-1-5-10",
+          "reference": "1 John 1:5-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-sin-fathers-karl-barth-001"
+    ],
+    "workId": "karl-barth-church-dogmatics"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies III.18.2, 6-7, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103318.htm",
+    "explanation": "explicit citation of Rom 5:14, death reigning from Adam to Moses element",
+    "historicalContext": "c. AD 180-200",
+    "id": "irenaeus-rom-5-12-14-001",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-irenaeus); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-5-12-14",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies III.18.2, 6-7, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103318.htm",
+      "language": "English",
+      "location": "Against Heresies III.18.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it was not possible that the man who had once for all been conquered, and who had been destroyed through disobedience, could reform himself",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fall, disobedience, death, and recapitulation element (N2/N3/N9). (D) Later original-sin transmission systems must not be projected back onto his Adam-Christ pattern.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-rom-5-12-14-001-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": "Irenaeus, Against Heresies III.18.2, 6-7, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103318.htm",
+    "explanation": "explicit citation of Rom 5:19 element, disobedience/obedience contrast",
+    "historicalContext": "c. AD 180-200",
+    "id": "irenaeus-rom-5-15-19-002",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-irenaeus); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-5-15-19",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies III.18.2, 6-7, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain); https://www.newadvent.org/fathers/0103318.htm",
+      "language": "English",
+      "location": "Against Heresies III.18.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "it was not possible that the man who had once for all been conquered, and who had been destroyed through disobedience, could reform himself",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Fall, disobedience, death, and recapitulation element (N2/N3/N9). (D) Later original-sin transmission systems must not be projected back onto his Adam-Christ pattern.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-rom-5-15-19-002-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "explicit treatment and citation of the Gen 2 command and death warning element",
+    "historicalContext": "c. AD 318-335 (scope c. 318-360; date disputed)",
+    "id": "athanasius-gen-2-15-17-010",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-athanasius); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "gen-2-15-17",
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation 3-4, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation 4.4",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "men, having despised and rejected the contemplation of God, and devised and contrived evil for themselves",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Transgression, corruption, death, and image-renewal element (N2/N3/N7/N9). (D) Later guilt-transmission systems must not be projected back; East/West emphases paired, no referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-gen-2-15-17-010-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "explicit citation of Rom 5:12, sin and death through one man element",
+    "historicalContext": "AD 418",
+    "id": "augustine-rom-5-12-14-016",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "rom-5-12-14",
+    "quotation": {
+      "edition": "Augustine, On the Grace of Christ, and on Original Sin II.34 [XXIX], trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, in Nicene and Post-Nicene Fathers, First Series, vol. 5, ed. Philip Schaff (Buffalo, NY: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "On the Grace of Christ, and on Original Sin II.34",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "whoever maintains that human nature at any period required not the second Adam for its physician, because it was not corrupted in the first Adam, is convicted as an enemy to the grace of God",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Original sin, concupiscence, and grace element (N3/N4/N7/N9), paired with Pelagius and Cassian in their own terms, no referee. (D) Later systems built on him — medieval, Reformation, Jansenist — and terms such as 'total depravity' in later senses are dated formulations, not his vocabulary projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-rom-5-12-14-016-001"
+    ],
+    "workId": "augustine-on-the-grace-of-christ-and-on-original-sin"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I-II, q. 81, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/2081.htm",
+    "explanation": "explicit citation of Rom 5:12 element, sin entering through one man",
+    "historicalContext": "AD 1265-1274 (I-II c. 1271)",
+    "id": "thomas-aquinas-rom-5-12-14-023",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-5-12-14",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I-II, q. 81, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/2081.htm",
+      "language": "English",
+      "location": "Summa Theologiae I-II, q. 81, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "According to the Catholic Faith we are bound to hold that the first sin of the first man is transmitted to his descendants, by way of origin.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Original/actual, concupiscence, and mortal/venial classification element (N1/N3/N4/N7), never projected back onto the passages. Paired with Pelagian and later dissent, no referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-rom-5-12-14-023-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": "Thomas Aquinas, Summa Theologiae I-II, q. 81, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/2081.htm",
+    "explanation": "explicit citation of Ezek 18:20 in objection, answered in reply — treatment, not endorsement of the objection",
+    "historicalContext": "AD 1265-1274 (I-II c. 1271)",
+    "id": "thomas-aquinas-ezek-18-1-20-024",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-thomas-aquinas); explanation is the packet passageLinkEvidence element.",
+    "passageId": "ezek-18-1-20",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae I-II, q. 81, a. 1, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain); https://www.newadvent.org/summa/2081.htm",
+      "language": "English",
+      "location": "Summa Theologiae I-II, q. 81, a. 1, respondeo",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "According to the Catholic Faith we are bound to hold that the first sin of the first man is transmitted to his descendants, by way of origin.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Original/actual, concupiscence, and mortal/venial classification element (N1/N3/N4/N7), never projected back onto the passages. Paired with Pelagian and later dissent, no referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-ezek-18-1-20-024-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, The Great Christian Doctrine of Original Sin Defended, Author's Preface (Boston: S. Kneeland, 1758; public domain), in Works of Jonathan Edwards, vol. 1; https://www.ccel.org/ccel/edwards/works1.vi.ii.html",
+    "explanation": "distinctive treatment of Rom 5:12 and following paragraph, derivation of sin and death from Adam element",
+    "historicalContext": "AD 1758 (preface Stockbridge, 26 May 1757; published posthumously)",
+    "id": "jonathan-edwards-rom-5-12-14-031",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-jonathan-edwards); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-5-12-14",
+    "quotation": {
+      "edition": "Jonathan Edwards, The Great Christian Doctrine of Original Sin Defended, Author's Preface (Boston: S. Kneeland, 1758; public domain), in Works of Jonathan Edwards, vol. 1; https://www.ccel.org/ccel/edwards/works1.vi.ii.html",
+      "language": "English",
+      "location": "Original Sin Defended, Author's Preface (preface section)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "all mankind are by nature in a state of total ruin, both with respect to the moral evil of which they are the subjects, and the afflictive evil to which they are exposed",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Original sin defended, constituted oneness with Adam element (N3/N7), never projected back. (C) 'Federal headship' as a system term is a later label and must be dated when used.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-jonathan-edwards-rom-5-12-14-031-001"
+    ],
+    "workId": "jonathan-edwards-the-great-christian-doctrine-of-original-sin-defended"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "jonathan-edwards",
+    "citation": "Jonathan Edwards, The Great Christian Doctrine of Original Sin Defended, Author's Preface (Boston: S. Kneeland, 1758; public domain), in Works of Jonathan Edwards, vol. 1; https://www.ccel.org/ccel/edwards/works1.vi.ii.html",
+    "explanation": "distinctive treatment of the Rom 5:12-19 paragraph, trespass/condemnation element",
+    "historicalContext": "AD 1758 (preface Stockbridge, 26 May 1757; published posthumously)",
+    "id": "jonathan-edwards-rom-5-15-19-032",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-jonathan-edwards); explanation is the packet passageLinkEvidence element.",
+    "passageId": "rom-5-15-19",
+    "quotation": {
+      "edition": "Jonathan Edwards, The Great Christian Doctrine of Original Sin Defended, Author's Preface (Boston: S. Kneeland, 1758; public domain), in Works of Jonathan Edwards, vol. 1; https://www.ccel.org/ccel/edwards/works1.vi.ii.html",
+      "language": "English",
+      "location": "Original Sin Defended, Author's Preface (preface section)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "all mankind are by nature in a state of total ruin, both with respect to the moral evil of which they are the subjects, and the afflictive evil to which they are exposed",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Original sin defended, constituted oneness with Adam element (N3/N7), never projected back. (C) 'Federal headship' as a system term is a later label and must be dated when used.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-jonathan-edwards-rom-5-15-19-032-001"
+    ],
+    "workId": "jonathan-edwards-the-great-christian-doctrine-of-original-sin-defended"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": "John Wesley, Original Sin, Sermon 44, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://www.ccel.org/ccel/wesley/sermons.v.xliv.html",
+    "explanation": "sermon text Gen 6:5, inside the frozen Gen 6:5-12 range, with distinctive exposition, wickedness/heart element",
+    "historicalContext": "AD 1759 (Sermon 44; Jackson Works text 1872)",
+    "id": "john-wesley-gen-6-5-12-035",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry sin-fathers-john-wesley); explanation is the packet passageLinkEvidence element.",
+    "passageId": "gen-6-5-12",
+    "quotation": {
+      "edition": "John Wesley, Original Sin, Sermon 44, in The Works of the Rev. John Wesley, ed. Thomas Jackson (London: Wesleyan Conference Office, 1872; public domain); https://www.ccel.org/ccel/wesley/sermons.v.xliv.html",
+      "language": "English",
+      "location": "Sermon 44, conclusion (Jackson Works)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "By nature ye are wholly corrupted. By grace ye shall be wholly renewed.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Original sin, prevenient grace, and entire-sanctification element (N3/N4/N10), never projected back; paired with remaining-sin readings, no referee.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-wesley-gen-6-5-12-035-001"
+    ],
+    "workId": "john-wesley-original-sin-sermon"
+  }
+]

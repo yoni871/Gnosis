@@ -36,6 +36,26 @@ const listen = server => new Promise((resolve, reject) => {
 });
 const close = server => new Promise(resolve => { server.closeAllConnections(); server.close(resolve); });
 export async function startFixture() {
+    // Fail fast when dist was not built by scripts/check-build.js: a plain
+    // `vite build` bakes the `/api` fallback (src/api/api.js) instead of
+    // the synthetic https://api.example.invalid/api origin, so the reader
+    // fetches same-origin HTML from this fixture instead of the mocked API
+    // and policy.spec.js:23 fails with a misleading 5s timeout that looks
+    // exactly like the #79/#109 CSP regression (mocked verse text never
+    // renders). The browser suite must run via `npm run
+    // test:security-browser`, which builds first; a stale or plain-build
+    // dist is an environment error, not a security failure.
+    const distAssets = path.join(dist, 'assets');
+    let builtForSyntheticApi = false;
+    try {
+        for (const name of fs.readdirSync(distAssets)) {
+            if (!name.endsWith('.js')) continue;
+            if (fs.readFileSync(path.join(distAssets, name), 'utf8').includes('api.example.invalid/api')) { builtForSyntheticApi = true; break; }
+        }
+    } catch { /* Missing/unreadable dist: fall through to the explicit error. */ }
+    if (!builtForSyntheticApi) {
+        throw new Error('security fixture: frontend/dist was not built by frontend/scripts/check-build.js (expected the synthetic https://api.example.invalid/api origin in the bundle). Run `npm run test:security-browser` from frontend/ instead of `playwright test` against a plain `vite build` dist.');
+    }
     const app = express();
     // Trust proxy '1' — the same as production's TRUST_PROXY=1 (#117).
     // The backend trusts exactly one hop and takes the last X-Forwarded-For
@@ -53,11 +73,12 @@ export async function startFixture() {
     // so `calls` does not increment for it.
     app.use(express.json({ limit: '100kb' }));
     let calls = 0;
-    const forwarded = ['forwarded', 'x-forwarded-for', 'x-forwarded-host', 'x-real-ip', 'x-vercel-forwarded-for', 'cf-connecting-ip', 'true-client-ip'];
+    const forwarded = ['forwarded', 'x-forwarded-for', 'x-forwarded-host', 'x-real-ip', 'x-vercel-forwarded-for', 'cf-connecting-ip', 'true-client-ip', 'x-gnosis-client-ip', 'x-gnosis-client-timestamp', 'x-gnosis-client-signature'];
     app.all('/api/auth/:action', (req, res) => {
         calls++;
         res.set('Cache-Control', 'no-store');
         if (req.params.action === 'refresh') return res.status(401).json({ error: 'No synthetic session.', code: 'SESSION_INVALID' });
+        if (req.params.action === 'registration-status') return res.json({ enabled: true });
         res.json({ ip: req.ip, host: req.headers.host, forwarded: Object.fromEntries(forwarded.map(name => [name, req.headers[name] || null])) });
     });
     // Central body-error handler, mirroring backend/src/app.js: an
@@ -80,25 +101,30 @@ export async function startFixture() {
     const backend = http.createServer(app);
     const target = await listen(backend);
     process.env.GNOSIS_API_BASE_URL = target;
+    // Package B: synthetic assertion secret so the proxy mints the
+    // signed client-IP assertion in the spoof test (deterministic
+    // fixture value, never a real credential).
+    process.env.CLIENT_IP_ASSERTION_SECRET =
+        backendRequire('node:crypto').createHash('sha256').update('package-b-client-ip-fixture').digest('hex');
     const { default: proxy } = await import('../api/auth/[...path].js');
     const frontend = http.createServer(async (req, res) => {
         try {
             const url = new URL(req.url, 'http://fixture.invalid');
             if (url.pathname.startsWith('/api/auth/')) {
-                // Simulate Vercel's edge: in production the edge appends
-                // the real client IP to X-Forwarded-For before the request
-                // reaches the frontend proxy. The proxy forwards XFF
-                // unchanged (PR #39, so rate limiting sees the real client
-                // IP), and the backend (TRUST_PROXY=1, #117) trusts only
-                // the last hop — the appended real IP — so spoofed earlier
-                // entries are ignored. Without this the fixture has no
-                // trusted last hop and the spoof test cannot verify the
-                // protection. This is test-only; the production proxy is
-                // unchanged.
+                // Simulate Vercel's edge: in production the edge
+                // overwrites x-forwarded-for / x-real-ip /
+                // x-vercel-forwarded-for with the single connecting
+                // client address before the request reaches the
+                // frontend proxy (Package B). The proxy strips those
+                // raw headers and mints a signed client-IP assertion
+                // from the platform address instead, so spoofed values
+                // never reach the backend. This is test-only; the
+                // production proxy is unchanged.
                 const clientIp = req.socket?.remoteAddress;
                 if (clientIp) {
-                    const existing = req.headers['x-forwarded-for'];
-                    req.headers['x-forwarded-for'] = existing ? `${existing}, ${clientIp}` : clientIp;
+                    req.headers['x-forwarded-for'] = clientIp;
+                    req.headers['x-real-ip'] = clientIp;
+                    req.headers['x-vercel-forwarded-for'] = clientIp;
                 }
                 return await proxy(req, res);
             }
@@ -135,6 +161,6 @@ export async function startFixture() {
             res.set('Content-Type', 'text/html');
             res.end(`<iframe src="${origin}/login"></iframe>`);
         });
-        return { origin, target, async close() { await close(frontend); await close(backend); await backendRequire('./src/db/db').end(); } };
+        return { origin, target, async close({ endPool = true } = {}) { await close(frontend); await close(backend); if (endPool) await backendRequire('./src/db/db').end(); } };
     } catch (error) { await close(backend); throw error; }
 }

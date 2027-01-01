@@ -1,0 +1,1071 @@
+[
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ethics-lev-19-9-18",
+      "ethics-matt-22-34-40",
+      "ps-1-1-6",
+      "prov-4-20-27",
+      "ethics-matt-5-3-12"
+    ],
+    "citation": "Didache and sectarian community rules cited by locus only; described from their own traditions, no English wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": -200,
+      "latest": 150,
+      "note": "Packet date label: c. 200 BC-AD 150 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "second-temple-two-ways-teaching-c200bc-ad150",
+    "notes": "Background/dissent only per scope fence. Dedupe: distinct conduct element vs Law/Sin/Kingdom Second Temple nodes; cross-referenced, never copied. Verification-pending. Passage links after verification: 0 asserted, 5 candidate-do-not-display (Leviticus link demoted: Didache 1:2 does not name Leviticus and its neighbour wording is shared with Matthew 22:39, so the Leviticus attribution was not pinned); all ids from the frozen list given for this batch. Primary-text flags: Composite background node; traditions described from own sources, never as a foil; Upgrade only with one pinned, proofread, version-exact public-domain excerpt named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ethics-lev-19-9-18, ethics-matt-22-34-40, ps-1-1-6, prov-4-20-27, ethics-matt-5-3-12.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Didache 1:2",
+        "note": "Candidate only: Didache 1:2 states love of God and then love of the neighbour as oneself without naming Leviticus, and that neighbour wording is shared with Matthew 22:39; no explicit citation pinning this reference was verified, and the link remains candidate-do-not-display. [packet reference: Leviticus 19:9-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-lev-19-9-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: great commandments element beside two-ways summary; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 22:34-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-matt-22-34-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: two ways element in wisdom instruction; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 1:1-6; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-1-1-6"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: guarded heart and directed path element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Proverbs 4:20-27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "prov-4-20-27"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: blessed character element beside community instruction; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 5:3-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-matt-5-3-12"
+      }
+    ],
+    "primaryText": {
+      "citation": "Didache and sectarian community rules cited by locus only; described from their own traditions, no English wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Didache and sectarian rules cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite background node; translations differ and none was pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: two-ways and sectarian rule traditions summarised in own words from their own literature; composite node, no single primary text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Background and dissent only, never canonical passage records. Jewish and early Christian two-ways instruction set a way of life against a way of death: the Didache opens with love of God and neighbour and concrete prohibitions and generosity, while sectarian community rules ordered a separated, disciplined common life awaiting God's intervention. These are not one moral system: communal separation, oath and purity discipline, and neighbour-love instruction are recorded in their own terms from their own literature, Jewish readings never treated as a foil, and none is used silently to fix a canonical text's meaning. Paired forms stand with no referee. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Second Temple Two-Ways Teaching (c. 200 BC-AD 150) - Background and Dissent Only",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-second-temple-two-ways-teaching-c200bc-ad150-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-10-16-42",
+      "rom-13-1-7",
+      "1-pet-4-12-19",
+      "matt-18-21-35",
+      "acts-5-27-32"
+    ],
+    "citation": "Tertullian on idolatry and military service and Cyprian on the lapsed cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 200,
+      "latest": 258,
+      "note": "Packet date label: 200-258 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "early-discipline-idolatry-military-lapsed-200-258",
+    "notes": "Dedupe: vs Ecclesiology discipline nodes (process there, conduct and restoration element here) and Kingdom early-church nodes; cross-referenced, never copied. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: Rigor and restoration paired; neither adopted; Upgrade only with one pinned, proofread, version-exact public-domain excerpt named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-10-16-42, rom-13-1-7, 1-pet-4-12-19, matt-18-21-35, acts-5-27-32.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: confession under persecution element in the lapsed debate; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 10:16-42; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-10-16-42"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: governing authority element beside military-service refusal; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 13:1-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-13-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: suffering as a Christian element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Peter 4:12-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-pet-4-12-19"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: forgiveness and restoration element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 18:21-35; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-18-21-35"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: obeying God rather than men element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Acts 5:27-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-5-27-32"
+      }
+    ],
+    "primaryText": {
+      "citation": "Tertullian on idolatry and military service and Cyprian on the lapsed cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Tertullian and Cyprian loci cited only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite controversy; no excerpt pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: rigorist, Cyprianic, and laxist positions on idolatry, service, and the lapsed summarised in own words; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Early churches disciplined conduct at the boundary with pagan civic life. Rigorist writers refused idolatrous trades, public shows, and military service with its oath and killing as incompatible with allegiance to Christ; other Christians served, accommodated, or drew the line elsewhere. After the Decian persecution (250-251), Cyprian and others argued over Christians who had sacrificed, burned incense, or bought certificates: rigorists would bar or long delay restoration, Cyprian pressed penance and readmission ordered by the bishop, and laxists readmitted at once. Rigor, pastoral restoration, and laxity are paired in their own terms with no referee, and no later pacifist or just-war system is read back into them. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Early Discipline: Idolatry, Military Service, and the Lapsed (200-258)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-early-discipline-idolatry-military-lapsed-200-258-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ethics-matt-22-34-40",
+      "ethics-gal-5-16-25",
+      "col-3-1-17",
+      "ethics-ezek-36-25-27",
+      "1-cor-7-1-40"
+    ],
+    "citation": "Monastic rules, Pelagian and anti-Pelagian writings, and the councils of Carthage (418) and Orange (529) cited by locus only; no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 270,
+      "latest": 529,
+      "note": "Packet date label: 270-529 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "ascetic-movements-pelagian-controversy-270-529",
+    "notes": "Dedupe: shared-node candidate vs Salvation/Sin Pelagian nodes (grace and bondage there, moral effort and ascetic conduct element here); cross-referenced, never copied. Verification-pending. Passage links after verification: 0 asserted, 5 candidate-do-not-display (Matthew link demoted: Rule of Benedict chapter 4 (about AD 540) falls after this node's latest year, 529); all ids from the frozen list given for this batch. Primary-text flags: Effort and grace paired from own literature; no referee; Upgrade only with one pinned, proofread, version-exact public-domain excerpt named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ethics-matt-22-34-40, ethics-gal-5-16-25, col-3-1-17, ethics-ezek-36-25-27, 1-cor-7-1-40.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Rule of Benedict chapter 4 (about AD 540, after node range)",
+        "note": "Candidate only: Rule of Benedict chapter 4 (about AD 540) opens its instruments with love of God wholly and of the neighbour as oneself, but that locus falls after this node's latest year, 529; no explicit citation or distinctive treatment inside the node's date range was pinned, and the link remains candidate-do-not-display. [packet reference: Matthew 22:34-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-matt-22-34-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fruit of the Spirit element beside ascetic discipline; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Galatians 5:16-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-gal-5-16-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: putting off and putting on element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 3:1-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-3-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: new heart element in grace arguments; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ezekiel 36:25-27; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-ezek-36-25-27"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: marriage and singleness element beside celibate rule; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 7:1-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-7-1-40"
+      }
+    ],
+    "primaryText": {
+      "citation": "Monastic rules, Pelagian and anti-Pelagian writings, and the councils of Carthage (418) and Orange (529) cited by locus only; no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Rules, controversy writings, and council canons cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: composite node spanning rules and canons; no excerpt pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: monastic-rule, Pelagian, and anti-Pelagian positions summarised in own words; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Desert and monastic movements ordered conduct by rule: prayer, fasting, celibacy, manual work, obedience, and care of the poor, presented by their advocates as a disciplined path of holiness and criticised by others as withdrawal from household and city callings. In the Pelagian controversy, Pelagius and his allies stressed created capacity, habit, example, and exhortation in moral effort; Augustine and the councils of Carthage and Orange answered that even the beginning of faith and every good work depend on preceding grace. Moral effort and grace, rule and household calling, are paired in their own terms with no referee; neither side is reduced to a later system label. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Ascetic Movements and the Pelagian Controversy (270-529)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-ascetic-movements-pelagian-controversy-270-529-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "deut-15-1-11",
+      "ethics-prov-30-7-9",
+      "matt-6-19-34",
+      "1-tim-6-6-19"
+    ],
+    "citation": "Lateran canons on usury and confession, penitential practice, and scholastic treatments of lending and price cited by locus only; no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1139,
+      "latest": 1312,
+      "note": "Packet date label: 1139-1312 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "medieval-penance-usury-just-price-1139-1312",
+    "notes": "Primary-text public-domain risk flagged: medieval translations vary and none is pinned. Dedupe: vs Salvation penance/satisfaction nodes (conduct and economic element here) and Law usury element; cross-referenced, never copied. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: Medieval translation risk flagged; summary-only until pinned; Upgrade only with one pinned, proofread, version-exact public-domain excerpt named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): deut-15-1-11, ethics-prov-30-7-9, matt-6-19-34, 1-tim-6-6-19.",
+    "passageIds": [
+      "luke-6-27-38"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Aquinas, Summa Theologiae II-II, question 78, article 1, explicit citation of Luke 6:35 in the usury discussion",
+        "note": "Explicit evidence: Aquinas, Summa Theologiae II-II, question 78, article 1, explicit citation of Luke 6:35 in the usury discussion. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Luke 6:27-38; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "luke-6-27-38"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: open hand and release element beside lending teaching; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Deuteronomy 15:1-11; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "deut-15-1-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neither poverty nor riches element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Proverbs 30:7-9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-prov-30-7-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: treasure and mammon element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 6:19-34; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-6-19-34"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: contentment and the rich instructed element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Timothy 6:6-19; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-tim-6-6-19"
+      }
+    ],
+    "primaryText": {
+      "citation": "Lateran canons on usury and confession, penitential practice, and scholastic treatments of lending and price cited by locus only; no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Lateran canons and scholastic loci cited only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: medieval primary-text public-domain and translation risk; no excerpt pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: penitential, usury, and just-price positions summarised in own words; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Medieval Latin Christianity ordered economic and penitential conduct through confession, satisfaction, and canon law. Penance required contrition, confession, and satisfaction, with indulgences and their critics contesting how satisfaction is supplied. Councils condemned usury, scholastic writers argued whether any charge beyond principal on a loan is unjust gain or may be justified by loss, risk, or partnership, and just-price teaching asked what exchange owes a neighbour when need, scarcity, and fraud press on a bargain. Condemnation, distinction, and pastoral practice are paired in their own terms with no referee; no modern economic programme is read back into them. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Medieval Penance, Usury, and Just Price (1139-1312)",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-medieval-penance-usury-just-price-1139-1312-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "matt-5-38-42",
+      "ethics-gal-5-16-25",
+      "col-3-1-17",
+      "ethics-gen-2-15"
+    ],
+    "citation": "Schleitheim Confession (1527), Augsburg Confession (1530), Belgic Confession (1561), and Heidelberg Catechism (1563) cited by article/question only; paraphrased in own words.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1527,
+      "latest": 1563,
+      "note": "Packet date label: 1527-1563 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "reformation-conduct-good-works-vocation-1527-1563",
+    "notes": "Dedupe: vs Salvation good-works nodes and Ecclesiology/Kingdom Anabaptist nodes; conduct, vocation, and nonresistance element only here. Schleitheim and magisterial confessions kept distinct. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: summary in own words, never in quotation marks; Schleitheim and magisterial confessions paired as distinct cases, never conflated; Quote upgrade only with version-exact public-domain excerpt pinned and proofread, edition named Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): matt-5-38-42, ethics-gal-5-16-25, col-3-1-17, ethics-gen-2-15.",
+    "passageIds": [
+      "rom-13-1-7"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Belgic Confession article 36, explicit treatment of the magistrate's God-given office with Romans 13 as its stated basis",
+        "note": "Explicit evidence: Belgic Confession article 36, explicit treatment of the magistrate's God-given office with Romans 13 as its stated basis. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Romans 13:1-7; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "rom-13-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: non-retaliation element in nonresistance readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 5:38-42; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-38-42"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fruit element in good-works teaching; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Galatians 5:16-25; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-gal-5-16-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: new-life conduct element in catechism teaching; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 3:1-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-3-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: garden worked and kept element beside vocation; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-gen-2-15"
+      }
+    ],
+    "primaryText": {
+      "citation": "Schleitheim Confession (1527), Augsburg Confession (1530), Belgic Confession (1561), and Heidelberg Catechism (1563) cited by article/question only; paraphrased in own words.",
+      "displayMode": "paraphrase",
+      "edition": "Schleitheim, Augsburg, Belgic, and Heidelberg loci cited only; paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: confessions are public-domain quote candidates in some editions, but no version-exact excerpt was pinned and proofread in this batch, so the node is downgraded to paraphrase.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase in own words: the magisterial confessions present good works as faith's fruit and ordinary callings as neighbour-service, while Schleitheim presents separation from sword, oath, and magistracy as obedience to Christ; the two are recorded as distinct, paired cases.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Lutheran and Reformed confessions taught good works as the fruit of faith and gratitude, not its price, and honoured ordinary callings - household, labour, and magistracy - as service to the neighbour, against both merit-seeking and contempt for common life. As a paired, distinct case, never conflated with the magisterial confessions, the Schleitheim articles confessed a separated community refusing the sword, the oath, and the magistrate's office under Christ's rule. Vocation within civil order and nonresistant separation are stated from each confession's own articles with no referee, and neither is projected back as a complete political or economic system. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Reformation Conduct (1527-1563) - Good Works, Vocation, and Anabaptist Nonresistance as Distinct Case",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-reformation-conduct-good-works-vocation-1527-1563-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "jas-1-2-18",
+      "col-3-1-17",
+      "ethics-rom-13-8-10"
+    ],
+    "citation": "Council of Trent decree and canons on justification (1547) and Protestant confessions including Westminster (1646-1647) cited by chapter/article only; paraphrased in own words.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1545,
+      "latest": 1647,
+      "note": "Packet date label: 1545-1647 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "trent-protestant-confessions-works-merit-1545-1647",
+    "notes": "Council type for Trent stated exactly; Trent is not received as ecumenical by all traditions and that reception is part of the record. Dedupe: shared-node candidate vs Salvation/Atonement Trent nodes; works-and-merit conduct element only here. Verification-pending. Passage links: 2 asserted (explicit basis only), 3 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: summary in own words, never in quotation marks; Trent reception contested; stated exactly, paired, no referee; Quote upgrade only with version-exact public-domain excerpt pinned and proofread, edition named Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): jas-1-2-18, col-3-1-17, ethics-rom-13-8-10.",
+    "passageIds": [
+      "matt-10-16-42",
+      "ethics-gal-5-16-25"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Trent, Decree on Justification chapter 16, explicit citation of Matthew 10:42 on reward for a cup of cold water",
+        "note": "Explicit evidence: Trent, Decree on Justification chapter 16, explicit citation of Matthew 10:42 on reward for a cup of cold water. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 10:16-42; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "matt-10-16-42"
+      },
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession chapter 16, proof-text treatment of good works as fruit of the Spirit, Galatians 5:22-23",
+        "note": "Explicit evidence: Westminster Confession chapter 16, proof-text treatment of good works as fruit of the Spirit, Galatians 5:22-23. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Galatians 5:16-25; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "ethics-gal-5-16-25"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: doing the word element contested between confessions; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: James 1:2-18; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "jas-1-2-18"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: putting on compassion element in confessional conduct; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Colossians 3:1-17; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "col-3-1-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: love fulfilling the law element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 13:8-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-rom-13-8-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Council of Trent decree and canons on justification (1547) and Protestant confessions including Westminster (1646-1647) cited by chapter/article only; paraphrased in own words.",
+      "displayMode": "paraphrase",
+      "edition": "Trent decree/canons and Protestant confession loci cited only; paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: English translations of Trent and confession editions vary; no version-exact public-domain excerpt was pinned and proofread in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase in own words: Trent presents grace-enabled works as truly meriting increase of grace and life; Protestant confessions present the same works as commanded, rewarded by grace, and unable to merit acceptance; both are stated in their own terms.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Trent taught that the justified, by grace and their cooperation, truly merit increase of grace and eternal life, and anathematised denial of that merit; Protestant confessions answered that good works, though commanded and rewarded by grace, cannot merit pardon or eternal life, being imperfect and already owed, and are accepted only in Christ. Both sides commanded the same outward duties while dividing over their ground and worth before God. Merit, reward, and acceptance are recorded from each side's own decree and confession, dated and paired with no referee, and conduct is never recorded here as a neutral earning scheme. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Trent and Protestant Confessions on Works and Merit (1545-1647)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-trent-protestant-confessions-works-merit-1545-1647-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "mark-2-23-28",
+      "rom-14-1-23",
+      "ethics-lev-25-1-7",
+      "matt-5-33-37"
+    ],
+    "citation": "Puritan cases of conscience, Sabbatarian and anti-Sabbatarian writings, and Westminster standards (1646-1648) cited by locus/chapter only; paraphrased in own words.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1600,
+      "latest": 1690,
+      "note": "Packet date label: 1600-1690 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "puritan-casuistry-sabbatarian-controversy-1600-1690",
+    "notes": "Dedupe: vs Law/covenants Sabbath-observance nodes (observance programme there, conduct and conscience element here) and Ecclesiology Westminster nodes; cross-referenced, never copied. Verification-pending. Passage links after verification: 1 asserted, 4 candidate-do-not-display (Mark link demoted: Larger Catechism questions 115-121 proof texts as checked do not cite Mark 2:27-28); all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: summary in own words, never in quotation marks; Sabbatarian and anti-Sabbatarian positions paired; casuistry charges reported, never adopted; Quote upgrade only with version-exact public-domain excerpt pinned and proofread, edition named Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): mark-2-23-28, rom-14-1-23, ethics-lev-25-1-7, matt-5-33-37.",
+    "passageIds": [
+      "ethics-exod-20-8-11"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Westminster Confession chapter 21, sections 7-8, explicit proof-text treatment of the Sabbath commandment, Exodus 20:8-11",
+        "note": "Explicit evidence: Westminster Confession chapter 21, sections 7-8, explicit proof-text treatment of the Sabbath commandment, Exodus 20:8-11. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Exodus 20:8-11; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "ethics-exod-20-8-11"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Westminster Larger Catechism questions 115-121 (proof texts checked, Mark 2:27-28 not cited)",
+        "note": "Candidate only: the proof texts of Westminster Larger Catechism questions 115-121 as checked do not cite Mark 2:27-28, and no other checked locus explicitly citing or distinctively treating this passage was pinned; scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Mark 2:23-28; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "mark-2-23-28"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: conscience and disputable matters element in casuistry; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 14:1-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-14-1-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: land Sabbath element beside day teaching; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Leviticus 25:1-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-lev-25-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: oaths element in cases of conscience; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 5:33-37; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-33-37"
+      }
+    ],
+    "primaryText": {
+      "citation": "Puritan cases of conscience, Sabbatarian and anti-Sabbatarian writings, and Westminster standards (1646-1648) cited by locus/chapter only; paraphrased in own words.",
+      "displayMode": "paraphrase",
+      "edition": "Casuistry, Sabbatarian, and Westminster loci cited only; paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: Westminster texts are first-rank public-domain quote candidates, downgraded until a version-exact excerpt is pinned and proofread.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase in own words: casuists resolve particular cases of conscience under moral law, Sabbatarians bind the day itself as moral rest and worship, and their opponents bind worship and rest while treating the day as appointed order; Westminster confesses the strict position.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Puritan casuists worked cases of conscience in detail - oaths, contracts, recreation, dress, family government, and the bounds of obedience - applying moral law to particular circumstances, while critics charged some casuistry, Puritan and Catholic alike, with laxity, rigour, or probabilism. Sabbatarian writers held the Lord's Day to be a moral, perpetual Sabbath of rest and worship; opponents held the day a church appointment for order, with the moral substance in worship and rest rather than the day itself. Westminster confessed a strict Sabbath. Cases, day, and conscience are paired in their own terms with no referee. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Puritan Casuistry and Sabbatarian Controversy (1600-1690)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-puritan-casuistry-sabbatarian-controversy-1600-1690-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "eph-5-21-6-9",
+      "ethics-matt-22-34-40",
+      "exod-22-21-24",
+      "ethics-luke-10-25-37",
+      "ethics-jas-2-1-13"
+    ],
+    "citation": "Church defences of slavery, abolitionist writings, and denominational actions cited by locus only; each side described from its own literature, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1688,
+      "latest": 1865,
+      "note": "Packet date label: c. 1688-1865 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "slavery-complicity-abolition-c1688-1865",
+    "notes": "Dedupe: vs Humanity image/dignity nodes and Ecclesiology discipline nodes; complicity and conduct element here. Asserted links held at zero: proof-text claims on both sides require locus pinning per author before assertion. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: Defences and abolitionist readings paired in own terms; no referee; Enslaved Christians' own testimony included as a voice, not an illustration; Upgrade only with paired, pinned, proofread, version-exact public-domain excerpts named by edition Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): eph-5-21-6-9, ethics-matt-22-34-40, exod-22-21-24, ethics-luke-10-25-37, ethics-jas-2-1-13.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: household-code element cited in defences and answered by abolitionists; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Ephesians 5:21-6:9; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "eph-5-21-6-9"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neighbour-love element in abolitionist readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 22:34-40; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-matt-22-34-40"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: stranger, widow, and orphan element beside oppression arguments; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Exodus 22:21-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "exod-22-21-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neighbour defined by mercy element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 10:25-37; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-luke-10-25-37"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: partiality and mercy over judgment element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: James 2:1-13; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-jas-2-1-13"
+      }
+    ],
+    "primaryText": {
+      "citation": "Church defences of slavery, abolitionist writings, and denominational actions cited by locus only; each side described from its own literature, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Defence, abolitionist, and testimony loci cited only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: many period texts are public-domain candidates, but selecting one voice for a composite, paired node without a pinned excerpt would misrepresent the pairing; summary-only until a paired excerpt set is pinned.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: defences, abolitionist readings, and enslaved Christians' testimony summarised in own words from their own literature; composite node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Churches divided over enslaving human beings. Defences argued from household codes, patriarchal narratives, and providence that slavery as such was permitted, that masters owed humane treatment, and that abolition was disorder or infidelity; some churches disciplined abolitionists and held enslaved members. Abolitionist readings argued from creation in God's image, the exodus, neighbour-love, and the golden rule that owning a person is theft and sin requiring immediate repentance and emancipation, and enslaved Christians' own testimony and resistance stand in the record in their own terms. Defences and abolitionist readings are paired exactly as their holders stated them, with no referee and no modern verdict smuggled into the description. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Slavery, Complicity, and Abolition (c. 1688-1865)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-slavery-complicity-abolition-c1688-1865-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "isa-58-1-12",
+      "amos-5-10-24",
+      "ethics-mic-6-6-8",
+      "ethics-matt-25-31-46"
+    ],
+    "citation": "Social gospel and fundamentalist writings cited by locus only; paraphrased in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1900,
+      "latest": 1930,
+      "note": "Packet date label: 1900-1930 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "ethics-social-gospel-fundamentalist-modernist-1900-1930",
+    "notes": "Dedupe: shared-node candidate vs Kingdom social-gospel node (kingdom programme there, conduct element here) and Mission fundamentalist-modernist nodes; cross-referenced, never copied. Verification-pending. Passage links: 0 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: summary in own words, never in quotation marks; Labels reported, never adopted; mercy practice recorded beside programme dispute; Quote upgrade only with version-exact public-domain excerpt pinned and proofread, edition named Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): isa-58-1-12, amos-5-10-24, ethics-mic-6-6-8, ethics-matt-25-31-46.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: fast of loosing bonds and sharing bread element in social readings; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:1-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-1-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: justice at the gate element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Amos 5:10-24; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "amos-5-10-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: justice, mercy, and humble walk element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Micah 6:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-mic-6-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: least of these element contested between programmes; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 25:31-46; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-matt-25-31-46"
+      }
+    ],
+    "primaryText": {
+      "citation": "Social gospel and fundamentalist writings cited by locus only; paraphrased in own words, no wording displayed.",
+      "displayMode": "paraphrase",
+      "edition": "Social gospel and fundamentalist loci cited only; paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: some period English is a public-domain candidate and some remains in copyright; no excerpt was pinned version-exact in this batch.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase in own words: social gospel writers present justice-shaped social order as required Christian conduct; fundamentalist writers present regeneration and proclamation as first and social reform without conversion as a mistaken gospel; both are recorded as paired, dated formulations.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Social gospel writers held that Christian conduct must rebuild the social order - wages, housing, labour, and the city - reading the prophets and Jesus' kingdom teaching as a mandate for justice now, and criticised a purely individual, otherworldly piety. Fundamentalist writers answered that regeneration and proclamation come first, that social reform without conversion mistakes the gospel, and that modernist theology had traded doctrine for ethics; some fundamentalists also ran extensive mercy work while rejecting the social-gospel programme. Social-order mandate, proclamation-first answer, and mercy practice are paired in their own terms, opponents' labels reported and never adopted, with no referee. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Social Gospel and Fundamentalist-Modernist Controversy (1900-1930)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-ethics-social-gospel-fundamentalist-modernist-1900-1930-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "rom-13-1-7",
+      "acts-5-27-32",
+      "dan-3-8-30",
+      "matt-22-15-22"
+    ],
+    "citation": "Barmen Declaration theses (1934) cited by thesis only; paraphrased in own words, English translation basis not pinned.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1934,
+      "latest": null,
+      "note": "Packet date label: 1934 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "barmen-church-totalitarian-state-1934",
+    "notes": "Dedupe: shared-node candidate vs Kingdom/Ecclesiology Barmen nodes; obedience-and-limit conduct element here. Translation basis to verify before any quotation. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: summary in own words, never in quotation marks; Modern node: translation basis unverified, paraphrase only; Quote upgrade only with a pinned public-domain translation or original-language excerpt, edition named and proofread Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): rom-13-1-7, acts-5-27-32, dan-3-8-30, matt-22-15-22.",
+    "passageIds": [
+      "ethics-1-pet-2-11-17"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Barmen Declaration thesis 5, explicit citation of 1 Peter 2:17 on honouring the emperor under fear of God",
+        "note": "Explicit evidence: Barmen Declaration thesis 5, explicit citation of 1 Peter 2:17 on honouring the emperor under fear of God. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: 1 Peter 2:11-17; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "ethics-1-pet-2-11-17"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: governing authority element beside lordship confession; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 13:1-7; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-13-1-7"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: obeying God rather than men element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Acts 5:27-32; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "acts-5-27-32"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: refusal of idolatrous command element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Daniel 3:8-30; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "dan-3-8-30"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: Caesar's things and God's things element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 22:15-22; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-22-15-22"
+      }
+    ],
+    "primaryText": {
+      "citation": "Barmen Declaration theses (1934) cited by thesis only; paraphrased in own words, English translation basis not pinned.",
+      "displayMode": "paraphrase",
+      "edition": "Barmen theses cited by number only; paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: the German original is dated 1934 and English translations are not pinned to a public-domain basis in this batch, so no translated wording is displayed.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase in own words: Barmen confesses Christ's sole lordship over every area of life, the church ordered by his word alone, and the state's limited task of justice and peace, rejecting every rival lordship.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Under a totalitarian state and a compliant church movement claiming authority over doctrine and life, the Barmen synod confessed Jesus Christ as the one Word of God, claimed every area of life for his lordship, ordered the church by his word alone, honoured the state's limited task of justice and peace, and rejected any second lord or source of proclamation. The compliant movement's claims and the wider churches' mixed record of resistance, silence, and complicity stand beside the confession in their own terms. Barmen is a dated crisis confession about obedience and its limit, paired with what it rejected, with no referee and no programme generalised from it. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Barmen and the Church Under a Totalitarian State (1934)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-barmen-church-totalitarian-state-1934-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ethics-mic-6-6-8",
+      "ethics-luke-10-25-37",
+      "matt-5-38-42",
+      "ps-82-1-8"
+    ],
+    "citation": "Movement writings, sermons, church statements, and segregationist church defences cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1954,
+      "latest": 1968,
+      "note": "Packet date label: 1954-1968 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "civil-rights-movement-1954-1968",
+    "notes": "Dedupe: vs Kingdom justice nodes and Mission witness nodes; nonviolent conduct and racial-justice element here. Modern/copyrighted primary texts: summary-only. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Modern/copyrighted node: summary-only; Paired positions in own terms; no referee; Upgrade only with a pinned public-domain or licensed excerpt, edition named Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ethics-mic-6-6-8, ethics-luke-10-25-37, matt-5-38-42, ps-82-1-8.",
+    "passageIds": [
+      "amos-5-10-24"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Martin Luther King Jr., Letter from Birmingham Jail (1963), explicit citation of Amos 5:24 on justice rolling down",
+        "note": "Explicit evidence: Martin Luther King Jr., Letter from Birmingham Jail (1963), explicit citation of Amos 5:24 on justice rolling down. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Amos 5:10-24; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "amos-5-10-24"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: justice and mercy element in movement preaching; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Micah 6:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-mic-6-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: neighbour defined by mercy element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Luke 10:25-37; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-luke-10-25-37"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: non-retaliation element in nonviolent discipline; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 5:38-42; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-38-42"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: defending the weak element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Psalms 82:1-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ps-82-1-8"
+      }
+    ],
+    "primaryText": {
+      "citation": "Movement writings, sermons, church statements, and segregationist church defences cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Movement, sermon, and church-statement loci cited only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: principal movement writings remain in copyright; summary in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: nonviolent-resistance, segregationist, and gradualist positions summarised in own words from their own literature; composite movement node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Black churches and their allies practised nonviolent resistance - boycotts, sit-ins, marches, and voter registration - arguing from creation, exodus, the prophets, and neighbour-love that segregation was sin and that suffering love could expose and overcome it. Segregationist Christians defended separation from order, custom, and their own readings of Scripture, and many white churches counselled patience, silence, or gradualism; movement leaders answered gradualism from prison and pulpit. Nonviolent resistance, segregationist defence, and gradualist counsel are paired in their own terms with no referee, and the movement is recorded as dated formulation and practice, not a timeless political programme. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Civil Rights Movement (1954-1968) - Nonviolent Resistance and Racial Justice",
+    "type": "formulation",
+    "verificationRecordIds": [
+      "ver-civil-rights-movement-1954-1968-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ethics-gen-2-15",
+      "1-cor-6-12-20",
+      "matt-19-1-12",
+      "ethics-rom-12-9-21",
+      "matt-5-38-42"
+    ],
+    "citation": "Modern literature on bioethics, sexuality and marriage, war and peace, money, creation care, and technology cited by locus only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1960,
+      "latest": 2026,
+      "note": "Packet date label: 1960-2026 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "modern-contested-classifications-1960-2026",
+    "notes": "Combined node; split ruling flagged, held combined. Dedupe: vs Humanity bioethics/household nodes, Kingdom politics nodes, and Mission technology nodes; contested-classification conduct element only here. sortYear 2000 anchors the combined modern node after Lausanne, preserving scope order; latest year is as-of-writing reception, not an end date. Verification-pending. Passage links: 0 asserted (explicit basis only), 5 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Modern/copyrighted node: summary-only; Combined node; split ruling flagged, held combined; No living person, party, or state classified Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ethics-gen-2-15, 1-cor-6-12-20, matt-19-1-12, ethics-rom-12-9-21, matt-5-38-42.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: garden worked and kept element in creation-care arguments; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Genesis 2:15; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-gen-2-15"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: body and fleeing immorality element in sexuality arguments; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: 1 Corinthians 6:12-20; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "1-cor-6-12-20"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: marriage and divorce element contested between classifications; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 19:1-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-19-1-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: non-vengeance and overcoming evil element in war-and-peace arguments; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 12:9-21; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-rom-12-9-21"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: non-retaliation element contested between classifications; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 5:38-42; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "matt-5-38-42"
+      }
+    ],
+    "primaryText": {
+      "citation": "Modern literature on bioethics, sexuality and marriage, war and peace, money, creation care, and technology cited by locus only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Modern literature cited by locus only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: living and in-copyright modern literature, held as one combined node pending any split ruling, summarised in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: modern contested classifications across bioethics, sexuality and marriage, war and peace, money, creation care, and technology summarised in own words; combined node, no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) One combined node, held combined pending any split ruling. Modern churches contest how conduct texts classify new questions: beginning- and end-of-life decisions, sex, marriage, and gender, war, weapons, and peacemaking, wealth, debt, and economic order, care of creation, and digital technology and artificial intelligence. On each question, positions claiming direct biblical mandate, positions arguing by principle and analogy, and positions refusing the application are recorded from their own literature, dated and paired with no referee. No living person, party, or state is classified here, and no modern programme is described as what a passage itself teaches. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Modern Contested Classifications (1960-2026) - Combined Node",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-modern-contested-classifications-1960-2026-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "john-13-34-35",
+      "ethics-matt-25-31-46",
+      "rom-14-1-23",
+      "isa-58-1-12"
+    ],
+    "citation": "Gaudium et Spes and Dignitatis Humanae (1965) cited by paragraph only; paraphrased in own words, no quotation.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1962,
+      "latest": 1965,
+      "note": "Packet date label: 1962-1965 (packet certainty exact, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "vatican-ii-gaudium-et-spes-dignitatis-humanae-1962-1965",
+    "notes": "Council type stated exactly as a Roman Catholic council, not received as ecumenical by all traditions. Dedupe: vs Ecclesiology Vatican II nodes and Humanity dignity nodes; conduct, common-good, and conscience element here. sortYear 1962 anchors the council's opening, preserving scope order before the civil-rights node. Verification-pending. Passage links: 1 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: PARAPHRASE: summary in own words, never in quotation marks; Modern/copyrighted node: paraphrase only, no quotation; Development-versus-rupture dispute paired; no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): john-13-34-35, ethics-matt-25-31-46, rom-14-1-23, isa-58-1-12.",
+    "passageIds": [
+      "matt-22-15-22"
+    ],
+    "passageLinkEvidence": [
+      {
+        "asserted": true,
+        "basis": "explicit",
+        "locator": "Dignitatis Humanae paragraph 11, explicit treatment of Matthew 22:21 on rendering to Caesar and to God",
+        "note": "Explicit evidence: Dignitatis Humanae paragraph 11, explicit treatment of Matthew 22:21 on rendering to Caesar and to God. Asserted on that explicit citation or distinctive treatment inside the frozen range only; scope is never citation. [packet reference: Matthew 22:15-22; linkStatus asserted; originalLinkStatus asserted]",
+        "passageId": "matt-22-15-22"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: love one another element in pastoral constitution; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: John 13:34-35; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "john-13-34-35"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: least of these element beside common-good teaching; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 25:31-46; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-matt-25-31-46"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: conscience element beside religious-freedom declaration; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Romans 14:1-23; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "rom-14-1-23"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: justice and mercy element in modern-world teaching; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:1-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-1-12"
+      }
+    ],
+    "primaryText": {
+      "citation": "Gaudium et Spes and Dignitatis Humanae (1965) cited by paragraph only; paraphrased in own words, no quotation.",
+      "displayMode": "paraphrase",
+      "edition": "Gaudium et Spes and Dignitatis Humanae cited by paragraph only; paraphrase, no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: council documents and their English translations are in copyright; paraphrase in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Paraphrase in own words: Gaudium et Spes calls the church to serve human dignity and the common good in family, economic, political, and peace questions; Dignitatis Humanae holds persons immune from religious coercion within due limits; critics and other traditions are recorded beside both.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Vatican II's pastoral constitution addressed the church in the modern world: human dignity, marriage and family, culture, economic and political life, and peace, calling Christians to read the signs of the times and serve the common good. Its declaration on religious freedom held that persons must be immune from coercion in religious matters within due limits, a development its supporters defended as grounded in dignity and its traditionalist critics contested as rupture. Other traditions' accounts of church, state, and conscience stand beside these documents in their own terms. Council, critics, and other traditions are paired with no referee; the council addressed particular questions, it did not canonise a complete moral system. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Vatican II: Gaudium et Spes and Dignitatis Humanae (1962-1965)",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-vatican-ii-gaudium-et-spes-dignitatis-humanae-1962-1965-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "candidatePassageIds": [
+      "ethics-mic-6-6-8",
+      "isa-58-1-12",
+      "ethics-matt-25-31-46",
+      "gal-6-1-10"
+    ],
+    "citation": "Chicago Declaration (1973), Lausanne Covenant (1974), and Manila Manifesto (1989) cited by paragraph only; summarised in own words, no wording displayed.",
+    "date": {
+      "certainty": "range",
+      "earliest": 1973,
+      "latest": 1989,
+      "note": "Packet date label: 1973-1989 (packet certainty circa, status verification-pending)."
+    },
+    "displayRole": "primary",
+    "id": "lausanne-evangelical-social-concern-1973-1989",
+    "notes": "Dedupe: shared-node candidate vs Mission Lausanne node (sending and proclamation there, social-concern conduct element here) and Kingdom integral-mission node; cross-referenced, never copied. Verification-pending. Passage links: 0 asserted (explicit basis only), 4 candidate-do-not-display; all ids from the frozen list given for this batch. Primary-text flags: SUMMARY-ONLY: text null; summary in own words; Modern/copyrighted node: summary-only; Balance contested from several directions; paired, no referee Candidate passage links (not asserted; stored in candidatePassageIds, never rendered): ethics-mic-6-6-8, isa-58-1-12, ethics-matt-25-31-46, gal-6-1-10.",
+    "passageIds": [],
+    "passageLinkEvidence": [
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: justice, mercy, and humble walk element in social-concern statements; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Micah 6:6-8; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-mic-6-6-8"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: loosing bonds and sharing bread element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Isaiah 58:1-12; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "isa-58-1-12"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: least of these element beside social responsibility; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Matthew 25:31-46; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "ethics-matt-25-31-46"
+      },
+      {
+        "asserted": false,
+        "basis": "scope",
+        "locator": "Scope element",
+        "note": "Scope element only: doing good to all element; no checked locus citing or distinctively treating this passage was pinned, scope is never upgraded to citation, and the link remains candidate-do-not-display. [packet reference: Galatians 6:1-10; linkStatus candidate; originalLinkStatus candidate-do-not-display]",
+        "passageId": "gal-6-1-10"
+      }
+    ],
+    "primaryText": {
+      "citation": "Chicago Declaration (1973), Lausanne Covenant (1974), and Manila Manifesto (1989) cited by paragraph only; summarised in own words, no wording displayed.",
+      "displayMode": "summary-only",
+      "edition": "Chicago Declaration, Lausanne Covenant, and Manila Manifesto cited by paragraph only; no wording displayed.",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "No verbatim text displayed: the statements are in copyright; summary in own words only.",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary-only: Chicago, Lausanne, and Manila positions and their critics summarised in own words; no text displayed.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "(C/D) Evangelicals who had often separated proclamation from social action confessed at Chicago and Lausanne that evangelism and social responsibility belong together: love of neighbour, justice, and care for the poor are required conduct, while proclamation of Christ remains primary and distinct. Critics from one side charged that social concern dilutes the gospel into politics; critics from another charged that the statements still subordinated justice to evangelism and lacked structural analysis. Proclamation-and-responsibility, dilution charge, and subordination charge are paired in their own terms with no referee; integral-mission formulations are dated, never projected back as a complete programme. Structural honesty: no ecumenical council defined a complete doctrine of Christian ethics or canonised a moral system; this node records background, controversy, or a confessional or modern formulation, not a conciliar definition.",
+    "timelineSet": "councils",
+    "title": "Lausanne and Evangelical Social Concern (1973-1989)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-lausanne-evangelical-social-concern-1973-1989-001"
+    ]
+  }
+]

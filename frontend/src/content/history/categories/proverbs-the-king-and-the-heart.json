@@ -1,0 +1,644 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "probable",
+      "claim": "No superscription opens this category. It is the second movement of the collection headed at 10:1, \"The proverbs of Solomon\", split at 16:1 on the thematic and size seam, and it ends at 22:16 because 22:17 opens the Words of the Wise, \"hear the words of the wise\".",
+      "evidence": "Stored KJV text, Proverbs 16:1–22:16, read in full; the bounding headings at 10:1 and 22:17 checked in the stored workbook. The seam at 16:1 is editorial, not a heading in the text; 16:1 is not presented as a collection opening, and 22:17 is not part of this category.",
+      "id": "clm-proverbs-03-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The collection is credited to Solomon by the 10:1 heading, but whether that credit means Solomonic composition, Solomonic collection and polishing of existing sayings, or an honorific placing of later material under the patron of wisdom is debated, and with it the date of these sayings.",
+      "evidence": "Stored KJV text, Proverbs 16:1–22:16, read in full. Excerpts report all three positions and date ranges from the tenth century BC to much later compilation. No verse in the range names Solomon or any date; royal subject matter and court imagery prove neither authorship nor date. The readings are recorded, not settled.",
+      "id": "clm-proverbs-03-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Human planning is real and divine disposal governs outcomes: \"A man's heart deviseth his way: but the LORD directeth his steps\"; \"There are many devices in a man's heart; nevertheless the counsel of the LORD, that shall stand\"; \"The horse is prepared against the day of battle: but safety is of the LORD\".",
+      "evidence": "Stored KJV text, Proverbs 16:1, 3, 9; 19:21; 20:24; 21:30–31, read in full. The cluster is read in excerpts as sovereignty with genuine human agency, the metaphysical mechanism not specified. The sayings assert both poles and explain neither; they are not resolved into determinism or autonomy.",
+      "id": "clm-proverbs-03-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The LORD hath made all things for himself: yea, even the wicked for the day of evil.\" Whether the first half means made for God's own purposes or each thing for its appointed end, and whether the second asserts appointment, permission, or fitting recompense, is debated.",
+      "evidence": "Stored KJV text, Proverbs 16:4, read in full. The wording is certain; excerpted commentators divide on both halves, purpose against appointed end and the sense of the wicked colon. The readings are recorded; the verse alone is not used to settle predestination or reprobation.",
+      "id": "clm-proverbs-03-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD weighs, tries, and ponders hearts and spirits and searches the inward parts, against unreliable human self-assessment: \"All the ways of a man are clean in his own eyes; but the LORD weigheth the spirits\"; \"The fining pot is for silver, and the furnace for gold: but the LORD trieth the hearts\".",
+      "evidence": "Stored KJV text, Proverbs 16:2; 17:3; 20:27; 21:2; 22:12, read in full. Five sayings across the category. The scrutiny is moral and motivational; no mechanism or occasion is specified.",
+      "id": "clm-proverbs-03-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The heart in these sayings plans, devises, teaches the mouth, lacks or gets knowledge, and is proud, froward, merry, or pure: it is the centre of thought, will, and character, not feeling alone.",
+      "evidence": "Stored KJV text, the sixteen heart verses listed, read in full. The term's range is reported from excerpts, not verified against a Hebrew text. No heart-versus-mind opposition is imported that the sayings do not make; the synthesis gathers the sayings rather than quoting any one of them.",
+      "id": "clm-proverbs-03-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The king sayings present an ideal: judgment without transgression, \"for the throne is established by righteousness\" and upheld by mercy and truth, delight in righteous lips, evil scattered from the throne of judgment, and the pure-hearted man as the king's friend.",
+      "evidence": "Stored KJV text, Proverbs 16:10–15; 20:8, 26, 28; 21:1; 22:11, read in full. Ideal and norm, gathered across the king verses, not a description of any named king; no king is named in the category, and the ideal stands beside the wrath sayings and the governed king.",
+      "id": "clm-proverbs-03-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"A divine sentence is in the lips of the king: his mouth transgresseth not in judgment.\" Whether the key term means an oracle-like verdict or a decision, and whether the second half states a fact about the ideal king or an obligation laid on every king, is debated.",
+      "evidence": "Stored KJV text, Proverbs 16:10, read in full. Term and modal readings are reported from translator-note excerpts; no Hebrew text was consulted directly. Either reading binds royal speech to justice; neither licenses treating a king's words as unaccountable.",
+      "id": "clm-proverbs-03-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The king's wrath is lethal danger, \"as messengers of death\" and \"as the roaring of a lion\", while his favour is life, latter rain, and dew on the grass; the wise pacify wrath and provoking it sins against one's own soul.",
+      "evidence": "Stored KJV text, Proverbs 16:14–15; 19:12; 20:2, read in full. Three wrath sayings and two favour sayings. Court-survival wisdom addressed to subjects; not a commendation of arbitrary royal anger.",
+      "id": "clm-proverbs-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The king's heart is in the hand of the LORD, as the rivers of water: he turneth it whithersoever he will\" — the most powerful heart in the category is itself governed.",
+      "evidence": "Stored KJV text, Proverbs 21:1, read in full. The image is of directed water; it asserts governance of the king without specifying means, frequency, or the king's own responsibility, which the throne sayings continue to assert.",
+      "id": "clm-proverbs-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Perverted judgment is abomination: \"He that justifieth the wicked, and he that condemneth the just, even they both are abomination to the LORD\"; accepting the person of the wicked and punishing the just are condemned, while doing judgment is joy to the just.",
+      "evidence": "Stored KJV text, Proverbs 17:15, 26; 18:5; 19:28; 21:7, 15, read in full. Six judicial sayings. The saying at 17:26 is compressed; it is quoted as written in the text and its exact case is not over-specified.",
+      "id": "clm-proverbs-03-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Gift sayings stand in unresolved tension: a gift prospers its holder, makes room before great men, wins friends for the giver, and in secret pacifies anger, yet \"A wicked man taketh a gift out of the bosom to pervert the ways of judgment\", and giving to the rich ends in want.",
+      "evidence": "Stored KJV text, Proverbs 17:8, 23; 18:16; 19:6; 21:14; 22:16, read in full. Excerpts distinguish a bribe-term in 17:8, 23 from a general gift-term in 18:16 and read 17:8 as description of how the world works, not approval. Descriptive and condemnatory sayings are presented together, not harmonised into blanket approval or blanket prohibition.",
+      "id": "clm-proverbs-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"A just weight and balance are the LORD's: all the weights of the bag are his work\", and divers weights and measures are alike abomination: commercial honesty is a theological matter.",
+      "evidence": "Stored KJV text, Proverbs 16:11; 20:10, 23, read in full. Three weights sayings; balance-and-stone practice is reported from excerpts. The sayings condemn the instruments of fraud; they specify no penalties and no market code.",
+      "id": "clm-proverbs-03-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Pride and haughtiness precede destruction and a fall and are abomination — \"Pride goeth before destruction, and an haughty spirit before a fall\" — while the humble spirit with the lowly and humility with the fear of the LORD are better and rewarded.",
+      "evidence": "Stored KJV text, Proverbs 16:5, 18–19; 18:12; 21:4, 24; 22:4, read in full. Seven sayings. Sequence sayings state the ordinary moral order, not a timetable for any proud person.",
+      "id": "clm-proverbs-03-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom, understanding, prudent speech, a good name, and loving favour outrank gold, silver, rubies, and great riches: \"How much better is it to get wisdom than gold! and to get understanding rather to be chosen than silver!\"",
+      "evidence": "Stored KJV text, Proverbs 16:16, 20–24; 20:15; 22:1, read in full. Comparative sayings ranking goods, not a claim that wisdom guarantees wealth; a little with righteousness and integrity in poverty are expressly preferred elsewhere in the range.",
+      "id": "clm-proverbs-03-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Speech carries life and death: \"Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof\"; pleasant words heal, whispering and talebearing separate friends and wound inwardly, and keeping the mouth keeps the soul from troubles.",
+      "evidence": "Stored KJV text, the speech sayings listed, read in full. A speech cluster across five chapters. The talebearer saying at 18:8 is repeated exactly later in the book; repetition proves neither direction nor date.",
+      "id": "clm-proverbs-03-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Strife is to be left off early, transgression passed over, anger deferred and ruled; the scorner cast out ends contention, while loving strife is loving transgression. \"He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.\"",
+      "evidence": "Stored KJV text, Proverbs 16:32; 17:9, 14, 19; 18:19; 19:11, 19; 20:3; 22:10, read in full. Nine sayings. Restraint is strength, expressly better than taking a city; it is not a command to tolerate injustice, which the judicial sayings condemn.",
+      "id": "clm-proverbs-03-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The fool and scorner are defined by unreceptivity: reproof does not enter, the heart only discovers itself, excellent speech does not become him, and his parents grieve.",
+      "evidence": "Stored KJV text, the fool and scorner sayings listed, read in full. A character portrait gathered across the sayings, for discernment, not a licence to label opponents; the same collection warns the reader against answering before hearing.",
+      "id": "clm-proverbs-03-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Sloth, sleep-loving, pleasure-loving, and hasty gain tend to hunger, poverty, and want, while diligence and stored provision tend to plenteousness; the slothful man's lion in the streets is a self-excuse.",
+      "evidence": "Stored KJV text, the sloth and diligence sayings listed, read in full. Eleven sayings. Tendency sayings under the genre limit; they do not diagnose every poor person, and other sayings in the range give other accounts of poverty.",
+      "id": "clm-proverbs-03-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Household sayings bind generations: grandchildren and fathers as mutual glory, \"a prudent wife is from the LORD\", a foolish son as calamity, cursing parents putting out the lamp, and the just man's children blessed after him.",
+      "evidence": "Stored KJV text, the household sayings listed, read in full. Twelve sayings gathered across the range. The contentious-wife sayings are quoted as written, neither softened nor generalised into a doctrine of marriage; no corresponding contentious-husband saying stands in this category.",
+      "id": "clm-proverbs-03-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Train up a child in the way he should go: and when he is old, he will not depart from it.\" The scope is debated: the verb's dedication colouring, the child's age range, whether the way is the one right way or the child's own bent, and whether the outcome is a promise or a wisdom generalisation.",
+      "evidence": "Stored KJV text, Proverbs 22:6, read in full. Translator-note excerpts report the dedication usage, the youth sense, and the according-to-his-way construal with its inclination and satirical readings, and judge the one-right-way reading likeliest; genre readings treat the outcome as generalisation. The readings are stated together; the verse is not presented as an unconditional guarantee to parents or as blame when a child departs.",
+      "id": "clm-proverbs-03-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Chastening a son while there is hope and \"the rod of correction\" driving foolishness from a child's heart are commended, and stripes are said to cleanse the inward parts; whether the rod is a literal implement, a symbol of firm correction, or a typical term allowing varied discipline is debated.",
+      "evidence": "Stored KJV text, Proverbs 19:18; 20:30; 22:15, read in full. Readings are reported from excerpts. The sayings are quoted as written; 20:30 specifies neither whose stripes nor what setting, and no saying here commends anger or cruelty, which the anger sayings restrain. Scope and modern application are not supplied.",
+      "id": "clm-proverbs-03-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Friendship is constancy in adversity — \"A friend loveth at all times, and a brother is born for adversity\" — and a bond closer than a brother, while wealth and gifts manufacture friends and the poor man's friends go far from him.",
+      "evidence": "Stored KJV text, Proverbs 17:9, 17; 18:19, 24; 19:4, 6–7; 22:11, read in full. Seven sayings. Descriptive sayings about bought friendship are not commendations; the first half of 18:24 is compressed and is quoted as written.",
+      "id": "clm-proverbs-03-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "The poor are under God's regard: mocking them reproaches their Maker, \"He that hath pity upon the poor lendeth unto the LORD\", stopping the ear at their cry forfeits hearing, and oppressing them to increase riches ends in want, while \"The rich and poor meet together: the LORD is the maker of them all\".",
+      "evidence": "Stored KJV text, the poor sayings listed, read in full. The rich ruling the poor, the borrower serving the lender, and the rich answering roughly are observations of power, not endorsements.",
+      "id": "clm-proverbs-03-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "False witness and lying lips will not escape or go unpunished and shall perish; deceitful gain, whether by tongue, market speech, or bread of deceit, ends in death, gravel, and want.",
+      "evidence": "Stored KJV text, the false-witness and deceit sayings listed, read in full. Ten sayings; the false-witness saying is restated inside the category with a sharpened ending, an internal near-duplicate pair.",
+      "id": "clm-proverbs-03-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "Becoming surety for another — \"A man void of understanding striketh hands, and becometh surety in the presence of his friend\" — is void of understanding, and the creditor is told to take the garment of one who is surety for a stranger and hold a pledge.",
+      "evidence": "Stored KJV text, Proverbs 17:18; 20:16, read in full. Surety practice, hand-striking, and garment pledges are reported from excerpts. The warnings target rash guarantee, often for a stranger; they do not forbid generosity to the poor, and the garment counsel is read beside the law's pledge protections, not over them.",
+      "id": "clm-proverbs-03-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The lot is cast into the lap; but the whole disposing thereof is of the LORD\", and the lot causes contentions to cease and parts between the mighty.",
+      "evidence": "Stored KJV text, Proverbs 16:33; 18:18, read in full. Lot practice in Israel is reported from excerpts. The sayings assert divine disposal and social function; they do not prescribe lot-casting as a standing decision procedure for the reader.",
+      "id": "clm-proverbs-03-027"
+    },
+    {
+      "assessment": "established",
+      "claim": "Better-than sayings rank a little with righteousness, a humble spirit, self-rule, quietness with a dry morsel, integrity in poverty, and a good name above revenues, spoil, might, sacrificial plenty, perverse lips, and riches.",
+      "evidence": "Stored KJV text, the better-than sayings listed, read in full. The comparative form states a ranking of goods in the stated respect, not that the lesser term is good in every respect, and neither blesses poverty as such nor condemns wealth as such.",
+      "id": "clm-proverbs-03-028"
+    },
+    {
+      "assessment": "established",
+      "claim": "The fear of the LORD departs from evil and tends to life, and with humility brings riches, honour, and life; trust in the LORD is happiness, \"The name of the LORD is a strong tower\", and waiting on him is the alternative to recompensing evil.",
+      "evidence": "Stored KJV text, Proverbs 16:6, 20; 18:10; 19:23; 20:22; 22:4, read in full. Outcome language stands under the genre limit; the strong tower's safety is refuge language, not exemption from all harm.",
+      "id": "clm-proverbs-03-029"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"By mercy and truth iniquity is purged\"; \"Mercy and truth preserve the king: and his throne is upholden by mercy\"; and following righteousness and mercy finds life, righteousness, and honour.",
+      "evidence": "Stored KJV text, Proverbs 16:6; 20:28; 21:21, read in full. Three mercy-and-truth sayings. The purging saying states its means without specifying a rite or mechanism; it is neither expanded into a full atonement doctrine nor reduced to mere kindness.",
+      "id": "clm-proverbs-03-030"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"To do justice and judgment is more acceptable to the LORD than sacrifice\"; a house full of sacrifices with strife is worse than a dry morsel with quietness; and \"The sacrifice of the wicked is abomination: how much more, when he bringeth it with a wicked mind?\"",
+      "evidence": "Stored KJV text, Proverbs 17:1; 21:3, 27, read in full. Prophetic parallels are noted in excerpts. Ranking and rejection of the wicked offerer, not abolition of sacrifice as such; no temple, priest, or altar is named in the range.",
+      "id": "clm-proverbs-03-031"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Self-deception is a standing danger: ways clean in one's own eyes, \"There is a way that seemeth right unto a man, but the end thereof are the ways of death\", wealth as a high wall in one's own conceit, the first cause seeming just, and proclaimed goodness beside a rare faithful man.",
+      "evidence": "Stored KJV text, the self-deception sayings listed, read in full. Ten sayings gathered across the range. The correctives named are divine weighing and the neighbour's searching, not self-trust.",
+      "id": "clm-proverbs-03-032"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"Through desire a man, having separated himself, seeketh and intermeddleth with all wisdom\", on the stored construction; the opposite construction, the separatist pursuing his own desire against sound wisdom, is also reported and judged by excerpted commentators more in harmony with the book.",
+      "evidence": "Stored KJV text, Proverbs 18:1, read in full. The wording is certain; both constructions are reported from excerpts. No claim rests on either reading alone; the stored wording is quoted and the alternative stated.",
+      "id": "clm-proverbs-03-033"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Hearing before answering, seeking knowledge, receiving counsel and instruction, drawing out deep counsel, and establishing purpose by counsel are the wise person's discipline, while erring instruction is to be ceased from.",
+      "evidence": "Stored KJV text, the counsel sayings listed, read in full. Nine sayings gathered across the range. Counsel is commended and also bounded: there is no counsel against the LORD.",
+      "id": "clm-proverbs-03-034"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Age and youth are both weighed: the hoary head is a crown if found in righteousness, grey hair and young strength are parallel glories, even a child is known by his doings, and early training and correction shape the heart.",
+      "evidence": "Stored KJV text, Proverbs 16:31; 17:6; 20:7, 11, 29; 22:6, 15, read in full. Seven sayings gathered across the range. Honour of age is conditioned, not automatic; the training and correction sayings carry their own debated scope.",
+      "id": "clm-proverbs-03-035"
+    },
+    {
+      "assessment": "established",
+      "claim": "Retribution sayings assert that gladness at calamities and rewarding evil for good will not go unpunished, robbery destroys the robbers, sowing iniquity reaps vanity, and \"The wicked shall be a ransom for the righteous, and the transgressor for the upright\".",
+      "evidence": "Stored KJV text, Proverbs 17:5, 13; 21:7, 18; 22:8, read in full. Five sayings. The ransom saying states an outcome without a mechanism; it is not expanded into a substitution doctrine, and all five stand under the genre limit.",
+      "id": "clm-proverbs-03-036"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The righteous man wisely considereth the house of the wicked: but God overthroweth the wicked for their wickedness\", on the stored construction, which supplies both subjects; a single-subject reading, God as the Righteous One or a righteous judge, is also reported.",
+      "evidence": "Stored KJV text, Proverbs 21:12, read in full. The wording is certain; subject readings are reported from excerpts. The stored wording is quoted, the alternative stated, and the referent not settled.",
+      "id": "clm-proverbs-03-037"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Wine is a mocker, strong drink is raging: and whosoever is deceived thereby is not wise\", and loving pleasure, wine, and oil tends to poverty and not riches.",
+      "evidence": "Stored KJV text, Proverbs 20:1; 21:17, read in full. The sayings warn against deception and appetite; they do not state a total-abstinence rule in so many words.",
+      "id": "clm-proverbs-03-038"
+    },
+    {
+      "assessment": "established",
+      "claim": "Dishonest and hasty gain is a snare: the buyer's disparagement, bread of deceit, a hasty inheritance, devouring what is holy and enquiring after vows, treasures by a lying tongue, and oppression of the poor all end unblessed.",
+      "evidence": "Stored KJV text, Proverbs 20:14, 17, 21, 25; 21:6; 22:16, read in full. Six sayings. The vows saying concerns rash consecration; its exact case is not specified beyond the saying.",
+      "id": "clm-proverbs-03-039"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The category repeats and is repeated: the way that seemeth right restates an earlier saying, the talebearer, surety-garment, housetop, and prudent-man sayings recur later in the book, the false-witness saying is restated inside the category with a sharpened ending, and the slothful man's lion is varied later.",
+      "evidence": "Stored KJV text, the duplicate sayings listed, read in full, with the counterpart wordings checked in the stored workbook. Repetition across collections is noted in excerpts. Direction of dependence is not established for any pair and is not asserted; repetition alone proves neither single nor multiple authorship.",
+      "id": "clm-proverbs-03-040"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"When a man's ways please the LORD, he maketh even his enemies to be at peace with him\"; evil does not depart from the house that rewards evil for good; and vengeance is left to waiting on the LORD rather than recompensing evil oneself.",
+      "evidence": "Stored KJV text, Proverbs 16:7; 17:13; 20:22, read in full. Three sayings. Peace with enemies is stated as God's making, under the genre limit, not as a technique the reader controls.",
+      "id": "clm-proverbs-03-041"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "No person, king, place, nation, date, or historical event is named in these 191 verses: Solomon, Israel, Judah, and Jerusalem each occur 0 times, and the only capitalised designations beyond verse openings are the LORD, God once, and Maker once.",
+      "evidence": "Stored KJV text, Proverbs 16:1–22:16, read in full and parsed for the named terms. An absence claim: no named king, court, occasion, or date may be supplied for any saying, and authorship and dating rest on the heading and debate, not on internal narrative. What filled the generic settings is not attested.",
+      "id": "clm-proverbs-03-042"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "No temple, priest, altar, covenant, or law is named in these verses, each occurring 0 times, although sacrifice is mentioned three times and commandment once.",
+      "evidence": "Stored KJV text, Proverbs 16:1–22:16, read in full and parsed for the named terms. An absence claim: cultic and legal settings for the sacrifice, commandment, and vows sayings are not invented beyond what the sayings state, and the institutions behind them are not attested here.",
+      "id": "clm-proverbs-03-043"
+    },
+    {
+      "assessment": "probable",
+      "claim": "These sentence proverbs state wisdom generalisations about the ordinary moral order; stated as absolutes in form, they are not unconditional promises or prophecies guaranteeing an outcome to every individual in every circumstance.",
+      "evidence": "Stored KJV text, Proverbs 16:1–22:16, read in full. Genre readings are reported from excerpts. This limit governs every outcome claim in the register, especially the enemies-at-peace, pity-repaid, ransom, and training sayings; it does not empty the sayings of authority.",
+      "id": "clm-proverbs-03-044"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"A wise king scattereth the wicked, and bringeth the wheel over them.\" The wheel is read in excerpts as threshing or winnowing imagery for judicial separation rather than a torture instrument, and the verse is easily perverted into a licence for cruelty.",
+      "evidence": "Stored KJV text, Proverbs 20:26, read in full. The wording is certain; image and warning are reported from excerpts. The saying is quoted as written with the limit stated; it is not presented as commending persecution or indiscriminate violence, which the judicial sayings condemn.",
+      "id": "clm-proverbs-03-045"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The closing sayings are compressed: \"He that loveth pureness of heart, for the grace of his lips the king shall be his friend\"; the eyes of the LORD preserving knowledge; and oppression of the poor with giving to the rich ending in want — each bears more than one construal.",
+      "evidence": "Stored KJV text, Proverbs 22:11–12, 16, read in full. The wording is certain; construals are reported from excerpts. The stored wording is quoted, the compression flagged, and no claim is built on a re-construal alone.",
+      "id": "clm-proverbs-03-046"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 37,
+      "endVerse": 5,
+      "id": "conn-proverbs-03-001",
+      "note": "Targets Psalms 37:5 (\"Commit thy way unto the LORD; trust also in him; and he shall bring it to pass\"). Shared commit-and-trust pattern with different objects: works and thoughts in Proverbs, the way in the psalm. Limits: thematic parallel; no dependence or direction asserted.",
+      "startChapter": 37,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 23,
+      "id": "conn-proverbs-03-002",
+      "note": "Targets Jeremiah 10:23 (\"it is not in man that walketh to direct his steps\"). Both deny human self-direction of steps; Jeremiah is a prayer confession, Proverbs a sentence saying. Limits: shared conviction, not quotation.",
+      "startChapter": 10,
+      "startVerse": 23,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 89,
+      "endVerse": 14,
+      "id": "conn-proverbs-03-003",
+      "note": "Targets Psalms 89:14 (\"Justice and judgment are the habitation of thy throne: mercy and truth shall go before thy face\"). The human throne established by righteousness beside the divine throne founded on justice and judgment. Limits: analogy of foundations; the psalm does not describe the Proverbs king.",
+      "startChapter": 89,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 12,
+      "id": "conn-proverbs-03-004",
+      "note": "Targets Proverbs 14:12 (\"There is a way which seemeth right unto a man, but the end thereof are the ways of death\"). Near-exact duplicate within the same collection, differing in one word in the stored text. Limits: direction of dependence not established.",
+      "startChapter": 14,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 19,
+      "id": "conn-proverbs-03-005",
+      "note": "Targets James 1:19 (\"swift to hear, slow to speak, slow to wrath\"). Later instruction echoes the slowness-to-anger virtue. Limits: thematic continuity; James does not quote the Proverbs verse in so many words.",
+      "startChapter": 1,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 26,
+      "id": "conn-proverbs-03-006",
+      "note": "Targets Acts 1:26 (\"they gave forth their lots; and the lot fell upon Matthias\"). Narrative lot-casting beside the saying's theology of disposal. Limits: Acts records one occasion with prayer; it does not turn the saying into a standing procedure.",
+      "startChapter": 1,
+      "startVerse": 26,
+      "type": "thematic"
+    },
+    {
+      "book": "Zechariah",
+      "bookId": "zechariah",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 9,
+      "id": "conn-proverbs-03-007",
+      "note": "Targets Zechariah 13:9 (\"will refine them as silver is refined, and will try them as gold is tried\"). Shared refining image for divine testing, of hearts in Proverbs and of a remnant people in Zechariah. Limits: imagery parallel only; no dependence or date proof.",
+      "startChapter": 13,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 20,
+      "id": "conn-proverbs-03-008",
+      "note": "Targets Isaiah 5:20 (\"Woe unto them that call evil good, and good evil\"). Judicial inversion condemned in wisdom sentence and prophetic woe. Limits: same moral verdict in different genres; neither text names the other's setting.",
+      "startChapter": 5,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 43,
+      "endVerse": 9,
+      "id": "conn-proverbs-03-009",
+      "note": "Targets Genesis 43:9 (\"I will be surety for him; of my hand shalt thou require him\"). Judah's surety for Benjamin is the narrative institution the sayings warn about when undertaken rashly for a stranger or friend. Limits: contrast of cases; Genesis does not commend commercial suretyship.",
+      "startChapter": 43,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 8,
+      "id": "conn-proverbs-03-010",
+      "note": "Targets Exodus 23:8 (\"thou shalt take no gift: for the gift blindeth the wise, and perverteth the words of the righteous\"). The saying's condemnation matches the law's prohibition. Limits: wisdom observation and legal command converge; the gift sayings' descriptive side still stands and is not harmonised away.",
+      "startChapter": 23,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "established",
+      "endChapter": 26,
+      "endVerse": 22,
+      "id": "conn-proverbs-03-011",
+      "note": "Targets Proverbs 26:22 (\"go down into the innermost parts of the belly\"). Exact duplicate across collections, parsed from the stored text, the talebearer's words wounding inwardly in both places. Limits: direction of dependence not established.",
+      "startChapter": 26,
+      "startVerse": 22,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 61,
+      "endVerse": 3,
+      "id": "conn-proverbs-03-012",
+      "note": "Targets Psalms 61:3 (\"thou hast been a shelter for me, and a strong tower from the enemy\"). Shared strong-tower refuge image, of the name in Proverbs and of God himself in the psalm. Limits: imagery parallel; no dependence asserted.",
+      "startChapter": 61,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 8,
+      "id": "conn-proverbs-03-013",
+      "note": "Targets Deuteronomy 15:8 (\"open thine hand wide unto him, and shalt surely lend him sufficient for his need\"). Lending to the poor as law and as lending to the LORD. Limits: the saying adds the divine-repayment motive; it does not repeal the law's terms or turn pity into a loan contract with God.",
+      "startChapter": 15,
+      "startVerse": 8,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 11,
+      "id": "conn-proverbs-03-014",
+      "note": "Targets Psalms 33:11 (\"The counsel of the LORD standeth for ever, the thoughts of his heart to all generations\"). The standing counsel set against human devices and across generations. Limits: shared phrase and conviction; genre and scope differ.",
+      "startChapter": 33,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 13,
+      "id": "conn-proverbs-03-015",
+      "note": "Targets Deuteronomy 25:13 (\"Thou shalt not have in thy bag divers weights, a great and a small\"). The abomination verdict on the practice the law prohibits by name. Limits: convergence of wisdom and law; the saying states no penalty.",
+      "startChapter": 25,
+      "startVerse": 13,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 26,
+      "id": "conn-proverbs-03-016",
+      "note": "Targets Exodus 22:26 (\"If thou at all take thy neighbour's raiment to pledge, thou shalt deliver it unto him by that the sun goeth down\"). Tension to be stated, not resolved silently: the saying tells the creditor to secure the garment, the law protects the poor neighbour's pledged raiment overnight. Limits: different parties, surety for a stranger against poor neighbour, may explain the difference; both texts are presented.",
+      "startChapter": 22,
+      "startVerse": 26,
+      "type": "background"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "established",
+      "endChapter": 27,
+      "endVerse": 13,
+      "id": "conn-proverbs-03-017",
+      "note": "Targets Proverbs 27:13 (\"Take his garment that is surety for a stranger, and take a pledge of him for a strange woman\"). Exact duplicate across collections, punctuation only differing in the stored text. Limits: direction of dependence not established; repetition proves neither date nor authorship.",
+      "startChapter": 27,
+      "startVerse": 13,
+      "type": "direct-account"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 12,
+      "endVerse": 19,
+      "id": "conn-proverbs-03-018",
+      "note": "Targets Romans 12:19 (\"avenge not yourselves, but rather give place unto wrath\"). Waiting on God instead of self-recompense in both. Limits: Romans grounds the instruction in written vengeance belonging to God; Proverbs states the posture without that citation.",
+      "startChapter": 12,
+      "startVerse": 19,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 61,
+      "endVerse": 7,
+      "id": "conn-proverbs-03-019",
+      "note": "Targets Psalms 61:7 (\"prepare mercy and truth, which may preserve him\"). Mercy and truth as preservation, of the king's throne in Proverbs and of the psalmist-king in the psalm. Limits: shared pairing; the psalm is prayer, the saying is observation and norm.",
+      "startChapter": 61,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezra",
+      "bookId": "ezra",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 22,
+      "id": "conn-proverbs-03-020",
+      "note": "Targets Ezra 6:22 (\"turned the heart of the king of Assyria unto them, to strengthen their hands in the work of the house of God\"). Narrative instance of a king's heart turned, beside the general saying. Limits: Ezra names its king and occasion; Proverbs names none, and the instance does not limit the saying to foreign kings.",
+      "startChapter": 6,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Samuel",
+      "bookId": "1-samuel",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 22,
+      "id": "conn-proverbs-03-021",
+      "note": "Targets 1 Samuel 15:22 (\"to obey is better than sacrifice, and to hearken than the fat of rams\"). Ethics and obedience ranked above sacrifice in wisdom sentence and prophetic rebuke. Limits: ranking, not abolition of sacrifice.",
+      "startChapter": 15,
+      "startVerse": 22,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 24,
+      "id": "conn-proverbs-03-022",
+      "note": "Targets Proverbs 25:24 (\"It is better to dwell in the corner of the housetop, than with a brawling woman and in a wide house\"). Near-exact duplicate across collections with small wording differences. Limits: direction of dependence not established; quoted as written in both places.",
+      "startChapter": 25,
+      "startVerse": 24,
+      "type": "direct-account"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 7,
+      "id": "conn-proverbs-03-023",
+      "note": "Targets Psalms 20:7 (\"Some trust in chariots, and some in horses: but we will remember the name of the LORD our God\"). Preparation affirmed and safety reserved in Proverbs; trust refused to horses and chariots in the psalm. Limits: the saying does not forbid preparation, and the psalm does not forbid horses.",
+      "startChapter": 20,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 31,
+      "endVerse": 15,
+      "id": "conn-proverbs-03-024",
+      "note": "Targets Job 31:15 (\"Did not he that made me in the womb make him? and did not one fashion us in the womb?\"). Common maker as ground for regard across rich and poor, stated as sentence in Proverbs and pleaded in Job's oath. Limits: shared creaturehood; Job's legal self-defence is not imported into the saying.",
+      "startChapter": 31,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "established",
+      "endChapter": 27,
+      "endVerse": 12,
+      "id": "conn-proverbs-03-025",
+      "note": "Targets Proverbs 27:12 (\"A prudent man foreseeth the evil, and hideth himself; but the simple pass on, and are punished\"). Exact duplicate across collections, punctuation only differing in the stored text. Limits: direction of dependence not established.",
+      "startChapter": 27,
+      "startVerse": 12,
+      "type": "direct-account"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 7,
+      "id": "conn-proverbs-03-026",
+      "note": "Targets Deuteronomy 6:7 (\"thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house\"). Diligent parental teaching commanded in the law beside the training saying's outcome. Limits: the command does not convert the saying into an unconditional promise; its scope and construal remain debated.",
+      "startChapter": 6,
+      "startVerse": 7,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated wisdom collection (Proverbs 16:1–22:16)",
+    "note": "No verse in this range names a person, king, place, or date; authorship and dating are debated [D]. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "proverbs",
+  "fullRange": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 22,
+    "endVerse": 16,
+    "startChapter": 16,
+    "startVerse": 1
+  },
+  "id": "category-proverbs-the-king-and-the-heart",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 18,
+    "endVerse": 24,
+    "startChapter": 16,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-17",
+    "notes": "Category PV03 (narrativeOrder 193) built from dossier 03_the_king_and_the_heart.md post-Step-5/SR-PKG-2 registry gate. 46 claims ({'probable': 10, 'debated': 10, 'established': 24, 'unknown': 2}), 26 connection objects from 26 §11 rows (exact-target), coverage Proverbs 16:1–22:16. Sources[] 9 appendix-cited verified registry entries at exact scope (split keys cited per site); B2 other-book KJV key stripped, descriptive attribution only (no registry entry). Licensed sources paraphrase-only. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-bible-gateway-encyclopedia-proverbs",
+    "source-biblicaltraining-balance",
+    "source-biblicaltraining-book-of-proverbs",
+    "source-biblicaltraining-surety",
+    "source-biola-good-book-blog-mind-your-heart",
+    "source-gospel-coalition-misinterpreting-wisdom-literature",
+    "source-mechon-mamre-proverbs-masoretic-text",
+    "source-net-bible-notes-proverbs",
+    "source-studylight-difficult-sayings-rod"
+  ],
+  "status": "published",
+  "title": "The King and the Heart",
+  "topics": []
+}

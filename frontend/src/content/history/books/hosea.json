@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "bookNote": "Hosea 1:1–3:5 examines A Marriage and Three Named Children as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-hosea-a-marriage-and-three-named-children",
+      "kind": "category",
+      "narrativeOrder": 260
+    },
+    {
+      "bookNote": "Hosea 4:1–5:15 examines No Knowledge of God in the Land as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-hosea-no-knowledge-of-god-in-the-land",
+      "kind": "category",
+      "narrativeOrder": 261
+    },
+    {
+      "bookNote": "Hosea 6:1–8:14 examines Return at Dawn and the Sown Wind as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-hosea-return-at-dawn-and-the-sown-wind",
+      "kind": "category",
+      "narrativeOrder": 262
+    },
+    {
+      "bookNote": "Hosea 9:1–10:15 examines Feasts Ceased and the Calf Broken as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-hosea-feasts-ceased-and-the-calf-broken",
+      "kind": "category",
+      "narrativeOrder": 263
+    },
+    {
+      "bookNote": "Hosea 11:1–12:14 examines The Loved Son and Jacob's Striving as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-hosea-the-loved-son-and-jacobs-striving",
+      "kind": "category",
+      "narrativeOrder": 264
+    },
+    {
+      "bookNote": "Hosea 13:1–14:9 examines Ransom from Death and Healing for Backsliding as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-hosea-ransom-from-death-and-healing-for-backsliding",
+      "kind": "category",
+      "narrativeOrder": 265
+    }
+  ],
+  "id": "hosea",
+  "introduction": "Hosea follows the book's movements across six studies: a marriage and three named children, no knowledge of God in the land, and return at dawn and the sown wind; feasts ceased and the calf broken, the loved son and Jacob's striving, and ransom from death and healing for backsliding. These studies follow the book's presented sequence from Hosea 1:1 to 14:9; narrative order is canonical sequence, not a composition chronology, and the material is not re-sequenced. The superscription as presented names the word of the LORD that came to Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel; what that superscription dates, and how the book reached its present form, remain debated, so no author or date is asserted here beyond what the text presents. The nature of the marriage in the opening chapters — including the identity of the woman in chapter 3 — and the book's authorship, collection, Judah material, and dating are likewise debated and unsettled, carried on both sides with neither side presented as settled.",
+  "testament": "OT",
+  "title": "Hosea"
+}

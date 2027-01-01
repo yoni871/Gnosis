@@ -14,6 +14,17 @@ const ENV = {
     FRONTEND_URL: "https://frontend.example.invalid",
 };
 
+test('generic mail sender forwards a stable idempotency key for legal notice retries', async () => {
+    let options;
+    const client = createResendClient({ env: ENV, fetchImpl: async (_url, request) => {
+        options = request;
+        return { ok: true, json: async () => ({ id: 'synthetic-id' }) };
+    } });
+    await client.sendEmail({ to: 'reader@example.invalid', subject: 'Policy update',
+        html: '<p>Update</p>', text: 'Update', idempotencyKey: 'stable-key' });
+    assert.equal(options.headers['Idempotency-Key'], 'stable-key');
+});
+
 test("production always uses the Resend API, even with an override set", () => {
     assert.equal(RESEND_API_BASE_URL_DEFAULT, "https://api.resend.com");
     assert.equal(resolveResendBaseUrl({ env: {} }), "https://api.resend.com");

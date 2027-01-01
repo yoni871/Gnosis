@@ -1,0 +1,741 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The prologue opens under the heading \"The proverbs of Solomon the son of David, king of Israel\" with a chain of purposes — to know wisdom, receive instruction in justice, judgment, and equity, give discretion to the simple and the young, increase the wise man's learning, and understand proverb and dark sayings — grounded in the fear-of-the-LORD motto and addressing both the inexperienced and the already wise.",
+      "evidence": "Stored KJV text, Proverbs 1:1–7, read in full. The heading is numbered verse text here and citable like a verse. The purpose is stated for the book, not only for chapters 1–9.",
+      "id": "clm-proverbs-01-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and dating are debated: traditional readings take the heading as Solomonic authorship of chapters 1–9 with later compilation, while critical readings treat Solomon as patron or heading figure, date chapters 1–9 later, and distinguish composition of sections from final collection.",
+      "evidence": "Stored KJV text, Proverbs 1:1, read in full; Solomon is named only here in chapters 1–9. Excerpted sources report both positions and the section-versus-collection distinction. The wording of the heading is certain; what it proves historically is debated, and no date is settled.",
+      "id": "clm-proverbs-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"The fear of the LORD is the beginning of knowledge\" (1:7) and \"The fear of the LORD is the beginning of wisdom\" (9:10) frame the prologue; whether beginning means first step, chief part, or both is debated, as is the exact force of fear — dread, awe, or reverent submission.",
+      "evidence": "Stored KJV text, Proverbs 1:7 and 9:10, read in full, with the fear of the LORD also at 1:29, 2:5, and 8:13. An excerpted translator-note source reports the two senses and the range of fear; no Hebrew text was consulted directly. The motto's wording and framing place are certain; the senses are debated.",
+      "id": "clm-proverbs-01-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Father and mother teach together: \"My son, hear the instruction of thy father, and forsake not the law of thy mother\", their teaching pictured as \"an ornament of grace unto thy head, and chains about thy neck\".",
+      "evidence": "Stored KJV text, Proverbs 1:8–9, read in full, repeated in substance at 6:20–21. Maternal teaching is explicit and is not reduced to the father's voice only.",
+      "id": "clm-proverbs-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "The first concrete temptation is violent peer enticement: sinners invite the son to lay wait for blood, swallow the innocent alive as the grave, and share spoil in one purse; refusal is framed as not walking in their way or setting foot on their path.",
+      "evidence": "Stored KJV text, Proverbs 1:10–15, read in full within the passage range. The gang's speech is quoted temptation, not endorsed teaching.",
+      "id": "clm-proverbs-01-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Greed and violence recoil on their owners: \"For their feet run to evil, and make haste to shed blood\", the net saying exposes self-trapping, \"they lay wait for their own blood\", and greed takes away its owners' life. [D] Whether 1:16 is an early insertion related to Isaiah 59:7 is debated.",
+      "evidence": "Stored KJV text, Proverbs 1:16–19, read in full. An older excerpted discussion reports the insertion claim and Greek absence; no Greek text was consulted directly. The verse is presented as stored, with the textual debate flagged.",
+      "id": "clm-proverbs-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Personified Wisdom cries aloud in streets, concourse, and gates, addresses simple ones, scorners, and fools, and offers to pour out her spirit and make known her words to those who turn at her reproof.",
+      "evidence": "Stored KJV text, Proverbs 1:20–23, read in full. The setting is public and urban, and three addressee types are named.",
+      "id": "clm-proverbs-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Wisdom pronounces judgment on refusal: because they refused her call and stretched-out hand, \"I also will laugh at your calamity\", she will not answer when they call, they will eat the fruit of their own way, and the simple's turning away and fools' prosperity destroy them, while whoever hearkens dwells safely. [D] The harshness and finality of the unanswered call are debated.",
+      "evidence": "Stored KJV text, Proverbs 1:24–33, read in full. Excerpted sources note the prophetic cadence of the speech. The wording is certain; whether it states a final general rule or a rhetorical judgment on the refusers in view is debated, so it is neither softened nor absolutised.",
+      "id": "clm-proverbs-01-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom must be actively sought: receive words, hide commandments, incline ear and heart, cry after knowledge, and seek her as silver and hid treasures; then the son understands the fear of the LORD and finds the knowledge of God.",
+      "evidence": "Stored KJV text, Proverbs 2:1–5, read in full. The structure is conditional, with seeking placed before finding.",
+      "id": "clm-proverbs-01-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom is also God's gift: \"For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding\"; he lays up sound wisdom for the righteous, is a buckler to the upright, and keeps the paths of judgment, so the son understands righteousness, judgment, equity, and every good path.",
+      "evidence": "Stored KJV text, Proverbs 2:6–9, read in full. Human seeking and divine giving are held together and are not resolved into one side only.",
+      "id": "clm-proverbs-01-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom entering the heart brings discretion that preserves and delivers from the evil man who speaks froward things, leaves upright paths for darkness, rejoices to do evil, and whose ways are crooked.",
+      "evidence": "Stored KJV text, Proverbs 2:10–15, read in full. This is the first of two parallel deliverances in the chapter.",
+      "id": "clm-proverbs-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Discretion also delivers from the strange woman who flatters with her words, \"forsaketh the guide of her youth, and forgetteth the covenant of her God\", whose house inclines unto death and paths unto the dead, and from whom none return to the paths of life. [D] Her identity — another man's wife, prostitute, foreign woman, personified folly, or layered figure — is debated.",
+      "evidence": "Stored KJV text, Proverbs 2:16–19, read in full; covenant occurs only here in chapters 1–9. Excerpted sources report the range of identifications and the outsider sense of the underlying terms; no Hebrew text was consulted directly. The markers in the wording are certain; the identity is debated.",
+      "id": "clm-proverbs-01-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The lecture ends in a land two-ways absolute: walk in the way of good men and keep the paths of the righteous, for \"the upright shall dwell in the land, and the perfect shall remain in it\", but the wicked are cut off from the earth and transgressors rooted out.",
+      "evidence": "Stored KJV text, Proverbs 2:20–22, read in full. This states the lecture's own assertion; the scope and timing of the outcome are not specified in the passage.",
+      "id": "clm-proverbs-01-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Keeping commandments in the heart, binding mercy and truth about the neck, and writing them on the heart's table is promised length of days, long life, peace, and favour with God and man.",
+      "evidence": "Stored KJV text, Proverbs 3:1–4, read in full. Internalisation imagery carries outcomes stated as absolutes in the lecture's own rhetoric.",
+      "id": "clm-proverbs-01-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Trust in the LORD with all thine heart; and lean not unto thine own understanding\", acknowledging him in all ways, fearing the LORD, and departing from evil is promised directed paths and bodily health to navel and marrow.",
+      "evidence": "Stored KJV text, Proverbs 3:5–8, read in full. The health image is bodily and concrete; it is neither spiritualised away nor presented as a guaranteed medical outcome.",
+      "id": "clm-proverbs-01-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Honouring the LORD with substance and firstfruits of increase is promised barns filled with plenty and presses bursting with new wine.",
+      "evidence": "Stored KJV text, Proverbs 3:9–10, read in full. An agricultural prosperity absolute, to be kept beside the chastening teaching that follows it.",
+      "id": "clm-proverbs-01-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"My son, despise not the chastening of the LORD; neither be weary of his correction\", for \"whom the LORD loveth he correcteth; even as a father the son in whom he delighteth\" — so hardship can signal love within the prologue's own teaching.",
+      "evidence": "Stored KJV text, Proverbs 3:11–12, read in full. The correction-as-love statement is the text's own; reading any particular hardship as such a signal is a careful inference from it, and the claim is graded accordingly. It qualifies mechanical retribution readings of the same chapter.",
+      "id": "clm-proverbs-01-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Finding wisdom is happiness: her merchandise is better than silver and fine gold, \"She is more precious than rubies\", length of days is in her right hand and riches and honour in her left, her ways are pleasantness and her paths peace, and \"She is a tree of life to them that lay hold upon her\".",
+      "evidence": "Stored KJV text, Proverbs 3:13–18, read in full. Female personification carries royal and garden imagery in the lecture's own assertion.",
+      "id": "clm-proverbs-01-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "\"The LORD by wisdom hath founded the earth; by understanding hath he established the heavens\"; by his knowledge the depths are broken up and clouds drop dew — so wisdom belongs to creation's order.",
+      "evidence": "Stored KJV text, Proverbs 3:19–20, read in full. The LORD is the actor and wisdom is presented as instrument or manner; the belonging-to-creation's-order summary is a careful inference from that wording, and the claim is graded accordingly.",
+      "id": "clm-proverbs-01-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Keeping sound wisdom and discretion in view gives life to the soul, safe walking without stumbling, unafraid and sweet sleep, and freedom from sudden fear and the wicked's desolation, because the LORD is confidence and keeps the foot from being taken.",
+      "evidence": "Stored KJV text, Proverbs 3:21–26, read in full. Safety absolutes in the lecture's own rhetoric.",
+      "id": "clm-proverbs-01-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Neighbour ethics follow: do not withhold due good, delay a neighbour's due, devise evil against a secure neighbour, strive without cause, or envy the oppressor; the froward is an abomination to the LORD, his curse is in the wicked's house, \"he scorneth the scorners: but he giveth grace unto the lowly\", and the wise inherit glory while shame promotes fools.",
+      "evidence": "Stored KJV text, Proverbs 3:27–35, read in full. Social application of wisdom, with grace to the lowly stated rather than earned in the wording.",
+      "id": "clm-proverbs-01-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Teaching is generational: a father who was his father's tender son and his mother's beloved quotes his father's charge to get wisdom, love and embrace her, forsake her not, and be preserved, promoted, honoured, and crowned with an ornament of grace.",
+      "evidence": "Stored KJV text, Proverbs 4:1–9, read in full. A lecture within a lecture — a literary chain of tradition, not a signed memoir.",
+      "id": "clm-proverbs-01-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "The two paths are light and darkness: wisdom's way gives many years and unstumbling steps, instruction held fast is life, the wicked's path must be avoided for they sleep not without mischief and eat the bread of wickedness, \"the path of the just is as the shining light, that shineth more and more unto the perfect day\", and the wicked stumble in darkness without knowing at what.",
+      "evidence": "Stored KJV text, Proverbs 4:10–19, read in full. Avoidance, not engagement, is the counsel for the wicked path.",
+      "id": "clm-proverbs-01-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "Formation is bodily and cardiac: keep words before the eyes and in the heart, \"Keep thy heart with all diligence; for out of it are the issues of life\", put away froward mouth and perverse lips, look straight on, ponder the feet's path, and turn neither right nor left from evil.",
+      "evidence": "Stored KJV text, Proverbs 4:20–27, read in full. Heart as source of life's issues, with mouth, eyes, and feet disciplined together.",
+      "id": "clm-proverbs-01-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "The strange woman's lips drop as a honeycomb and her mouth is smoother than oil, but her end is bitter as wormwood, sharp as a two-edged sword, her feet go down to death, her steps take hold on hell, and her ways are moveable and unknowable.",
+      "evidence": "Stored KJV text, Proverbs 5:1–6, read in full. Sweet speech set against a bitter end; her identity remains debated as recorded at Proverbs 2:16–19.",
+      "id": "clm-proverbs-01-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "The remedy is distance from her door, because the costs are honour to others, years to the cruel, wealth to strangers, labours in a stranger's house, consumed flesh and body, a retrospective hatred-of-instruction lament, and near ruin in the midst of the congregation and assembly.",
+      "evidence": "Stored KJV text, Proverbs 5:7–14, read in full. Social, economic, and public-shame costs are itemised in the lecture.",
+      "id": "clm-proverbs-01-026"
+    },
+    {
+      "assessment": "debated",
+      "claim": "The positive counterpart is marital delight: \"Drink waters out of thine own cistern, and running waters out of thine own well\", keep fountains thine own, \"rejoice with the wife of thy youth\" as loving hind and pleasant roe, and be ravished always with her love rather than with a strange woman. [D] Whether the water imagery also allegorises wisdom is debated.",
+      "evidence": "Stored KJV text, Proverbs 5:15–20, read in full. The plain sense is marital fidelity and delight; an allegorical overlay is debated and secondary and must not erase it.",
+      "id": "clm-proverbs-01-027"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"For the ways of man are before the eyes of the LORD, and he pondereth all his goings\"; the wicked is taken by his own iniquities, held with the cords of his sins, and dies without instruction in the greatness of his folly.",
+      "evidence": "Stored KJV text, Proverbs 5:21–23, read in full. Divine oversight and self-entanglement are asserted together.",
+      "id": "clm-proverbs-01-028"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Rash surety snares the son by his own words and puts him in his friend's hand; he must humble himself without sleep and deliver himself as a roe from the hunter and a bird from the fowler.",
+      "evidence": "Stored KJV text, Proverbs 6:1–5, read in full. The urgency targets rash pledging; reading the passage as something short of a blanket ban on every guarantee is a careful inference from its wording, and the claim is graded accordingly.",
+      "id": "clm-proverbs-01-029"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Go to the ant, thou sluggard; consider her ways, and be wise\": without guide, overseer, or ruler she provides meat in summer and gathers food in harvest, while a little sleep, slumber, and folding of hands brings poverty as one that travelleth and want as an armed man.",
+      "evidence": "Stored KJV text, Proverbs 6:6–11, read in full. Nature observation used as moral instruction.",
+      "id": "clm-proverbs-01-030"
+    },
+    {
+      "assessment": "established",
+      "claim": "The naughty, wicked man walks with a froward mouth, winks, speaks with his feet, teaches with his fingers, devises mischief continually, and sows discord, until calamity comes suddenly and he is broken without remedy.",
+      "evidence": "Stored KJV text, Proverbs 6:12–15, read in full. Gesture and speech are treated as character evidence.",
+      "id": "clm-proverbs-01-031"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"These six things doth the LORD hate: yea, seven are an abomination unto him\": proud look, lying tongue, hands shedding innocent blood, heart devising wicked imaginations, feet swift to mischief, false witness speaking lies, and sowing discord among brethren.",
+      "evidence": "Stored KJV text, Proverbs 6:16–19, read in full. A graded numerical list combining body parts and social sins; the text does not explain the numbering beyond the list.",
+      "id": "clm-proverbs-01-032"
+    },
+    {
+      "assessment": "established",
+      "claim": "Father's commandment and mother's law bound continually on the heart and tied about the neck will lead, keep, and talk with the son; \"the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life\", guarding from the evil woman and the strange woman's flattery.",
+      "evidence": "Stored KJV text, Proverbs 6:20–24, read in full. Parental teaching is pictured as companion and light.",
+      "id": "clm-proverbs-01-033"
+    },
+    {
+      "assessment": "established",
+      "claim": "Adultery cannot be contained: lust after beauty and eyelids leads to a piece of bread and a hunted precious life, fire in the bosom burns clothes, hot coals burn feet, and the neighbour's wife cannot be touched innocently; unlike the hungry thief who restores sevenfold, the adulterer destroys his own soul, gets wound and dishonour, and faces jealousy that regards no ransom or many gifts.",
+      "evidence": "Stored KJV text, Proverbs 6:25–35, read in full. The restitution asymmetry between theft and adultery is the argument's climax.",
+      "id": "clm-proverbs-01-034"
+    },
+    {
+      "assessment": "established",
+      "claim": "The antidote is kinship with wisdom: keep commandments and live, keep law as the apple of the eye, bind words on fingers and write them on the heart, \"Say unto wisdom, Thou art my sister; and call understanding thy kinswoman\", to be kept from the strange woman.",
+      "evidence": "Stored KJV text, Proverbs 7:1–5, read in full. Belonging as sister is set against outsideness as stranger.",
+      "id": "clm-proverbs-01-035"
+    },
+    {
+      "assessment": "established",
+      "claim": "A watched scene shows a young man void of understanding going near the woman's corner at twilight, met by a woman in harlot attire, subtil of heart, loud and stubborn, who catches, kisses, and persuades him with peace offerings and vows payed that day, a decked and perfumed bed with fine linen of Egypt, love until morning, and the goodman's long journey with a bag of money, until he follows as an ox to slaughter and a bird to the snare, not knowing it is for his life.",
+      "evidence": "Stored KJV text, Proverbs 7:6–23, read in full. Presented as an observed example with no names, place, or date given; neither figure is historicised.",
+      "id": "clm-proverbs-01-036"
+    },
+    {
+      "assessment": "established",
+      "claim": "Children must not let the heart decline to her ways or go astray in her paths, for she has cast down many wounded and slain many strong men; \"Her house is the way to hell, going down to the chambers of death\".",
+      "evidence": "Stored KJV text, Proverbs 7:24–27, read in full. House and path imagery reach their darkest form, with timing and scope unspecified.",
+      "id": "clm-proverbs-01-037"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom cries in high places, paths, gates, and city entry to men, simple, and fools, speaking excellent, right, and true things — \"For my mouth shall speak truth; and wickedness is an abomination to my lips\" — with nothing froward or perverse in her words and instruction better than silver, gold, and rubies.",
+      "evidence": "Stored KJV text, Proverbs 8:1–11, read in full. Truth and plainness contrast the flattering smoothness of the preceding warnings.",
+      "id": "clm-proverbs-01-038"
+    },
+    {
+      "assessment": "established",
+      "claim": "Wisdom dwells with prudence, defines the fear of the LORD as hating evil, pride, arrogancy, the evil way, and the froward mouth, holds counsel, sound wisdom, understanding, and strength, and claims \"By me kings reign, and princes decree justice\"; she loves those who love her, seekers find her, and she gives durable riches, righteousness, substance, and filled treasures to those who love her.",
+      "evidence": "Stored KJV text, Proverbs 8:12–21, read in full. Political, moral, and economic gifts are claimed together in Wisdom's own speech.",
+      "id": "clm-proverbs-01-039"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Wisdom claims priority before creation in stored wording: \"The LORD possessed me in the beginning of his way, before his works of old\"; \"I was set up from everlasting, from the beginning, or ever the earth was\"; when there were no depths or fountains she was brought forth, before mountains, hills, earth, fields, and dust. [D] Whether the underlying verb means possess or acquire against create or establish, and how brought forth relates to it, is debated.",
+      "evidence": "Stored KJV text, Proverbs 8:22–26, read in full and quoted only in stored wording. Excerpted sources report the verb debate, ancient-version evidence, and birth and appointment parallels; no Hebrew text was consulted directly. The priority claim's wording is certain; the verb's sense is debated.",
+      "id": "clm-proverbs-01-040"
+    },
+    {
+      "assessment": "debated",
+      "claim": "Wisdom was present when the LORD prepared heavens, set a compass on the depth, established clouds, strengthened fountains, decreed the sea, and appointed foundations, then was by him \"as one brought up with him\", daily his delight, rejoicing before him and in his habitable earth, her delights with the sons of men. [D] Whether her role is craftsman-like, child-like, or faithful constancy is debated.",
+      "evidence": "Stored KJV text, Proverbs 8:27–31, read in full and quoted only in stored wording. Excerpted sources report the three main proposals for the key word at 8:30; no Hebrew text was consulted directly. The LORD, not Wisdom, is the subject of the creation verbs, and Wisdom is not stated to create.",
+      "id": "clm-proverbs-01-041"
+    },
+    {
+      "assessment": "established",
+      "claim": "Blessed are those who keep Wisdom's ways, hear instruction, and watch daily at her gates; \"whoso findeth me findeth life, and shall obtain favour of the LORD\", while sinning against her wrongs one's own soul and hating her is loving death.",
+      "evidence": "Stored KJV text, Proverbs 8:32–36, read in full. A life-and-death either-or closing the speech, in Wisdom's own assertion.",
+      "id": "clm-proverbs-01-042"
+    },
+    {
+      "assessment": "debated",
+      "claim": "\"Wisdom hath builded her house, she hath hewn out her seven pillars\"; she has killed beasts, mingled wine, furnished her table, sent maidens, and cries from the city's highest places for the simple to turn in, eat her bread, drink her wine, forsake the foolish, live, and go in understanding's way. [D] The significance of the seven pillars is debated.",
+      "evidence": "Stored KJV text, Proverbs 9:1–6, read in full. An excerpted source reports completeness and grandeur readings and warns against assigning each pillar a meaning. The text does not explain the number.",
+      "id": "clm-proverbs-01-043"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reproving a scorner brings shame and rebuking the wicked a blot, while a rebuked wise man loves the rebuker and grows wiser; \"The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding\"; days are multiplied through Wisdom, and wisdom or scorning is borne by oneself alone.",
+      "evidence": "Stored KJV text, Proverbs 9:7–12, read in full. Teachability distinguishes wise from scorner, and individual responsibility is stated.",
+      "id": "clm-proverbs-01-044"
+    },
+    {
+      "assessment": "established",
+      "claim": "The foolish woman, clamorous, simple, and knowing nothing, sits at her house door in the high places calling right-going passengers with the same invitation formula as Wisdom, offering \"Stolen waters are sweet, and bread eaten in secret is pleasant\", while her guests are dead in the depths of hell without knowing it.",
+      "evidence": "Stored KJV text, Proverbs 9:13–18, read in full; the invitation formula matches 9:4 and 9:16 exactly. Discernment, not the wording, distinguishes the two houses.",
+      "id": "clm-proverbs-01-045"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The prologue's form is a series of parental lectures or discourses interspersed with Wisdom interludes, framed by a purpose prologue and the two houses, with competing voices — father, gang, strange woman, Wisdom, Folly — putting discernment of speech before the son; exact lecture and interlude boundaries and compositional history are debated.",
+      "evidence": "Stored KJV text throughout Proverbs 1:1–9:18, read in full. Excerpted sources report ten discourses with about five interludes and the competing-voices analysis. Boundaries vary by scholar, and no one scheme is presented as settled; the only stored heading in the range is 1:1.",
+      "id": "clm-proverbs-01-046"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Wisdom's personification is debated: readings range from literary personification of God's attribute and human skill, through hypostatisation, to influence from goddess imagery, while excerpted sources also report no real evidence that Wisdom was worshipped as a goddess in Israel or Canaan.",
+      "evidence": "Stored KJV text, Proverbs 1:20–33, 3:13–20, 8:1–36, and 9:1–6, read in full. Excerpted sources report the options and the limits of goddess parallels, including late dating of some comparative material. Shared imagery is not proof of dependence or cult, and Wisdom is not named a goddess or stated to create.",
+      "id": "clm-proverbs-01-047"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The prologue teaches a two-ways, deed-and-consequence order in absolute lecture rhetoric — life, land, riches, and safety for wisdom; death, cutting off, and shame for folly — yet also contains chastening as love and unanswered seeking; how far the absolutes are general patterns rather than guarantees, especially beside Job and Ecclesiastes, is debated.",
+      "evidence": "Stored KJV text throughout Proverbs 1:8–9:18, read in full. Excerpted sources report retribution and the two ways as central and Job and Ecclesiastes as challenging mechanical application. Lecture absolutes are not turned into unconditional promises, and character is not reverse-inferred from outcomes.",
+      "id": "clm-proverbs-01-048"
+    },
+    {
+      "assessment": "unknown",
+      "claim": "Absence: the prologue narrates no named historical event and gives no Exodus, conquest, or temple-history account; Solomon, Israel, and covenant are each named only once, and Egypt once as a linen origin.",
+      "evidence": "Full read of Proverbs 1:1–9:18 with parsing of the stored text. Cultic items appear — firstfruits and peace offerings — without historical narration. No historical setting the text does not state is supplied.",
+      "id": "clm-proverbs-01-049"
+    }
+  ],
+  "connections": [
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 32,
+      "id": "conn-proverbs-01-001",
+      "note": "Targets 1 Kings 4:32 (\"And he spake three thousand proverbs\"). Solomonic wisdom tradition: Kings credits Solomon with proverb-making, beside the heading that names him at the prologue's opening. Limits: it does not prove Solomon authored chapters 1–9 or any specific saying; authorship remains debated.",
+      "startChapter": 4,
+      "startVerse": 32,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 111,
+      "endVerse": 10,
+      "id": "conn-proverbs-01-002",
+      "note": "Targets Psalms 111:10 (\"The fear of the LORD is the beginning of wisdom\"). Shared motto wording, exact against the prologue's second form of the motto and close to its first. Limits: a shared formula shows common wisdom idiom, not a direction of borrowing or a date, and the senses of beginning and fear remain debated.",
+      "startChapter": 111,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 28,
+      "id": "conn-proverbs-01-003",
+      "note": "Targets Job 28:28 (\"Behold, the fear of the LORD, that is wisdom; and to depart from evil is understanding\"). Fear of the LORD, wisdom, and departing from evil are linked in both places, as in Wisdom's own definition of fear as hating evil. Limits: Job 28 places the saying after a search that finds wisdom hidden from human mining; the contexts differ.",
+      "startChapter": 28,
+      "startVerse": 28,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 12,
+      "id": "conn-proverbs-01-004",
+      "note": "Targets Exodus 20:12 (\"Honour thy father and thy mother\"). Parental authority is honoured in law and in instruction alike, where father and mother teach together. Limits: the prologue urges hearing their teaching, while Exodus commands honour with a land promise; the same duty is not stated in the same terms.",
+      "startChapter": 20,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 8,
+      "id": "conn-proverbs-01-005",
+      "note": "Targets Deuteronomy 6:6–8 (\"shall be in thine heart\"; \"teach them diligently unto thy children\"; \"bind them for a sign upon thine hand\"). Binding and heart-writing imagery for internalised teaching, with child instruction in Deuteronomy, beside mercy and truth bound about the neck and written on the heart. Limits: the objects differ — mercy and truth, and parental commandment, against covenant words — and shared imagery does not prove direct dependence.",
+      "startChapter": 6,
+      "startVerse": 6,
+      "type": "background"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 59,
+      "endVerse": 7,
+      "id": "conn-proverbs-01-006",
+      "note": "Targets Isaiah 59:7 (\"Their feet run to evil, and they make haste to shed innocent blood\"). A near-identical line to the gang lecture's verdict on feet running to evil. Limits: relationship and direction are debated, including a reported insertion claim for the Proverbs line; borrowing is not stated as fact.",
+      "startChapter": 59,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Galatians",
+      "bookId": "galatians",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 7,
+      "id": "conn-proverbs-01-007",
+      "note": "Targets Galatians 6:7 (\"for whatsoever a man soweth, that shall he also reap\"). Deed-and-consequence reciprocity in agricultural metaphor, beside eating the fruit of one's own way. Limits: Galatians addresses sowing in its own context and does not quote the prologue.",
+      "startChapter": 6,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Kings",
+      "bookId": "1-kings",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 12,
+      "id": "conn-proverbs-01-008",
+      "note": "Targets 1 Kings 3:12 (\"lo, I have given thee a wise and an understanding heart\"). Wisdom as divine gift, narratively given to Solomon, beside the principle that the LORD gives wisdom to the seeking son. Limits: Kings narrates a royal gift; the prologue states a general principle within parental instruction.",
+      "startChapter": 3,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 5,
+      "id": "conn-proverbs-01-009",
+      "note": "Targets James 1:5 (\"If any of you lack wisdom, let him ask of God\"). Asking and seeking wisdom from God, beside crying after knowledge and seeking her as hid treasures. Limits: James promises giving to the asker in a trial context; the prologue embeds seeking in parental instruction and treasure imagery.",
+      "startChapter": 1,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 37,
+      "endVerse": 9,
+      "id": "conn-proverbs-01-010",
+      "note": "Targets Psalms 37:9 (\"evildoers shall be cut off\") and 37:29 (\"The righteous shall inherit the land, and dwell therein for ever\"). Land inheritance and cutting off as the two-ways outcome, beside the upright dwelling in the land and the wicked cut off from the earth. Limits: the psalm is a reflective poem on fretting over evildoers, and shared outcome language settles neither timing nor mechanism.",
+      "startChapter": 37,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 37,
+      "endVerse": 29,
+      "id": "conn-proverbs-01-011",
+      "note": "Targets Psalms 37:9 (\"evildoers shall be cut off\") and 37:29 (\"The righteous shall inherit the land, and dwell therein for ever\"). Land inheritance and cutting off as the two-ways outcome, beside the upright dwelling in the land and the wicked cut off from the earth. Limits: the psalm is a reflective poem on fretting over evildoers, and shared outcome language settles neither timing nor mechanism.",
+      "startChapter": 37,
+      "startVerse": 29,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 31,
+      "endVerse": 33,
+      "id": "conn-proverbs-01-012",
+      "note": "Targets Jeremiah 31:33 (\"I will put my law in their inward parts, and write it in their hearts\"). Heart-writing of teaching and law, beside mercy and truth written on the table of the heart. Limits: Jeremiah promises a future covenant act by God, while the prologue commands the son to write; the agency differs.",
+      "startChapter": 31,
+      "startVerse": 33,
+      "type": "thematic"
+    },
+    {
+      "book": "Hebrews",
+      "bookId": "hebrews",
+      "confidence": "established",
+      "endChapter": 12,
+      "endVerse": 6,
+      "id": "conn-proverbs-01-013",
+      "note": "Targets Hebrews 12:5–6 (\"My son, despise not thou the chastening of the Lord\"; \"For whom the Lord loveth he chasteneth\"). A direct quotation and application of the chastening teaching to endurance. Limits: the later wording adapts the stored prologue text, so each side is quoted as stored and the two are not harmonised.",
+      "startChapter": 12,
+      "startVerse": 5,
+      "type": "direct-account"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 9,
+      "id": "conn-proverbs-01-014",
+      "note": "Targets Genesis 2:9 (\"the tree of life also in the midst of the garden\"). Tree-of-life imagery for wisdom as life-giving to those who lay hold on her. Limits: Genesis narrates a garden tree and the prologue uses the image as metaphor; no dependence or Eden claim is stated in the prologue.",
+      "startChapter": 2,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 12,
+      "id": "conn-proverbs-01-015",
+      "note": "Targets Jeremiah 10:12 (\"He hath made the earth by his power, he hath established the world by his wisdom, and hath stretched out the heavens by his discretion\"). Creation by divine wisdom, understanding, and discretion, beside the LORD founding the earth by wisdom. Limits: Jeremiah contrasts the LORD with idols while the prologue commends finding wisdom — shared creation idiom, different argument.",
+      "startChapter": 10,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 18,
+      "id": "conn-proverbs-01-016",
+      "note": "Targets Leviticus 19:18 (\"thou shalt love thy neighbour as thyself\"). Neighbour obligation as wisdom and as law, beside not withholding due good or delaying a neighbour's due. Limits: the prologue specifies timely payment of due good, while Leviticus states the love command and bars vengeance and grudge; related, not identical.",
+      "startChapter": 19,
+      "startVerse": 18,
+      "type": "background"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 6,
+      "id": "conn-proverbs-01-017",
+      "note": "Targets James 4:6 (\"God resisteth the proud, but giveth grace unto the humble\"). Grace to the lowly and humble against scorners and the proud, cited in James as a Scripture saying. Limits: the first half's wording differs from the stored prologue wording, so it is not presented as an exact quotation of that wording.",
+      "startChapter": 4,
+      "startVerse": 6,
+      "type": "direct-account"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 19,
+      "id": "conn-proverbs-01-018",
+      "note": "Targets Matthew 15:18 (\"those things which proceed out of the mouth come forth from the heart\") and 15:19 (\"For out of the heart proceed evil thoughts\"). The heart as source of life's issues and of evil speech and acts, beside keeping the heart with all diligence. Limits: Matthew concerns defilement and tradition, while the prologue concerns guarding formation.",
+      "startChapter": 15,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Malachi",
+      "bookId": "malachi",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 14,
+      "id": "conn-proverbs-01-019",
+      "note": "Targets Malachi 2:14 (\"the wife of thy youth, against whom thou hast dealt treacherously\"; \"the wife of thy covenant\"). The exact phrase wife of thy youth and marital covenant fidelity, beside rejoicing with the wife of thy youth. Limits: Malachi indicts treacherous dealing, while the prologue commends delight and warns against the strange woman.",
+      "startChapter": 2,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 13,
+      "id": "conn-proverbs-01-020",
+      "note": "Targets Psalms 33:13 (\"The LORD looketh from heaven; he beholdeth all the sons of men\") and 33:15 (\"he considereth all their works\"). Divine oversight of human ways and works, beside the ways of man before the eyes of the LORD. Limits: the psalm is communal praise of the Creator, while the prologue applies oversight to sexual conduct.",
+      "startChapter": 33,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 15,
+      "id": "conn-proverbs-01-021",
+      "note": "Targets Psalms 33:13 (\"The LORD looketh from heaven; he beholdeth all the sons of men\") and 33:15 (\"he considereth all their works\"). Divine oversight of human ways and works, beside the ways of man before the eyes of the LORD. Limits: the psalm is communal praise of the Creator, while the prologue applies oversight to sexual conduct.",
+      "startChapter": 33,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Proverbs",
+      "bookId": "proverbs",
+      "confidence": "probable",
+      "endChapter": 30,
+      "endVerse": 25,
+      "id": "conn-proverbs-01-022",
+      "note": "Targets Proverbs 30:25 (\"The ants are a people not strong, yet they prepare their meat in the summer\"). The same ant observation within the same book, in a later numerical saying, beside the sluggard sent to the ant. Limits: an intra-book parallel across collections, which does not prove single authorship or direction.",
+      "startChapter": 30,
+      "startVerse": 25,
+      "type": "direct-account"
+    },
+    {
+      "book": "Amos",
+      "bookId": "amos",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-proverbs-01-023",
+      "note": "Targets Amos 1:3 (\"For three transgressions of Damascus, and for four, I will not turn away the punishment thereof\"). The graded numerical formula as a rhetorical list device, beside six things hated and seven an abomination. Limits: oracles against nations differ in content and function from a character list, and the numbering is not explained beyond the list.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 22,
+      "endVerse": 1,
+      "id": "conn-proverbs-01-024",
+      "note": "Targets Exodus 22:1 (\"he shall restore five oxen for an ox, and four sheep for a sheep\"). Theft restitution, beside the hungry thief who restores sevenfold and the adulterer who admits no restitution. Limits: Exodus specifies livestock multiples, while the sevenfold figure is rhetorical totality in context, not a statute citation.",
+      "startChapter": 22,
+      "startVerse": 1,
+      "type": "background"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 119,
+      "endVerse": 105,
+      "id": "conn-proverbs-01-025",
+      "note": "Targets Psalms 119:105 (\"Thy word is a lamp unto my feet, and a light unto my path\"). Lamp-and-light guidance imagery, beside the commandment as lamp and the law as light. Limits: the prologue names parental commandment and law, the psalm names God's word — a shared metaphor with a different referent.",
+      "startChapter": 119,
+      "startVerse": 105,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 39,
+      "endVerse": 7,
+      "id": "conn-proverbs-01-026",
+      "note": "Targets Genesis 39:7 (\"his master's wife cast her eyes upon Joseph; and she said, Lie with me\"), 39:9 (\"how then can I do this great wickedness, and sin against God?\"), and 39:12 (\"she caught him by his garment\"; \"he left his garment in her hand, and fled\"). Narrative analogy and contrast: seduction by a married woman, where Joseph flees and the young man of the watched scene yields. Limits: Genesis is narrative about Joseph and the prologue scene is a teaching example; analogy does not prove dependence.",
+      "startChapter": 39,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 39,
+      "endVerse": 9,
+      "id": "conn-proverbs-01-027",
+      "note": "Targets Genesis 39:7 (\"his master's wife cast her eyes upon Joseph; and she said, Lie with me\"), 39:9 (\"how then can I do this great wickedness, and sin against God?\"), and 39:12 (\"she caught him by his garment\"; \"he left his garment in her hand, and fled\"). Narrative analogy and contrast: seduction by a married woman, where Joseph flees and the young man of the watched scene yields. Limits: Genesis is narrative about Joseph and the prologue scene is a teaching example; analogy does not prove dependence.",
+      "startChapter": 39,
+      "startVerse": 9,
+      "type": "thematic"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "probable",
+      "endChapter": 39,
+      "endVerse": 12,
+      "id": "conn-proverbs-01-028",
+      "note": "Targets Genesis 39:7 (\"his master's wife cast her eyes upon Joseph; and she said, Lie with me\"), 39:9 (\"how then can I do this great wickedness, and sin against God?\"), and 39:12 (\"she caught him by his garment\"; \"he left his garment in her hand, and fled\"). Narrative analogy and contrast: seduction by a married woman, where Joseph flees and the young man of the watched scene yields. Limits: Genesis is narrative about Joseph and the prologue scene is a teaching example; analogy does not prove dependence.",
+      "startChapter": 39,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Daniel",
+      "bookId": "daniel",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 21,
+      "id": "conn-proverbs-01-029",
+      "note": "Targets Daniel 2:21 (\"he removeth kings, and setteth up kings: he giveth wisdom unto the wise\"). Kingship and wisdom under God, beside kings reigning and princes decreeing justice by Wisdom. Limits: Daniel attributes the removal and setting up of kings and the giving of wisdom to God directly, while the prologue speaks through personified Wisdom.",
+      "startChapter": 2,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 29,
+      "endVerse": 13,
+      "id": "conn-proverbs-01-030",
+      "note": "Targets Jeremiah 29:13 (\"And ye shall seek me, and find me, when ye shall search for me with all your heart\"). A seek-and-find promise, beside Wisdom loved by those who love her and found by early seekers. Limits: Jeremiah's object is the LORD speaking to exiles and the prologue's object is Wisdom; the speakers are not collapsed without flagging the personification.",
+      "startChapter": 29,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-proverbs-01-031",
+      "note": "Targets John 1:1 (\"In the beginning was the Word, and the Word was with God, and the Word was God\") and 1:3 (\"All things were made by him\"). Later Christian reading associates Wisdom's pre-creation presence and delight in humanity with the Word. Limits: John does not quote the creation poem, and the poem does not state that Wisdom created all things; the identification is interpretive and debated, not a textual equation.",
+      "startChapter": 1,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "1 Corinthians",
+      "bookId": "1-corinthians",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 24,
+      "id": "conn-proverbs-01-032",
+      "note": "Targets 1 Corinthians 1:24 (\"Christ the power of God, and the wisdom of God\") and Colossians 1:15–17 (\"the firstborn of every creature\"; \"For by him were all things created\"; \"he is before all things\"). Christological wisdom language in later texts, beside Wisdom set up from everlasting and brought up with the LORD. Limits: these passages name Christ, not the prologue's female personification, and are carried as reception and association, not as proof of the poem's original referent.",
+      "startChapter": 1,
+      "startVerse": 24,
+      "type": "thematic"
+    },
+    {
+      "book": "Colossians",
+      "bookId": "colossians",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 17,
+      "id": "conn-proverbs-01-033",
+      "note": "Targets 1 Corinthians 1:24 (\"Christ the power of God, and the wisdom of God\") and Colossians 1:15–17 (\"the firstborn of every creature\"; \"For by him were all things created\"; \"he is before all things\"). Christological wisdom language in later texts, beside Wisdom set up from everlasting and brought up with the LORD. Limits: these passages name Christ, not the prologue's female personification, and are carried as reception and association, not as proof of the poem's original referent.",
+      "startChapter": 1,
+      "startVerse": 15,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Proverbs 1–9",
+    "note": "Authorship and dating are debated; the Solomon heading is an attribution and no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "proverbs",
+  "fullRange": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 9,
+    "endVerse": 18,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-proverbs-the-prologue-wisdom-calls",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Proverbs",
+    "bookId": "proverbs",
+    "endChapter": 3,
+    "endVerse": 35,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-17",
+    "notes": "Category PV01 (narrativeOrder 191) built from dossier 01_the_prologue_wisdom_calls.md. 49 claims (33 established / 3 probable / 12 debated / 1 unknown), 33 connection objects from 28 §11 rows under exact-target splitting, coverage Proverbs 1:1–9:18 (256 verses). Sources[] 4, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Proverbs entry; other-book KJV row has no registry entry and is not cited. Verified but not appendix-cited sources and Needs-checking rows excluded from sources[]; debated points and caps preserved. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-proverbs-masoretic-text",
+    "source-net-bible-notes-proverbs",
+    "source-shupak-female-imagery-proverbs",
+    "source-patheos-longman-retribution-proverbs"
+  ],
+  "status": "published",
+  "title": "The Prologue: Wisdom Calls",
+  "topics": []
+}

@@ -1,0 +1,1607 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-rome",
+    "citation": null,
+    "explanation": "(C) Clement argues for a future resurrection from the pattern of day and night, seed sown and dissolved then raised to fruit, and the phoenix story, with Christ raised as first-fruits and scripture appealed to for the flesh being raised; the argument serves his call to humility, order, and hope in a divided church. The nature analogies and phoenix are recorded as his rhetoric, paired with readings that stress the letter's pastoral aim over any developed body doctrine; he is not reduced to a natural-theology or church-order system.",
+    "historicalContext": "c. AD 95",
+    "id": "resurrection-fathers-clement-of-rome",
+    "notes": "Author/work ids reused from audit-src (Clement already registered; no stub needed). Authorship/date traditional and debated, flagged. First-fruits/seed language is allusive, not pinned as explicit citation, so links stay candidate. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Clement of Rome, First Epistle to the Corinthians, trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1-cor-15-12-20, resurrection-1-cor-15-35-44, resurrection-col-1-15-20.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Clement of Rome, First Epistle to the Corinthians, trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "First Epistle to the Corinthians, ch. 24",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Let us consider, beloved, how the Lord continually proves to us that there shall be a future resurrection, of which He has rendered the Lord Jesus Christ the first-fruits by raising Him from the dead.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Future resurrection, first-fruits, seed and order (Z6/Z8/Z10). (D) Later body-identity and intermediate-state systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-cor-15-12-20",
+        "resurrection-1-cor-15-35-44",
+        "resurrection-col-1-15-20"
+      ],
+      "dateLabel": "c. AD 95",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "first-fruits element thematic",
+          "evidenceLocator": "First Epistle, ch. 24",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-15-12-20",
+          "reference": "1 Corinthians 15:12-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "seed sown and raised element thematic",
+          "evidenceLocator": "First Epistle, ch. 24",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-1-cor-15-35-44",
+          "reference": "1 Corinthians 15:35-44"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "firstborn/first-fruits element thematic",
+          "evidenceLocator": "First Epistle, ch. 24",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-col-1-15-20",
+          "reference": "Colossians 1:15-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-clement-of-rome-001"
+    ],
+    "workId": "clement-of-rome-first-epistle-to-the-corinthians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "ignatius-of-antioch",
+    "citation": null,
+    "explanation": "(C) Ignatius confesses Christ truly born, crucified, and raised in flesh against teachers who made his suffering seeming only, appealing to the risen Christ handled by the disciples and eating and drinking with them, and he faces his own martyrdom in that hope. His flesh-confession is paired with the docetic readings he opposes and with his pastoral concern for unity around the bishop; neither pole is made the whole account, and he is not reduced to an anti-docetic system label. The longer recension's expansions are not used.",
+    "historicalContext": "c. AD 107",
+    "id": "resurrection-fathers-ignatius",
+    "notes": "Author id reused; work stub needed (ignatius-of-antioch-epistle-to-the-smyrnaeans; audit-src has only the Ephesians letter). Date circa, recension flagged. The handling saying's exact source was already debated in antiquity; link held candidate at verification: handling saying not pinned as a Luke citation. Passage links: 0 asserted, 3 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Ignatius of Antioch, Epistle to the Smyrnaeans (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): luke-24-36-49, resurrection-john-20-24-29, resurrection-acts-10-34-43.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Ignatius of Antioch, Epistle to the Smyrnaeans (shorter/middle recension), trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Epistle to the Smyrnaeans, ch. 3",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For I know that after His resurrection also He was still possessed of flesh, and I believe that He is so now.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Risen flesh confessed, martyrdom hope (Z5/Z10). (D) Docetism as a later system label and intermediate-state maps are dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "luke-24-36-49",
+        "resurrection-john-20-24-29",
+        "resurrection-acts-10-34-43"
+      ],
+      "dateLabel": "c. AD 107",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "handled, flesh, eating and drinking distinctively treated (candidate; not asserted)",
+          "evidenceLocator": "Epistle to the Smyrnaeans, ch. 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-24-36-49",
+          "reference": "Luke 24:36-49"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "wounds/touch element thematic",
+          "evidenceLocator": "Epistle to the Smyrnaeans, ch. 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-john-20-24-29",
+          "reference": "John 20:24-29"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "ate and drank with witnesses element thematic",
+          "evidenceLocator": "Epistle to the Smyrnaeans, ch. 3",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-acts-10-34-43",
+          "reference": "Acts 10:34-43"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-ignatius-001"
+    ],
+    "workId": "ignatius-of-antioch-epistle-to-the-smyrnaeans"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "justin-martyr",
+    "citation": null,
+    "explanation": "(C) Justin defends resurrection of the dead, and of the flesh, to Trypho and to pagan critics, arguing from prophecy and from God's power to reconstitute what was dissolved, while frankly noting that some who call themselves Christians deny a resurrection of the flesh and expect souls taken to heaven instead. His thousand-year expectation is recorded as his reading and fenced to Eschatology, paired with the deniers he names and with Trypho's Jewish reading in its own terms, no referee; he is not reduced to a chiliasm or apologetic system label.",
+    "historicalContext": "c. AD 155-160",
+    "id": "resurrection-fathers-justin-martyr",
+    "notes": "Author/work ids reused. Date circa. Ch. 80's explicit prophetic citations fall outside the frozen ranges, so no asserted link is claimed from scope. Passage links: 0 asserted, 3 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Justin Martyr, Dialogue with Trypho, chs. 80-81, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): resurrection-ezek-37-1-14, dan-12-1-4, resurrection-matt-22-29-32.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Justin Martyr, Dialogue with Trypho, chs. 80-81, trans. Marcus Dods and George Reith, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Dialogue with Trypho, ch. 80",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But I and others, who are right-minded Christians on all points, are assured that there will be a resurrection of the dead, and a thousand years in Jerusalem, which will then be built, adorned, and enlarged, [as] the prophets Ezekiel and Isaiah and others declare.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Resurrection of the dead/flesh defended, dissent named (Z2/Z8/Z9). (D) Millennial sequence systems are dated formulations fenced to Eschatology, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "resurrection-ezek-37-1-14",
+        "dan-12-1-4",
+        "resurrection-matt-22-29-32"
+      ],
+      "dateLabel": "c. AD 155-160",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Ezekiel awakening element thematic",
+          "evidenceLocator": "Dialogue with Trypho, ch. 80",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-ezek-37-1-14",
+          "reference": "Ezekiel 37:1-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "awakening to life/contempt element thematic",
+          "evidenceLocator": "Dialogue with Trypho, chs. 80-81",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-12-1-4",
+          "reference": "Daniel 12:1-4"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "God of the living element thematic",
+          "evidenceLocator": "Dialogue with Trypho, ch. 80",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-matt-22-29-32",
+          "reference": "Matthew 22:29-32"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-justin-martyr-001"
+    ],
+    "workId": "justin-martyr-dialogue-with-trypho"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": null,
+    "explanation": "(C) Irenaeus argues that the flesh formed from dust, nourished by the Eucharist, and decomposed in earth is the very flesh God raises to incorruption, as Christ rose in the substance of flesh showing nail marks; salvation is recapitulation of the whole human, not escape of a spirit from matter. His millennial expectation for the just is recorded beside this and fenced to Eschatology, paired with the Valentinian and other readings he opposes in their own terms, no referee; he is not reduced to a recapitulation or chiliasm system label.",
+    "historicalContext": "c. AD 180",
+    "id": "resurrection-fathers-irenaeus",
+    "notes": "Author/work ids reused. Date circa. Quote fragment only; surrounding Scripture wording not reproduced. Passage links: 2 asserted, 2 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Irenaeus, Against Heresies, Book V, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): phil-3-17-21, resurrection-ezek-37-1-14.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book V, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Heresies V.2.3 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "our bodies, being nourished by it, and deposited in the earth, and suffering decomposition there, shall rise at their appointed time",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Flesh saved and raised, mortal bodies quickened (Z6/Z7/Z8). (D) Millennial sequence and later system labels are dated, fenced, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "phil-3-17-21",
+        "resurrection-ezek-37-1-14"
+      ],
+      "dateLabel": "c. AD 180",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "resurrection-rom-8-9-11",
+        "resurrection-1-cor-15-35-44"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "mortal bodies quickened explicitly treated",
+          "evidenceLocator": "Against Heresies V.7.1",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-rom-8-9-11",
+          "reference": "Romans 8:9-11"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "seed sown and raised explicitly treated",
+          "evidenceLocator": "Against Heresies V.7.1-2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-1-cor-15-35-44",
+          "reference": "1 Corinthians 15:35-44"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "body transformed element thematic",
+          "evidenceLocator": "Against Heresies V.7",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "phil-3-17-21",
+          "reference": "Philippians 3:17-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "dry bones element thematic",
+          "evidenceLocator": "Against Heresies V.15",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-ezek-37-1-14",
+          "reference": "Ezekiel 37:1-14"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-irenaeus-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": null,
+    "explanation": "mortal bodies quickened explicitly treated",
+    "historicalContext": "c. AD 180",
+    "id": "irenaeus-rom-8-9-11",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-irenaeus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-rom-8-9-11",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book V, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Heresies V.2.3 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "our bodies, being nourished by it, and deposited in the earth, and suffering decomposition there, shall rise at their appointed time",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Flesh saved and raised, mortal bodies quickened (Z6/Z7/Z8). (D) Millennial sequence and later system labels are dated, fenced, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-rom-8-9-11-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "irenaeus",
+    "citation": null,
+    "explanation": "seed sown and raised explicitly treated",
+    "historicalContext": "c. AD 180",
+    "id": "irenaeus-1-cor-15-35-44",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-irenaeus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-1-cor-15-35-44",
+    "quotation": {
+      "edition": "Irenaeus, Against Heresies, Book V, trans. Alexander Roberts and William Rambaut, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "Against Heresies V.2.3 (fragment; sentence continues)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "our bodies, being nourished by it, and deposited in the earth, and suffering decomposition there, shall rise at their appointed time",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Flesh saved and raised, mortal bodies quickened (Z6/Z7/Z8). (D) Millennial sequence and later system labels are dated, fenced, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-irenaeus-1-cor-15-35-44-001"
+    ],
+    "workId": "irenaeus-against-heresies"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Tertullian's treatise defends resurrection of this flesh — its identity, continuity, and recompense with the soul — against readings that spiritualised resurrection into a present or purely soul event, arguing from creation, the sacraments undergone in flesh, prophecy, and Paul's seed and trumpet teaching. His rigor and later Montanist turn are recorded beside the treatise, paired with the opponents he names and with critics of his separations, no referee; he is not reduced to a rigorist or materialist system label.",
+    "historicalContext": "c. AD 210",
+    "id": "resurrection-fathers-tertullian",
+    "notes": "Author id reused; work stub needed (tertullian-on-the-resurrection-of-the-flesh). Date circa. Passage links: 2 asserted, 2 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Tertullian, On the Resurrection of the Flesh, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): dan-12-1-4, resurrection-john-5-24-29.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Tertullian, On the Resurrection of the Flesh, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "On the Resurrection of the Flesh, ch. 8 (fragment)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the flesh is the very condition on which salvation hinges",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Identity and continuity of the raised flesh (Z8/Z9/Z10). (D) Spiritual-only and identity-theory systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "dan-12-1-4",
+        "resurrection-john-5-24-29"
+      ],
+      "dateLabel": "c. AD 210",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "resurrection-1-cor-15-35-44",
+        "resurrection-ezek-37-1-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "seed and sown/raised distinctively treated",
+          "evidenceLocator": "On the Resurrection of the Flesh, chs. 48-51",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-1-cor-15-35-44",
+          "reference": "1 Corinthians 15:35-44"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "dry bones distinctively treated",
+          "evidenceLocator": "On the Resurrection of the Flesh, chs. 29-30",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-ezek-37-1-14",
+          "reference": "Ezekiel 37:1-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sleepers awake element thematic",
+          "evidenceLocator": "On the Resurrection of the Flesh, chs. 29-30",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-12-1-4",
+          "reference": "Daniel 12:1-4"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "resurrection of life/judgment element thematic",
+          "evidenceLocator": "On the Resurrection of the Flesh",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-john-5-24-29",
+          "reference": "John 5:24-29"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-on-the-resurrection-of-the-flesh"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "seed and sown/raised distinctively treated",
+    "historicalContext": "c. AD 210",
+    "id": "tertullian-1-cor-15-35-44",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-tertullian); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-1-cor-15-35-44",
+    "quotation": {
+      "edition": "Tertullian, On the Resurrection of the Flesh, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "On the Resurrection of the Flesh, ch. 8 (fragment)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the flesh is the very condition on which salvation hinges",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Identity and continuity of the raised flesh (Z8/Z9/Z10). (D) Spiritual-only and identity-theory systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-1-cor-15-35-44-001"
+    ],
+    "workId": "tertullian-on-the-resurrection-of-the-flesh"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "dry bones distinctively treated",
+    "historicalContext": "c. AD 210",
+    "id": "tertullian-ezek-37-1-14",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-tertullian); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-ezek-37-1-14",
+    "quotation": {
+      "edition": "Tertullian, On the Resurrection of the Flesh, trans. Peter Holmes, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain)",
+      "language": "English",
+      "location": "On the Resurrection of the Flesh, ch. 8 (fragment)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "the flesh is the very condition on which salvation hinges",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Identity and continuity of the raised flesh (Z8/Z9/Z10). (D) Spiritual-only and identity-theory systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-tertullian-ezek-37-1-14-001"
+    ],
+    "workId": "tertullian-on-the-resurrection-of-the-flesh"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "(C) Origen teaches a resurrection body transformed from the present body as seed to plant: continuity of the person with change of quality, a spiritual body suited to the age to come, against both crude material continuity and denial that the body rises at all. His speculations on pre-existence and restoration, and the later Origenist condemnations, are recorded beside this teaching and paired with critics such as Methodius and with defenders who distinguish Origen from Origenism, no referee; he is not reduced to a spiritualising or universalist system label. Rufinus's Latin mediation is flagged.",
+    "historicalContext": "c. AD 220-230",
+    "id": "resurrection-fathers-origen",
+    "notes": "FLAG QUOTE-NULL: public-domain edition pinned by locus, wording not lifted unverified; Rufinus Latin flagged. Author/work ids reused from audit-src (origen-de-principiis; on-first-principles variant elsewhere — duplicate-id risk, Dev 2 dedupe). Passage links: 1 asserted, 2 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Origen, On First Principles, trans. Frederick Crombie, in Ante-Nicene Fathers, vol. 4, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain; Rufinus's Latin) — summary-only in this batch, quote null: no resurrection-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): phil-3-17-21, resurrection-matt-22-29-32.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Spiritual body, transformation with continuity questioned (Z8). (D) Restoration and pre-existence systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "phil-3-17-21",
+        "resurrection-matt-22-29-32"
+      ],
+      "dateLabel": "c. AD 220-230",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "resurrection-1-cor-15-35-44"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "seed/spiritual body distinctively treated",
+          "evidenceLocator": "On First Principles II.10",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-1-cor-15-35-44",
+          "reference": "1 Corinthians 15:35-44"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "body transformed element thematic",
+          "evidenceLocator": "On First Principles II.10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "phil-3-17-21",
+          "reference": "Philippians 3:17-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "no-marriage/God of living element thematic",
+          "evidenceLocator": "On First Principles II.10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-matt-22-29-32",
+          "reference": "Matthew 22:29-32"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-origen-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "origen",
+    "citation": null,
+    "explanation": "seed/spiritual body distinctively treated",
+    "historicalContext": "c. AD 220-230",
+    "id": "origen-1-cor-15-35-44",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-origen); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-1-cor-15-35-44",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Spiritual body, transformation with continuity questioned (Z8). (D) Restoration and pre-existence systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-origen-1-cor-15-35-44-001"
+    ],
+    "workId": "origen-de-principiis"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "(C) Athanasius presents the Word taking a mortal body, offering it to death, and raising it incorruptible as first-fruits, so death is trampled and believers no longer fear corruption but expect incorruption through the resurrection; the same work argues from the risen Christ's continuing works against unbelief. His later Arian controversies and exiles stand beside this early treatise, paired with critics of his deification language and with readings stressing its pastoral apologetic, no referee; he is not reduced to an incarnation-system label, and the death's saving work is fenced to Atonement.",
+    "historicalContext": "c. AD 318-335",
+    "id": "resurrection-fathers-athanasius",
+    "notes": "Author id reused; work stub needed in audit-src (athanasius-on-the-incarnation; used in other doctrines). Date disputed (traditional c. 318; later dating proposed), flagged. Passage links: 1 asserted, 3 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Athanasius, On the Incarnation, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): resurrection-hos-13-14, resurrection-heb-2-14-18, ps-16-8-11.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation, sec. 20.2 (fragment)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "displaying His own body incorruptible, as first-fruits of the resurrection of all",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Incorruption, first-fruits, death trampled (Z6/Z10). (D) Later system labels are dated, never projected back; saving-work element fenced to Atonement.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "resurrection-hos-13-14",
+        "resurrection-heb-2-14-18",
+        "ps-16-8-11"
+      ],
+      "dateLabel": "c. AD 318-335",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "1-cor-15-50-57"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "death victory/sting explicitly taken up",
+          "evidenceLocator": "On the Incarnation, sec. 27.4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-cor-15-50-57",
+          "reference": "1 Corinthians 15:50-57"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "death taunt explicitly taken up (candidate; not asserted)",
+          "evidenceLocator": "On the Incarnation, sec. 27.4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-hos-13-14",
+          "reference": "Hosea 13:14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "destroying death/fear element thematic",
+          "evidenceLocator": "On the Incarnation, secs. 20, 27",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-heb-2-14-18",
+          "reference": "Hebrews 2:14-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "not abandoned to corruption element thematic",
+          "evidenceLocator": "On the Incarnation, sec. 20",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ps-16-8-11",
+          "reference": "Psalms 16:8-11"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-athanasius-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "athanasius",
+    "citation": null,
+    "explanation": "death victory/sting explicitly taken up",
+    "historicalContext": "c. AD 318-335",
+    "id": "athanasius-1-cor-15-50-57",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-athanasius); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1-cor-15-50-57",
+    "quotation": {
+      "edition": "Athanasius, On the Incarnation, trans. Archibald Robertson, in Nicene and Post-Nicene Fathers, Second Series, vol. 4, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1892; public domain)",
+      "language": "English",
+      "location": "On the Incarnation, sec. 20.2 (fragment)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "displaying His own body incorruptible, as first-fruits of the resurrection of all",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Incorruption, first-fruits, death trampled (Z6/Z10). (D) Later system labels are dated, never projected back; saving-work element fenced to Atonement.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-athanasius-1-cor-15-50-57-001"
+    ],
+    "workId": "athanasius-on-the-incarnation"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "gregory-of-nyssa",
+    "citation": null,
+    "explanation": "(C) Gregory stages a dialogue with his dying sister Macrina: grief questioned, soul and body distinguished and their reunion in resurrection argued, the body's elements regathered by the soul's recognition, and restoration of creation hoped for in his own terms. His restoration teaching is paired with readings that limit it and with critics ancient and later, and his Trinitarian and ascetic writings stand beside the dialogue, no referee; he is not reduced to a universalist or soul-system label, and no intermediate-state map is claimed from the dialogue.",
+    "historicalContext": "c. AD 380",
+    "id": "resurrection-fathers-gregory-of-nyssa",
+    "notes": "FLAG QUOTE-NULL: public-domain edition pinned, wording not lifted unverified. STUBS NEEDED: author gregory-of-nyssa (absent from audit-src; used in other doctrines) and work gregory-of-nyssa-on-the-soul-and-the-resurrection. Date circa. No locus pinned for explicit citation in this batch, so links stay candidate. Passage links: 0 asserted, 3 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Gregory of Nyssa, On the Soul and the Resurrection, trans. William Moore and Henry Austin Wilson, in Nicene and Post-Nicene Fathers, Second Series, vol. 5, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1893; public domain) — summary-only in this batch, quote null: no resurrection-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): resurrection-1-cor-15-35-44, resurrection-ezek-37-1-14, resurrection-matt-22-29-32.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Soul and body reunited, restoration hoped (Z8/Z10). (D) Universal-restoration and soul systems are dated formulations, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "resurrection-1-cor-15-35-44",
+        "resurrection-ezek-37-1-14",
+        "resurrection-matt-22-29-32"
+      ],
+      "dateLabel": "c. AD 380",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "seed/spiritual body element thematic",
+          "evidenceLocator": "On the Soul and the Resurrection",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-1-cor-15-35-44",
+          "reference": "1 Corinthians 15:35-44"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "bones regathered element thematic",
+          "evidenceLocator": "On the Soul and the Resurrection",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-ezek-37-1-14",
+          "reference": "Ezekiel 37:1-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "no-marriage element thematic",
+          "evidenceLocator": "On the Soul and the Resurrection",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-matt-22-29-32",
+          "reference": "Matthew 22:29-32"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-gregory-of-nyssa-001"
+    ],
+    "workId": "gregory-of-nyssa-on-the-soul-and-the-resurrection"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine argues at length that the same flesh rises spiritual yet truly body: infants, martyrs, the maimed, and the long-dead restored without defect or deformity, the two resurrections distinguished, and the saints' eternal happiness in immortal bodies closing the work, against pagan philosophers and Porphyry in their own terms. His earlier millennial reading, later retracted, and his coercion and predestination controversies are recorded beside this, paired with critics, no referee; he is not reduced to a two-cities or intermediate-state system label.",
+    "historicalContext": "AD 413-426",
+    "id": "resurrection-fathers-augustine",
+    "notes": "Author id reused; work stub needed in audit-src (augustine-city-of-god; used in other doctrines). Books XX/XXII late in range. Passage links: 3 asserted, 2 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, The City of God, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1887; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): resurrection-matt-25-31-46, resurrection-rev-20-11-15.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, The City of God, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "The City of God XIII.22 (fragment; resurrection treated XIII.20-24, XX.5-9, XXII)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they will be spiritual, not because they shall cease to be bodies, but because they shall subsist by the quickening spirit",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Raised bodies, two resurrections, judgment (Z8/Z9/Z10). (D) Purgatory/intermediate-state and millennial systems are dated formulations, fenced, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "resurrection-matt-25-31-46",
+        "resurrection-rev-20-11-15"
+      ],
+      "dateLabel": "AD 413-426",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [
+        "resurrection-john-5-24-29",
+        "resurrection-1-cor-15-35-44",
+        "dan-12-1-4"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "two resurrections distinctively treated",
+          "evidenceLocator": "The City of God XX.5-6",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-john-5-24-29",
+          "reference": "John 5:24-29"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "natural/spiritual body distinctively treated",
+          "evidenceLocator": "The City of God XIII.23",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-1-cor-15-35-44",
+          "reference": "1 Corinthians 15:35-44"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "sleepers awake distinctively treated",
+          "evidenceLocator": "The City of God XX.23",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "dan-12-1-4",
+          "reference": "Daniel 12:1-4"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sheep and goats element thematic",
+          "evidenceLocator": "The City of God XX.5",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-matt-25-31-46",
+          "reference": "Matthew 25:31-46"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "judgment of the dead element thematic",
+          "evidenceLocator": "The City of God XX.7-9",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-rev-20-11-15",
+          "reference": "Revelation 20:11-15"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-augustine-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "two resurrections distinctively treated",
+    "historicalContext": "AD 413-426",
+    "id": "augustine-john-5-24-29",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-john-5-24-29",
+    "quotation": {
+      "edition": "Augustine, The City of God, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "The City of God XIII.22 (fragment; resurrection treated XIII.20-24, XX.5-9, XXII)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they will be spiritual, not because they shall cease to be bodies, but because they shall subsist by the quickening spirit",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Raised bodies, two resurrections, judgment (Z8/Z9/Z10). (D) Purgatory/intermediate-state and millennial systems are dated formulations, fenced, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-john-5-24-29-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "natural/spiritual body distinctively treated",
+    "historicalContext": "AD 413-426",
+    "id": "augustine-1-cor-15-35-44",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-1-cor-15-35-44",
+    "quotation": {
+      "edition": "Augustine, The City of God, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "The City of God XIII.22 (fragment; resurrection treated XIII.20-24, XX.5-9, XXII)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they will be spiritual, not because they shall cease to be bodies, but because they shall subsist by the quickening spirit",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Raised bodies, two resurrections, judgment (Z8/Z9/Z10). (D) Purgatory/intermediate-state and millennial systems are dated formulations, fenced, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-1-cor-15-35-44-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "sleepers awake distinctively treated",
+    "historicalContext": "AD 413-426",
+    "id": "augustine-dan-12-1-4",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "dan-12-1-4",
+    "quotation": {
+      "edition": "Augustine, The City of God, trans. Marcus Dods, in Nicene and Post-Nicene Fathers, First Series, vol. 2, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1887; public domain)",
+      "language": "English",
+      "location": "The City of God XIII.22 (fragment; resurrection treated XIII.20-24, XX.5-9, XXII)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "they will be spiritual, not because they shall cease to be bodies, but because they shall subsist by the quickening spirit",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Raised bodies, two resurrections, judgment (Z8/Z9/Z10). (D) Purgatory/intermediate-state and millennial systems are dated formulations, fenced, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-dan-12-1-4-001"
+    ],
+    "workId": "augustine-city-of-god"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": null,
+    "explanation": "(C/D) John summarises the received confession: resurrection means bodies, this very corruptible body rising incorruptible, soul and body reunited for judgment, argued from a chain of scriptural witnesses, Lazarus raised, and the palpable risen Christ, with the just shining and the impious given to everlasting fire as he states it. His summary precision is paired with earlier fathers he compiles and with later East/West readings of the dead, no referee; it is a dated eighth-century exposition, not a system label projected back, and he is not reduced to a compiler label.",
+    "historicalContext": "c. AD 743",
+    "id": "resurrection-fathers-john-of-damascus",
+    "notes": "Author/work ids reused. Date circa. Embedded Scripture wording in IV.27 not reproduced in quote. Passage links: 4 asserted, 1 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): John of Damascus, An Exact Exposition of the Orthodox Faith, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): resurrection-rev-21-1-8.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain)",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.27",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We believe also in the resurrection of the dead. For there will be in truth, there will be, a resurrection of the dead, and by resurrection we mean resurrection of bodies.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Exact exposition of resurrection and judgment, c. 743, dated, never projected back (Z2/Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "resurrection-rev-21-1-8"
+      ],
+      "dateLabel": "c. AD 743",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [
+        "resurrection-ezek-37-1-14",
+        "dan-12-1-4",
+        "john-11-17-44",
+        "resurrection-matt-22-29-32"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "dry bones explicitly cited",
+          "evidenceLocator": "Exposition IV.27",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-ezek-37-1-14",
+          "reference": "Ezekiel 37:1-14"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "sleepers in dust explicitly cited",
+          "evidenceLocator": "Exposition IV.27",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "dan-12-1-4",
+          "reference": "Daniel 12:1-4"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "Lazarus distinctively treated",
+          "evidenceLocator": "Exposition IV.27",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "john-11-17-44",
+          "reference": "John 11:17-44"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "God of the living explicitly cited",
+          "evidenceLocator": "Exposition IV.27",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-matt-22-29-32",
+          "reference": "Matthew 22:29-32"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "death no more element thematic",
+          "evidenceLocator": "Exposition IV.27",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-rev-21-1-8",
+          "reference": "Revelation 21:1-8"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-john-of-damascus-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": null,
+    "explanation": "dry bones explicitly cited",
+    "historicalContext": "c. AD 743",
+    "id": "john-of-damascus-ezek-37-1-14",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-john-of-damascus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-ezek-37-1-14",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain)",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.27",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We believe also in the resurrection of the dead. For there will be in truth, there will be, a resurrection of the dead, and by resurrection we mean resurrection of bodies.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Exact exposition of resurrection and judgment, c. 743, dated, never projected back (Z2/Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-ezek-37-1-14-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": null,
+    "explanation": "sleepers in dust explicitly cited",
+    "historicalContext": "c. AD 743",
+    "id": "john-of-damascus-dan-12-1-4",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-john-of-damascus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "dan-12-1-4",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain)",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.27",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We believe also in the resurrection of the dead. For there will be in truth, there will be, a resurrection of the dead, and by resurrection we mean resurrection of bodies.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Exact exposition of resurrection and judgment, c. 743, dated, never projected back (Z2/Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-dan-12-1-4-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": null,
+    "explanation": "Lazarus distinctively treated",
+    "historicalContext": "c. AD 743",
+    "id": "john-of-damascus-john-11-17-44",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-john-of-damascus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "john-11-17-44",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain)",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.27",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We believe also in the resurrection of the dead. For there will be in truth, there will be, a resurrection of the dead, and by resurrection we mean resurrection of bodies.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Exact exposition of resurrection and judgment, c. 743, dated, never projected back (Z2/Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-john-11-17-44-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-of-damascus",
+    "citation": null,
+    "explanation": "God of the living explicitly cited",
+    "historicalContext": "c. AD 743",
+    "id": "john-of-damascus-matt-22-29-32",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-john-of-damascus); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-matt-22-29-32",
+    "quotation": {
+      "edition": "John of Damascus, An Exact Exposition of the Orthodox Faith, trans. S. D. F. Salmond, in Nicene and Post-Nicene Fathers, Second Series, vol. 9, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1899; public domain)",
+      "language": "English",
+      "location": "Exposition of the Orthodox Faith IV.27",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "We believe also in the resurrection of the dead. For there will be in truth, there will be, a resurrection of the dead, and by resurrection we mean resurrection of bodies.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Exact exposition of resurrection and judgment, c. 743, dated, never projected back (Z2/Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-of-damascus-matt-22-29-32-001"
+    ],
+    "workId": "john-of-damascus-exposition-of-the-orthodox-faith"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "(D) Aquinas, in the Supplement compiled from his Sentences commentary, treats the resurrection's necessity, cause, timing, and the risen body's identity, integrity, and qualities — impassibility, subtlety, agility, clarity for the glorified — with summary precision, all rising, just and unjust, to judgment as he presents it. The posthumous compilation is flagged, his synthesis paired with Scotist and later critics and with readings resisting its reduction to a physics of the age to come, no referee; it is a dated thirteenth-century formulation, not a system label projected back.",
+    "historicalContext": "AD 1265-1274",
+    "id": "resurrection-fathers-aquinas",
+    "notes": "Author/work ids reused; DUPLICATE-ID RISK: aquinas variants elsewhere — Dev 2 dedupe. Supplement compiled after 1274, flagged. Passage links: 3 asserted, 2 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1921-1922; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): resurrection-luke-16-19-31, phil-3-17-21.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1921-1922; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement q.75 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Hence no soul will remain for ever separated from the body. Therefore it is necessary for all, as well as for one, to rise again.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Risen-body properties, identity, and glory formulation, 1265-1274 (Supplement posthumous), dated, never projected back (Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "resurrection-luke-16-19-31",
+        "phil-3-17-21"
+      ],
+      "dateLabel": "AD 1265-1274",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [
+        "resurrection-john-5-24-29",
+        "dan-12-1-4",
+        "resurrection-1-cor-15-35-44"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "resurrection of life/judgment distinctively treated",
+          "evidenceLocator": "Summa Theologiae, Supplement q.75 a.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-john-5-24-29",
+          "reference": "John 5:24-29"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "sleepers awake explicitly appealed to",
+          "evidenceLocator": "Summa Theologiae, Supplement q.75 a.2",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "dan-12-1-4",
+          "reference": "Daniel 12:1-4"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "sown/raised distinctively treated",
+          "evidenceLocator": "Summa Theologiae, Supplement qq.79-84",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-1-cor-15-35-44",
+          "reference": "1 Corinthians 15:35-44"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "state of the dead element thematic",
+          "evidenceLocator": "Summa Theologiae, Supplement q.69",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-luke-16-19-31",
+          "reference": "Luke 16:19-31"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "glorious body element thematic",
+          "evidenceLocator": "Summa Theologiae, Supplement qq.82-84",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "phil-3-17-21",
+          "reference": "Philippians 3:17-21"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "resurrection of life/judgment distinctively treated",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-john-5-24-29",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-john-5-24-29",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1921-1922; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement q.75 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Hence no soul will remain for ever separated from the body. Therefore it is necessary for all, as well as for one, to rise again.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Risen-body properties, identity, and glory formulation, 1265-1274 (Supplement posthumous), dated, never projected back (Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-john-5-24-29-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "sleepers awake explicitly appealed to",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-dan-12-1-4",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "dan-12-1-4",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1921-1922; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement q.75 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Hence no soul will remain for ever separated from the body. Therefore it is necessary for all, as well as for one, to rise again.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Risen-body properties, identity, and glory formulation, 1265-1274 (Supplement posthumous), dated, never projected back (Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-dan-12-1-4-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "sown/raised distinctively treated",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-1-cor-15-35-44",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-1-cor-15-35-44",
+    "quotation": {
+      "edition": "Thomas Aquinas, Summa Theologiae, Supplement to the Third Part, qq. 69-99 (compiled after Aquinas's death from his Commentary on the Sentences), trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1921-1922; public domain)",
+      "language": "English",
+      "location": "Summa Theologiae, Supplement q.75 a.2",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Hence no soul will remain for ever separated from the body. Therefore it is necessary for all, as well as for one, to rise again.",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(D) Risen-body properties, identity, and glory formulation, 1265-1274 (Supplement posthumous), dated, never projected back (Z8/Z9). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-1-cor-15-35-44-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(C) Luther preaches and lectures resurrection as God's act on the whole person: Christ risen as first-fruits and pledge, the dead asleep in Christ awaiting the last day, the body sown and raised by the Word's power rather than natural capacity, in his own Easter-hope terms. His sleep-of-the-dead language is recorded as his element and paired with readings that stress his affirmations of the soul's life with Christ and with Catholic and Anabaptist critics, no referee; he is not reduced to a soul-sleep or two-kingdoms system label, both dated later formulations.",
+    "historicalContext": "AD 1534",
+    "id": "resurrection-fathers-luther",
+    "notes": "FLAG QUOTE-NULL: original public domain; English wording not lifted unverified. Author id reused; work stub needed (martin-luther-lectures-on-1-corinthians-15). DUPLICATE-ID RISK: luther variants elsewhere — Dev 2 dedupe. Date circa/range flagged. Passage links: 3 asserted, 2 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, Lectures on 1 Corinthians 15 (1532-1534, German/Latin; public domain original) — summary-only in this batch, quote null: no checked public-domain English wording pinned at the resurrection locus Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): resurrection-1-thess-4-13-18, dan-12-1-4.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) First-fruits, sleep and awakening, Easter hope (Z6/Z8/Z10). (D) Soul-sleep system labels are dated formulations, never projected back; intermediate state fenced.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "resurrection-1-thess-4-13-18",
+        "dan-12-1-4"
+      ],
+      "dateLabel": "AD 1534",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [
+        "1-cor-15-12-20",
+        "resurrection-1-cor-15-35-44",
+        "1-cor-15-50-57"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "first-fruits distinctively treated",
+          "evidenceLocator": "Lectures on 1 Corinthians 15, on vv.12-20",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-cor-15-12-20",
+          "reference": "1 Corinthians 15:12-20"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "seed sown/raised distinctively treated",
+          "evidenceLocator": "Lectures on 1 Corinthians 15, on vv.35-44",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-1-cor-15-35-44",
+          "reference": "1 Corinthians 15:35-44"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "trumpet/victory distinctively treated",
+          "evidenceLocator": "Lectures on 1 Corinthians 15, on vv.50-57",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-cor-15-50-57",
+          "reference": "1 Corinthians 15:50-57"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "dead in Christ rise element thematic",
+          "evidenceLocator": "Lectures on 1 Corinthians 15",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-1-thess-4-13-18",
+          "reference": "1 Thessalonians 4:13-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sleepers awake element thematic",
+          "evidenceLocator": "Lectures on 1 Corinthians 15",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-12-1-4",
+          "reference": "Daniel 12:1-4"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-luther-001"
+    ],
+    "workId": "martin-luther-lectures-on-1-corinthians-15"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "first-fruits distinctively treated",
+    "historicalContext": "AD 1534",
+    "id": "martin-luther-1-cor-15-12-20",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1-cor-15-12-20",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) First-fruits, sleep and awakening, Easter hope (Z6/Z8/Z10). (D) Soul-sleep system labels are dated formulations, never projected back; intermediate state fenced.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-1-cor-15-12-20-001"
+    ],
+    "workId": "martin-luther-lectures-on-1-corinthians-15"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "seed sown/raised distinctively treated",
+    "historicalContext": "AD 1534",
+    "id": "martin-luther-1-cor-15-35-44",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-1-cor-15-35-44",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) First-fruits, sleep and awakening, Easter hope (Z6/Z8/Z10). (D) Soul-sleep system labels are dated formulations, never projected back; intermediate state fenced.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-1-cor-15-35-44-001"
+    ],
+    "workId": "martin-luther-lectures-on-1-corinthians-15"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "trumpet/victory distinctively treated",
+    "historicalContext": "AD 1534",
+    "id": "martin-luther-1-cor-15-50-57",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1-cor-15-50-57",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) First-fruits, sleep and awakening, Easter hope (Z6/Z8/Z10). (D) Soul-sleep system labels are dated formulations, never projected back; intermediate state fenced.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-1-cor-15-50-57-001"
+    ],
+    "workId": "martin-luther-lectures-on-1-corinthians-15"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(C/D) Calvin treats the last resurrection as the mark believers aim at: Christ's risen body the pattern and pledge, this flesh — not a new substitute body — raised and changed in quality, the wicked also rising to judgment, against Sadducees, chiliasts, Manichees, and soul-sleep teachers as he names them, with the dead resting in hope meanwhile as he presents it. His Geneva practice and critics are recorded beside the formulation, paired with Luther's sleep language and Menno's separation, no referee; he is not reduced to a theocracy or psychopannychia system label.",
+    "historicalContext": "AD 1559",
+    "id": "resurrection-fathers-calvin",
+    "notes": "FLAG QUOTE-NULL: Beveridge public-domain edition pinned by locus, wording not lifted unverified in this batch. Author/work ids reused; DUPLICATE-ID RISK: calvin-institutes variant elsewhere — Dev 2 dedupe. Final Latin edition 1559. Passage links: 3 asserted, 2 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion III.25, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain) — summary-only in this batch, quote null: no resurrection-locus wording pinned verbatim in this batch Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): dan-12-1-4, eccl-9-1-10.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Resurrection of the flesh and intermediate rest formulation, 1559, dated, never projected back (Z6/Z8/Z9). (C) Historical claims attributed; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "dan-12-1-4",
+        "eccl-9-1-10"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [
+        "1-cor-15-12-20",
+        "isa-26-14-21",
+        "resurrection-ezek-37-1-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "Christ risen/first-fruits explicitly argued",
+          "evidenceLocator": "Institutes III.25.3",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-cor-15-12-20",
+          "reference": "1 Corinthians 15:12-20"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "dwellers in dust explicitly cited",
+          "evidenceLocator": "Institutes III.25.4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "isa-26-14-21",
+          "reference": "Isaiah 26:14-21"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "dry bones distinctively treated",
+          "evidenceLocator": "Institutes III.25.4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "resurrection-ezek-37-1-14",
+          "reference": "Ezekiel 37:1-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sleepers awake element thematic",
+          "evidenceLocator": "Institutes III.25",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-12-1-4",
+          "reference": "Daniel 12:1-4"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "dead know nothing element thematic",
+          "evidenceLocator": "Institutes III.25.5",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "eccl-9-1-10",
+          "reference": "Ecclesiastes 9:1-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "Christ risen/first-fruits explicitly argued",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-1-cor-15-12-20",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1-cor-15-12-20",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Resurrection of the flesh and intermediate rest formulation, 1559, dated, never projected back (Z6/Z8/Z9). (C) Historical claims attributed; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-1-cor-15-12-20-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "dwellers in dust explicitly cited",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-isa-26-14-21",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "isa-26-14-21",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Resurrection of the flesh and intermediate rest formulation, 1559, dated, never projected back (Z6/Z8/Z9). (C) Historical claims attributed; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-isa-26-14-21-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "dry bones distinctively treated",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-ezek-37-1-14",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry resurrection-fathers-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "resurrection-ezek-37-1-14",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Resurrection of the flesh and intermediate rest formulation, 1559, dated, never projected back (Z6/Z8/Z9). (C) Historical claims attributed; sequence fenced to Eschatology.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-ezek-37-1-14-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "n-t-wright",
+    "citation": null,
+    "explanation": "(C/D) Wright argues historically that resurrection in Second Temple Judaism meant bodily life after death, that the early Christian claim about Jesus was of that bodily kind rather than survival, vision, or metaphor, and that new creation, not escape from creation, is its horizon, in his own terms. His historical case is paired with critics who read the tomb and appearance traditions otherwise and with confessional readings that resist making historical argument the ground of faith, no referee; he is not reduced to a historical-Jesus or new-creation system label, and no theory is projected back as a passage claim.",
+    "historicalContext": "AD 2003",
+    "id": "resurrection-fathers-n-t-wright",
+    "notes": "FLAG QUOTE-NULL SUSTAINED: summary-only per brief, in copyright. STUBS NEEDED: author n-t-wright (absent from audit-src; used in Kingdom) and work n-t-wright-the-resurrection-of-the-son-of-god (Kingdom work id is a different work). No locus pinned in this batch, so links stay candidate. Passage links: 0 asserted, 4 candidate-do-not-display. Packet entryKind: father. Citation (no URL in packet; recorded null): N. T. Wright, The Resurrection of the Son of God (2003) — summary-only, quote null: work in copyright, citation locus only, no wording reproduced Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 1-cor-15-12-20, resurrection-matt-28-1-10, luke-24-36-49, dan-12-1-4.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Historical resurrection and new-creation formulation, 2003, dated, never projected back (Z4/Z5/Z6/Z10). (C) Historical claims attributed; theories paired, no referee.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "1-cor-15-12-20",
+        "resurrection-matt-28-1-10",
+        "luke-24-36-49",
+        "dan-12-1-4"
+      ],
+      "dateLabel": "AD 2003",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "first-fruits element thematic",
+          "evidenceLocator": "The Resurrection of the Son of God (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-15-12-20",
+          "reference": "1 Corinthians 15:12-20"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "empty tomb/women element thematic",
+          "evidenceLocator": "The Resurrection of the Son of God (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "resurrection-matt-28-1-10",
+          "reference": "Matthew 28:1-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "flesh and bones/eating element thematic",
+          "evidenceLocator": "The Resurrection of the Son of God (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-24-36-49",
+          "reference": "Luke 24:36-49"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Second Temple awakening element thematic",
+          "evidenceLocator": "The Resurrection of the Son of God (summary)",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-12-1-4",
+          "reference": "Daniel 12:1-4"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-resurrection-fathers-n-t-wright-001"
+    ],
+    "workId": "n-t-wright-the-resurrection-of-the-son-of-god"
+  }
+]

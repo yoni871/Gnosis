@@ -1,0 +1,232 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship as presented, date, destination, and the letter's integrity remain debated, even where the sources read here report strong agreement. The letter as presented names Paul as author (1:1) writing to all that be in Rome (1:7). Wikipedia's article reports a scholarly consensus that Paul wrote the epistle, denial of Pauline authorship relegated among curiosities, Tertius as amanuensis (16:22), composition most probably at Corinth in the house of Gaius, and a majority dating late 55/early 56 or late 56/early 57 beside early 55, early 58, and a much earlier proposal of 51/52 or 54/55; it also reports fourteen- and fifteen-chapter forms circulating early, a manuscript lacking the explicit Roman references at 1:7 and 1:15, the argument that chapter 16 was a separate letter possibly to Ephesus later appended, and Harry Gamble's conclusion that the sixteen-chapter form is likely earlier, with removal to generalise the letter as speculation. Barnes's introduction likewise takes the epistle as uniformly attributed to Paul, written in Greek, from Corinth about the year 57; Ellicott's introduction takes Paul as author, the letter probably from Corinth about AD 58, in the group written during the third missionary journey; Henry's concise exposition simply presents the apostle Paul writing of the promised gospel. Destination and audience remain debated: Wikipedia reports Christians in Rome of both Jewish and Gentile background, possible internal strife, Jews expelled under Claudius about AD 49 and returning after his death about AD 54 with renewed conflict on one argued reconstruction, while Ellicott takes the church as including both yet regarded as especially Gentile, perhaps organised by Jews who believed at Jerusalem, Paul himself never having been there. No date is assigned, and neither unity nor destination is settled by assertion.",
+      "evidence": "The authorship, dating, integrity, and destination positions reported in the Wikipedia article, Barnes's introduction, Ellicott's introduction, and Henry's concise exposition of Romans 1.",
+      "id": "clm-romans-01-001"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God promised afore by his prophets in the holy scriptures: \"Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,\" \"(Which he had promised afore by his prophets in the holy scriptures,)\" Servant probably carries slave-service without the degrading side being put forward, and separated a setting apart for the gospel proceeding from God: Ellicott glosses both so, the salutation delivering credentials with unusual solemnity to a church personally unknown and possibly prejudiced; Barnes takes called as appointed, not self-assumed, and the appeal to the prophets as showing nothing new against the acknowledged oracles, the Roman church being in part Jewish and Paul a stranger there; Henry takes the doctrine as fulfilling the prophets' promises. Whether the salutation's solemnity answers suspicion, distance, or convention remains debated.",
+      "evidence": "The King James wording of Romans 1:1-2. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Concerning his Son Jesus Christ our Lord, made of the seed of David according to the flesh and declared to be the Son of God with power, according to the spirit of holiness, by the resurrection from the dead: \"Concerning his Son Jesus Christ our Lord, which was made of the seed of David according to the flesh;\" \"And declared to be the Son of God with power, according to the spirit of holiness, by the resurrection from the dead:\" What declared and spirit of holiness claim beside seed of David remains debated: Ellicott takes a human side, Davidic lineage, and a divine side ratified by resurrection, the precise shade of spirit of holiness not easy to define and definition easily over-pressed; Barnes takes declared as designated or shown to be Son of God by the raising, according to the flesh implying another nature besides the human; Henry takes Davidic human nature beside declaration by divine power raising him. Adoption, manifestation, and constitution readings are not settled.",
+      "evidence": "The King James wording of Romans 1:3-4. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-003"
+    },
+    {
+      "assessment": "probable",
+      "claim": "By whom grace and apostleship are received for obedience to the faith among all nations; among whom are ye also the called of Jesus Christ, to all that be in Rome, beloved of God, called to be saints, grace and peace: \"By whom we have received grace and apostleship, for obedience to the faith among all nations, for his name:\" \"Among whom are ye also the called of Jesus Christ:\" \"To all that be in Rome, beloved of God, called to be saints: Grace to you and peace from God our Father, and the Lord Jesus Christ.\" Obedience to the faith probably names obedience springing from faith among the Gentiles, and called belonging to Christ: Ellicott glosses both so and notes one important manuscript omitting in Rome and altering beloved of God, with traces in early commentators, supporting on his reading a general-treatise circulation theory; Henry takes profession as obedience, not bare assent, privilege as beloved and duty as called to be saints. Whether in Rome stood in the letter as sent remains debated.",
+      "evidence": "The King James wording of Romans 1:5-7. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, thanks are given through Jesus Christ for faith spoken of throughout the whole world; God is witness to unceasing mention in prayers and request for a prosperous journey by God's will to come to them: \"First, I thank my God through Jesus Christ for you all, that your faith is spoken of throughout the whole world.\" \"For God is my witness, whom I serve with my spirit in the gospel of his Son, that without ceasing I make mention of you always in my prayers;\" \"Making request, if by any means now at length I might have a prosperous journey by the will of God to come unto you.\" The presented thanksgiving and prayer are claimed as stated.",
+      "evidence": "The King James wording of Romans 1:8-10.",
+      "id": "clm-romans-01-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Longing to see them to impart some spiritual gift that they may be established, that is, mutual comfort by mutual faith; oftentimes purposed to come, but let hitherto, for fruit among them as among other Gentiles: \"For I long to see you, that I may impart unto you some spiritual gift, to the end ye may be established;\" \"That is, that I may be comforted together with you by the mutual faith both of you and me.\" \"Now I would not have you ignorant, brethren, that oftentimes I purposed to come unto you, (but was let hitherto,) that I might have some fruit among you also, even as among other Gentiles.\" Gift and comfort probably correct apostolic imparting into mutual encouragement: Ellicott takes spiritual gifts broadly, Paul not founder of the Roman church yet hoping to consolidate it, the correction at 1:12 refusing superiority, and let as hindered, causes not worth speculating on; Barnes takes fruit as conversion and edification in the capital and the hindrance as unknown openings and obstructions. Who founded the Roman church remains debated.",
+      "evidence": "The King James wording of Romans 1:11-13. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, debtor both to Greeks and Barbarians, wise and unwise, ready as much as in me is to preach the gospel to you that are at Rome also: \"I am debtor both to the Greeks, and to the Barbarians; both to the wise, and to the unwise.\" \"So, as much as in me is, I am ready to preach the gospel to you that are at Rome also.\" The presented readiness is claimed as stated; whether at Rome stood in the letter as sent remains debated.",
+      "evidence": "The King James wording of Romans 1:14-15.",
+      "id": "clm-romans-01-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Not ashamed of the gospel of Christ, the power of God unto salvation to every one that believeth, to the Jew first and also to the Greek; therein the righteousness of God is revealed from faith to faith, as written, the just shall live by faith: \"For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.\" \"For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.\" Righteousness of God and from faith to faith remain debated: Barnes's own position is God's plan of justifying people by faith, not primarily an attribute of God and not settling an imputed-righteousness mechanism; the evangelical correction that righteousness is Christ's, procured and imputed, is an editorial parenthetical in the reprint arguing against Barnes and is not attributed to him. Barnes takes from faith as justification by faith rather than degree to degree, Habakkuk originally speaking of confidence under the Chaldean invasion rather than primarily of justification; Ellicott takes righteousness proceeding from God, a condition in which persons are treated as righteous, from faith to faith as faith first laying hold and intensified, and Habakkuk's just by faith in the stress of invasion; Henry takes the verses as opening the whole epistle, righteousness of Christ from satisfaction, faith all along and not faith then works; Wikipedia reports the verses as backdrop themes, Jew first much conjectured, perhaps countering rumours of negating Jewish existence. No reading is adopted.",
+      "evidence": "The King James wording of Romans 1:16-17. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The wrath of God is revealed from heaven against all ungodliness and unrighteousness of men who hold the truth in unrighteousness; that which may be known of God is manifest, invisible things from creation clearly seen, eternal power and Godhead, without excuse: \"For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men, who hold the truth in unrighteousness;\" \"Because that which may be known of God is manifest in them; for God hath shewed it unto them.\" \"For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:\" How much knowledge, and whose suppression, remains debated: Ellicott takes hold as suppress and thwart conscience's light, natural religion inferred from creation, Godhead as divine nature, without excuse as no plea of ignorance; Barnes takes Godhead as supremacy shown in creation, not all revealed knowledge known to the pagan, excuse removed where means of knowledge are refused; Henry takes invisible power so shown that idolaters are without excuse and ignorance cannot be pleaded; Wikipedia reports the summary as Hellenistic Jewish apologist discourse drawing heavily on Wisdom of Solomon, several scholars taking the passage as a non-Pauline interpolation. Authorship of the passage and the knowledge claimed remain debated.",
+      "evidence": "The King James wording of Romans 1:18-20. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When they knew God they glorified him not as God, neither were thankful, became vain in imaginations, foolish heart darkened; professing wisdom they became fools and changed the glory of the uncorruptible God into images of corruptible man, birds, fourfooted beasts, and creeping things: \"Because that, when they knew God, they glorified him not as God, neither were thankful; but became vain in their imaginations, and their foolish heart was darkened.\" \"Professing themselves to be wise, they became fools,\" \"And changed the glory of the uncorruptible God into an image made like to corruptible man, and to birds, and fourfooted beasts, and creeping things.\" Exchange probably names worship exchanged, not God transmuted: Barnes glosses changed so, ingratitude hardening and speculation darkening, images of men and beasts as degradation; Ellicott takes folly as judicially inflicted as well as exposed, human images especially Greek and Roman, beast worship especially Egyptian, some regarding images only as symbols, probably a minority; Henry takes Creator's worship changed for brutes, reptiles, and senseless images. How far symbol and worship were distinguished by worshippers remains debated.",
+      "evidence": "The King James wording of Romans 1:21-23. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Wherefore God also gave them up to uncleanness through lusts of their hearts, to dishonour their bodies between themselves, who changed the truth of God into a lie and worshipped and served the creature more than the Creator, blessed for ever: \"Wherefore God also gave them up to uncleanness through the lusts of their own hearts, to dishonour their own bodies between themselves:\" \"Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.\" Gave them up probably names refraining from checking a downward course rather than direct production of the acts: Ellicott stages idolatry, then unnatural sins allowed as punishment, then radical depravity, proportions of depravity and judicial impulse not clearly determinable, the doxology an impulse of reverence; Barnes takes gave up as abandoning or ceasing to restrain. The mechanism of giving up remains debated.",
+      "evidence": "The King James wording of Romans 1:24-25. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] For this cause God gave them up unto vile affections, women changing the natural use into that against nature, men likewise leaving the natural use of the woman, burning in lust one toward another, men with men working that which is unseemly, receiving in themselves that recompence of their error which was meet: \"For this cause God gave them up unto vile affections: for even their women did change the natural use into that which is against nature:\" \"And likewise also the men, leaving the natural use of the woman, burned in their lust one toward another; men with men working that which is unseemly, and receiving in themselves that recompence of their error which was meet.\" Scope and application remain debated and are preserved unsettled: Barnes takes vile affections as disgraceful passions specified, the object being to show the pagan world's need of another justification than nature; Ellicott takes the recompence as the unnatural excesses themselves, error being turning to idols, within a three-stage descent from idolatry; Henry takes the chapter as horrid depravity of the heathen and a call to self-examination applying in measure at all times; Wikipedia summarises condemnation of unnatural sexual behaviour within the idol-worship indictment and reports interpolation proposals for the wider passage. Whether the verses address particular cultic practices, general conduct, or both, and how they bear on later ethics debates, is not settled.",
+      "evidence": "The King James wording of Romans 1:26-27. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Even as they did not like to retain God in their knowledge, God gave them over to a reprobate mind, to do those things which are not convenient, filled with unrighteousness, fornication, wickedness, covetousness, maliciousness, envy, murder, debate, deceit, malignity, whisperers: \"And even as they did not like to retain God in their knowledge, God gave them over to a reprobate mind, to do those things which are not convenient;\" \"Being filled with all unrighteousness, fornication, wickedness, covetousness, maliciousness; full of envy, murder, debate, deceit, malignity; whisperers,\" Reprobate probably answers reprobating God's knowledge in proportion: Ellicott glosses the wordplay so, reprobate as tried and found wanting, not convenient as unbecoming, and notes fornication wanting in the best manuscripts on his reading; Henry takes being given up to lusts as greatest slavery. Catalogue wording and extent remain as the sources read here state them, and are not settled beyond those reports.",
+      "evidence": "The King James wording of Romans 1:28-29. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Backbiters, haters of God, despiteful, proud, boasters, inventors of evil things, disobedient to parents, without understanding, covenantbreakers, without natural affection, implacable, unmerciful, knowing God's judgment that such are worthy of death, not only doing the same but having pleasure in them that do them: \"Backbiters, haters of God, despiteful, proud, boasters, inventors of evil things, disobedient to parents,\" \"Without understanding, covenantbreakers, without natural affection, implacable, unmerciful:\" \"Who knowing the judgment of God, that they which commit such things are worthy of death, not only do the same, but have pleasure in them that do them.\" The catalogue probably closes on approval as radical perversion of conscience, not momentary yielding: Ellicott glosses haters of God as perhaps hated by God, without natural affection beside common infanticide and divorce, implacable wanting in the best manuscripts on his reading, and pleasure in others as cold-blooded commendation; Henry takes charges applying more or less at all times, pagan or Christian nature the same. Whether the description is universal anthropology, rhetorical indictment, or both remains debated.",
+      "evidence": "The King James wording of Romans 1:30-32. Commentary gloss from the sources cited on these verses.",
+      "id": "clm-romans-01-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The thanksgiving and prayer of Romans 1:8–10 probably carry the glosses the commentators give them: Ellicott takes throughout the whole world as hyperbole natural for Rome, centre of the world as known, and the accumulation at 1:10 as earnestness of desire; Henry takes journeys as prosperous according to God's will. Whether hyperbole, report, or both remains a matter of interpretation.",
+      "evidence": "Commentary gloss from Ellicott and Henry on Romans 1:8-10.",
+      "id": "clm-romans-01-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The debtor saying and readiness of Romans 1:14–15 probably carry the glosses the commentators give them: Ellicott takes Greeks and Barbarians as an exhaustive division, all mankind whatever nationality or culture, Rome no exception; Barnes takes debtor as obligation from appointment, not favour received, Greeks including the polished and Romans, barbarian denoting foreign speech rather than rusticity. How far the division maps onto Rome's population remains a matter of interpretation.",
+      "evidence": "Commentary gloss from Barnes and Ellicott on Romans 1:14-15.",
+      "id": "clm-romans-01-016"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Habakkuk",
+      "bookId": "habakkuk",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 4,
+      "id": "conn-romans-01-001",
+      "note": "Targets Habakkuk 2:4 (\"Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.\"). Just living by his faith, beside the just shall live by faith in Romans 1:17. Limits: his faith there, by faith here; the prophet's original referent under invasion remains debated and is not settled by the quotation.",
+      "startChapter": 2,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Galatians",
+      "bookId": "galatians",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 15,
+      "id": "conn-romans-01-002",
+      "note": "Targets Galatians 1:15 (\"But when it pleased God, who separated me from my mother's womb, and called me by his grace,\"). Separated from my mother's womb and called by grace, beside separated unto the gospel in Romans 1:1. Limits: parallel self-presentation only; womb-separation there, gospel-separation here, and the authorship of Romans remains debated.",
+      "startChapter": 1,
+      "startVerse": 15,
+      "type": "direct-account"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 19,
+      "endVerse": 21,
+      "id": "conn-romans-01-003",
+      "note": "Targets Acts 19:21 (\"After these things were ended, Paul purposed in the spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying, After I have been there, I must also see Rome.\"). Purposed to go to Jerusalem and must also see Rome, beside oftentimes purposed to come in Romans 1:13. Limits: parallel purpose only, agreement and difference recorded without harmonising; dating of either writing remains debated.",
+      "startChapter": 19,
+      "startVerse": 21,
+      "type": "direct-account"
+    },
+    {
+      "book": "2 Samuel",
+      "bookId": "2-samuel",
+      "confidence": "debated",
+      "endChapter": 7,
+      "endVerse": 12,
+      "id": "conn-romans-01-004",
+      "note": "Targets 2 Samuel 7:12 (\"And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom.\"). Seed set up after David and kingdom established, beside seed of David according to the flesh in Romans 1:3. Limits: dynastic promise as presented only; original referent and later application remain debated.",
+      "startChapter": 7,
+      "startVerse": 12,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 19,
+      "endVerse": 1,
+      "id": "conn-romans-01-005",
+      "note": "Targets Psalms 19:1 (\"The heavens declare the glory of God; and the firmament sheweth his handywork.\"). Heavens declaring God's glory and firmament his handywork, beside invisible things understood by things made in Romans 1:20. Limits: thematic creation-witness only; no quotation is claimed, and the psalm's original referent and setting remain debated and are not settled by this use.",
+      "startChapter": 19,
+      "startVerse": 1,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "debated",
+      "endChapter": 44,
+      "endVerse": 20,
+      "id": "conn-romans-01-006",
+      "note": "Targets Isaiah 44:20 (\"He feedeth on ashes: a deceived heart hath turned him aside, that he cannot deliver his soul, nor say, Is there not a lie in my right hand?\"). Deceived heart turned aside, a lie in the right hand, beside changed the truth of God into a lie in Romans 1:25. Limits: thematic idol-lie background only; the target addresses its own idol-maker and no quotation is claimed.",
+      "startChapter": 44,
+      "startVerse": 20,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "debated",
+      "endChapter": 106,
+      "endVerse": 20,
+      "id": "conn-romans-01-007",
+      "note": "Targets Psalms 106:20 (\"Thus they changed their glory into the similitude of an ox that eateth grass.\"). Glory changed into similitude of an ox eating grass, beside glory changed into images in Romans 1:23. Limits: thematic exchange background only, calf there and catalogue here; no quotation is claimed.",
+      "startChapter": 106,
+      "startVerse": 20,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Romans 1:1–32",
+    "note": "Authorship as presented, date, destination, and the letter's integrity are debated; no invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "romans",
+  "fullRange": {
+    "book": "Romans",
+    "bookId": "romans",
+    "endChapter": 1,
+    "endVerse": 32,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "id": "category-romans-not-ashamed-of-the-gospel",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Romans",
+    "bookId": "romans",
+    "endChapter": 1,
+    "endVerse": 32,
+    "startChapter": 1,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Category RM01 (narrativeOrder 372) built from the approved Romans dossier for Romans 1:1-32. 16 claims (2 established / 9 probable / 5 debated), 7 connection objects from 7 rows, each a single exact target (2 probable, 5 debated preserved), coverage Romans 1:1-32 (32 verses). primaryScripture Romans 1:1-32 is the full range. Sources 5, appendix-cited only, in first-citation order. The other-book King James key (3 appendix sites) stripped with no registry citation; prose already naming Habakkuk and Isaiah and the psalm at 2 sites, descriptive attribution inserted at 1 site (the psalm's heavens). Authorship as presented, date, destination, and integrity, the seed of David and declared Son of God, not ashamed and righteousness from faith to faith with the Habakkuk quotation's referent, wrath and suppression, and the vile affections' scope preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-king-james-version-romans",
+    "source-wikipedia-epistle-to-the-romans",
+    "source-henry-commentary-romans",
+    "source-ellicott-commentary-romans",
+    "source-barnes-notes-romans"
+  ],
+  "status": "published",
+  "title": "Not Ashamed of the Gospel",
+  "topics": []
+}

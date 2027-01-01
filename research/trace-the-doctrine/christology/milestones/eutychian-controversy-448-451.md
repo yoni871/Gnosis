@@ -1,0 +1,7 @@
+# Eutychian Controversy (448–451) — One Nature after the Union?
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) Eutyches, an elderly Constantinopolitan archimandrite reacting against Nestorian division, confessed two natures before the union but only one after it, and resisted confessing Christ's flesh as consubstantial with ours; Flavian's synod condemned him, Leo's Tome answered that each nature retains its proper character and acts in communion with the other in the one Christ, and the 449 Ephesus synod, dominated by Dioscorus, reversed the condemnation amid coercion that Leo branded a robber synod. The controversy itself settled nothing durably; Chalcedon is the settlement node. It did not decide whether Cyril's 'one incarnate nature' language could be used orthodoxly — that ambiguity drove the next century. Dissenting party: Eutyches and, after 449, the party of Dioscorus, who held that 'in two natures' after the union divides Christ as Nestorius had; Eutyches appealed to Cyril and Athanasius for his formula. Author stub needed: eutyches.
+
+Citation: Summary of the 448 proceedings and Eutyches' formula as transmitted in the acts read at Chalcedon; Leo I, Letter 28 (the Tome) to Flavian (449), trans. William Bright (1886), in Henry R. Percival, The Seven Ecumenical Councils, Nicene and Post-Nicene Fathers, Second Series, vol. 14 (1900), https://www.ccel.org/ccel/schaff/npnf214.xi.vii.html

@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "bookNote": "Ephesians 1:1-2:22 examines By Grace Are Ye Saved as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ephesians-by-grace-are-ye-saved",
+      "kind": "category",
+      "narrativeOrder": 402
+    },
+    {
+      "bookNote": "Ephesians 3:1-4:16 examines One Lord, One Faith, One Baptism as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ephesians-one-lord-one-faith-one-baptism",
+      "kind": "category",
+      "narrativeOrder": 403
+    },
+    {
+      "bookNote": "Ephesians 4:17-5:21 examines Be Ye Followers of God as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ephesians-be-ye-followers-of-god",
+      "kind": "category",
+      "narrativeOrder": 404
+    },
+    {
+      "bookNote": "Ephesians 5:22-6:24 examines Put On the Whole Armour of God as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-ephesians-put-on-the-whole-armour-of-god",
+      "kind": "category",
+      "narrativeOrder": 405
+    }
+  ],
+  "id": "ephesians",
+  "introduction": "Ephesians presents a letter that names Paul as its sender: the blessing and the mystery of God's purpose with the prayer for enlightenment, salvation by grace through faith and Jew and Gentile made one with the dividing wall broken down, the mystery made known and the prayer for strength, the unity of the Spirit and the gifts given for the building up of the body, the new manner of life set against the old, and the household duties with the whole armour of God and the closing commendation of Tychicus. These four studies follow the letter's own movement; they do not claim four independently dated historical events. Whether Paul wrote the letter himself or a later, unnamed writer composed it in his name, and whether its destination was Ephesus alone or a circular letter intended for several churches — a question sharpened by the absence of the Ephesian address from some early witnesses to the opening greeting — remain debated and unsettled, as do its date and its relation to Colossians; no date is asserted, and biblical testimony is distinguished from later interpretation.",
+  "testament": "NT",
+  "title": "Ephesians"
+}

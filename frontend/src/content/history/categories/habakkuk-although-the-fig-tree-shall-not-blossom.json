@@ -1,0 +1,232 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and unity are unsettled. The text names only Habakkuk the prophet in the superscription (3:1), with a musical heading, Selah three times, and a colophon to the chief singer (3:19). Barnes and Henry take the prayer as Habakkuk's own third movement, given for temple and church use, Barnes inferring from my stringed instruments that Habakkuk shared in the temple music. Wikipedia's *Book of Habakkuk* article states the matter exactly thus: a copy of the first two chapters is included in the Habakkuk Commentary found among the Dead Sea Scrolls; chapter 3 is now recognized as a liturgical piece; it is debated whether chapter 3 and the first two chapters were written by the same author; some scholars suggest the final chapter may be a later independent addition, in part because it is not included among the Dead Sea Scrolls; the Commentary contains a copy of the first two chapters but not of the third; the omission of chapter 3 from the version within the Dead Sea Scrolls has been attributed to incompatibilities with the theology of the Qumran sect; and, on the other side, the chapter appears in all copies of the Septuagint and in texts from as early as the third century BC, its different liturgical style not necessarily meaning Habakkuk was not its author — the same article also listing later witnesses with extant verses of chapter 3, so the absence is that of the Habakkuk Commentary tradition as stated, not of every ancient witness. Neither side is settled here and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, and Henry as read.",
+      "id": "clm-habakkuk-03-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The heading is a prayer of Habakkuk the prophet upon Shigionoth: \"A prayer of Habakkuk the prophet upon Shigionoth.\" What Shigionoth means is unsettled: Wikipedia's *Book of Habakkuk* article states that the exact meaning is not known and reports suggestions of a musical setting or a dirge-like tone; Ellicott takes the term to point to metrical structure or musical setting rather than contents, and the composition to be called a prayer rather than a psalm; Barnes takes it probably as music expressive of strong emotion, the plural title meaning set to music of that sort; Henry reads the song as set to wandering, variable tunes. The Hebrew presentation was checked in Mechon Mamre's Habakkuk 3. No meaning is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read; Hebrew wording checked in Mechon Mamre.",
+      "id": "clm-habakkuk-03-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "The speaker has heard thy speech and was afraid, and asks the LORD to revive thy work in the midst of the years, make it known in the midst of the years, and in wrath remember mercy: \"O LORD, I have heard thy speech, and was afraid: O LORD, revive thy work in the midst of the years, in the midst of the years make known; in wrath remember mercy.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-03-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] God came from Teman and the Holy One from mount Paran, Selah, his glory covering the heavens and the earth full of his praise; his brightness was as the light, horns coming out of his hand, and there was the hiding of his power: \"God came from Teman, and the Holy One from mount Paran. Selah. His glory covered the heavens, and the earth was full of his praise.\" \"And his brightness was as the light; he had horns coming out of his hand: and there was the hiding of his power.\" The geography, tense, Selah, and horns are unsettled: Ellicott renders the coming as future, places Teman in Edom to the south-east and Paran in the mountainous region to the south-west, and takes the brightness as sunlight with rays at his side; Barnes likewise reads shall come, treats Teman and Paran as opposed boundaries of the desert journeyings, takes Selah as a musical pause or interlude, and the horns as might or rays from the hand; Henry refers the coming to the glory displayed at Sinai and the horns to bright beams. No site is pinned and no rendering settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read; Hebrew wording checked in Mechon Mamre.",
+      "id": "clm-habakkuk-03-004"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Before him went the pestilence and burning coals went forth at his feet; he stood and measured the earth, beheld and drove asunder the nations, the everlasting mountains scattered and the perpetual hills bowing, his ways everlasting: \"Before him went the pestilence, and burning coals went forth at his feet.\" \"He stood, and measured the earth: he beheld, and drove asunder the nations; and the everlasting mountains were scattered, the perpetual hills did bow: his ways are everlasting.\" These archaic phenomena and their reference are unsettled: Ellicott renders plague and burning pestilence going forth, the earth measured or parcelled out, and the primeval mountains broken up as Sinai was convulsed; Barnes reads burning fever or heat and the earth measured out as his own; Henry reads the pestilence among the plagues on Egypt and the measuring as the land divided to Israel, the mountains as mighty princes or as literally shaken. No single event is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-03-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The tents of Cushan are seen in affliction and the curtains of the land of Midian tremble: \"I saw the tents of Cushan in affliction: and the curtains of the land of Midian did tremble.\" Who Cushan and Midian are here is unsettled: Ellicott prefers the Exodus horizon, Cushan and Midian as borderers on the Red Sea, while recording the older theory connecting Cushan with Cushan-rishathaim overcome by Othniel and Midian with Gideon's deliverance, and noting Cushan is never used elsewhere for Cush; Barnes and Henry each carry the Judges-period oppressors in view, Henry also allowing neighbouring peoples alarmed at Canaan's fall. No identification or site is pinned here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-03-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The LORD is asked whether he was displeased against the rivers, his anger against the rivers and wrath against the sea, that he rode upon his horses and chariots of salvation; his bow was made quite naked according to the oaths of the tribes, even thy word, Selah, and he cleaved the earth with rivers: \"Was the LORD displeased against the rivers? was thine anger against the rivers? was thy wrath against the sea, that thou didst ride upon thine horses and thy chariots of salvation?\" \"Thy bow was made quite naked, according to the oaths of the tribes, even thy word. Selah. Thou didst cleave the earth with rivers.\" The phenomena and the oath wording are unsettled: Ellicott alludes the verse to the passage of the Red Sea and Jordan, renders the bow bared with chastisements sworn by the word, and the cleaving as rocks sending forth watercourses; Barnes reads the two dividings of sea and Jordan and the oath sworn to the fathers; Henry reads the Red Sea and Jordan divided and rivers fetched from the rock, the oaths as those to the tribes of Israel. No single event or rendering is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read; Hebrew wording checked in Mechon Mamre.",
+      "id": "clm-habakkuk-03-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The mountains saw thee and trembled, the overflowing of the water passed by, and the deep uttered his voice and lifted up his hands on high: \"The mountains saw thee, and they trembled: the overflowing of the water passed by: the deep uttered his voice, and lifted up his hands on high.\" Whether this is remembered event, future theophany, or the standing poetic imagery of divine interposition is unsettled: Ellicott grounds it in the earthquake at Sinai and the dividing of the Red Sea while calling such flood and mountain imagery usual in poetic accounts, and holds the verbs of 3:3–15 to describe a scene really future grasped as present; Barnes likewise has the prophet not bound to a bare order of events; Henry reads Jordan overflowing and divided and the waters standing on a heap. No event is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-03-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The sun and moon stood still in their habitation, at the light of thine arrows they went and at the shining of thy glittering spear: \"The sun and moon stood still in their habitation: at the light of thine arrows they went, and at the shining of thy glittering spear.\" How the standing still relates to Joshua's day is unsettled in the readings: Ellicott has Habakkuk in mind of Joshua 10 and the heavenly bodies shamed into ceasing their journey by the theophany's brightness; Barnes has them withdrawn in the tempest in which God cast down stones and the sun stood still; Henry has them arrested at Joshua's prayer, standing in heaven with an eye to Gibeon and the valley of Ajalon. The verse names neither Joshua nor Gibeon, and no mechanism or event is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Thou didst march through the land in indignation, thou didst thresh the heathen in anger: \"Thou didst march through the land in indignation, thou didst thresh the heathen in anger.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-03-010"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Thou wentest forth for the salvation of thy people, even for salvation with thine anointed, wounding the head out of the house of the wicked by discovering the foundation unto the neck, Selah: \"Thou wentest forth for the salvation of thy people, even for salvation with thine anointed; thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck. Selah.\" Who the anointed is, and whether the phrase is with thine anointed or for the salvation of thine anointed, is unsettled: Ellicott prefers the salvation of thine anointed, understood as the chosen people, while allowing the received rendering its ancient support; Barnes defends with thine anointed of one individual, recording identifications from the king of Judah, Saul and David, Moses, and Hezekiah to Messiah; Henry reads salvation with Joshua as a figure, and with the anointed mediator. None of these is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read; Hebrew wording checked in Mechon Mamre.",
+      "id": "clm-habakkuk-03-011"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Thou didst strike through with his staves the head of his villages; they came out as a whirlwind to scatter me, their rejoicing as to devour the poor secretly: \"Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.\" The wording is unsettled: Ellicott calls the first clause very obscure, the word rendered staves also bearing spear, rod, and tribe, villages possibly princes, and the possessive pronouns uncertain in reference; Barnes reads the enemy struck with his own staves, his destruction turned on himself; Henry reads Israel's staves striking the head of the enemy's villages, whether Egypt or Canaan. No rendering or referent is asserted here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "Thou didst walk through the sea with thine horses, through the heap of great waters: \"Thou didst walk through the sea with thine horses, through the heap of great waters.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-03-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] When I heard, my belly trembled, my lips quivered at the voice, rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble, when he cometh up unto the people and will invade them with his troops: \"When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.\" Who the invader is is unsettled: the verse names no king or nation; Barnes takes the immediate trouble as the fierce assault of the Chaldees picturing all other judgments; Henry names the Chaldean coming up to the people of Israel; Ellicott renders resting quiet in the day of trouble when he comes up against the people who is to oppress them, reverting to the sentence of chapter 1. No invader is identified here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-habakkuk-03-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Although the fig tree shall not blossom, neither fruit in the vines, the labour of the olive shall fail and the fields yield no meat, the flock cut off from the fold and no herd in the stalls: \"Although the fig tree shall not blossom, neither shall fruit be in the vines; the labour of the olive shall fail, and the fields shall yield no meat; the flock shall be cut off from the fold, and there shall be no herd in the stalls:\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-03-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Yet I will rejoice in the LORD and joy in the God of my salvation; the LORD God is my strength, making my feet like hinds' feet and me to walk upon mine high places, to the chief singer on my stringed instruments: \"Yet I will rejoice in the LORD, I will joy in the God of my salvation.\" \"The LORD God is my strength, and he will make my feet like hinds' feet, and he will make me to walk upon mine high places. To the chief singer on my stringed instruments.\"",
+      "evidence": "Stored KJV text, read in full.",
+      "id": "clm-habakkuk-03-016"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 33,
+      "endVerse": 2,
+      "id": "conn-habakkuk-03-001",
+      "note": "Targets Deuteronomy 33:2 (\"And he said, The LORD came from Sinai, and rose up from Seir unto them; he shined forth from mount Paran, and he came with ten thousands of saints: from his right hand went a fiery law for them.\"). The LORD coming from Sinai and shining forth from mount Paran, beside God coming from Teman and the Holy One from mount Paran in Habakkuk 3:3; Barnes and Henry each recall this verse at 3:3. Limits: shared theophany geography and wording only; Habakkuk names Teman where this verse names Sinai and Seir, and no direction of dependence is settled by the target alone.",
+      "startChapter": 33,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Judges",
+      "bookId": "judges",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 4,
+      "id": "conn-habakkuk-03-002",
+      "note": "Targets Judges 5:4 (\"LORD, when thou wentest out of Seir, when thou marchedst out of the field of Edom, the earth trembled, and the heavens dropped, the clouds also dropped water.\"). Going out of Seir and marching out of Edom with the earth trembling, beside the coming from Teman and the trembling mountains of Habakkuk 3:3 and 3:10. Limits: parallel song imagery only; Habakkuk names neither Seir nor Edom, and no quotation is claimed.",
+      "startChapter": 5,
+      "startVerse": 4,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 7,
+      "id": "conn-habakkuk-03-003",
+      "note": "Targets Psalms 18:7 (\"Then the earth shook and trembled; the foundations also of the hills moved and were shaken, because he was wroth.\"). Earth and hills shaken because he was wroth, beside the scattered mountains, bowing hills, and threshing in anger of Habakkuk 3:6 and 3:12. Limits: shared earthquake theophany imagery only; the psalm verse names no Teman, Paran, or invader.",
+      "startChapter": 18,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 15,
+      "endVerse": 14,
+      "id": "conn-habakkuk-03-004",
+      "note": "Targets Exodus 15:14 (\"The people shall hear, and be afraid: sorrow shall take hold on the inhabitants of Palestina.\"). Peoples hearing and fearing after the sea deliverance, beside the trembling tents and curtains of Habakkuk 3:7 and the walking through the sea of 3:15. Limits: background for fear among neighbouring peoples only; Habakkuk names Cushan and Midian where this verse names Palestina.",
+      "startChapter": 15,
+      "startVerse": 14,
+      "type": "background"
+    },
+    {
+      "book": "Joshua",
+      "bookId": "joshua",
+      "confidence": "probable",
+      "endChapter": 10,
+      "endVerse": 12,
+      "id": "conn-habakkuk-03-005",
+      "note": "Targets Joshua 10:12 (\"Then spake Joshua to the LORD in the day when the LORD delivered up the Amorites before the children of Israel, and he said in the sight of Israel, Sun, stand thou still upon Gibeon; and thou, Moon, in the valley of Ajalon.\"). Sun and moon addressed to stand still, beside the sun and moon standing still in their habitation in Habakkuk 3:11; Ellicott, Barnes, and Henry each recall Joshua's day there. Limits: background for the sun-and-moon motif only; Habakkuk names neither Joshua, Gibeon, Ajalon, nor the Amorites, and no mechanism is settled.",
+      "startChapter": 10,
+      "startVerse": 12,
+      "type": "background"
+    },
+    {
+      "book": "Nahum",
+      "bookId": "nahum",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 7,
+      "id": "conn-habakkuk-03-006",
+      "note": "Targets Nahum 1:7 (\"The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him.\"). A strong hold in the day of trouble, beside resting in the day of trouble in Habakkuk 3:16. Limits: shared phrase and trust only; Nahum's verse names no invader and does not identify Habakkuk's.",
+      "startChapter": 1,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 42,
+      "endVerse": 11,
+      "id": "conn-habakkuk-03-007",
+      "note": "Targets Psalms 42:11 (\"Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God.\"). Hope and yet-praise against a disquieted soul, beside rejoicing in the LORD though the fields yield no meat in Habakkuk 3:17–18. Limits: parallel resolve only; the psalm verse names no fig tree, field, flock, or herd, and no quotation is claimed.",
+      "startChapter": 42,
+      "startVerse": 11,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Date debated (Habakkuk 3:1–3:19)",
+    "note": "Authorship, date, unity, and the Chaldeans horizon are debated, with proposals ranging across the late seventh century and later editorial-growth accounts of the closing prayer. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "habakkuk",
+  "fullRange": {
+    "book": "Habakkuk",
+    "bookId": "habakkuk",
+    "endChapter": 3,
+    "endVerse": 19,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-habakkuk-although-the-fig-tree-shall-not-blossom",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Habakkuk",
+    "bookId": "habakkuk",
+    "endChapter": 3,
+    "endVerse": 19,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-23",
+    "notes": "Habakkuk category 03 (narrativeOrder 286) built from the approved research after source registration. 16 claims ({'debated': 11, 'established': 5}), 7 connection objects from 7 connection rows (exact-target), coverage Habakkuk 3:1–3:19. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James wording carries descriptive attribution only. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-habakkuk",
+    "source-ellicott-commentary-habakkuk",
+    "source-henry-commentary-habakkuk",
+    "source-mechon-mamre-habakkuk-masoretic-text",
+    "source-wikipedia-book-of-habakkuk"
+  ],
+  "status": "published",
+  "title": "Although the Fig Tree Shall Not Blossom",
+  "topics": []
+}

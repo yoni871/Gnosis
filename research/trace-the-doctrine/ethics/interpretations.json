@@ -1,0 +1,1186 @@
+[
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-rome",
+    "citation": null,
+    "explanation": "(C) Clement urges a divided Corinthian church back to humility, concord, and orderly conduct, holding up Christ's humility and the love that bears with others as the pattern for office-holders and congregation alike, with jealousy and faction named as the disorder to be put away. His appeal to appointed order is recorded in his own terms and paired with readings that stress the letter's pastoral, reconciling aim over any later church-order system; neither is made the whole account, and he is not reduced to an institutionalist label.",
+    "historicalContext": "c. AD 95",
+    "id": "ethics-fathers-clement-of-rome",
+    "notes": "FLAG QUOTE-NULL: public-domain edition pinned by locus, wording not lifted unverified. Author stub needed (clement-of-rome); work id reused per brief. Authorship/date traditional and debated, flagged not settled. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Clement of Rome, First Epistle to the Corinthians, trans. Alexander Roberts and James Donaldson, in Ante-Nicene Fathers, vol. 1, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): john-13-34-35, ethics-rom-13-8-10, matt-18-21-35.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Humility, concord, and ordered conduct in the community (O1/O2/O7). (D) Later church-order and office system labels are dated formulations, never projected back; office fenced to Ecclesiology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "john-13-34-35",
+        "ethics-rom-13-8-10",
+        "matt-18-21-35"
+      ],
+      "dateLabel": "c. AD 95",
+      "entryKind": "father",
+      "order": 0,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "love one another element thematic",
+          "evidenceLocator": "First Epistle, chs. 13, 49",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "john-13-34-35",
+          "reference": "John 13:34-35"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "love fulfilling element thematic",
+          "evidenceLocator": "First Epistle, ch. 49",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-rom-13-8-10",
+          "reference": "Romans 13:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "forgiveness/concord element thematic",
+          "evidenceLocator": "First Epistle, chs. 13, 30",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-18-21-35",
+          "reference": "Matthew 18:21-35"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-clement-of-rome-001"
+    ],
+    "workId": "clement-of-rome-first-epistle-to-the-corinthians"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "tertullian",
+    "citation": null,
+    "explanation": "(C) Tertullian argues in his own rigorous terms that idolatry is the chief crime from which other sins flow, and that trades, shows, military service, and public honours entangled with idol worship cannot be baptised by intention alone; the Christian must refuse complicity even at cost. His rigor is paired with critics ancient and later who judged his separations excessive and with his own pastoral concern for a church under pressure, no referee; he is not reduced to a rigorist or pacifist system label, and his later Montanist turn is recorded beside, not read back into, this work.",
+    "historicalContext": "c. AD 200",
+    "id": "ethics-fathers-tertullian",
+    "notes": "FLAG QUOTE-NULL: public-domain edition pinned by locus, wording not lifted unverified. Author id reused; work stub needed (tertullian-on-idolatry). Date circa, flagged. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Tertullian, On Idolatry, trans. S. Thelwall, in Ante-Nicene Fathers, vol. 3, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): dan-3-8-30, acts-5-27-32, 1-cor-6-12-20.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Refusal of idolatrous complicity, conduct under public pressure (O9/O10, O2). (D) Pacifist, rigorist, and separation system labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "dan-3-8-30",
+        "acts-5-27-32",
+        "1-cor-6-12-20"
+      ],
+      "dateLabel": "c. AD 200",
+      "entryKind": "father",
+      "order": 1,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "refusal of image-worship element thematic",
+          "evidenceLocator": "On Idolatry, ch. 15",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-3-8-30",
+          "reference": "Daniel 3:8-30"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "obeying God over men element thematic",
+          "evidenceLocator": "On Idolatry, chs. 15-19",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-5-27-32",
+          "reference": "Acts 5:27-32"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "body and idolatry element thematic",
+          "evidenceLocator": "On Idolatry, chs. 1, 19",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-cor-6-12-20",
+          "reference": "1 Corinthians 6:12-20"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-tertullian-001"
+    ],
+    "workId": "tertullian-on-idolatry"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "clement-of-alexandria",
+    "citation": null,
+    "explanation": "(C) Clement presents Christ the Instructor training believers in ordered daily life — food, dress, speech, wealth, and household habits moderated by reason and love — so that goods are used for need and sharing rather than worshipped or displayed. His confidence in disciplined formation is paired with Tertullian's sharper separations and with critics of his accommodation to educated Alexandrian culture, no referee; he is not reduced to a virtue-ethics or ascetic system label, and his speculative writings stand beside this practical instruction.",
+    "historicalContext": "c. AD 200",
+    "id": "ethics-fathers-clement-of-alexandria",
+    "notes": "FLAG QUOTE-NULL: public-domain edition pinned by locus, wording not lifted unverified. Author id reused; work stub needed (clement-of-alexandria-paedagogus; stromata id not used, different work). Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Clement of Alexandria, The Instructor, trans. William Wilson, in Ante-Nicene Fathers, vol. 2, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe (Buffalo, NY: Christian Literature Publishing Co., 1885; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-6-19-34, 1-tim-6-6-19, prov-4-20-27.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Ordered daily life, wealth used not worshipped (O2/O4/O5). (D) Virtue-ethics and ascetic system labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-6-19-34",
+        "1-tim-6-6-19",
+        "prov-4-20-27"
+      ],
+      "dateLabel": "c. AD 200",
+      "entryKind": "father",
+      "order": 2,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "treasure/anxiety element thematic",
+          "evidenceLocator": "The Instructor II-III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-6-19-34",
+          "reference": "Matthew 6:19-34"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "contentment and riches element thematic",
+          "evidenceLocator": "The Instructor II-III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-tim-6-6-19",
+          "reference": "1 Timothy 6:6-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "guarded heart and speech element thematic",
+          "evidenceLocator": "The Instructor II-III",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "prov-4-20-27",
+          "reference": "Proverbs 4:20-27"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-clement-of-alexandria-001"
+    ],
+    "workId": "clement-of-alexandria-paedagogus"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": null,
+    "explanation": "(C) Basil preaches the rich fool's barns against hoarding in a time of scarcity: surplus kept back while neighbours hunger is, in his own sharp terms, bread and clothing withheld from those to whom they belong, and wealth is to be distributed rather than stored against fear. His ascetic rule and fasting stand beside this preaching to the wealthy, and his severity is paired with readings stressing his organised poor relief and episcopal pragmatism, no referee; he is not reduced to a social-programme or ascetic system label.",
+    "historicalContext": "c. AD 368",
+    "id": "ethics-fathers-basil-of-caesarea",
+    "notes": "FLAG QUOTE-NULL: public-domain edition pinned by locus, wording not lifted unverified. Author id reused; work stub needed (basil-of-caesarea-homily-on-luke-12). Famine setting/date circa, flagged. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Basil of Caesarea, Homily on Luke 12, in Nicene and Post-Nicene Fathers, Second Series, vol. 8, ed. Philip Schaff and Henry Wace (New York: Christian Literature Publishing Co., 1895; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ethics-matt-25-31-46, isa-58-1-12, ethics-jas-2-1-13.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Wealth, hoarding, and care of the poor (O4/O6). (D) Economic-programme and ascetic system labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ethics-matt-25-31-46",
+        "isa-58-1-12",
+        "ethics-jas-2-1-13"
+      ],
+      "dateLabel": "c. AD 368",
+      "entryKind": "father",
+      "order": 3,
+      "passageIds": [
+        "luke-12-13-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "rich fool / barns distinctively treated",
+          "evidenceLocator": "Homily on Luke 12",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "luke-12-13-21",
+          "reference": "Luke 12:13-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "least of these element thematic",
+          "evidenceLocator": "Homily on Luke 12",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-matt-25-31-46",
+          "reference": "Matthew 25:31-46"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "sharing bread with hungry element thematic",
+          "evidenceLocator": "Homily on Luke 12",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-58-1-12",
+          "reference": "Isaiah 58:1-12"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "partiality to rich element thematic",
+          "evidenceLocator": "Homily on Luke 12",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-jas-2-1-13",
+          "reference": "James 2:1-13"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-basil-of-caesarea-001"
+    ],
+    "workId": "basil-of-caesarea-homily-on-luke-12"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "basil-of-caesarea",
+    "citation": null,
+    "explanation": "rich fool / barns distinctively treated",
+    "historicalContext": "c. AD 368",
+    "id": "basil-of-caesarea-luke-12-13-21",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-basil-of-caesarea); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "luke-12-13-21",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Wealth, hoarding, and care of the poor (O4/O6). (D) Economic-programme and ascetic system labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-basil-of-caesarea-luke-12-13-21-001"
+    ],
+    "workId": "basil-of-caesarea-homily-on-luke-12"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-chrysostom",
+    "citation": null,
+    "explanation": "(C) Chrysostom preaches almsgiving as the test of professed faith: Christ is met in the poor at the gate, surplus wealth is a trust for neighbours, and judgment turns on mercy shown or refused, in his own urgent pastoral terms. His golden-mouthed rhetoric and his conflicts with court and clergy are recorded beside the preaching, and his severity toward the rich is paired with readings noting his defence of the poor's dignity over mere patronage, no referee; he is not reduced to a social-gospel or ascetic system label.",
+    "historicalContext": "c. AD 390",
+    "id": "ethics-fathers-john-chrysostom",
+    "notes": "FLAG QUOTE-NULL: public-domain edition pinned by locus, wording not lifted unverified. Author id reused; work stub needed (john-chrysostom-homilies-on-matthew). Antioch date circa, flagged. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): John Chrysostom, Homilies on the Gospel of Matthew, trans. George Prevost, in Nicene and Post-Nicene Fathers, First Series, vol. 10, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1888; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): luke-14-7-14, ethics-jas-2-1-13, isa-58-1-12.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Almsgiving, wealth, and the poor at the gate (O4/O6/O10). (D) Social-programme labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "luke-14-7-14",
+        "ethics-jas-2-1-13",
+        "isa-58-1-12"
+      ],
+      "dateLabel": "c. AD 390",
+      "entryKind": "father",
+      "order": 4,
+      "passageIds": [
+        "ethics-matt-25-31-46"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "sheep and goats / least distinctively treated",
+          "evidenceLocator": "Homilies on Matthew, Homily LXXIX",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ethics-matt-25-31-46",
+          "reference": "Matthew 25:31-46"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "invite poor who cannot repay element thematic",
+          "evidenceLocator": "Homilies on Matthew",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-14-7-14",
+          "reference": "Luke 14:7-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "mercy over judgment element thematic",
+          "evidenceLocator": "Homilies on Matthew",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-jas-2-1-13",
+          "reference": "James 2:1-13"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fast of sharing bread element thematic",
+          "evidenceLocator": "Homilies on Matthew",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "isa-58-1-12",
+          "reference": "Isaiah 58:1-12"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-john-chrysostom-001"
+    ],
+    "workId": "john-chrysostom-homilies-on-matthew"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-chrysostom",
+    "citation": null,
+    "explanation": "sheep and goats / least distinctively treated",
+    "historicalContext": "c. AD 390",
+    "id": "john-chrysostom-matt-25-31-46",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-john-chrysostom); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "ethics-matt-25-31-46",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Almsgiving, wealth, and the poor at the gate (O4/O6/O10). (D) Social-programme labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-chrysostom-matt-25-31-46-001"
+    ],
+    "workId": "john-chrysostom-homilies-on-matthew"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "(C) Augustine teaches love rightly ordered: where love of God and neighbour is the root, correction, silence, speech, and sparing are judged by that root, and the quoted short precept sums his reading of the epistle's test of love for the brother. The same Augustine's acceptance of coercion against Donatists and his treatment of lying and war are recorded beside this homily, neither hidden nor made the whole account, and paired with critics of that coercion, no referee; he is not reduced to a situation-ethics or just-war system label, both dated later formulations.",
+    "historicalContext": "c. AD 407",
+    "id": "ethics-fathers-augustine",
+    "notes": "Author id reused; work stub needed (augustine-homilies-on-first-john). Quote is the short precept fragment only; surrounding Scripture wording not reproduced. Date circa, flagged. Passage links: 1 asserted, 2 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Augustine, Homilies on the First Epistle of John VII.8, trans. H. Browne, revised by Joseph H. Myers, in Nicene and Post-Nicene Fathers, First Series, vol. 7, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1888; public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ethics-matt-22-34-40, ethics-rom-13-8-10.",
+    "passageId": null,
+    "quotation": {
+      "edition": "Augustine, Homilies on the First Epistle of John VII.8, trans. H. Browne, revised by Joseph H. Myers, in Nicene and Post-Nicene Fathers, First Series, vol. 7, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1888; public domain)",
+      "language": "English",
+      "location": "Homilies on the First Epistle of John VII.8 (fragment of the precept sentence)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Love, and do what thou wilt",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Love rightly ordered as root of conduct (O1/O2/O7). (D) Situation-ethics and just-war system labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ethics-matt-22-34-40",
+        "ethics-rom-13-8-10"
+      ],
+      "dateLabel": "c. AD 407",
+      "entryKind": "father",
+      "order": 5,
+      "passageIds": [
+        "1-john-4-7-21"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "love from God / brother loved distinctively treated",
+          "evidenceLocator": "Homilies on the First Epistle of John, esp. VII-IX",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "1-john-4-7-21",
+          "reference": "1 John 4:7-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "great commandments element thematic",
+          "evidenceLocator": "Homilies on the First Epistle of John VII",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-matt-22-34-40",
+          "reference": "Matthew 22:34-40"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "love fulfilling law element thematic",
+          "evidenceLocator": "Homilies on the First Epistle of John VII",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-rom-13-8-10",
+          "reference": "Romans 13:8-10"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-augustine-001"
+    ],
+    "workId": "augustine-homilies-on-first-john"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "augustine",
+    "citation": null,
+    "explanation": "love from God / brother loved distinctively treated",
+    "historicalContext": "c. AD 407",
+    "id": "augustine-1-john-4-7-21",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-augustine); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "1-john-4-7-21",
+    "quotation": {
+      "edition": "Augustine, Homilies on the First Epistle of John VII.8, trans. H. Browne, revised by Joseph H. Myers, in Nicene and Post-Nicene Fathers, First Series, vol. 7, ed. Philip Schaff (New York: Christian Literature Publishing Co., 1888; public domain)",
+      "language": "English",
+      "location": "Homilies on the First Epistle of John VII.8 (fragment of the precept sentence)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Love, and do what thou wilt",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Love rightly ordered as root of conduct (O1/O2/O7). (D) Situation-ethics and just-war system labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-augustine-1-john-4-7-21-001"
+    ],
+    "workId": "augustine-homilies-on-first-john"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "benedict-of-nursia",
+    "citation": null,
+    "explanation": "(C) Benedict orders a community's conduct by a rule of prayer, work, obedience, humility, and mutual service, with idleness refused, goods held in common, guests received, and the abbot accountable for souls in his own pastoral terms. The Rule's discipline is paired with readings stressing its moderation against harsher ascetic regimes and with critics of its hierarchy, no referee; he is not reduced to a monastic system label, and the Rule is recorded as a community's custom, not a universal moral code.",
+    "historicalContext": "c. AD 540",
+    "id": "ethics-fathers-benedict-of-nursia",
+    "notes": "FLAG QUOTE-NULL: Latin original public domain; English wording not lifted unverified. STUBS NEEDED: author benedict-of-nursia (new) and work benedict-of-nursia-rule. Date circa/range, flagged. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Benedict of Nursia, Rule of Saint Benedict, Prologue and chs. 4, 48 (Latin original, public domain) — summary-only in this batch, quote null: no checked public-domain English wording pinned at the ethics locus Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): 2-thess-3-6-15, luke-6-27-38, acts-20-32-35.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Prayer, work, obedience, and common life (O8/O2/O5). (D) Monastic-system and work-ethic labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "2-thess-3-6-15",
+        "luke-6-27-38",
+        "acts-20-32-35"
+      ],
+      "dateLabel": "c. AD 540",
+      "entryKind": "father",
+      "order": 6,
+      "passageIds": [
+        "ps-34-11-14"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "tongue kept from evil / seek peace explicitly taken up in Prologue",
+          "evidenceLocator": "Rule, Prologue",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ps-34-11-14",
+          "reference": "Psalms 34:11-14"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "quiet work / idleness element thematic",
+          "evidenceLocator": "Rule, ch. 48",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "2-thess-3-6-15",
+          "reference": "2 Thessalonians 3:6-15"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "love of enemies element thematic",
+          "evidenceLocator": "Rule, ch. 4",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-6-27-38",
+          "reference": "Luke 6:27-38"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "hands supplying needs element thematic",
+          "evidenceLocator": "Rule, chs. 31, 48",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "acts-20-32-35",
+          "reference": "Acts 20:32-35"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-benedict-of-nursia-001"
+    ],
+    "workId": "benedict-of-nursia-rule"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "benedict-of-nursia",
+    "citation": null,
+    "explanation": "tongue kept from evil / seek peace explicitly taken up in Prologue",
+    "historicalContext": "c. AD 540",
+    "id": "benedict-of-nursia-ps-34-11-14",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-benedict-of-nursia); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "ps-34-11-14",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Prayer, work, obedience, and common life (O8/O2/O5). (D) Monastic-system and work-ethic labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-benedict-of-nursia-ps-34-11-14-001"
+    ],
+    "workId": "benedict-of-nursia-rule"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "(D) Aquinas orders the moral life by charity as friendship with God, treating the precepts of love of God and neighbour, the virtues, and law's kinds and ends with summary precision in his own scholastic terms; neighbour-love extends even to enemies as he presents it, and goods, speech, and household conduct fall under stated virtues and vices. His synthesis is paired with Scotist and later critics and with readings resisting its reduction to a rule system, no referee; it is a dated thirteenth-century formulation, not a natural-law system label projected back onto the passages.",
+    "historicalContext": "AD 1265-1274",
+    "id": "ethics-fathers-aquinas",
+    "notes": "FLAG QUOTE-NULL: public-domain edition pinned by locus, wording not lifted unverified. Author/work ids reused; DUPLICATE-ID RISK: aquinas variants exist elsewhere — Dev 2 dedupe. II-II composed 1271-1272 within work range. Passage links: 2 asserted, 2 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Thomas Aquinas, Summa Theologiae II-II, trans. Fathers of the English Dominican Province (London: Burns, Oates and Washbourne, 1920; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ethics-matt-22-34-40, ethics-gal-5-16-25.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Charity, virtues, and law formulation, 1265-1274 (II-II locus 1271-1272), dated, never projected back (O1/O2). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ethics-matt-22-34-40",
+        "ethics-gal-5-16-25"
+      ],
+      "dateLabel": "AD 1265-1274",
+      "entryKind": "father",
+      "order": 7,
+      "passageIds": [
+        "ethics-deut-6-4-9",
+        "ethics-lev-19-9-18"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "love God wholly precept explicitly treated q.44 a.4",
+          "evidenceLocator": "Summa Theologiae II-II q.44 a.4",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ethics-deut-6-4-9",
+          "reference": "Deuteronomy 6:4-9"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "love neighbour precept explicitly treated q.44 a.7",
+          "evidenceLocator": "Summa Theologiae II-II q.44 a.7",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ethics-lev-19-9-18",
+          "reference": "Leviticus 19:9-18"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "great commandments element thematic",
+          "evidenceLocator": "Summa Theologiae II-II q.44",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-matt-22-34-40",
+          "reference": "Matthew 22:34-40"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fruit/virtue element thematic",
+          "evidenceLocator": "Summa Theologiae II-II qq.23-46",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-gal-5-16-25",
+          "reference": "Galatians 5:16-25"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-aquinas-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "love God wholly precept explicitly treated q.44 a.4",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-deut-6-4-9",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "ethics-deut-6-4-9",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Charity, virtues, and law formulation, 1265-1274 (II-II locus 1271-1272), dated, never projected back (O1/O2). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-deut-6-4-9-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "thomas-aquinas",
+    "citation": null,
+    "explanation": "love neighbour precept explicitly treated q.44 a.7",
+    "historicalContext": "AD 1265-1274",
+    "id": "thomas-aquinas-lev-19-9-18",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-aquinas); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "ethics-lev-19-9-18",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Charity, virtues, and law formulation, 1265-1274 (II-II locus 1271-1272), dated, never projected back (O1/O2). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-thomas-aquinas-lev-19-9-18-001"
+    ],
+    "workId": "thomas-aquinas-summa-theologiae"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "(C) Luther teaches that good works flow from faith rather than earning acceptance: the first and highest work is faith in Christ, and the commandments are then expounded as the shape of a life serving the neighbour in ordinary callings, with works done in freedom and confidence as he presents it. His account is paired with Catholic critics who heard antinomianism in it and with his own later harsh writings on peasants and Jews, neither hidden nor made the whole account, no referee; he is not reduced to a vocation or two-kingdoms system label, both dated later formulations.",
+    "historicalContext": "AD 1520",
+    "id": "ethics-fathers-luther",
+    "notes": "FLAG QUOTE-NULL: German original public domain; English wording not lifted unverified. Author id reused; work stub needed (martin-luther-treatise-on-good-works; temporal-authority id not used, different work). DUPLICATE-ID RISK: luther variants exist elsewhere — Dev 2 dedupe. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther, Treatise on Good Works (1520, German; public domain original) — summary-only in this batch, quote null: no checked public-domain English wording pinned at the ethics locus Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ethics-rom-13-8-10, ethics-gal-5-16-25, ethics-matt-22-34-40.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Good works from faith, neighbour service in calling (O1/O8/O2). (D) Vocation-system and two-kingdoms labels are later formulations, dated, never projected back; earning fenced to Salvation.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ethics-rom-13-8-10",
+        "ethics-gal-5-16-25",
+        "ethics-matt-22-34-40"
+      ],
+      "dateLabel": "AD 1520",
+      "entryKind": "father",
+      "order": 8,
+      "passageIds": [
+        "ethics-exod-20-8-11"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "Sabbath commandment distinctively treated",
+          "evidenceLocator": "Treatise on Good Works, on the third commandment",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ethics-exod-20-8-11",
+          "reference": "Exodus 20:8-11"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "love fulfilling law element thematic",
+          "evidenceLocator": "Treatise on Good Works",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-rom-13-8-10",
+          "reference": "Romans 13:8-10"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "fruit of faith element thematic",
+          "evidenceLocator": "Treatise on Good Works",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-gal-5-16-25",
+          "reference": "Galatians 5:16-25"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "great commandments element thematic",
+          "evidenceLocator": "Treatise on Good Works",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-matt-22-34-40",
+          "reference": "Matthew 22:34-40"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-luther-001"
+    ],
+    "workId": "martin-luther-treatise-on-good-works"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther",
+    "citation": null,
+    "explanation": "Sabbath commandment distinctively treated",
+    "historicalContext": "AD 1520",
+    "id": "martin-luther-exod-20-8-11",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-luther); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "ethics-exod-20-8-11",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Good works from faith, neighbour service in calling (O1/O8/O2). (D) Vocation-system and two-kingdoms labels are later formulations, dated, never projected back; earning fenced to Salvation.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-exod-20-8-11-001"
+    ],
+    "workId": "martin-luther-treatise-on-good-works"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "(C/D) Calvin frames the Christian life by self-denial, bearing the cross, and the right use of earthly goods — received with thanksgiving, held loosely, and shared — with civil government ordained for outward order and obedience bounded by obedience to God as he presents it. His Geneva practice and its critics, including the Servetus case, are recorded beside the formulation, and his account is paired with Menno's separation and Luther's regiments, no referee; he is not reduced to a theocracy or work-ethic system label, both dated later formulations.",
+    "historicalContext": "AD 1559",
+    "id": "ethics-fathers-calvin",
+    "notes": "FLAG QUOTE-NULL: Beveridge public-domain edition pinned by locus, wording not lifted unverified in this batch. Author/work ids reused; DUPLICATE-ID RISK: calvin-institutes variant exists elsewhere — Dev 2 dedupe. Final Latin edition 1559. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): John Calvin, Institutes of the Christian Religion III.6-10 and IV.20, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845; public domain) — summary-only in this batch, quote null: no ethics-locus wording pinned verbatim in this batch Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-6-19-34, 1-tim-6-6-19, matt-22-15-22.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Self-denial, right use of goods, and civil government formulation, 1559, dated, never projected back (O4/O9/O2). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-6-19-34",
+        "1-tim-6-6-19",
+        "matt-22-15-22"
+      ],
+      "dateLabel": "AD 1559",
+      "entryKind": "father",
+      "order": 9,
+      "passageIds": [
+        "rom-13-1-7"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "governing authorities distinctively treated IV.20",
+          "evidenceLocator": "Institutes IV.20",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "rom-13-1-7",
+          "reference": "Romans 13:1-7"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "treasure/anxiety element thematic",
+          "evidenceLocator": "Institutes III.10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-6-19-34",
+          "reference": "Matthew 6:19-34"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "contentment and riches element thematic",
+          "evidenceLocator": "Institutes III.10",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-tim-6-6-19",
+          "reference": "1 Timothy 6:6-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "Caesar and God element thematic",
+          "evidenceLocator": "Institutes IV.20",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-22-15-22",
+          "reference": "Matthew 22:15-22"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-calvin-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-calvin",
+    "citation": null,
+    "explanation": "governing authorities distinctively treated IV.20",
+    "historicalContext": "AD 1559",
+    "id": "john-calvin-rom-13-1-7",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-calvin); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "rom-13-1-7",
+    "quotation": null,
+    "relationshipToDoctrine": "(D) Self-denial, right use of goods, and civil government formulation, 1559, dated, never projected back (O4/O9/O2). (C) Historical claims attributed.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-john-calvin-rom-13-1-7-001"
+    ],
+    "workId": "john-calvin-institutes"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "menno-simons",
+    "citation": null,
+    "explanation": "(C) Menno presents the suffering, obedient community in Anabaptist own voice: nonresistance toward enemies, refusal of the sword and oaths, separation from coercive religion, and mutual discipline and care under persecution as he presents it. He is paired against both magisterial readings (Luther, Calvin) and the distinct Münster theocracy, with which he must not be conflated, no referee; he is not reduced to a pacifist system label, and his pastoral and polemical settings are recorded.",
+    "historicalContext": "AD 1539-1540",
+    "id": "ethics-fathers-menno-simons",
+    "notes": "FLAG QUOTE-NULL SUSTAINED: Dutch original public domain; English wording not lifted from in-copyright translation. Author/work ids reused from Kingdom batch (stubs recorded there; Dev 2 confirm registry). Passage links: 0 asserted, 4 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Menno Simons, Foundation of Christian Doctrine (1539-1540, Dutch; public domain original) — summary-only in this batch, quote null: standard English translation in copyright, no checked public-domain English pinned Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-5-38-42, luke-6-27-38, ethics-rom-12-9-21, 1-pet-4-12-19.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Nonresistance and the suffering community (O7/O9/O10). (D) Pacifist-system labels are later formulations, dated, never projected back; discipline process fenced to Ecclesiology.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-5-38-42",
+        "luke-6-27-38",
+        "ethics-rom-12-9-21",
+        "1-pet-4-12-19"
+      ],
+      "dateLabel": "AD 1539-1540",
+      "entryKind": "father",
+      "order": 10,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "non-retaliation element thematic",
+          "evidenceLocator": "Foundation of Christian Doctrine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-5-38-42",
+          "reference": "Matthew 5:38-42"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "love enemies element thematic",
+          "evidenceLocator": "Foundation of Christian Doctrine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-6-27-38",
+          "reference": "Luke 6:27-38"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "overcome evil with good element thematic",
+          "evidenceLocator": "Foundation of Christian Doctrine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-rom-12-9-21",
+          "reference": "Romans 12:9-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "suffering as Christian element thematic",
+          "evidenceLocator": "Foundation of Christian Doctrine",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-pet-4-12-19",
+          "reference": "1 Peter 4:12-19"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-menno-simons-001"
+    ],
+    "workId": "menno-simons-foundation-of-christian-doctrine"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "john-wesley",
+    "citation": null,
+    "explanation": "(C) Wesley preaches holiness of heart and life in money matters under the quoted threefold rule: gain honestly without harming neighbour or self, save by refusing waste and display, and give beyond bare necessity as stewards answerable to God, in his own Methodist terms. His discipline is paired with critics of Methodist rigor and with readings stressing his relief of the poor and opposition to slavery beside the sermon, no referee; he is not reduced to a work-ethic or prosperity system label, both dated later formulations he would not own.",
+    "historicalContext": "c. AD 1760",
+    "id": "ethics-fathers-wesley",
+    "notes": "Author id reused; work stub needed (john-wesley-use-of-money). DUPLICATE-ID RISK: wesley variants exist elsewhere — Dev 2 dedupe. Sermon text locus is outside the frozen 80, so no asserted link is claimed from its scope; date circa, flagged. Passage links: 0 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): John Wesley, Sermon 50, The Use of Money, in Sermons on Several Occasions, text from the 1872 edition of The Works of John Wesley (public domain) Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): matt-6-19-34, 1-tim-6-6-19, luke-12-13-21.",
+    "passageId": null,
+    "quotation": {
+      "edition": "John Wesley, Sermon 50, The Use of Money, in Sermons on Several Occasions, text from the 1872 edition of The Works of John Wesley (public domain)",
+      "language": "English",
+      "location": "Sermon 50, The Use of Money, divisions I.1, II.1, and III.1 (three rules, ellipsised)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Gain all you can … Save all you can … give all you can",
+      "translation": null
+    },
+    "relationshipToDoctrine": "(C) Earning, saving, giving; stewardship of goods (O4/O6/O2). (D) Work-ethic and prosperity labels are later formulations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "matt-6-19-34",
+        "1-tim-6-6-19",
+        "luke-12-13-21"
+      ],
+      "dateLabel": "c. AD 1760",
+      "entryKind": "father",
+      "order": 11,
+      "passageIds": [],
+      "passageLinkEvidence": [
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "treasure/mammon element thematic",
+          "evidenceLocator": "Sermon 50, The Use of Money",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-6-19-34",
+          "reference": "Matthew 6:19-34"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "contentment/rich instructed element thematic",
+          "evidenceLocator": "Sermon 50, The Use of Money",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "1-tim-6-6-19",
+          "reference": "1 Timothy 6:6-19"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "rich fool element thematic",
+          "evidenceLocator": "Sermon 50, The Use of Money",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "luke-12-13-21",
+          "reference": "Luke 12:13-21"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-wesley-001"
+    ],
+    "workId": "john-wesley-use-of-money"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "dietrich-bonhoeffer",
+    "citation": null,
+    "explanation": "(C) Bonhoeffer distinguishes costly grace from cheap grace in his own terms: grace that calls to following Christ in concrete obedience, expounding the Sermon on the Mount against a church accommodating itself to the Nazi state, with responsible action and guilt-bearing recorded from his later writings beside this book. His resistance activity and execution are recorded with the teaching, and paired readings — pacifist appropriations and critics of his conspiracy involvement — are both stated, no referee; he is not reduced to a pacifist or resistance system label.",
+    "historicalContext": "AD 1937",
+    "id": "ethics-fathers-bonhoeffer",
+    "notes": "FLAG QUOTE-NULL COPYRIGHT: summary-only per brief, no wording reproduced. STUBS NEEDED: author dietrich-bonhoeffer (new) and work dietrich-bonhoeffer-discipleship. Passage links: 2 asserted, 2 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Dietrich Bonhoeffer, Discipleship (Nachfolge, 1937) — summary-only, quote null: work in copyright, citation locus only, no wording reproduced Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): ethics-rom-12-9-21, matt-10-16-42.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Costly grace, Sermon obedience, responsible action (O7/O9/O10). (D) Pacifist/resistance system labels are later appropriations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "ethics-rom-12-9-21",
+        "matt-10-16-42"
+      ],
+      "dateLabel": "AD 1937",
+      "entryKind": "father",
+      "order": 12,
+      "passageIds": [
+        "ethics-matt-5-3-12",
+        "matt-5-38-42"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "beatitudes distinctively treated in Part II",
+          "evidenceLocator": "Discipleship, Part II",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "ethics-matt-5-3-12",
+          "reference": "Matthew 5:3-12"
+        },
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "non-retaliation sayings distinctively treated in Part II",
+          "evidenceLocator": "Discipleship, Part II",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "matt-5-38-42",
+          "reference": "Matthew 5:38-42"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "overcome evil element thematic",
+          "evidenceLocator": "Discipleship",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-rom-12-9-21",
+          "reference": "Romans 12:9-21"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "cross and confession element thematic",
+          "evidenceLocator": "Discipleship",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "matt-10-16-42",
+          "reference": "Matthew 10:16-42"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-bonhoeffer-001"
+    ],
+    "workId": "dietrich-bonhoeffer-discipleship"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "dietrich-bonhoeffer",
+    "citation": null,
+    "explanation": "beatitudes distinctively treated in Part II",
+    "historicalContext": "AD 1937",
+    "id": "dietrich-bonhoeffer-matt-5-3-12",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-bonhoeffer); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "ethics-matt-5-3-12",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Costly grace, Sermon obedience, responsible action (O7/O9/O10). (D) Pacifist/resistance system labels are later appropriations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-dietrich-bonhoeffer-matt-5-3-12-001"
+    ],
+    "workId": "dietrich-bonhoeffer-discipleship"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "dietrich-bonhoeffer",
+    "citation": null,
+    "explanation": "non-retaliation sayings distinctively treated in Part II",
+    "historicalContext": "AD 1937",
+    "id": "dietrich-bonhoeffer-matt-5-38-42",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-bonhoeffer); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "matt-5-38-42",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Costly grace, Sermon obedience, responsible action (O7/O9/O10). (D) Pacifist/resistance system labels are later appropriations, dated, never projected back.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-dietrich-bonhoeffer-matt-5-38-42-001"
+    ],
+    "workId": "dietrich-bonhoeffer-discipleship"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther-king-jr",
+    "citation": null,
+    "explanation": "(C) King argues in his own terms for nonviolent resistance to unjust laws: direct action creating tension that forces negotiation, laws judged by whether they uplift or degrade human personality, and the church called from complacency to costly witness for racial justice. His account is paired with critics ancient to his moment — white moderates urging delay, and advocates of violent self-defence he answered — and with his later economic-justice campaigns recorded beside the letter, no referee; he is not reduced to a social-justice programme label, a dated later formulation.",
+    "historicalContext": "AD 1963",
+    "id": "ethics-fathers-martin-luther-king-jr",
+    "notes": "FLAG QUOTE-NULL COPYRIGHT: summary-only per brief, no wording reproduced. STUBS NEEDED: author martin-luther-king-jr (new) and work martin-luther-king-jr-letter-from-birmingham-jail. Passage links: 1 asserted, 3 candidate-do-not-display; only frozen-80 ids retained. Packet entryKind: father. Citation (no URL in packet; recorded null): Martin Luther King Jr., Letter from Birmingham Jail (1963) — summary-only, quote null: work in copyright, citation locus only, no wording reproduced Quote-null sustained per packet: own-words summary only, no quotation displayed, never invent a quote. Candidate passage links (not asserted; stored in timeline.candidatePassageIds, never rendered): dan-3-8-30, ethics-mic-6-6-8, ethics-luke-10-25-37.",
+    "passageId": null,
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Nonviolent resistance, unjust laws, and justice (O6/O7/O9). (D) Programme labels are later formulations, dated, never projected back onto the passages.",
+    "status": "editorially-approved",
+    "timeline": {
+      "candidatePassageIds": [
+        "dan-3-8-30",
+        "ethics-mic-6-6-8",
+        "ethics-luke-10-25-37"
+      ],
+      "dateLabel": "AD 1963",
+      "entryKind": "father",
+      "order": 13,
+      "passageIds": [
+        "amos-5-10-24"
+      ],
+      "passageLinkEvidence": [
+        {
+          "asserted": true,
+          "basis": "explicit-citation/distinctive-treatment",
+          "evidence": "justice roll down explicitly invoked",
+          "evidenceLocator": "Letter from Birmingham Jail",
+          "linkStatus": "asserted",
+          "originalLinkStatus": "asserted",
+          "passageId": "amos-5-10-24",
+          "reference": "Amos 5:10-24"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "refusal of unjust decree element thematic",
+          "evidenceLocator": "Letter from Birmingham Jail",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "dan-3-8-30",
+          "reference": "Daniel 3:8-30"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "justice and mercy required element thematic",
+          "evidenceLocator": "Letter from Birmingham Jail",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-mic-6-6-8",
+          "reference": "Micah 6:6-8"
+        },
+        {
+          "asserted": false,
+          "basis": "candidate-do-not-display: thematic",
+          "evidence": "neighbour mercy element thematic",
+          "evidenceLocator": "Letter from Birmingham Jail",
+          "linkStatus": "candidate",
+          "originalLinkStatus": "candidate-do-not-display",
+          "passageId": "ethics-luke-10-25-37",
+          "reference": "Luke 10:25-37"
+        }
+      ],
+      "set": "fathers"
+    },
+    "verificationRecordIds": [
+      "ver-ethics-fathers-martin-luther-king-jr-001"
+    ],
+    "workId": "martin-luther-king-jr-letter-from-birmingham-jail"
+  },
+  {
+    "alternativeReadings": [],
+    "authorId": "martin-luther-king-jr",
+    "citation": null,
+    "explanation": "justice roll down explicitly invoked",
+    "historicalContext": "AD 1963",
+    "id": "martin-luther-king-jr-amos-5-10-24",
+    "notes": "Passage-linked row derived from the asserted father passage link in the packet (timeline entry ethics-fathers-martin-luther-king-jr); explanation is the packet passageLinkEvidence element. Citation recorded null: packet citation has no URL.",
+    "passageId": "amos-5-10-24",
+    "quotation": null,
+    "relationshipToDoctrine": "(C) Nonviolent resistance, unjust laws, and justice (O6/O7/O9). (D) Programme labels are later formulations, dated, never projected back onto the passages.",
+    "status": "editorially-approved",
+    "timeline": null,
+    "verificationRecordIds": [
+      "ver-martin-luther-king-jr-amos-5-10-24-001"
+    ],
+    "workId": "martin-luther-king-jr-letter-from-birmingham-jail"
+  }
+]

@@ -1,0 +1,292 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, date, and synoptic relations are unsettled. The text names no author. Wikipedia's *Gospel of Mark* article reports traditional attribution to Mark the Evangelist, companion of Peter, on an early tradition deriving from Papias of Hierapolis that the gospel rests on Peter's preaching as recorded by John Mark his companion and interpreter, while scholars debate the identity: some denying anyone named Mark wrote it, others accepting John Mark, others arguing for a Mark not mentioned in the Bible or connected to Peter. The same article dates the book around 70 CE through the discourse of ch. 13 read against the First Jewish–Roman War and the temple's destruction in 70, most placing it in the war's buildup, a plurality shortly after, a growing consensus for the early to mid-70s, and a minority much earlier; it reports most scholars since the 19th century holding Mark earliest and used by Matthew, Luke, and John, the disciples' failure and the messianic secret much discussed. Barnes and Ellicott read the chapter through its parallels, Ellicott repeatedly noting what is peculiar to Mark, Barnes explaining omissions by a Gentile audience; Henry, in the portion read, notes circumstances here not met with in Matthew. Neither side is settled and no date is assigned.",
+      "evidence": "Stored text for the range; positions paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-04-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He came into his own country, his disciples following him; on the sabbath he taught in the synagogue, many astonished at the wisdom given him and mighty works wrought by his hands; is not this the carpenter, the son of Mary, the brother of James, and Joses, and of Juda, and Simon, and are not his sisters here with us; and they were offended at him: \"Is not this the carpenter, the son of Mary, the brother of James, and Joses, and of Juda, and Simon? and are not his sisters here with us? And they were offended at him.\" Identity wording is unsettled in the readings: Wikipedia notes this as the only place Jesus is called son of Mary, the only gospel calling him himself carpenter where Matthew has carpenter's son, and the only place naming his brothers with sisters mentioned, Matthew's brother list differing in one name; Ellicott likewise calls carpenter as applied to him Mark's only, and the mighty works spoken of as reported, none yet done there; Henry reads his own country as Nazareth, place of education not birth, the carpenter probably employing himself with his father before his ministry, the family known and therefore contemned. What brethren denotes, and the place though unnamed in the chapter, are not settled here.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Ellicott, and Henry as read.",
+      "id": "clm-mark-04-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "A prophet is not without honour, but in his own country, and among his own kin, and in his own house; he could there do no mighty work, save that he laid his hands upon a few sick folk and healed them; he marvelled because of their unbelief, and went round about the villages teaching: \"A prophet is not without honour, but in his own country, and among his own kin, and in his own house.\" \"And he marvelled because of their unbelief.\" The could is probably presented limitation through unbelief, not bare inability: Henry reads he would have done as many, but people would not apply nor sue for favours, unbelief tying the hands, and marvelling only at Gentile faith and countrymen's unbelief; Ellicott takes marvelling as bearing on real human nature and its necessary limits, wonder not excluded by insight, and the laying on of hands as Mark's fuller description.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-04-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] He called unto him the twelve and began to send them forth by two and two, giving them power over unclean spirits, commanding they take nothing for their journey save a staff only, no scrip, no bread, no money in their purse, shod with sandals and not two coats: \"And commanded them that they should take nothing for their journey, save a staff only; no scrip, no bread, no money in their purse:\" \"But be shod with sandals; and not put on two coats.\" Equipment against the parallels is unsettled in the readings: Wikipedia notes staff and sandals permitted here but prohibited in Matthew and Luke; Ellicott reconciles Matthew's neither staves as take one only, the sandals as poor men's soles tied by thongs, the mission discourse largely omitted as characteristic of action over speech; Henry distinguishes fighting staves forbidden there from a pilgrim's walking staff allowed here, sandals as soles only, plainest dress for a short stay; Barnes reads two and two for support and encouragement, and the omitted direction against Gentile and Samaritan roads as perhaps for Gentile readers, or temporary and no longer in force. The difference is recorded, not harmonised away, and dependence direction is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia, Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-04-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "In what place soever ye enter into an house, there abide till ye depart from that place; whosoever shall not receive you nor hear you, when ye depart shake off the dust under your feet for a testimony against them, more tolerable for Sodom and Gomorrha in the day of judgment than for that city: \"And whosoever shall not receive you, nor hear you, when ye depart thence, shake off the dust under your feet for a testimony against them.\" Ellicott notes better manuscripts giving whatsoever place shall not receive you; Henry reads the first house as headquarters, the dust as witness a fair offer was made and refused, condemnation beyond Sodom's.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Ellicott and Henry as read.",
+      "id": "clm-mark-04-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They went out and preached that men should repent, cast out many devils, and anointed with oil many that were sick, and healed them: \"And they went out, and preached that men should repent.\" \"And they cast out many devils, and anointed with oil many that were sick, and healed them.\" The oil is probably sign joined to remedy, not either alone in the readings: Ellicott calls Mark the only evangelist mentioning it as the disciples' common practice, an outward sign helping faith and a recognised remedial agent, with no affinity to later extreme unction; Barnes likewise, common in sickness and wounds, yet probably a sign like imposition of hands, not mere medical purpose; Henry, in the portion read, rather takes it as a sign of miraculous healing by appointment though unmentioned. Ellicott reads the repentance preaching as continuation of the Baptist's work, the kingdom's nearness announced without yet proclaiming the Master as Christ.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes, Ellicott, and Henry as read.",
+      "id": "clm-mark-04-006"
+    },
+    {
+      "assessment": "probable",
+      "claim": "King Herod heard of him, for his name was spread abroad, and said John the Baptist was risen from the dead, therefore mighty works do shew forth themselves in him; others said Elias, others a prophet or as one of the prophets; Herod said, it is John, whom I beheaded, he is risen from the dead: \"That John the Baptist was risen from the dead, and therefore mighty works do shew forth themselves in him.\" \"It is John, whom I beheaded: he is risen from the dead.\" Wikipedia notes Mark alone calls Herod king, the others tetrarch more properly, and this as the longest telling of the dance and beheading; Ellicott illustrates Herod's superstitious terror from a Roman poet's birthday-feast scene, expressly as conjecture.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Wikipedia and Ellicott as read.",
+      "id": "clm-mark-04-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Herod himself had laid hold upon John and bound him in prison for Herodias' sake, his brother Philip's wife, for he had married her; John had said, it is not lawful for thee to have thy brother's wife; Herodias had a quarrel against him and would have killed him, but she could not, for Herod feared John, knowing him just and holy, observed him, did many things, and heard him gladly: \"It is not lawful for thee to have thy brother's wife.\" \"For Herod feared John, knowing that he was a just man and an holy, and observed him; and when he heard him, he did many things, and heard him gladly.\" Herod's inner state and one verb are unsettled in the readings: Ellicott calls the full description of his feelings peculiar to Mark, quarrel better a grudge, observed as reverent keeping, and reports better manuscripts giving he was much perplexed where the King James text has he did many things; Barnes takes observed as kept in safe custody against Herodias's machinations, did many things as compromise, kindness and respect short of the one demanded forsaking. The King James wording is followed here and the variant recorded; motive is not settled.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "When a convenient day was come, Herod on his birthday made a supper to his lords, high captains, and chief estates of Galilee; the daughter of Herodias came in, danced, and pleased Herod and them that sat with him; the king said, ask of me whatsoever thou wilt and I will give it thee, and sware, unto the half of my kingdom: \"Ask of me whatsoever thou wilt, and I will give it thee.\" \"Whatsoever thou shalt ask of me, I will give it thee, unto the half of my kingdom.\" Ellicott notes Mark alone gives the guests, court magnates, chiliarchs or captains of a thousand, and chief men probably large landowners.",
+      "evidence": "Stored KJV text, read in full; reading paraphrased from Ellicott as read.",
+      "id": "clm-mark-04-009"
+    },
+    {
+      "assessment": "probable",
+      "claim": "She went forth and said unto her mother, what shall I ask, and she said, the head of John the Baptist; straightway with haste she asked the king, I will that thou give me by and by in a charger the head of John the Baptist; the king was exceeding sorry, yet for his oath's sake and for their sakes which sat with him he would not reject her: \"The head of John the Baptist.\" \"And the king was exceeding sorry; yet for his oath's sake, and for their sakes which sat with him, he would not reject her.\" Ellicott notes going forth to her mother as peculiar to Mark, and by and by in its older sense of forthwith, immediately.",
+      "evidence": "Stored KJV text, read in full; reading paraphrased from Ellicott as read.",
+      "id": "clm-mark-04-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Immediately the king sent an executioner and commanded his head to be brought; he beheaded him in the prison, brought his head in a charger, gave it to the damsel, and the damsel gave it to her mother; when his disciples heard of it, they came and took up his corpse and laid it in a tomb: \"And immediately the king sent an executioner, and commanded his head to be brought: and he went and beheaded him in the prison,\" \"And when his disciples heard of it, they came and took up his corpse, and laid it in a tomb.\" Ellicott notes executioner as a Latin word, speculator, watchman turned courier-soldier in writers of the time.",
+      "evidence": "Stored KJV text, read in full; reading paraphrased from Ellicott as read.",
+      "id": "clm-mark-04-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The apostles gathered themselves together unto Jesus and told him all things, both what they had done and what they had taught; come ye yourselves apart into a desert place and rest a while, for many were coming and going and they had no leisure so much as to eat; they departed into a desert place by ship privately: \"Come ye yourselves apart into a desert place, and rest a while: for there were many coming and going, and they had no leisure so much as to eat.\" Ellicott calls the tender invitation to rest awhile and the coming-and-going throng peculiar to Mark, the return mentioned by Luke but not Matthew in this connection; Barnes takes the desert place as retired, across the sea, free from interruption, privately as plan unannounced.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-012"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The people saw them departing, many knew him, ran afoot thither out of all cities, outwent them, and came together unto him; Jesus, when he came out, saw much people and was moved with compassion toward them, because they were as sheep not having a shepherd, and began to teach them many things: \"And Jesus, when he came out, saw much people, and was moved with compassion toward them, because they were as sheep not having a shepherd: and he began to teach them many things.\" Ellicott reads ran afoot as contrast, crowds by land against disciples by boat; Barnes takes sheep without shepherd as none to teach and guide, priests and scribes despising the common people.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The day now far spent, his disciples say, this is a desert place and the time far passed, send them away to buy bread, for they have nothing to eat; he answered, give ye them to eat; shall we go and buy two hundred pennyworth of bread and give them to eat; how many loaves have ye, go and see — five, and two fishes: \"Give ye them to eat. And they say unto him, Shall we go and buy two hundred pennyworth of bread, and give them to eat?\" \"Five, and two fishes.\" Barnes reckons the sum at about twenty-eight dollars or six pounds in his day, perhaps about what a common purse held, still insufficient in the disciples' view; Ellicott notes better manuscripts giving simply buy themselves what they may eat, country as farms or hamlets.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-014"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He commanded them to make all sit down by companies upon the green grass, and they sat down in ranks, by hundreds and by fifties; taking the five loaves and two fishes he looked up to heaven, blessed, brake the loaves, and gave them to his disciples to set before them, the two fishes divided among them all: \"And they sat down in ranks, by hundreds, and by fifties.\" \"And when he had taken the five loaves and the two fishes, he looked up to heaven, and blessed, and brake the loaves, and gave them to his disciples to set before them; and the two fishes divided he among them all.\" The ordering is probably approximate companies, not exact muster: Barnes takes ranks as square garden beds, hundreds and fifties approximately, indicating multitude; Ellicott notes the distributive repetition companies and companies, ranks as flower-bed word, and green grass as vivid detail indirectly marking season.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "They did all eat and were filled; they took up twelve baskets full of the fragments, and of the fishes; and they that did eat of the loaves were about five thousand men: \"And they did all eat, and were filled.\" \"And they that did eat of the loaves were about five thousand men.\" Barnes takes the baskets as disciples' provision baskets or some of the multitude's, fragments as broken pieces remaining; Ellicott notes men as the word excluding women and children.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-016"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Straightway he constrained his disciples to get into the ship and go to the other side before unto Bethsaida, while he sent away the people; when he had sent them away he departed into a mountain to pray; at even the ship was in the midst of the sea, and he alone on the land: \"And straightway he constrained his disciples to get into the ship, and to go to the other side before unto Bethsaida, while he sent away the people.\" Bethsaida's direction is unsettled in the readings: Ellicott says nothing in the text warrants the marginal over against Bethsaida, probably suggested by one who did not know there were two Bethsaidas, to avoid difficulty with a feeding at or near Bethsaida elsewhere; Barnes sends the whole passage to notes elsewhere without glossing the direction. The stored unto Bethsaida is followed, the difficulty recorded, and no landing or route pinned.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "He saw them toiling in rowing, wind contrary, and about the fourth watch of the night cometh unto them walking upon the sea, and would have passed by them; seeing him walking they supposed it had been a spirit and cried out, all saw him and were troubled; immediately he talked with them, be of good cheer, it is I, be not afraid: \"Be of good cheer: it is I; be not afraid.\" Wikipedia reports miracle accounts presented as evidence of God's rule, with historicity and the disciples' incomprehension much discussed; neither reading is imported beyond the presentation here.",
+      "evidence": "Stored KJV text, read in full; reading paraphrased from Wikipedia as read.",
+      "id": "clm-mark-04-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "He went up unto them into the ship, the wind ceased, and they were sore amazed in themselves beyond measure and wondered, for they considered not the miracle of the loaves, their heart hardened: \"For they considered not the miracle of the loaves: for their heart was hardened.\" Hardened is probably dullness, not opposition, in the readings: Barnes takes considered not as not calling to mind the power shown in feeding, heart as mind dull to perceive, expressly not hardness as opposition; Ellicott calls the verse peculiar to Mark, fairly received as recollection of the disciples' mental state, the conclusion from the loaves not drawn, perhaps accounting for omission of a rashness episode given elsewhere.",
+      "evidence": "Stored KJV text, read in full; gloss paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "Passed over, they came into the land of Gennesaret and drew to the shore; straightway they knew him, ran through the whole region, and began to carry about in beds those that were sick where they heard he was; whithersoever he entered, villages, cities, or country, they laid the sick in the streets and besought him that they might touch if it were but the border of his garment, and as many as touched him were made whole: \"And whithersoever he entered, into villages, or cities, or country, they laid the sick in the streets, and besought him that they might touch if it were but the border of his garment: and as many as touched him were made whole.\" Ellicott reads country as farms or hamlets completing the grades of habitation, streets as market-places, border as hem or fringe, and made whole in a tense of frequent recurrence; Barnes takes knew him as recollected from former presence and miracles.",
+      "evidence": "Stored KJV text, read in full; readings paraphrased from Barnes and Ellicott as read.",
+      "id": "clm-mark-04-020"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 13,
+      "endVerse": 55,
+      "id": "conn-mark-04-001",
+      "note": "Targets Matthew 13:55 (\"Is not this the carpenter's son? is not his mother called Mary? and his brethren, James, and Joses, and Simon, and Judas?\"). Carpenter's son and named brethren, beside the carpenter, son of Mary, and brethren of Mark 6:3. Limits: parallel hometown question only; carpenter against carpenter's son and Juda against Judas differ, what brethren denotes remains debated, and neither telling is corrected from the other.",
+      "startChapter": 13,
+      "startVerse": 55,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "debated",
+      "endChapter": 4,
+      "endVerse": 24,
+      "id": "conn-mark-04-002",
+      "note": "Targets Luke 4:24 (\"And he said, Verily I say unto you, No prophet is accepted in his own country.\"). No prophet accepted in his own country, beside prophet without honour in his own country in Mark 6:4. Limits: parallel saying only; whether the same visit or another stands behind each telling is not settled here.",
+      "startChapter": 4,
+      "startVerse": 24,
+      "type": "background"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "debated",
+      "endChapter": 10,
+      "endVerse": 10,
+      "id": "conn-mark-04-003",
+      "note": "Targets Matthew 10:10 (\"Nor scrip for your journey, neither two coats, neither shoes, nor yet staves: for the workman is worthy of his meat.\"). Neither shoes nor staves, beside staff only and sandals in Mark 6:8–9. Limits: parallel mission equipment only; permission against prohibition remains debated in the readings, and dependence direction is not settled.",
+      "startChapter": 10,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "James",
+      "bookId": "james",
+      "confidence": "probable",
+      "endChapter": 5,
+      "endVerse": 14,
+      "id": "conn-mark-04-004",
+      "note": "Targets James 5:14 (\"Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:\"). Anointing the sick with oil with prayer, beside anointed with oil many sick in Mark 6:13. Limits: shared practice only; elders and prayer there, travelling apostles here, and no direct dependence is claimed.",
+      "startChapter": 5,
+      "startVerse": 14,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 14,
+      "endVerse": 2,
+      "id": "conn-mark-04-005",
+      "note": "Targets Matthew 14:2 (\"And said unto his servants, This is John the Baptist; he is risen from the dead; and therefore mighty works do shew forth themselves in him.\"). John risen, mighty works shewing forth, beside Herod's inference in Mark 6:14. Limits: parallel inference only; Mark adds other opinions and the longer death telling, and dependence direction is not settled.",
+      "startChapter": 14,
+      "startVerse": 2,
+      "type": "background"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "probable",
+      "endChapter": 18,
+      "endVerse": 16,
+      "id": "conn-mark-04-006",
+      "note": "Targets Leviticus 18:16 (\"Thou shalt not uncover the nakedness of thy brother's wife: it is thy brother's nakedness.\"). Thy brother's wife forbidden, behind not lawful to have thy brother's wife in Mark 6:18. Limits: background for the charge's wording only; the marriage's circumstances and the law's application to Herod are not settled here.",
+      "startChapter": 18,
+      "startVerse": 16,
+      "type": "background"
+    },
+    {
+      "book": "Luke",
+      "bookId": "luke",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 10,
+      "id": "conn-mark-04-007",
+      "note": "Targets Luke 9:10 (\"And the apostles, when they were returned, told him all that they had done. And he took them, and went aside privately into a desert place belonging to the city called Bethsaida.\"). Apostles returned and told, desert place of Bethsaida, beside Mark 6:30–32. Limits: parallel return and withdrawal only; Bethsaida is placed differently in Mark 6:45 and that direction remains debated.",
+      "startChapter": 9,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "John",
+      "bookId": "john",
+      "confidence": "probable",
+      "endChapter": 6,
+      "endVerse": 9,
+      "id": "conn-mark-04-008",
+      "note": "Targets John 6:9 (\"There is a lad here, which hath five barley loaves, and two small fishes: but what are they among so many?\"). Five loaves and two fishes among so many, beside Mark 6:38. Limits: parallel provision only; the lad and barley are not in Mark, and no detail is imported to fill Mark's account.",
+      "startChapter": 6,
+      "startVerse": 9,
+      "type": "background"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 43,
+      "id": "conn-mark-04-009",
+      "note": "Targets 2 Kings 4:43 (\"And his servitor said, What, should I set this before an hundred men? He said again, Give the people, that they may eat: for thus saith the LORD, They shall eat, and shall leave thereof.\"). Scarcity questioned, eating and leaving thereof, beside give ye them to eat and twelve baskets in Mark 6:37–43. Limits: thematic scarcity-and-surplus parallel only; numbers, food, and setting differ, and no quotation is claimed.",
+      "startChapter": 4,
+      "startVerse": 43,
+      "type": "thematic"
+    },
+    {
+      "book": "Numbers",
+      "bookId": "numbers",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 17,
+      "id": "conn-mark-04-010",
+      "note": "Targets Numbers 27:17 (\"Which may go out before them, and which may go in before them, and which may lead them out, and which may bring them in; that the congregation of the LORD be not as sheep which have no shepherd.\"). Congregation not as sheep without a shepherd, beside compassion in Mark 6:34. Limits: shared shepherd image only; succession of leadership there, teaching compassion here, and no quotation is claimed.",
+      "startChapter": 27,
+      "startVerse": 17,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Mark 6:1–6:56",
+    "note": "The text is anonymous, with traditional attribution to Mark the Evangelist, companion and interpreter of Peter in the Papias tradition, carried as reception; dating and synoptic relations are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "mark",
+  "fullRange": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 6,
+    "endVerse": 56,
+    "startChapter": 6,
+    "startVerse": 1
+  },
+  "id": "category-mark-come-ye-yourselves-apart",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Mark",
+    "bookId": "mark",
+    "endChapter": 6,
+    "endVerse": 56,
+    "startChapter": 6,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-24",
+    "notes": "Mark category 04 (narrativeOrder 321) built from the approved research after source registration. 20 claims ({'debated': 5, 'probable': 14, 'established': 1}), 10 connection objects from 10 connection rows (exact-target), coverage Mark 6:1–6:56. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (5) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-mark",
+    "source-ellicott-commentary-mark",
+    "source-henry-commentary-mark",
+    "source-king-james-version-mark",
+    "source-wikipedia-gospel-of-mark"
+  ],
+  "status": "published",
+  "title": "Come Ye Yourselves Apart",
+  "topics": []
+}

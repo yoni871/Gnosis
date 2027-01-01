@@ -1,0 +1,510 @@
+[
+  {
+    "authorIds": [
+      "augustine",
+      "pelagius",
+      "caelestius"
+    ],
+    "citation": "Augustine, On Nature and Grace (415), ch. 47, trans. Holmes and Wallis, rev. Warfield, NPNF1 vol. 5 (1887), https://katholikon.org/augustine/on-nature-and-grace/47. Schaff, History of the Christian Church vol. III, §149, https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxxiii.html",
+    "date": {
+      "certainty": "range",
+      "earliest": 411,
+      "latest": 418,
+      "note": "Caelestius condemned at Carthage 411; Pelagius acquitted at Diospolis 415; African councils and papal rulings 416–418. Conventional span, to verify."
+    },
+    "displayRole": "primary",
+    "id": "pelagian-controversy-411-418",
+    "notes": "Hostile-witness caution for Pelagius/Caelestius. Evidenced passage references in the primary text (Gal 2:21; Rom 10:3; Rom 5) recorded here only; passageIds left empty until Salvation passage ids are frozen — no id invented. Author stubs needed: pelagius, caelestius (augustine exists in registry). Passage-link evidence: gal-2-15-21: Displayed text: Augustine, On Nature and Grace ch. 47, explicitly invokes Galatians 2:21 (the displayed quotation is identified as Gal. 2:21 in the NPNF1-5 text); Galatians 2:21 lies inside the frozen passage Galatians 2:15-21. The other displayed allusion, Galatians 5:11, and the chapter references in the notes (Romans 10:3; Romans 5 generally) do not fall inside a frozen passage range and are not linked. Primary-text flags: Augustine's side only; Pelagius is known largely through opponents — dissent stated in milestone summary, not in left column Embedded Galatians wording is the NPNF translators' public-domain rendering, not a licensed translation",
+    "passageIds": [
+      "gal-2-15-21"
+    ],
+    "primaryText": {
+      "citation": "Augustine, On Nature and Grace, ch. 47, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, NPNF1 vol. 5 (1887), https://katholikon.org/augustine/on-nature-and-grace/47",
+      "displayMode": "quote",
+      "edition": "Augustine, On Nature and Grace, ch. 47, trans. Peter Holmes and Robert Ernest Wallis, rev. Benjamin B. Warfield, NPNF1 vol. 5 (1887), https://katholikon.org/augustine/on-nature-and-grace/47",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1887 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "For if natural capacity, by help of free will, is in itself sufficient both for discovering how one ought to live, and also for leading a holy life, then “Christ died in vain,” and therefore also “the offence of the cross is ceased.”"
+    },
+    "status": "editorially-approved",
+    "summary": "The controversy forced the Western formulation that fallen human nature needs interior, gratuitous grace — not merely created capacity, law, teaching, or Christ's example — to avoid sin and do good, and that infants contract Adam's sin. Augustine argued nature as propagated from Adam is corrupted and grace assists and heals it; Pelagius, as reported largely by opponents, stressed God-given capacity and free choice, acknowledged grace in senses Augustine judged evasive, and denied inherited guilt. It did not decide predestination in Augustine's later form, the fate of unbaptized infants in detail, or Eastern accounts of ancestral sin. Dissenting party: Pelagius and Caelestius, whose positions survive mainly in fragments and hostile quotation.",
+    "timelineSet": "councils",
+    "title": "Pelagian Controversy (411–418)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-pelagian-controversy-411-418-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "augustine"
+    ],
+    "citation": "Canons of Carthage (418), canons 2-3 in the usual eight-canon numbering, in Charles Joseph Hefele, A History of the Councils of the Church, vol. II (A.D. 326-429), trans. and ed. Henry Nutcombe Oxenham (Edinburgh, 1876), sec. 119, pp. 458-459, scanned copy at https://archive.org/details/historyofcouncil02hefeuoft ; count and authenticity per Hefele, ibid., p. 459, and Philip Schaff, History of the Christian Church vol. III, sec. 149, https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxxiii.html",
+    "date": {
+      "certainty": "exact",
+      "earliest": 418,
+      "latest": null,
+      "note": "General African council at Carthage, 1 May 418, under Aurelius; canons later confirmed by Zosimus."
+    },
+    "displayRole": "primary",
+    "id": "council-of-carthage-418",
+    "notes": "Canon count resolved as eight securely received anti-Pelagian canons, nine only with the disputed middle-place canon: state the count as 'eight (nine with the disputed canon)', never as an unqualified nine. When the disputed canon is inserted after canon 2, every subsequent canon number shifts by one, so canon numbers must always name the numbering used; the displayed text uses the usual eight-canon numbering (Hefele, sec. 119: 'we retain the usual numbering'). Evidenced reference Rom. 5:12 in canon 2 is in the displayed text and is linked as rom-5-12-21. Augustine listed as involved party, not verified canon author. The synod also issued eleven further canons on Donatist and general matters (Hefele, sec. 119); those are outside this node's scope and are not part of the eight/nine anti-Pelagian count. Passage-link evidence: rom-5-12-21: Displayed text as corrected below: canon 2 expressly cites Rom. v. 12; Romans 5:12 lies inside the frozen passage Romans 5:12-21. Primary-text flags: QUOTE UPGRADE from paraphrase: verified public-domain English located (Hefele/Oxenham 1876, sec. 119, pp. 458-459, scanned edition); ellipsis joins canon 2 to canon 3, omitting the disputed middle-place canon that some witnesses insert between them Canon count: eight securely received anti-Pelagian canons; a ninth, the middle-place canon, is transmitted in some manuscripts and editions after canon 2, is absent from Dionysius Exiguus and Isidore, and is of disputed genuineness — state 'eight (nine with the disputed canon)' and never present the middle-place canon as settled; numbering here is the usual eight-canon numbering, so canon 3 above is canon 4 in nine-canon numbering Transcription to be proofread against the scanned page image before publication; the edited online transcription was not used",
+    "passageIds": [
+      "rom-5-12-21"
+    ],
+    "primaryText": {
+      "citation": "Canons of Carthage (418), canons 2-3 in the usual eight-canon numbering, in Charles Joseph Hefele, A History of the Councils of the Church, vol. II (A.D. 326-429), trans. and ed. Henry Nutcombe Oxenham (Edinburgh, 1876), sec. 119, pp. 458-459, scanned copy at https://archive.org/details/historyofcouncil02hefeuoft",
+      "displayMode": "quote",
+      "edition": "Canons of Carthage (418), canons 2-3 in the usual eight-canon numbering, in Charles Joseph Hefele, A History of the Councils of the Church, vol. II (A.D. 326-429), trans. and ed. Henry Nutcombe Oxenham (Edinburgh, 1876), sec. 119, pp. 458-459, scanned copy at https://archive.org/details/historyofcouncil02hefeuoft",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1876 translation (Hefele, trans. Oxenham), verified against the scanned Edinburgh edition on the Internet Archive; the circulating edited online copy was not used (it misprints 'in their ease' for 'in their case' in canon 2). Version-exact to Hefele/Oxenham 1876, which renders the canons within a history of the councils; it is not a translation of a modern critical Latin edition.",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "If any man says that new-born children need not be baptized, or that they should indeed be baptized for the remission of sins, but that they have in them no original sin inherited from Adam which must be washed away in the bath of regeneration, so that in their case the formula of baptism 'for the remission of sins' must not be taken literally, but figuratively, let him be anathema; because, according to Rom. v. 12, the sin of Adam (in quo omnes peccaverunt) has passed upon all. … If any man says that the grace of God, by which man is justified through Jesus Christ, is only effectual for the forgiveness of sins already committed, but is of no avail for avoiding sin in the future, let him be anathema."
+    },
+    "status": "editorially-approved",
+    "summary": "The eight securely received anti-Pelagian canons of Carthage (418) anathematized denials that Adam's death came by sin, that infants need baptism for remission of inherited original sin, and that justifying grace does more than forgive past sins: grace also helps believers avoid sin, gives love and power to do what is known, and is not merely an aid making obedience easier than unaided free will could manage; the remaining canons require truthful, not merely humble, confession of sin by the saints. Some witnesses transmit a ninth anti-Pelagian canon, placed after canon 2 in several manuscripts and editions, denying a happy middle place for children dying unbaptized; it is absent from the collections of Dionysius Exiguus and Isidore, its genuineness has often been disputed (though the Ballerini defended it from Photius and Ferrandus), and it must not be presented as settled conciliar teaching or counted without qualification. The council did not define a full doctrine of predestination, irresistible grace, or perseverance. Dissenting party: Pelagius and Caelestius and their supporters, condemned by name in the African proceedings.",
+    "timelineSet": "councils",
+    "title": "Council of Carthage (418) — Original Sin and Grace",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-carthage-418-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "caesarius-of-arles"
+    ],
+    "citation": "Canons of Orange (529), extracts in Schaff, History of the Christian Church vol. III, §160, https://ccel.org/ccel/schaff/hcc3.iii.xii.xliv.html (extracts/summary; the widely copied full English canon text is unattributed online and was not used).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 529,
+      "latest": null,
+      "note": "Synod at Orange (Arausio) 529 under Caesarius of Arles; confirmed by Boniface II in 530."
+    },
+    "displayRole": "primary",
+    "id": "council-of-orange-529",
+    "notes": "Author stub needed: caesarius-of-arles. Evidenced references in canons as transmitted include Rom 5:12, Ezek 18:20, Rom 6:16; passageIds empty pending id freeze. Passage-link evidence: rom-5-12-21: Milestone evidence, not displayed text (display remains editorial paraphrase): Orange canon 2 expressly invokes Romans 5:12 against the claim that Adam's sin injured him alone; Romans 5:12 lies inside the frozen passage Romans 5:12-21.; rom-6-12-22: Milestone evidence, not displayed text: Orange canon 1 expressly invokes Romans 6:16; Romans 6:16 lies inside the frozen passage Romans 6:12-22. Canon 1 also invokes Ezekiel 18:20, which is outside the frozen passage Ezekiel 18:30-32 and is therefore not linked. Primary-text flags: PARAPHRASE: no primary text displayed; paraphrase is editorial, never in quotation marks Never substitute the unattributed online English canons",
+    "passageIds": [
+      "rom-5-12-21",
+      "rom-6-12-22"
+    ],
+    "primaryText": {
+      "citation": "Canons of Orange (529) as extracted in Schaff, History of the Christian Church vol. III, §160, https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xliv.html",
+      "displayMode": "paraphrase",
+      "edition": "Canons of Orange (529) as extracted in Schaff, History of the Christian Church vol. III, §160, https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xliv.html",
+      "gloss": "Editorial paraphrase: even the beginning of faith is effected by grace, and unmerited grace precedes meritorious works.",
+      "language": null,
+      "publicDomainBasis": "No verified public-domain English canon translation checked: the widely copied full English text online is unattributed (apparently Denzinger-derived) and was not used; Schaff gives extracts/summary only",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Editorial paraphrase of the 529 canons (not a quotation): Adam's sin wounded soul as well as body and brought sin and death on all; grace itself causes us to pray and effects even the beginning of faith; all good thoughts and works are God's gift; the regenerate still need continual help; unmerited grace precedes meritorious works; free will weakened in Adam is restored only by baptismal grace; and predestination to evil is rejected.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "Orange's twenty-five canons and concluding statement approved an Augustinian account in the West: Adam's sin wounded body and soul and passed sin and death to descendants; even the beginning of faith and the will to be cleansed are gifts of grace; grace precedes meritorious works rather than rewarding them; the regenerate still need continual help; and free will weakened in Adam is restored only by baptismal grace. It did not adopt Augustine's doctrine of absolute or particular predestination — its conclusion rejects predestination to evil — and it did not settle later Reformation questions of imputation or assurance. Dissenting party: the semi-Pelagian teachers (associated with John Cassian and Faustus of Riez), condemned in substance without being named in the canons.",
+    "timelineSet": "councils",
+    "title": "Council of Orange (529) — Grace Precedes Merit",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-orange-529-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Lateran IV canon 21, trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (1937), via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/basis/lateran4.asp",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1215,
+      "latest": null,
+      "note": "Lateran IV, November 1215, under Innocent III; canon 21 (Omnis utriusque sexus)."
+    },
+    "displayRole": "primary",
+    "id": "lateran-iv-1215-penance",
+    "notes": "Distinct Salvation record from the Trinity fourth-lateran-council-1215 milestone (canon 1 Trinity text); coordinator to decide shared-node dedupe at integration. PD basis as recorded in the Trinity packet (US non-renewal). No passage cited in canon 21; passageIds empty. Primary-text flags: Excerpt: first sentence of canon 21 only; confessor-secrecy remainder summarized in milestone Parenthetical '(parish)' and '(excommunicated)' are Schroeder's, retained",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Lateran IV, canon 21, trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/basis/lateran4.asp",
+      "displayMode": "quote",
+      "edition": "Lateran IV, canon 21, trans. H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937), via Fordham Internet Medieval Sourcebook, https://sourcebooks.web.fordham.edu/basis/lateran4.asp",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "US public domain by copyright non-renewal: H. J. Schroeder, Disciplinary Decrees of the General Councils (St. Louis: B. Herder, 1937); B. Herder's list was bought by TAN Books, which confirmed (Jan 1996, recorded by Fordham Internet Medieval Sourcebook) that US copyright was not renewed after the statutory 28 years. Basis is US-specific; other jurisdictions may differ. (Basis as recorded in the Trinity packet.)",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "All the faithful of both sexes shall after they have reached the age of discretion faithfully confess all their sins at least once a year to their own (parish) priest and perform to the best of their ability the penance imposed, receiving reverently at least at Easter the sacrament of the Eucharist, unless perchance at the advice of their own priest they may for a good reason abstain for a time from its reception; otherwise they shall be cut off from the Church (excommunicated) during life and deprived of Christian burial in death."
+    },
+    "status": "editorially-approved",
+    "summary": "Recorded for the medieval formulation of post-baptismal restoration: canon 21 required every faithful person who had reached the age of discretion to confess all sins at least once a year to their own priest, perform the penance imposed, and receive the Eucharist at least at Easter, on pain of exclusion from the church and denial of Christian burial; it also bound the confessor to secrecy. Canon 1 of the same council states that the fallen can always be restored by true repentance and that the married as well as the continent can merit eternal salvation through right faith and works pleasing to God. It did not define the later scholastic anatomy of contrition, confession, and satisfaction in full, nor the treasury of merit or indulgences. Dissenting party: none named in the canon; later Waldensian, Wycliffite, and Reformation critics rejected compulsory auricular confession and imposed satisfaction. Boundary: sacramental administration as such is Ecclesiology; this node records only the repentance/forgiveness formulation.",
+    "timelineSet": "councils",
+    "title": "Fourth Lateran Council (1215) — Canon 21 on Confession and Penance",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-lateran-iv-1215-penance-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "philip-melanchthon",
+      "martin-luther"
+    ],
+    "citation": "Augsburg Confession, Article IV, trans. Bente and Dau, Triglot Concordia (1921), https://bookofconcord.org/augsburg-confession/of-justification/",
+    "date": {
+      "certainty": "range",
+      "earliest": 1517,
+      "latest": 1530,
+      "note": "Controversy from Luther's 1517 theses and the indulgence dispute to the Augsburg Confession presented 25 June 1530; node text is Article IV (1530)."
+    },
+    "displayRole": "primary",
+    "id": "augsburg-confession-1530-article-iv",
+    "notes": "Distinct Salvation record from the Trinity augsburg-confession-1530 milestone (Article I); coordinator dedupe decision needed. Evidenced references Rom 3 and Rom 4 cited in the article itself; passageIds empty pending id freeze. Melanchthon principal author; Luther involved party. Primary-text flags: Full Article IV as printed in the Triglot (Latin-based; no bracketed German additions in this article) Romans references are the article's own; no Bible wording quoted",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Augsburg Confession, Article IV, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921), https://bookofconcord.org/augsburg-confession/of-justification/",
+      "displayMode": "quote",
+      "edition": "Augsburg Confession, Article IV, trans. F. Bente and W. H. T. Dau, Triglot Concordia (St. Louis: Concordia Publishing House, 1921), https://bookofconcord.org/augsburg-confession/of-justification/",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1921 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Also they teach that men cannot be justified before God by their own strength, merits, or works, but are freely justified for Christ's sake, through faith, when they believe that they are received into favor, and that their sins are forgiven for Christ's sake, who, by His death, has made satisfaction for our sins. This faith God imputes for righteousness in His sight. Rom. 3 and 4."
+    },
+    "status": "editorially-approved",
+    "summary": "Article IV formulated the Lutheran position: people cannot be justified before God by their own strength, merits, or works, but are freely justified for Christ's sake through faith, believing they are received into favor and their sins forgiven for the sake of Christ, who by his death made satisfaction for sins; this faith God imputes for righteousness, citing Romans 3 and 4. Read with Articles V–VI and XX, good works follow as fruit, not as the ground of justification. It did not settle the later intra-Lutheran disputes over synergism and the necessity of good works, nor define sanctification exhaustively. Dissenting party: the Roman Catholic respondents (the Confutation of 1530) rejected justification by faith alone so stated, a position later defined at Trent; radical reformers dissented on other grounds.",
+    "timelineSet": "councils",
+    "title": "Reformation Justification Controversy — Augsburg Confession, Article IV (1530)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-augsburg-confession-1530-article-iv-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Council of Trent, Session VI, Decree on Justification, chs. VII–VIII, trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848), pp. 30–53, Hanover Historical Texts Project, https://history.hanover.edu/texts/trent/ct06.html",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1547,
+      "latest": null,
+      "note": "Sixth session, 13 January 1547. The council as a whole sat 1545–1563; this node is the justification decree only."
+    },
+    "displayRole": "primary",
+    "id": "council-of-trent-1547-justification",
+    "notes": "PD English verified: Waterworth 1848. Embedded scriptural quotations in the decree are in Waterworth's public-domain rendering; the displayed excerpt avoids them. Evidenced references in the decree include Titus 3:7 (ch. VII allusion) and Rom 5; passageIds empty pending id freeze. Passage-link evidence: titus-3-4-7: Displayed text: Session VI, Decree on Justification, ch. VII, as displayed in Waterworth (1848), carries the Titus 3:7 allusion at the end of its first excerpt (heir according to hope of life everlasting), identified as Tt 3:7 in Denzinger-Schonmetzer 1528; Titus 3:7 lies inside the frozen passage Titus 3:4-7. The decree's Romans 5 material (e.g. Rom. 5:10 in the omitted causes, DS 1529) falls in the portion removed by the displayed ellipsis and is not linked on this evidence. Primary-text flags: PD English verified (Waterworth 1848); ellipsis marks omission of the final/efficient/meritorious/instrumental causes between the two excerpts Excerpt avoids the decree's embedded scriptural quotations",
+    "passageIds": [
+      "titus-3-4-7"
+    ],
+    "primaryText": {
+      "citation": "Council of Trent, Session VI (13 January 1547), Decree on Justification, ch. VII, trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848), pp. 34–35, Hanover Historical Texts Project, https://history.hanover.edu/texts/trent/ct06.html",
+      "displayMode": "quote",
+      "edition": "Council of Trent, Session VI (13 January 1547), Decree on Justification, ch. VII, trans. J. Waterworth, The Canons and Decrees of the Sacred and Oecumenical Council of Trent (London: Dolman, 1848), pp. 34–35, Hanover Historical Texts Project, https://history.hanover.edu/texts/trent/ct06.html",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1848 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "This disposition, or preparation, is followed by Justification itself, which is not remission of sins merely, but also the sanctification and renewal of the inward man, through the voluntary reception of the grace, and of the gifts, whereby man of unjust becomes just, and of an enemy a friend, that so he may be an heir according to hope of life everlasting. … lastly, the alone formal cause is the justice of God, not that whereby He Himself is just, but that whereby He maketh us just, that, to wit, with which we being endowed by Him, are renewed in the spirit of our mind, and we are not only reputed, but are truly called, and are, just, receiving justice within us, each one according to his own measure, which the Holy Ghost distributes to every one as He wills, and according to each one's proper disposition and co-operation."
+    },
+    "status": "editorially-approved",
+    "summary": "Trent's sixteen chapters and thirty-three canons defined the Roman Catholic formulation: justification begins from prevenient grace without preceding merits; adults assent and cooperate with grace and can reject it; justification is not remission of sins merely but also sanctification and renewal of the inward person, its formal cause being God's justice infused within, so the justified are truly made just, receiving faith, hope, and charity together; faith is the beginning, foundation, and root of justification, and nothing preceding it merits its grace; justification can increase, be lost, and be recovered, and good works done in grace truly merit increase of grace and eternal life. It did not adopt every scholastic opinion (e.g. it left the manner of certainty and several Thomist/Scotist questions open) and did not define a complete system of predestination. Dissenting party: the Lutheran and Reformed churches, whose justification by faith alone in the sense Trent understood it is anathematized in canons 9, 11, and related canons. Boundary: recorded for the justification formulation; the sacramental system as such is excluded per the Ecclesiology fence.",
+    "timelineSet": "councils",
+    "title": "Council of Trent (1547) — Decree on Justification",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-council-of-trent-1547-justification-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "polish-brethren",
+      "faustus-socrinus"
+    ],
+    "citation": "The Racovian Catechism, Section V, ch. 8 (Of the Death of Christ), trans. Thomas Rees (London: Longman, Hurst, Rees, Orme and Brown, 1818), p. 305, translated from the revised Amsterdam Latin edition of 1680; the catechism was first published in Polish at Rakow in 1605 and in Latin in 1609, and the 1680 Latin is a corrected and enlarged revision, so the displayed wording is version-exact to Rees 1818 / Latin 1680, not to the 1605 Polish text.",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1605,
+      "latest": null,
+      "note": "Milestone and sort date 1605: first publication in Polish at Rakow (Latin edition 1609). Displayed-text dates are later and must always travel with the quotation: revised Latin edition, Amsterdam 1680 (revised by Andrzej Wiszowaty and Benedykt Wiszowaty), in Thomas Rees's English translation, London 1818. Sort the node chronologically at 1605, before the Remonstrance (1610) and Dort (1618-1619); never date the displayed wording to 1605."
+    },
+    "displayRole": "primary",
+    "id": "racovian-catechism-1605-satisfaction",
+    "notes": "Distinct Salvation record from the Trinity racovian-catechism-1605 milestone; coordinator dedupe decision needed. Version-exact label required wherever the text is shown: 'Racovian Catechism (1605), Section V, ch. 8, as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (1818)'. Rees translated the latest authorized (1680) edition, which had been corrected and enlarged by successive editors; he expressly declined to catalogue all alterations from the first edition, noting only a few remarkable deviations, so no sentence of the displayed excerpt may be attributed to the 1605 Polish wording without a separate collation. Faustus Socinus died in 1604, before first publication; the catechism was completed and published by his associates, so authorIds record the tradition, not sole authorship of the displayed text. No passage is explicitly cited in the displayed excerpt; passageIds remain empty (thematic relevance to atonement passages does not count). Primary-text flags: Version-exact to Rees 1818, translating the revised and enlarged Amsterdam Latin text of 1680 — not the 1605 Polish original and not the 1609 Latin; label must read 'Racovian Catechism (1605), Section V, ch. 8, as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (1818)' wherever shown Milestone sort date is 1605 (first Polish publication), placing the node before the Remonstrance (1610) and Dort (1618-1619); the displayed wording itself dates to 1680/1818 and must never be dated 1605 Rees translated the latest authorized edition and did not catalogue all alterations from the first edition, so the excerpt cannot be attributed to the 1605 wording without separate collation",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "The Racovian Catechism (first published in Polish, Rakow 1605; Latin 1609), Section V, ch. 8 (Of the Death of Christ), as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (London: Longman, Hurst, Rees, Orme and Brown, 1818), p. 305",
+      "displayMode": "quote",
+      "edition": "The Racovian Catechism (first published in Polish, Rakow 1605; Latin 1609), Section V, ch. 8 (Of the Death of Christ), as revised in the Amsterdam Latin edition of 1680, trans. Thomas Rees (London: Longman, Hurst, Rees, Orme and Brown, 1818), p. 305",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1818 translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "But to a free forgiveness nothing is more opposite than such a satisfaction as they contend for, and the payment of an equivalent price. For where a creditor is satisfied, either by the debtor himself, or by another person on the debtor's behalf, it cannot with truth be said of him that he freely forgives the debt."
+    },
+    "status": "editorially-approved",
+    "summary": "The Polish Brethren's catechism formulated the Socinian dissent on how Christ saves: God freely forgives the repentant, and a satisfaction or payment of an equivalent price is opposite to free forgiveness, since a creditor who is satisfied cannot truly be said freely to forgive the debt; Christ therefore saves as prophet, example, and confirmer of God's promises, his death sealing his teaching and his resurrection proving the promised eternal life, with justification tied to faith working in obedience rather than imputed satisfaction. It did not persuade the magisterial Reformation churches, which condemned Socinianism, and its account depends on its prior denial of Christ's eternal deity and of the Trinity (recorded in those doctrines, cross-referenced not duplicated). Dissenting party: the Socinian/Polish Brethren themselves, dissenting from Catholic, Lutheran, and Reformed satisfaction and imputation formulations alike.",
+    "timelineSet": "councils",
+    "title": "Socinian Dissent — Racovian Catechism on Satisfaction (1605; displayed text from the revised Latin of 1680, in Rees's English of 1818)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-racovian-catechism-1605-satisfaction-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "jacobus-arminius",
+      "jan-uytenbogaert"
+    ],
+    "citation": "The Five Articles of the Remonstrance (1610), Article I, in Philip Schaff, The Creeds of Christendom vol. III (New York: Harper & Brothers, 1877), pp. 545–549, https://www.ccel.org/ccel/schaff/creeds3.iv.xv.html",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1610,
+      "latest": null,
+      "note": "Five articles drawn up by Arminius's followers (drafted by Jan Uytenbogaert), signed at The Hague January 1610 and presented to the States of Holland July 1610; Arminius had died in 1609."
+    },
+    "displayRole": "primary",
+    "id": "remonstrance-1610",
+    "notes": "PD English verified: Schaff 1877 translation; displayed excerpt truncates before the article's embedded John 3:36 quotation. Author stubs needed: jacobus-arminius (involved party, deceased before drafting), jan-uytenbogaert. Evidenced references John 3:36, John 3:16, 1 John 2:2 in Articles I–II; passageIds empty pending id freeze. Passage-link evidence: john-3-19-20-36: Milestone evidence, immediately after the displayed excerpt: Article I closes by expressly invoking John iii. 36 (Schaff, Creeds of Christendom vol. III, 1877, pp. 545-549); the displayed excerpt truncates before that quotation to avoid embedded Bible wording. John 3:36 lies inside the frozen passage John 3:19-20, 36.; john-3-16-18: Milestone evidence, not displayed text: Article II expressly invokes John iii. 16 (Schaff, Creeds vol. III, pp. 545-549); John 3:16 lies inside the frozen passage John 3:16-18. Article II also invokes 1 John ii. 2, for which there is no frozen passage, so it is not linked. Primary-text flags: PD English verified (Schaff 1877); excerpt truncates before Article I's embedded John 3:36 quotation — ellipsis is editorial 'alienate' is Schaff's wording, not 'alienated'; modernized online versions were not used",
+    "passageIds": [
+      "john-3-19-20-36",
+      "john-3-16-18"
+    ],
+    "primaryText": {
+      "citation": "The Five Articles of the Remonstrance (1610), Article I, in Philip Schaff, The Creeds of Christendom vol. III (New York: Harper & Brothers, 1877), pp. 545–549, https://www.ccel.org/ccel/schaff/creeds3.iv.xv.html",
+      "displayMode": "quote",
+      "edition": "The Five Articles of the Remonstrance (1610), Article I, in Philip Schaff, The Creeds of Christendom vol. III (New York: Harper & Brothers, 1877), pp. 545–549, https://www.ccel.org/ccel/schaff/creeds3.iv.xv.html",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1877 translation as printed by Schaff",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "That God, by an eternal, unchangeable purpose in Jesus Christ his Son, before the foundation of the world, hath determined, out of the fallen, sinful race of men, to save in Christ, for Christ's sake, and through Christ, those who, through the grace of the Holy Ghost, shall believe on this his Son Jesus, and shall persevere in this faith and obedience of faith, through this grace, even to the end; and, on the other hand, to leave the incorrigible and unbelieving in sin and under wrath, and to condemn them as alienate from Christ …"
+    },
+    "status": "editorially-approved",
+    "summary": "The Remonstrance's five positive articles formulated the Arminian dissent: election is God's eternal purpose to save in Christ those who through the Holy Spirit's grace believe and persevere, leaving the incorrigible unbelieving under wrath; Christ died for all, obtaining redemption for all though only believers enjoy forgiveness; fallen people have no saving grace of themselves and must be born again; grace is the beginning, continuance, and accomplishment of all good yet can be resisted; and on perseverance the articles affirm Christ's keeping help while leaving whether believers can fall away for further inquiry from Scripture. It did not itself settle that fifth question in its final form, nor define a complete system of sanctification or assurance. Dissenting party: the Remonstrants dissent from the high Calvinist teaching they list and reject (absolute predestination, Christ's death for the elect only, irresistible grace, necessary perseverance); the Contra-Remonstrants under Gomarus opposed them, leading to Dort.",
+    "timelineSet": "councils",
+    "title": "Arminian Controversy — The Remonstrance (1610)",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-remonstrance-1610-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Canons of Dort, First Head, Articles VII and IX, English abridgment of the Reformed Dutch Church in America as printed in Philip Schaff, The Creeds of Christendom vol. III (1877), pp. 550–597, https://www.ccel.org/ccel/schaff/creeds3.iv.xvi.html",
+    "date": {
+      "certainty": "range",
+      "earliest": 1618,
+      "latest": 1619,
+      "note": "National Synod at Dordrecht, 13 November 1618 to 9 May 1619; canons officially published 6 May 1619."
+    },
+    "displayRole": "primary",
+    "id": "synod-of-dort-1618-1619",
+    "notes": "PD English verified: Schaff 1877 printing of the received English abridgment. Abridgment scope corrected per Schaff's own headnote: the English text contains only the positive articles on the Five Points and omits the Preface and Conclusion, the Rejection of Errors, and the Sentence against the Remonstrants; display must not imply the full canons, and the milestone summary's statements about the rejected Remonstrant articles rest on the full Latin acts printed by Schaff before the abridgment, not on the displayed English. Evidenced references Eph. 1:4-6 and Rom. 8:30 in First Head, Article VII, para. 2, are explicit in the article but omitted from the displayed excerpt; both are linked (eph-1-3-14, rom-8-28-30) with that status recorded. Passage-link evidence: eph-1-3-14: Milestone evidence, in the same article as the displayed excerpt but omitted from display: First Head, Article VII, para. 2, expressly invokes Eph. i. 4-6 (Schaff, Creeds vol. III, 1877, English abridgment); Ephesians 1:4-6 lies inside the frozen passage Ephesians 1:3-14.; rom-8-28-30: Milestone evidence, in the same article as the displayed excerpt but omitted from display: First Head, Article VII, para. 2, expressly invokes Rom. viii. 30 (Schaff, Creeds vol. III, 1877, English abridgment); Romans 8:30 lies inside the frozen passage Romans 8:28-30. Primary-text flags: PD English verified (Schaff 1877); ellipsis joins Article VII para. 1 to Article IX, omitting Article VII para. 2 (with its Ephesians 1:4-6 and Romans 8:30 citations), Article VIII, and the embedded scripture quotations Schaff's English is an abridgment containing only the positive articles on the Five Points; per Schaff's headnote it omits the Preface and Conclusion, the Rejection of Errors, and the Sentence against the Remonstrants — display must not imply the full canons (the earlier 'positive articles + conclusion' description was wrong and is corrected)",
+    "passageIds": [
+      "eph-1-3-14",
+      "rom-8-28-30"
+    ],
+    "primaryText": {
+      "citation": "Canons of Dort, First Head, Articles VII and IX, English abridgment of the Reformed Dutch Church in America as printed in Philip Schaff, The Creeds of Christendom vol. III (1877), pp. 582–583, https://www.ccel.org/ccel/schaff/creeds3.iv.xvi.html",
+      "displayMode": "quote",
+      "edition": "Canons of Dort, First Head, Articles VII and IX, English abridgment of the Reformed Dutch Church in America as printed in Philip Schaff, The Creeds of Christendom vol. III (1877), pp. 582–583, https://www.ccel.org/ccel/schaff/creeds3.iv.xvi.html",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1877 printing of the received English translation",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "Election is the unchangeable purpose of God, whereby, before the foundation of the world, he hath, out of mere grace, according to the sovereign good pleasure of his own will, chosen, from the whole human race, which had fallen through their own fault, from their primitive state of rectitude, into sin and destruction, a certain number of persons to redemption in Christ, whom he from eternity appointed the Mediator and head of the elect, and the foundation of salvation. … This election was not founded upon foreseen faith, and the obedience of faith, holiness, or any other good quality or disposition in man, as the prerequisite, cause, or condition on which it depended; but men are chosen to faith and to the obedience of faith, holiness, etc."
+    },
+    "status": "editorially-approved",
+    "summary": "Dort answered the Remonstrance head by head: election is God's unchangeable purpose, of mere grace, to choose a certain number from fallen humanity to redemption in Christ, not founded on foreseen faith or holiness; Christ's death is of infinite worth and abundantly sufficient for the whole world, while its saving efficacy extends to the elect; fallen people cannot convert themselves, and regeneration/conversion is God's work through Word and Spirit, not a mere moral suasion leaving the decisive act to free will; and those God effectually calls he preserves so they neither totally nor finally fall away. It did not adopt the later five-point TULIP acronym or order, did not settle supra- versus infralapsarian ordering, and expressly denied that election doctrine licenses carnal security. Dissenting party: the Remonstrants, whose five articles were rejected and whose ministers were deposed; Arminian churches and later Wesleyan traditions continue the dissent.",
+    "timelineSet": "councils",
+    "title": "Synod of Dort (1618–1619) — Canons on the Five Heads",
+    "type": "council",
+    "verificationRecordIds": [
+      "ver-synod-of-dort-1618-1619-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "anne-hutchinson",
+      "john-cotton",
+      "john-wheelwright"
+    ],
+    "citation": "Summary based on the 1637 synod catalogue of errors and Winthrop's Short Story (1644) as reported in standard histories; no single decree text is displayed. See e.g. Antinomian Controversy overview, https://en.wikipedia.org/wiki/Antinomian_Controversy (orientation only; verification must replace with primary/ scholarly citations).",
+    "date": {
+      "certainty": "range",
+      "earliest": 1636,
+      "latest": 1638,
+      "note": "Massachusetts Bay Colony, October 1636 to March 1638 (Hutchinson's excommunication). Related English antinomian teaching (Eaton, Towne, Crisp) runs 1630s–1640s and is noted, not separately noded."
+    },
+    "displayRole": "primary",
+    "id": "antinomian-controversy-1636-1638",
+    "notes": "Summary-only: no single decree; chief narrative source (Winthrop) is hostile — hostile-witness flag. Author stubs needed: anne-hutchinson, john-cotton, john-wheelwright. Citation is the weakest in this set and is flagged for replacement at verification. passageIds empty. Primary-text flags: SUMMARY-ONLY: no single decree exists to display Hostile-witness source problem must be stated wherever the summary is shown",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "No single decree or confession; chief sources are the 1637 synod catalogue of errors and Winthrop's Short Story (1644), a hostile account",
+      "displayMode": "summary-only",
+      "edition": "No single decree or confession; chief sources are the 1637 synod catalogue of errors and Winthrop's Short Story (1644), a hostile account",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Not applicable — no primary text displayed",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): in Massachusetts Bay in 1636–1638, Anne Hutchinson, John Wheelwright, and their Free Grace supporters held that sanctification cannot evidence justification and that assurance rests on the Spirit's immediate witness; the colony's ministers and magistrates condemned those opinions and banished Wheelwright and Hutchinson. Both sides professed salvation by free grace; they divided over evidences and assurance.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "The controversy tested how justification relates to sanctification and assurance within a shared Reformed commitment to free grace: Anne Hutchinson, John Wheelwright, and their supporters, drawing on John Cotton, held that sanctification and inward change cannot evidence justification and that assurance rests on the Spirit's immediate witness and union with Christ, accusing most ministers of preaching a covenant of works; the colony's ministers and magistrates answered that sanctification is a valid, subordinate evidence of justification and condemned the opposing opinions in the 1637 synod's catalogue of errors, banishing Wheelwright and Hutchinson. It did not settle the underlying question for later Reformed theology, which continued to debate evidences of grace, and the label 'antinomian' was the opponents' charge, denied by those so named. Dissenting party: the Free Grace advocates, dissenting from the colony's ministerial establishment; the establishment in turn treated them as the dissent to be disciplined.",
+    "timelineSet": "councils",
+    "title": "Antinomian (Free Grace) Controversy (1636–1638)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-antinomian-controversy-1636-1638-001"
+    ]
+  },
+  {
+    "authorIds": [],
+    "citation": "Westminster Confession of Faith, Chapter XI (full), CCEL text, https://www.ccel.org/creeds/westminster.htm; cf. Schaff, The Creeds of Christendom vol. III (1877).",
+    "date": {
+      "certainty": "exact",
+      "earliest": 1646,
+      "latest": null,
+      "note": "Confession completed by the Westminster Assembly 1646 and presented to Parliament that year; first printed Edinburgh 1647. Node scope chapters X–XVIII; displayed text chapter XI."
+    },
+    "displayRole": "primary",
+    "id": "westminster-confession-1646-chapter-xi",
+    "notes": "Distinct Salvation record from the Trinity westminster-confession-1646 milestone (II.3); coordinator dedupe decision needed. Edition disposition: the displayed text follows the CCEL text exactly and must be cited as that edition only; it is not identical to Schaff, Creeds of Christendom vol. III (1877), which prints XI.1 with 'nor by imputing faith itself' where CCEL reads 'not by imputing faith itself', with further capitalization and punctuation differences; modern editions also print 'anything' for 'any thing'. The 'all the elect' / 'the elect' variant recorded in the earlier flag was not verified in this check and must not be asserted. Before publication, either keep the CCEL text with CCEL-only citation or re-transcribe XI from Schaff (whose text is the 1647 Edinburgh second edition with spelling and punctuation modernized) and cite Schaff; do not mix the two. Proof texts are not part of the confession text, are not displayed, and ground no passage links; passageIds therefore remain empty under the explicit-citation rule. Primary-text flags: Full Chapter XI, sections 1-6; section numbers retained Edition disposition: displayed text is the CCEL text exactly and must be cited as that edition only; Schaff, Creeds of Christendom vol. III (1877), differs at XI.1 ('nor by imputing faith itself' for CCEL's 'not by imputing faith itself') and in capitalization and punctuation, and modern editions print 'anything' for 'any thing'; before publication either keep CCEL text with CCEL-only citation or re-transcribe from Schaff (1647 Edinburgh second edition, spelling and punctuation modernized) — do not mix editions, and do not assert the unverified 'all the elect' / 'the elect' variant Scripture proof texts are not part of the confession and are not displayed; they ground no passage links",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "Westminster Confession of Faith, Chapter XI (full), CCEL text, https://www.ccel.org/creeds/westminster.htm",
+      "displayMode": "quote",
+      "edition": "Westminster Confession of Faith, Chapter XI (full), CCEL text, https://www.ccel.org/creeds/westminster.htm",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1646 text",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "1. Those whom God effectually calleth, he also freely justifieth: not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous; not for any thing wrought in them, or done by them, but for Christ's sake alone; not by imputing faith itself, the act of believing, or any other evangelical obedience to them, as their righteousness, but by imputing the obedience and satisfaction of Christ unto them, they receiving and resting on him and his righteousness by faith; which faith they have not of themselves: it is the gift of God. 2. Faith, thus receiving and resting on Christ and his righteousness, is the alone instrument of justification; yet is it not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but worketh by love. 3. Christ, by his obedience and death, did fully discharge the debt of all those that are thus justified, and did make a proper, real, and full satisfaction to his Father's justice in their behalf. Yet, inasmuch as he was given by the Father for them, and his obedience and satisfaction accepted in their stead; and both freely, not for any thing in them, their justification is only of free grace; that both the exact justice and rich grace of God might be glorified in the justification of sinners. 4. God did, from all eternity, decree to justify all the elect; and Christ did, in the fullness of time, die for their sins, and rise again for their justification; nevertheless they are not justified until the Holy Spirit doth, in due time, actually apply Christ unto them. 5. God doth continue to forgive the sins of those that are justified: and, although they can never fall from the state of justification, yet they may by their sins fall under God's Fatherly displeasure, and not have the light of his countenance restored unto them until they humble themselves, confess their sins, beg pardon, and renew their faith and repentance. 6. The justification of believers under the Old Testament was, in all these respects, one and the same with the justification of believers under the New Testament."
+    },
+    "status": "editorially-approved",
+    "summary": "Chapters X–XVIII gave the classic Reformed formulation of the application of redemption: effectual calling (X), justification not by infusing righteousness but by pardoning sins and accounting persons righteous through imputation of Christ's obedience and satisfaction, received by faith alone as instrument yet never alone in the person (XI), adoption (XII), sanctification real yet imperfect with remaining corruption (XIII), saving faith, repentance, and good works as fruits that cannot merit pardon (XIV–XVI), perseverance of the saints (XVII), and assurance attainable yet shakeable (XVIII). It did not settle the extent-of-atonement debate in the later Amyraldian form, nor bind the churches that later revised its church-state chapters. Dissenting party: Arminian and later Wesleyan traditions reject its unconditional election and necessary perseverance; Roman Catholic teaching rejects its forensic justification; antinomian critics charged its law-and-works chapters with legalism.",
+    "timelineSet": "councils",
+    "title": "Westminster Confession (1646) — Chapters X–XVIII, Text Chapter XI",
+    "type": "confession",
+    "verificationRecordIds": [
+      "ver-westminster-confession-1646-chapter-xi-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "john-wesley"
+    ],
+    "citation": "John Wesley, A Plain Account of Christian Perfection (1766), §26 propositions, CCEL text, https://ccel.org/ccel/wesley/perfection.ii.vi.html",
+    "date": {
+      "certainty": "range",
+      "earliest": 1740,
+      "latest": 1766,
+      "note": "From the 1740s Methodist preaching and hymns on Christian perfection to Wesley's A Plain Account of Christian Perfection (1766), which states the doctrine in numbered propositions."
+    },
+    "displayRole": "primary",
+    "id": "wesleyan-perfection-controversy-1740-1766",
+    "notes": "Author stub needed: john-wesley. Displayed propositions contain only a scripture reference (1 John 4:18), no quoted wording. passageIds empty pending id freeze. Primary-text flags: Ellipses mark omission of proposition 3 and the remainder of proposition 7; quotation marks are Wesley's own around the propositions Scripture references retained; no Bible wording beyond Wesley's short quoted phrases",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "John Wesley, A Plain Account of Christian Perfection (1766), §26, propositions 2 and 4–7, CCEL text, https://ccel.org/ccel/wesley/perfection.ii.vi.html",
+      "displayMode": "quote",
+      "edition": "John Wesley, A Plain Account of Christian Perfection (1766), §26, propositions 2 and 4–7, CCEL text, https://ccel.org/ccel/wesley/perfection.ii.vi.html",
+      "gloss": null,
+      "language": "English",
+      "publicDomainBasis": "1766 original English text",
+      "reproducibilityStatus": "public-domain",
+      "summary": null,
+      "text": "“(2.) It is not so early as justification; for justified persons are to ‘go on unto perfection.’ (Heb. 6:1.) … (4.) It is not absolute. Absolute perfection belongs not to man, nor to angels, but to God alone. (5.) It does not make a man infallible: None is infallible, while he remains in the body. (6.) Is it sinless? It is not worth while to contend for a term. It is ‘salvation from sin.’ (7.) It is ‘perfect love.’ (1 John 4:18.) This is the essence of it …”"
+    },
+    "status": "editorially-approved",
+    "summary": "John Wesley formulated entire sanctification as Christian perfection attainable in this life: not absolute or angelic perfection, not freedom from ignorance, mistake, temptation, or infirmity, and not a state that cannot grow, but perfect love of God and neighbour, salvation from sin in the sense of a heart cleansed and wholly devoted, ordinarily preceded and followed by gradual growth and sometimes received in an instantaneous change after justification. It did not claim sinless infallibility or dispense anyone from ordinances and doing good, and Wesley left the exact timing and terminology ('sinless' or not) deliberately flexible. Dissenting party: Calvinist critics (notably Augustus Toplady in the wider 1770s controversy) and many Anglican and Reformed divines rejected attainable perfection and Wesley's accompanying Arminian account of grace; some Methodist perfectionists later pressed the doctrine beyond Wesley's qualifications.",
+    "timelineSet": "councils",
+    "title": "Wesleyan Perfection Controversy (1740s–1766)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-wesleyan-perfection-controversy-1740-1766-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "hosea-ballou",
+      "john-murray",
+      "elhanan-winchester"
+    ],
+    "citation": "Summary based on standard histories of American Universalism (Winchester Profession 1803; Ballou, Treatise on Atonement, 1805; restorationist secession 1831); no primary text displayed. Orientation: https://biblicaltraining.org/library/universalism (verification must supply scholarly citations).",
+    "date": {
+      "certainty": "range",
+      "earliest": 1770,
+      "latest": 1831,
+      "note": "From John Murray's arrival and preaching in America (1770) and the Winchester Profession (1803) and Hosea Ballou's Treatise on Atonement (1805) to the restorationist secession of 1831. Earlier universal-restoration teaching (Origen and others) belongs to the fathers set, not this node."
+    },
+    "displayRole": "primary",
+    "id": "universalism-controversy-1770-1831",
+    "notes": "Summary-only per task instruction (modern/dissent node), although public-domain Universalist texts exist. Author stubs needed: hosea-ballou, john-murray, elhanan-winchester. Eschatology fence: final-punishment sequencing as such is Eschatology; this node records only the final-salvation dissent. passageIds empty. Primary-text flags: SUMMARY-ONLY per task instruction for modern/dissent nodes",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "No primary text displayed by design (modern/dissent node); Winchester Profession (1803) and Ballou's Treatise on Atonement (1805) are the candidate texts if display policy changes",
+      "displayMode": "summary-only",
+      "edition": "No primary text displayed by design (modern/dissent node); Winchester Profession (1803) and Ballou's Treatise on Atonement (1805) are the candidate texts if display policy changes",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "Not applicable — no primary text displayed, although public-domain texts exist",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): American Universalists taught that all people will finally be restored to holiness and happiness and denied eternal punishment — restorationists allowing limited corrective punishment after death, Hosea Ballou's ultra-universalism allowing none. The movement split over that difference in 1831.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "American Universalists formulated the dissent that all people will finally be restored to holiness and happiness, denying eternal punishment: restorationists (Winchester and later the 1831 seceders) held to limited, corrective punishment after death followed by universal restoration, while Hosea Ballou's ultra-universalism held that sin's punishment is confined to this life with no punishment after death, joined in his Treatise on Atonement to a denial that Christ's death satisfied divine justice. The Winchester Profession (1803) deliberately phrased the common belief in general terms. It did not settle the internal restorationist/ultra-universalist dispute, which split the movement in 1831, nor the Trinity and atonement questions Ballou raised. Dissenting party: the Universalists dissent from the received doctrine of eternal punishment held by the Calvinist, Arminian, and Catholic churches of the day; restorationists in turn dissented from Ballou. Modern/dissent node: summary-only by design.",
+    "timelineSet": "councils",
+    "title": "Universalism Controversy (1770–1831)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-universalism-controversy-1770-1831-001"
+    ]
+  },
+  {
+    "authorIds": [
+      "john-macarthur",
+      "zane-hodges",
+      "charles-ryrie"
+    ],
+    "citation": "Summary based on the published exchange: Hodges (1981), MacArthur (1988), Hodges and Ryrie (1989), all in copyright; no text displayed. Orientation: Christian Research Newsletter summary of the controversy, https://ftp.funet.fi/index/doc/religion/christian/NJB/text/cri/cri-nwsl/CRN0015A.TXT (verification must supply scholarly citations).",
+    "date": {
+      "certainty": "range",
+      "earliest": 1981,
+      "latest": 1989,
+      "note": "Zane Hodges, The Gospel Under Siege (1981); John MacArthur, The Gospel According to Jesus (1988); replies by Hodges (Absolutely Free!) and Charles Ryrie (So Great Salvation), both 1989. Roots in the 1959 Harrison/Stott exchange noted, not noded."
+    },
+    "displayRole": "primary",
+    "id": "lordship-salvation-controversy-1981-1989",
+    "notes": "Summary-only per task instruction; never quote the copyrighted books. Author stubs needed: john-macarthur, zane-hodges, charles-ryrie (living/recent figures — life dates null per standards §5 until verified). passageIds empty. Primary-text flags: SUMMARY-ONLY: copyrighted modern sources; never quote them in the left column",
+    "passageIds": [],
+    "primaryText": {
+      "citation": "No primary text displayed; the defining books (Hodges 1981; MacArthur 1988; Hodges and Ryrie 1989) are in copyright",
+      "displayMode": "summary-only",
+      "edition": "No primary text displayed; the defining books (Hodges 1981; MacArthur 1988; Hodges and Ryrie 1989) are in copyright",
+      "gloss": null,
+      "language": null,
+      "publicDomainBasis": "None — copyrighted sources, summary only",
+      "reproducibilityStatus": "not-reproducible",
+      "summary": "Summary (no primary text displayed): the lordship position holds that saving faith necessarily includes repentance and submission to Christ as Lord; the Free Grace position holds that eternal life is received by faith in Christ alone and that obedience belongs to discipleship, not justification. No confession settled the dispute.",
+      "text": null
+    },
+    "status": "editorially-approved",
+    "summary": "A modern evangelical, largely dispensational, dispute over the nature of saving faith: the lordship position (MacArthur) holds that saving faith necessarily includes repentance and submission to Christ as Lord, so a profession without a changed life gives no true assurance; the Free Grace position (Hodges, Ryrie) holds that eternal life is received by faith in Christ alone, that adding commitment or surrender as a condition compromises grace, and that obedience belongs to discipleship and rewards rather than to justification. It produced no confession or settlement and the camps persist. It did not decide the older Reformation questions it re-argues, and the label 'lordship salvation' comes largely from its critics. Dissenting party: each side dissents from the other; recorded without adjudication. Modern node: summary-only, sources in copyright.",
+    "timelineSet": "councils",
+    "title": "Lordship Salvation Controversy (1981–1989)",
+    "type": "controversy",
+    "verificationRecordIds": [
+      "ver-lordship-salvation-controversy-1981-1989-001"
+    ]
+  }
+]

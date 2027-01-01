@@ -1,19 +1,17 @@
 const pool = require("../db/db");
 const { biblePool, commentaryPool } = require("../db/db");
+const { withUser } = require("../db/userContext");
 const { logControllerError } = require("../utils/authErrors");
-
-const isPositiveInteger = (value) => {
-    return Number.isInteger(value) && value > 0;
-};
+const { isPositiveInteger, validateReadingPosition } = require("../utils/passageValidation");
 
 const getReadingState = async (req, res) => {
     const userId = req.user.userId;
 
     try {
-        const result = await pool.query(
+        const result = await withUser(pool, userId, (client) => client.query(
             "SELECT * FROM user_reading_state WHERE user_id = $1",
             [userId]
-        );
+        ));
 
         if (result.rows.length === 0) {
             return res.status(404).json({
@@ -97,6 +95,15 @@ const saveReadingState = async (req, res) => {
             });
         }
 
+        // The chapter (and the verse, when supplied) must actually
+        // exist in that book, not merely be a positive integer.
+        const position = await validateReadingPosition(bookId, chapter, verse);
+        if (position !== "ok") {
+            return res.status(400).json({
+                error: "The reading position is invalid."
+            });
+        }
+
         const translationExists = await biblePool.query(
             "SELECT 1 FROM bible_translations WHERE abbreviation = $1",
             [translation]
@@ -121,7 +128,7 @@ const saveReadingState = async (req, res) => {
             }
         }
 
-        const result = await pool.query(
+        const result = await withUser(pool, userId, (client) => client.query(
             `
             INSERT INTO user_reading_state (
                 user_id,
@@ -150,7 +157,7 @@ const saveReadingState = async (req, res) => {
                 commentaryId ?? null,
                 verse ?? null
             ]
-        );
+        ));
 
         return res.status(200).json({
             ...result.rows[0],

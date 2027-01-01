@@ -1,7 +1,7 @@
 # Offline Bible workbook importing
 
 Bible spreadsheet parsing is an independent operator tool in `tools/bible-import`.
-It is not an HTTP endpoint or a backend dependency. Node 22 is required. Do not
+It is not an HTTP endpoint or a backend dependency. Node 24 is required. Do not
 install this tool in the Vercel backend project or import it from application code.
 The previous `backend/src/scripts/importBible.js` entrypoint has been removed;
 merely importing any new module never opens a database or performs writes.

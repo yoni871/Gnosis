@@ -1,10 +1,28 @@
-import { resendVerification } from "../services/authService";
-import { useContext, useState } from "react";
+import { getRegistrationStatus, resendVerification } from "../services/authService";
+import { useContext, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import AuthContext from "../context/AuthContext";
 import Seo from "../components/Seo";
 import PasswordInput from "../components/PasswordInput";
 import { pageUrl } from "../utils/seo";
+import terms from "../../../shared/terms.json";
+
+// Phase 1 launch scope (owner decision 2026-12-19): United States
+// 13+ only. The selector offers only the United States and "Another
+// country" so nobody outside the launch scope is invited to declare a
+// residence the server would block. This list only collects the
+// declaration; the server is authoritative, enforces the launch phase
+// (backend/src/utils/registrationLaunchPhase.js), and applies the most
+// restrictive of geo country and declared residence -- a direct API
+// caller naming any other country is blocked server-side regardless
+// of this selector. "OTHER" lets a resident of any other country
+// answer truthfully without naming it; it is never sent as a country
+// code. Expanding this list requires the same owner approval and
+// legal prerequisites as enabling the corresponding launch phase
+// (docs/RegistrationGate.md), in the same change.
+const RESIDENCE_COUNTRIES = [
+    ["US", "United States"], ["OTHER", "Another country"],
+];
 
 export default function RegisterPage() {
     const {
@@ -15,6 +33,14 @@ export default function RegisterPage() {
     const [lastName, setLastName] = useState("");
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
+    const [ageRange, setAgeRange] = useState("");
+    const [declaredCountry, setDeclaredCountry] = useState("");
+    const [ageScreenComplete, setAgeScreenComplete] = useState(false);
+    // Neutral blocked state: set when the server returns
+    // REGISTRATION_NOT_AVAILABLE. It reveals neither the detected
+    // country nor the applicable age threshold.
+    const [eligibilityBlocked, setEligibilityBlocked] = useState(false);
+    const [acceptTerms, setAcceptTerms] = useState(false);
     const [registerError, setRegisterError] = useState("");
     // Issue #9: registration creates an unverified account and does not
     // log in. The page shows the check-email state for the registered
@@ -24,12 +50,25 @@ export default function RegisterPage() {
     const [registeredEmail, setRegisteredEmail] = useState("");
     const [resendStatus, setResendStatus] = useState("idle");
     const [isSubmitting, setIsSubmitting] = useState(false);
+    const [registrationStatus, setRegistrationStatus] = useState("checking");
+
+    useEffect(() => {
+        let active = true;
+        getRegistrationStatus().then(({ enabled, inviteOnly }) => {
+            if (active) setRegistrationStatus(enabled ? "open" : inviteOnly ? "invite" : "closed");
+        }).catch(() => {
+            if (active) setRegistrationStatus("closed");
+        });
+        return () => { active = false; };
+    }, []);
 
     //when a form is submitted, the browser creates a submit event
     //and passes it to the handler
     const handleSubmit = async (event) => {
         //without this react state could reset and the app would refresh
         event.preventDefault(); //html forms normally submit to a server url and reload the page
+        if ((registrationStatus !== "open" && registrationStatus !== "invite") || !ageScreenComplete || ageRange === "under13"
+            || !declaredCountry || declaredCountry === "OTHER" || eligibilityBlocked) return;
         setRegisterError("");
         setIsSubmitting(true);
 
@@ -38,7 +77,11 @@ export default function RegisterPage() {
                 firstName,
                 lastName,
                 email,
-                password
+                password,
+                ageRange,
+                declaredCountry,
+                acceptTerms,
+                termsVersion: terms.version,
             });
 
             if (result && result.email) {
@@ -46,7 +89,12 @@ export default function RegisterPage() {
                 setResendStatus("idle");
             }
         } catch (error) {
-            setRegisterError(error.message);
+            if (error.code === "REGISTRATION_CLOSED") setRegistrationStatus("closed");
+            else if (error.code === "REGISTRATION_NOT_AVAILABLE") {
+                setPassword("");
+                setEligibilityBlocked(true);
+            }
+            else setRegisterError(error.message);
         } finally {
             setIsSubmitting(false);
         }
@@ -57,7 +105,7 @@ export default function RegisterPage() {
         try {
             await resendVerification(registeredEmail);
             setResendStatus("sent");
-        } catch (error) {
+        } catch {
             setResendStatus("error");
         }
     };
@@ -286,7 +334,7 @@ export default function RegisterPage() {
                                             text-[12px]
                                             font-semibold
                                             tracking-wide
-                                            text-white
+                                            text-[var(--text-on-brand)]
                                             transition-all
                                             duration-200
                                             hover:bg-transparent
@@ -341,6 +389,72 @@ export default function RegisterPage() {
                                         Sign in
                                     </Link>
                                 </p>
+                            </div>
+                        ) : registrationStatus !== "open" && registrationStatus !== "invite" ? (
+                            <div role="status" aria-live="polite" className="mt-7 text-[14px] leading-6 text-[var(--text-primary)]">
+                                {registrationStatus === "checking"
+                                    ? "Checking registration availability…"
+                                    : "Account registration is currently closed. You can still read the Bible without an account."}
+                            </div>
+                        ) : !ageScreenComplete ? (
+                            <>
+                            {registrationStatus === "invite" && (
+                                <p role="status" className="mt-7 text-[14px] leading-6 text-[var(--text-primary)]">
+                                    Registration is currently invite-only. If you were invited, register with the invited email address.
+                                </p>
+                            )}
+                            <form className="mt-7 space-y-5" onSubmit={(event) => {
+                                event.preventDefault();
+                                if (ageRange && declaredCountry) setAgeScreenComplete(true);
+                            }}>
+                                <fieldset className="space-y-3">
+                                    <legend className="text-[14px] font-semibold text-[var(--text-primary)]">
+                                        What is your age range?
+                                    </legend>
+                                    {[
+                                        ["under13", "Under 13"],
+                                        ["13to15", "13–15"],
+                                        ["16to17", "16–17"],
+                                        ["18plus", "18 or older"],
+                                    ].map(([value, label]) => (
+                                        <label key={value} className="flex items-center gap-3 text-[14px] text-[var(--text-primary)]">
+                                            <input type="radio" name="ageRange" value={value} required
+                                                checked={ageRange === value}
+                                                onChange={() => setAgeRange(value)}
+                                                className="h-4 w-4 accent-[var(--color-brand)]" />
+                                            {label}
+                                        </label>
+                                    ))}
+                                </fieldset>
+                                <div>
+                                    <label htmlFor="declaredCountry" className="mb-1 block text-[14px] font-semibold text-[var(--text-primary)]">
+                                        Country of residence
+                                    </label>
+                                    <select id="declaredCountry" name="declaredCountry" required
+                                        value={declaredCountry}
+                                        onChange={(event) => setDeclaredCountry(event.target.value)}
+                                        autoComplete="country"
+                                        className="h-12 w-full border border-[var(--border-control)] bg-transparent px-3 text-[16px] text-[var(--text-primary)] outline-none transition-colors focus:border-[var(--color-brand)]">
+                                        <option value="">Select your country</option>
+                                        {RESIDENCE_COUNTRIES.map(([value, label]) => (
+                                            <option key={value} value={value}>{label}</option>
+                                        ))}
+                                    </select>
+                                </div>
+                                <button type="submit" className="h-12 w-full bg-[var(--color-brand)] px-5 text-[var(--text-on-brand)]">
+                                    Continue
+                                </button>
+                            </form>
+                            </>
+                        ) : ageRange === "under13" ? (
+                            <div role="status" className="mt-7 space-y-4 text-[14px] leading-6 text-[var(--text-primary)]">
+                                <p>Accounts are available only to people age 13 or older. You can continue reading the Bible without an account.</p>
+                                <Link to="/" className="underline">Continue to public reading</Link>
+                            </div>
+                        ) : declaredCountry === "OTHER" || eligibilityBlocked ? (
+                            <div role="status" className="mt-7 space-y-4 text-[14px] leading-6 text-[var(--text-primary)]">
+                                <p>Account registration is not available. You can continue reading the Bible without an account.</p>
+                                <Link to="/" className="underline">Continue to public reading</Link>
                             </div>
                         ) : (
                         <form 
@@ -540,6 +654,20 @@ export default function RegisterPage() {
                                 />
                             </div>
 
+                            <div className="space-y-3 text-[13px] leading-6 text-[var(--text-primary)]">
+                                <div className="flex items-start gap-3">
+                                    <input id="acceptTerms" type="checkbox" required checked={acceptTerms}
+                                        onChange={(event) => setAcceptTerms(event.target.checked)}
+                                        className="mt-1.5 h-4 w-4 shrink-0 accent-[var(--color-brand)]" />
+                                    <label htmlFor="acceptTerms">I agree to the Terms of Service.</label>
+                                </div>
+                                <p className="pl-7 text-[12px] text-[var(--text-muted)]">
+                                    Read the <Link to="/terms" className="underline">Terms of Service</Link> and{" "}
+                                    <Link to="/privacy" className="underline">Privacy Policy</Link>.
+                                    The Terms are a draft and are not yet in effect.
+                                </p>
+                            </div>
+
                             {registerError && (
                                 <p
                                     role="alert"
@@ -577,7 +705,7 @@ export default function RegisterPage() {
                                     text-[12px]
                                     font-semibold
                                     tracking-wide
-                                    text-white
+                                    text-[var(--text-on-brand)]
                                     transition-all
                                     duration-200
                                     hover:bg-transparent
@@ -641,6 +769,7 @@ export default function RegisterPage() {
                             text-[12px]
                             text-[var(--text-muted)]
                         ">
+                            Review our{" "}
                             <Link
                                 to="/privacy"
                                 className="
@@ -652,7 +781,12 @@ export default function RegisterPage() {
                                 "
                             >
                                 Privacy Policy
-                            </Link>
+                            </Link> and <Link
+                                to="/terms"
+                                className="underline decoration-[var(--border-control)] underline-offset-4 hover:decoration-[var(--color-brand)]"
+                            >
+                                Terms of Service
+                            </Link> before creating an account.
                         </p>
                 </div>
             </div>

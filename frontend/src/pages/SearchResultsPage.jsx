@@ -62,7 +62,7 @@ function ResultsPanel({ id, title, count, unit, active, children }) {
                 min-h-0 flex-col overflow-hidden rounded-xl
                 border border-transparent border-t-[4px]
                 border-t-[var(--color-brand)] bg-transparent
-                shadow-[0_8px_24px_rgba(80,55,35,0.08)]
+                shadow-[0_8px_24px_var(--shadow-search)]
                 min-[769px]:flex
             `}
         >

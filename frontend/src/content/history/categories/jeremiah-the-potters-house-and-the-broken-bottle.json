@@ -1,0 +1,332 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "Jeremiah is told, \"Thou shalt not take thee a wife, neither shalt thou have sons or daughters in this place\" because sons and daughters born here, with mothers and fathers, shall die grievous deaths, unlamented and unburied, consumed by sword and famine.",
+      "evidence": "Stored text. Wikipedia lists 16:1–9 among sign-acts in paraphrase; performance history is not settled here.",
+      "id": "clm-jeremiah-05-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "He must not enter the house of mourning or feasting: peace, lovingkindness, and mercies are taken away, great and small die unburied without lament, cutting, baldness, or cup of consolation, and voice of mirth, gladness, bridegroom, and bride will cease in their days.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-jeremiah-05-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "When the people ask what iniquity or sin brought this evil, the answer is fathers forsaking God for other gods and not keeping law, and this generation doing worse, walking after imagination of evil heart; therefore they will be cast into an unknown land to serve other gods day and night without favour.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-05-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Days come when it will no more be said, \"The LORD liveth, that brought up the children of Israel out of the land of Egypt\" but, \"The LORD liveth, that brought up the children of Israel from the land of the north,\" and from all lands whither driven, brought again into their fathers land.",
+      "evidence": "Stored text. The formula is text-stated; its fulfilment setting is not dated here.",
+      "id": "clm-jeremiah-05-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Many fishers and then many hunters will fish and hunt them from mountains, hills, and rock holes; God eyes are on all their ways, and first iniquity and sin are recompensed double for defiling the land and filling the inheritance with detestable carcases.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-jeremiah-05-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "The voice confesses, \"O LORD, my strength, and my fortress, and my refuge in the day of affliction,\" foresees Gentiles from earth ends confessing inherited lies and vanity, asks, \"Shall a man make gods unto himself, and they are no gods?\" and promises God will cause them to know his hand, might, and name.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-05-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Judah sin is written with pen of iron and point of diamond, graven on heart table and altar horns, while children remember altars and groves by green trees on high hills; substance, treasures, and high places go to spoil, heritage is discontinued, and enemies are served in an unknown land.",
+      "evidence": "Stored text. These four verses are listed among major Greek omissions in the CCEL table read; see textual claim below.",
+      "id": "clm-jeremiah-05-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Cursed is the man who trusts in man and makes flesh his arm, like heath in desert in parched, salt, uninhabited land; blessed is the man who trusts in the LORD, \"as a tree planted by the waters,\" roots by the river, leaf green in heat and drought, not ceasing from fruit.",
+      "evidence": "Stored text. Ellicott on 17:5–8 at stated scope paraphrases curse and beatitude as counterparts and the tree beside Psalm 1 in paraphrase.",
+      "id": "clm-jeremiah-05-008"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The stored wording reads, \"The heart is deceitful above all things, and desperately wicked: who can know it?\" Ellicott probably reads the second description, in paraphrase, as incurably sick or diseased, wickedness implied as moral taint following deliberate choice rather than the choice itself. The next verse answers that the LORD searches heart and tries reins to give according to ways and fruit of doings.",
+      "evidence": "Ellicott on 17:9–10 at stated scope argues the incurably diseased sense in paraphrase, citing the same term at 15:18 and elsewhere, and reads 17:10 as God's answer to who can know it. No arguing source for a rival lexical sense was read; the stored English surface alone is not presented as a sourced counter-limb, so the interpretive reading is graded probable, not debated. Only stored KJV is quoted.",
+      "id": "clm-jeremiah-05-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Riches gotten not by right are left mid-days like a partridge sitting on eggs it does not hatch, and the getter is a fool at his end; a glorious high throne from the beginning is the sanctuary place, and forsakers of the hope of Israel, fountain of living waters, are written in the earth.",
+      "evidence": "Stored text. Ellicott at stated scope paraphrases alternative partridge constructions; that interpretive limb is disclosed and qualified here, no construction is settled, and the established grade covers the stored wording only.",
+      "id": "clm-jeremiah-05-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "The plea runs, \"Heal me, O LORD, and I shall be healed; save me, and I shall be saved: for thou art my praise\" against mockers asking where the word of the LORD is; the speaker has not hastened from being a pastor to follow God nor desired the woeful day, asks God not be a terror, and prays persecutors be confounded with double destruction.",
+      "evidence": "Stored text. Voice and genre debated below; no psychology asserted.",
+      "id": "clm-jeremiah-05-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "At the gate of the children of the people and all Jerusalem gates, kings and inhabitants must bear no burden on the sabbath, carry none from houses, do no work, and hallow the sabbath as commanded to fathers, who instead made their neck stiff and would not hear or receive instruction.",
+      "evidence": "Stored text. Ellicott at stated scope paraphrases the gate as unidentified elsewhere and left to conjecture; no gate identification is claimed.",
+      "id": "clm-jeremiah-05-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "If sabbath burdens cease and the day is hallowed, kings and princes on David throne will enter the gates and the city remain for ever, with offerings from Judah cities, Benjamin, plain, mountains, and south; if not, unquenchable fire kindled in the gates will devour Jerusalem palaces.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-jeremiah-05-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "At the potter house a vessel marred in the potter hand is made again another vessel as seemed good to the potter; the word asks, \"O house of Israel, cannot I do with you as this potter? … as the clay is in the potter's hand, so are ye in mine hand …\"",
+      "evidence": "Stored text. Barnes at stated scope paraphrases the potter reworking marred clay rather than discarding it.",
+      "id": "clm-jeremiah-05-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Concerning a nation or kingdom spoken against to pluck up, pull down, and destroy, if it turns from evil God will repent of the evil thought; concerning one spoken of to build and plant, if it does evil and does not obey, God will repent of the good meant to benefit it.",
+      "evidence": "Stored text. Barnes at stated scope paraphrases these dealings as conditional.",
+      "id": "clm-jeremiah-05-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Judah and Jerusalem are told God frames evil and devises a device against them, so each must return from evil way and make ways and doings good; they answer, \"There is no hope: but we will walk after our own devices,\" each in imagination of evil heart.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-jeremiah-05-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Among the heathen such a thing is unheard: the virgin of Israel has done a very horrible thing, forsaking snow of Lebanon and cold flowing waters, forgetting God, burning incense to vanity, stumbling from ancient paths; land becomes desolate hissing, and God shows the back, not the face, in calamity.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-05-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Opponents devise devices, trusting law from priest, counsel from wise, and word from prophet will not perish, and will smite Jeremiah with the tongue; he asks God to heed, remembers standing to speak good and turn wrath, yet prays children be delivered to famine, wives bereaved, men put to death, and iniquity not forgiven or blotted out.",
+      "evidence": "Stored text. Barnes at stated scope paraphrases the plot and imprecation; the prayer content is reported, not endorsed or diagnosed here.",
+      "id": "clm-jeremiah-05-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "With ancients of people and priests, Jeremiah takes a potter earthen bottle to the valley of the son of Hinnom by the east gate and proclaims evil making ears tingle, because the place was estranged, incense burned to unknown gods, filled with blood of innocents, and high places of Baal built to burn sons, which God commanded not, spoke not, nor came into his mind.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-jeremiah-05-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "The place will no more be called Tophet or valley of the son of Hinnom, but valley of slaughter; counsel is made void, people fall by sword, carcases feed fowls and beasts, city becomes desolate hissing, and in siege they eat flesh of sons, daughters, and friends.",
+      "evidence": "Stored text. Siege cannibalism is oracle content as presented, not claimed as a dated event report here.",
+      "id": "clm-jeremiah-05-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "The bottle is broken before the men: \"Even so will I break this people and this city, as one breaketh a potter's vessel, that cannot be made whole again\"; burial in Tophet till no place remains, city made as Tophet, houses defiled for roof incense to host of heaven and drink offerings to other gods.",
+      "evidence": "Stored text supplies its own interpretation.",
+      "id": "clm-jeremiah-05-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "From Tophet Jeremiah stands in the court of the LORD house and tells all the people God will bring on city and towns all pronounced evil, because they hardened necks and would not hear his words.",
+      "evidence": "Stored text.",
+      "id": "clm-jeremiah-05-022"
+    },
+    {
+      "assessment": "established",
+      "claim": "Pashur son of Immer, priest and chief governor in the house of the LORD, hears Jeremiah, smites him, and puts him in stocks at the high gate of Benjamin; released next day, Pashur is renamed Magormissabib, made terror to himself and friends, Judah given to Babylon king, city strength and king treasures carried to Babylon, and Pashur house goes captive to die and be buried there.",
+      "evidence": "Stored text. This Pashur son of Immer is distinguished from Pashur son of Melchiah at 21:1 by the stored patronymics.",
+      "id": "clm-jeremiah-05-023"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The stored wording reads, \"O LORD, thou hast deceived me, and I was deceived: thou art stronger than I, and hast prevailed: I am in derision daily, every one mocketh me.\" How the first verb is to be understood is debated in paraphrase in a composite public-domain commentary compilation: enticed or allured into the office despite hesitation, persuaded against his will by stronger divine inducement, or deceived as the stored surface and an ironic reading of enemies charge suggest. The passage continues with crying violence and spoil, resolve not to speak, word as burning fire shut up in bones, and familiars watching for halting. Licensed wording is nowhere used.",
+      "evidence": "The composite, unnamed-commentator compilation on 20:7 read in full at that verse scope paraphrases entice/allure, persuade, ironic, and deceived readings and the break after 20:6; individual limbs are not attributed to named commentators in the source as read, so attribution is to the compilation only. Only stored KJV is quoted.",
+      "id": "clm-jeremiah-05-024"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD is with the speaker as a mighty terrible one, persecutors stumble and are ashamed with everlasting confusion; the LORD of hosts who tries righteous, reins, and heart is asked to let him see vengeance, for his cause is opened; then, \"Sing unto the LORD, praise ye the LORD: for he hath delivered the soul of the poor from the hand of evildoers.\"",
+      "evidence": "Stored text read in full.",
+      "id": "clm-jeremiah-05-025"
+    },
+    {
+      "assessment": "established",
+      "claim": "The day of birth is cursed and not blessed, the man who told his father of a man child cursed like overthrown cities, hearing cry in morning and shouting at noontide, because the speaker was not slain from the womb; he asks why he came forth to see labour and sorrow, days consumed with shame.",
+      "evidence": "Stored text. No answer follows within the chapter as presented; no psychology is asserted.",
+      "id": "clm-jeremiah-05-026"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The confessions in this range are debated in speaker, genre, and biographical-versus-liturgical reading. One reported view: Jeremiah's own prayers preserved by Baruch or his circle. Another: liturgical laments of the community placed on the prophet lips. Another: an editors literary portrait using lament forms. Specific details such as stocks lean personal in one argument, stock lament language leans liturgical in another; neither is settled and no psychology is asserted.",
+      "evidence": "All three views paraphrased from the confessions investigation read in full at exact scope (unnamed authors, undated; registered at that scope with no upgrade); Wikipedia paraphrases individual lament like psalms and Job and personal poems probably reflecting Jeremiah.",
+      "id": "clm-jeremiah-05-027"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, Baruch role, redaction, and dating are debated. Traditional reading (Henry general Jeremiah introduction, not an episode-specific argument for chapters 16–20): Jeremiah himself over above forty years, reproving, weeping, suffering, sermons in the first nineteen chapters not in due order of time. Reported critical reading: authentic oracles probably in poetic chapters 1–25 within a book heavily edited and added to by followers, perhaps Baruch, and later Deuteronomists, with poetic material mostly undated and without clear context. No date is assigned to the category.",
+      "evidence": "Traditional side paraphrased from Henry introduction read in full; critical side paraphrased from Wikipedia full article. Date unknown.",
+      "id": "clm-jeremiah-05-028"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The ancient Greek form is shorter than the stored Masoretic-order form by about one eighth, and 17:1–4 is listed among major Greek omissions. Whether the shorter form is an earlier Hebrew edition later expanded, whether many minuses arose by accidental loss with the longer form often preserving older wording, or whether both grew in parallel, is debated; stored order and wording are followed and readings paraphrased only.",
+      "evidence": "Wikipedia, Two Jeremiahs page, and CCEL omission table paraphrased at stated scopes.",
+      "id": "clm-jeremiah-05-029"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The potter prophecy probably belongs very early in Jehoiakim reign while mercy was still offered and rejected.",
+      "evidence": "Barnes chapter 18 introduction at stated scope argues this placement in paraphrase from internal evidence. Graded probable, not settled; it does not date the whole category. No date is claimed for the chapter 19 bottle: Barnes on chapter 19 was not read and is Needs-checking.",
+      "id": "clm-jeremiah-05-030"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 3,
+      "id": "conn-jeremiah-05-001",
+      "note": "Targets Psalms 1:3 (\"And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper.\"). Tree planted by waters beside Jeremiah 17:8. Limits: shared image; dependence and direction are not settled.",
+      "startChapter": 1,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 8,
+      "id": "conn-jeremiah-05-002",
+      "note": "Targets Exodus 20:8 (\"Remember the sabbath day, to keep it holy.\"), Nehemiah 13:15 (\"In those days saw I in Judah some treading wine presses on the sabbath, and bringing in sheaves, and lading asses; as also wine, grapes, and figs, and all manner of burdens, which they brought into Jerusalem on the sabbath day: and I testified against them in the day wherein they sold victuals.\"). Sabbath and burdens beside Jeremiah 17:21–22. Limits: command and later burden practice only; no shared occasion is claimed.",
+      "startChapter": 20,
+      "startVerse": 8,
+      "type": "thematic"
+    },
+    {
+      "book": "Nehemiah",
+      "bookId": "nehemiah",
+      "confidence": "probable",
+      "endChapter": 13,
+      "endVerse": 15,
+      "id": "conn-jeremiah-05-003",
+      "note": "Targets Exodus 20:8 (\"Remember the sabbath day, to keep it holy.\"), Nehemiah 13:15 (\"In those days saw I in Judah some treading wine presses on the sabbath, and bringing in sheaves, and lading asses; as also wine, grapes, and figs, and all manner of burdens, which they brought into Jerusalem on the sabbath day: and I testified against them in the day wherein they sold victuals.\"). Sabbath and burdens beside Jeremiah 17:21–22. Limits: command and later burden practice only; no shared occasion is claimed.",
+      "startChapter": 13,
+      "startVerse": 15,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 29,
+      "endVerse": 16,
+      "id": "conn-jeremiah-05-004",
+      "note": "Targets Isaiah 29:16 (\"Surely your turning of things upside down shall be esteemed as the potter's clay: for shall the work say of him that made it, He made me not? or shall the thing framed say of him that framed it, He had no understanding?\"). Potter clay beside Jeremiah 18:6. Limits: shared potter image with different argument; dependence unsettled.",
+      "startChapter": 29,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 9,
+      "endVerse": 21,
+      "id": "conn-jeremiah-05-005",
+      "note": "Targets Romans 9:21 (\"Hath not the potter power over the clay, of the same lump to make one vessel unto honour, and another unto dishonour?\"). Later potter and clay beside Jeremiah 18. Limits: reception or echo only; it does not settle Jeremiah conditional nation argument at 18:7–10.",
+      "startChapter": 9,
+      "startVerse": 21,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 23,
+      "endVerse": 10,
+      "id": "conn-jeremiah-05-006",
+      "note": "Targets 2 Kings 23:10 (\"And he defiled Topheth, which is in the valley of the children of Hinnom, that no man might make his son or his daughter to pass through the fire to Molech.\"). Tophet and Hinnom beside Jeremiah 19:2–6. Limits: shared place and practice as presented; chronology and dependence are not settled here.",
+      "startChapter": 23,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 31,
+      "endVerse": 13,
+      "id": "conn-jeremiah-05-007",
+      "note": "Targets Psalms 31:13 (\"For I have heard the slander of many: fear was on every side: while they took counsel together against me, they devised to take away my life.\"). Slander and fear on every side beside Jeremiah 20:10. Limits: near wording but not exact identity, so thematic not direct-account; borrowing direction unknown.",
+      "startChapter": 31,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 3,
+      "id": "conn-jeremiah-05-008",
+      "note": "Targets Job 3:3 (\"Let the day perish wherein I was born, and the night in which it was said, There is a man child conceived.\"). Cursed birth day beside Jeremiah 20:14–15. Limits: shared lament form; neither text is made to borrow from the other here.",
+      "startChapter": 3,
+      "startVerse": 3,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Jeremiah 16:1–20:18",
+    "note": "The sign-act and confession units carry no regnal date in the range; the potter prophecy is probably early in Jehoiakim's reign in one argued setting, the bottle is undated in sources read, and authorship and dating are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "jeremiah",
+  "fullRange": {
+    "book": "Jeremiah",
+    "bookId": "jeremiah",
+    "endChapter": 20,
+    "endVerse": 18,
+    "startChapter": 16,
+    "startVerse": 1
+  },
+  "id": "category-jeremiah-the-potters-house-and-the-broken-bottle",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Jeremiah",
+    "bookId": "jeremiah",
+    "endChapter": 19,
+    "endVerse": 15,
+    "startChapter": 18,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-20",
+    "notes": "Category JR05 (narrativeOrder 226) built from dossier 05_the-potters-house-and-the-broken-bottle.md. 30 claims (24 established / 2 probable / 4 debated), 8 connection objects from 7 §11 rows under exact-target splitting, coverage Jeremiah 16:1–20:18 (104 verses). primaryScripture Jeremiah 18:1–19:15 is a representative span; fullRange 16:1–20:18 is the category scope. Sources[] 9, appendix-cited only, in §12 order. Stored range text cited as the registered Mechon Mamre Jeremiah entry; other-book KJV keys stripped in the MD where the prose already names the passage descriptively, with no registry citation. Needs-checking rows excluded from sources[]; authorship, dating, textual form, confession speaker/genre, and the 20:7 rendering preserved debated, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-jeremiah-masoretic-text",
+    "source-wikipedia-book-of-jeremiah",
+    "source-henry-commentary-jeremiah",
+    "source-barnes-notes-jeremiah",
+    "source-ellicott-commentary-jeremiah",
+    "source-mybiblehistory-jeremiahs-confessions",
+    "source-mybiblehistory-two-ancient-jeremiahs",
+    "source-openbible-jeremiah-20-7-commentary",
+    "source-brenton-jeremiah-order-table"
+  ],
+  "status": "published",
+  "title": "The Potter's House and the Broken Bottle",
+  "topics": []
+}

@@ -1,0 +1,7 @@
+# Azusa Street / Pentecostal Formulation (1906) — Tongues as Initial Evidence
+
+Status: editorially-approved. Councils & Controversies timeline entry.
+
+(D) At the Apostolic Faith Mission under William J. Seymour, Spirit baptism was formulated as a gift of power upon the sanctified life, distinct from conversion and, in the mission's original Holiness framework, subsequent to sanctification, with speaking in tongues presented as its biblical evidence as at Pentecost — the initial-evidence formulation, dated here and never projected back as a biblical passage's own term. Meetings were notably interracial for segregated Los Angeles and spread through the free newspaper The Apostolic Faith. It did not decide classical Pentecostalism's later divisions (sanctification, Finished Work, Oneness, race, organization) or the Charismatic Renewal's distinct path (next node). Dissent fairly: churches identifying Spirit baptism with conversion or sanctification, or holding tongues unavailable today (cessationist node), rejected the formulation in their own confessional terms; participants' experiential claims are recorded as claims, never verified or refuted by the record. Boundary: primary home here for Spirit-baptism/tongues element (P6/P9); Ecclesiology azusa-street-pentecostal-revival-1906 carries the church-formation element — shared-node candidate, flagged, not duplicated silently.
+
+Citation: The Apostolic Faith (Los Angeles), vol. I, no. 1 (September 1906), mission teaching/creed section (unsigned/collective mission teaching; Seymour led the mission).

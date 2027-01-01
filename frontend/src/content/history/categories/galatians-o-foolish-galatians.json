@@ -1,0 +1,316 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] The letter presents Paul writing to churches of Galatia, but the audience's location, the date, and the opposing teachers' identity are all contested. The Wikipedia article \"Epistle to the Galatians\" reports broad agreement that the writing matches Paul's style and themes, while setting out rival reconstructions: a south Galatian reading places the churches in the Roman province, in cities such as Antioch of Pisidia, Iconium, Lystra, and Derbe, with the letter written before the Jerusalem council around the late forties; a north Galatian reading takes Galatia as the ethnic Celtic region in the north, with the letter written after a second visit and the council, in the middle or late fifties, near the time of Romans; a third, earliest reading joins the Jerusalem visit to an earlier relief visit and dates the letter still earlier. The opponents are traditionally called Judaizers and more recently agitators, and they may have been insiders rather than travellers from Jerusalem; the article also warns against rebuilding their teaching simply by reversing the letter's denials.",
+      "evidence": "Galatians 3:1-29 presents the writer and addressees; the Wikipedia article \"Epistle to the Galatians\" reports the audience, date, and opponents reconstructions.",
+      "id": "clm-galatians-02-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The opening reproof calls the Galatians foolish and bewitched, with Christ set forth crucified before their eyes, and two phrases in the verse have a disputed textual history. Barnes reads foolish as a want of understanding in yielding to false teachers and bewitched as being misled by pretences as if by a magic charm rather than by reason; for Barnes, Christ set forth means announced plainly as on a public tablet, including in the Lord's supper, and he notes that the phrase about not obeying the truth and the words among you are each lacking in many manuscripts. Ellicott reads foolish as undisciplined reasoning and bewitched through the evil-eye superstition, a fascination drawing eyes from the posted cross to legal observances; Ellicott holds both phrases to be probably later additions, the first a gloss and the second wanting in the most ancient manuscripts and most of the oldest versions. Henry's concise exposition of 3:1-5 joins preaching of the cross and administration of the Lord's supper as settings in which Christ crucified was fully and clearly set forth. Whether either phrase stood in the letter as first written is the open textual question. \"O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you?\"",
+      "evidence": "Galatians 3:1 in the King James wording; Barnes and Ellicott note the variant phrases, and Henry's concise exposition of 3:1-5 treats the verse within that block.",
+      "id": "clm-galatians-02-002"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The questions in these verses probably test the readers' present course against their first reception of the Spirit, contrasting works of the law with hearing of faith and beginning in the Spirit with being made perfect by the flesh. Barnes treats the single question as enough to settle the matter, with the Spirit conferred at conversion rather than by obeying the law and perfection pictured as finishing a course begun spiritually by carnal rites. Ellicott identifies the gifts in view as prophecy, tongues, healing, and discernment poured out on first converts, understands works in a Judaising sense as a direct means of salvation rather than Christian works flowing from faith, and reads flesh as the law in its literal, slavish aspect, so that turning to it reverses progress. Henry's concise exposition of 3:1-5 says the Spirit was partaken not by ministration of law or works but by hearing and embracing faith in Christ alone. \"This only would I learn of you, Received ye the Spirit by the works of the law, or by the hearing of faith?\" \"Are ye so foolish? having begun in the Spirit, are ye now made perfect by the flesh?\"",
+      "evidence": "Galatians 3:2-3 in the King James wording, with Barnes's and Ellicott's notes on the verses and Henry's concise exposition of 3:1-5.",
+      "id": "clm-galatians-02-003"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The appeal to sufferings already undergone, and to the one who ministers the Spirit and works miracles, presses the same contrast into the readers' experience, while the identity of the ministering one and the occasion of the sufferings are contested. Barnes takes the sufferings as endured for the gospel of a crucified Redeemer, vain if that gospel were false, with the qualification expressing hope that the readers are not wholly overthrown; Barnes identifies the ministering one as God furnishing the Spirit, while noting that many commentators take the writer himself as the agent. Ellicott suggests persecution probably from Jewish countrymen whose principles the readers are now adopting, reads the qualification as hope that a spark remains, identifies the ministering one as God supplying liberally, and understands miracles as powers implanted in believers, still continuing where faith lives. Henry's concise exposition of 3:1-5 urges that a ministry blessed to spiritual advantage should not be abandoned for distinctions and fancies. God or the writer as the ministering one, and who inflicted the sufferings, are the rival readings. \"Have ye suffered so many things in vain? if it be yet in vain.\" \"He therefore that ministereth to you the Spirit, and worketh miracles among you, doeth he it by the works of the law, or by the hearing of faith?\"",
+      "evidence": "Galatians 3:4-5 in the King James wording, with Barnes's and Ellicott's notes on the verses and Henry's concise exposition of 3:1-5.",
+      "id": "clm-galatians-02-004"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The verse cites Abraham's believing God, accounted to him for righteousness, as the example that introduces the argument of the verses that follow, and its wording stands close to Genesis 15:6, where believed and counted righteousness are the wording and accounted here answers counted there. Barnes presents Abraham as saved by faith before the law was given, so that the law cannot be necessary to justification in any case. Ellicott notes that the quotation follows the Greek form of Genesis, with the same words and object as in Romans, and that the argument moves in condensed form from the Spirit to Abraham as the crucial instance. Henry's concise exposition of 3:6-14 describes Abraham's faith fastening on God's word and promise, with Abraham owned and accepted as righteous on believing. \"Even as Abraham believed God, and it was accounted to him for righteousness.\"",
+      "evidence": "Galatians 3:6 in the King James wording beside Genesis 15:6, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:6-14.",
+      "id": "clm-galatians-02-005"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The verse probably defines Abraham's children by likeness of faith rather than by descent alone, calling those who are of faith the children of Abraham. Barnes describes believers as worthy of the name, with Abraham as father of the faithful and believers justified in the same way and meeting the same approbation. Ellicott describes those whose master-motive is faith as true spiritual descendants whatever their nationality, and sees faith open to Gentiles ending the exclusive privilege claimed by the opposing party. Henry's concise exposition of 3:6-14 says others obtain the blessing only in the same way Abraham did, through faith in the promise. \"Know ye therefore that they which are of faith, the same are the children of Abraham.\"",
+      "evidence": "Galatians 3:7 in the King James wording, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:6-14.",
+      "id": "clm-galatians-02-006"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Scripture is said to have foreseen God justifying the heathen through faith and to have preached the gospel beforehand to Abraham in the saying that all nations would be blessed in him, with those of faith blessed with faithful Abraham; the saying's exact source wording is contested. Barnes reads scripture as personified for the inspired writer foreseeing, the preaching beforehand as glad tidings announced in advance rather than gospel in the later technical sense, and all nations as made happy through Abraham's descendant, while noting that the fuller meaning could not be gathered from the words alone. Ellicott reads the saying as a combination of Genesis 12:3, where all families of the earth are blessed in Abraham, and Genesis 18:18, where all nations are blessed in him, with heathen, nations, and Gentiles rendering one word. Henry's concise exposition of 3:6-14 says scripture foresaw because the Spirit who indited it foresaw, and that the blessing is obtained only through faith in the promise. Genesis 12:3 alone or combined with Genesis 18:18, and how much Abraham himself understood, are the rival readings. \"And the scripture, foreseeing that God would justify the heathen through faith, preached before the gospel unto Abraham, saying, In thee shall all nations be blessed.\" \"So then they which be of faith are blessed with faithful Abraham.\"",
+      "evidence": "Galatians 3:8-9 in the King James wording beside Genesis 12:3 and Genesis 18:18, with Barnes's and Ellicott's notes on the verses and Henry's concise exposition of 3:6-14.",
+      "id": "clm-galatians-02-007"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Those who are of the works of the law are placed under the curse, supported by the written saying that everyone who does not continue in all things written in the book of the law is cursed; the saying answers to Deuteronomy 27:26, where the curse falls on whoever does not confirm all the words of this law, so that continueth answers confirmeth and book of the law widens words of this law. Barnes reads curse as devoting to punishment, with no partial compliance saving, the sense retained though the quotation follows neither the Hebrew nor the Greek literally, and the whole law to be obeyed or its penalty borne. Ellicott contrasts faith's blessing with the law's curse, holds that none really keeps the law, and finds every one and in all things making the condemnation more sweeping than the Hebrew, though such readings appear in Syriac and Samaritan witnesses and may not begin here. Henry's concise exposition of 3:6-14 reads a curse against all sinners, all having sinned, making justification by law a vain pursuit. How far the sweeping wording is this letter's own sharpening is the contested point. \"For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them.\"",
+      "evidence": "Galatians 3:10 in the King James wording beside Deuteronomy 27:26, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:6-14.",
+      "id": "clm-galatians-02-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Two written sayings are set against each other: no one is justified by the law in God's sight and the just shall live by faith, while the law is not of faith and the one who does its commands shall live in them. The first saying answers to Habakkuk 2:4, where the just shall live by his faith, with his dropped here; the second answers to Leviticus 18:5, where the one who does the statutes and judgments shall live in them. Barnes reads life as promised only in connection with faith and the law as requiring unwavering obedience rather than faith. Ellicott stresses faith against doeth, reads just in a proleptic sense as becoming just by faith, divides faith in Habakkuk between active faith and fidelity or trust, and reads life in Leviticus as earthly preservation enlarged here toward eternity. Henry's concise exposition of 3:6-14 says only those freed from death and wrath are righteous, that righteousness comes only through faith, and that justification by faith was taught before the gospel. The senses of faith and life in Habakkuk and Leviticus, and how far the present use extends them, are contested. \"But that no man is justified by the law in the sight of God, it is evident: for, The just shall live by faith.\" \"And the law is not of faith: but, The man that doeth them shall live in them.\"",
+      "evidence": "Galatians 3:11-12 in the King James wording beside Habakkuk 2:4 and Leviticus 18:5, with Barnes's and Ellicott's notes on the verses and Henry's concise exposition of 3:6-14.",
+      "id": "clm-galatians-02-009"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Christ is said to have redeemed us from the curse of the law by being made a curse for us, supported by the written saying that everyone who hangs on a tree is cursed; the saying answers to Deuteronomy 21:23, where the hanged one is accursed of God, with of God dropped here and the tree naming the exposure of a body. Barnes reads redeemed as purchased or set free and made a curse not as guilty, sinful, or an object of divine displeasure, nor properly as bearing the penalty, but as subjected to a death regarded as accursed and treated as the vilest criminal though innocent, with crucifixion unknown when the law was given and the saying extended to it. Ellicott reads bought off by ransom and treated as if accursed, takes for us as on our behalf gathered from context rather than from the preposition, and distinguishes this incidental curse of manner of death from the accumulated curse of disobedience, denying that the load of guilt is said to be laid on Christ. Henry's concise exposition of 3:6-14 reads made sin or a sin-offering, made a curse, not separated from God but laid for a time under divine punishment. Treated as accursed, bearing punishment, or sin-offering are the rival accounts of the death described. \"Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed is every one that hangeth on a tree:\"",
+      "evidence": "Galatians 3:13 in the King James wording beside Deuteronomy 21:23, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:6-14.",
+      "id": "clm-galatians-02-010"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The verse probably states the purpose of that deliverance: Abraham's blessing coming on the Gentiles through Jesus Christ, and the promise of the Spirit received through faith. Barnes reads the blessing as the justification by faith Abraham enjoyed before circumcision, now open to the uncircumcised also, and the promise of the Spirit as the blessings of the Christian religion including miraculous agency and renewal. Ellicott reads the abolition of restrictions confining the inheritance to Jews, the blessing pronounced on Abraham fulfilled in his seed, and the promised outpouring received by the generation of fulfilment. Henry's concise exposition of 3:6-14 says escape from the curse and favour regained come only through faith in Christ. \"That the blessing of Abraham might come on the Gentiles through Jesus Christ; that we might receive the promise of the Spirit through faith.\"",
+      "evidence": "Galatians 3:14 in the King James wording, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:6-14.",
+      "id": "clm-galatians-02-011"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The verse probably argues from ordinary human compacts to God's promise: speaking after the manner of men, even a man's confirmed covenant is neither disannulled nor added to. Barnes reads an illustration from human contracts, with the solemn promise to Abraham of the nature of a compact, the later law unable to annul it and given for a different object, and covenant here in its proper sense rather than as will or testament. Ellicott reads a ratified covenant as binding, neither treated as nonexistent nor open to fresh clauses, and sees the added-clauses point answering the idea that the law might restrict the promise by new conditions. Henry's concise exposition of 3:15-18 says the covenant with Abraham and his seed was not done away by the law given to Moses and remains in force. \"Brethren, I speak after the manner of men; Though it be but a man's covenant, yet if it be confirmed, no man disannulleth, or addeth thereto.\"",
+      "evidence": "Galatians 3:15 in the King James wording, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:15-18.",
+      "id": "clm-galatians-02-012"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The promises are said to have been made to Abraham and his seed, not seeds as of many but seed as of one, which is Christ, and whether the singular can bear that argument is contested. Barnes discusses the seed promise and states the difficulty freely: seed in Genesis naturally means posterity at large, the singular is constantly used for descendants, and the plural is never used for posterity. Barnes answers by progressive narrowing through Isaac, Jacob, Judah, Jesse, and David to Messiah, while recording other readings in which seed means Christians generally, Christ as head with believers, an argument suited to Jewish habits, or even a false argument. Ellicott likewise notes that the noun, though singular in Hebrew and Greek, is collective and meant in the first instance Abraham's posterity as a whole, suggests other Genesis promise texts as the quotation's source with possession of land as its first object, and reads the reference to Christ and the spiritual Israel as typological rather than as an argument of permanent logical validity. Henry's concise exposition of 3:15-18 reads the covenant as made with Abraham and his Seed, Christ abiding for ever with his spiritual seed his by faith and gospel promises made first to Christ and then to those ingrafted into him. Individual Messiah, narrowed line, collective posterity, or head with body are the rival readings. \"Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many; but as of one, And to thy seed, which is Christ.\"",
+      "evidence": "Galatians 3:16 in the King James wording beside Genesis 22:18, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:15-18.",
+      "id": "clm-galatians-02-013"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The covenant confirmed beforehand is said to stand beyond annulment by a law coming four hundred and thirty years after, with the inheritance given to Abraham by promise rather than by law; the reckoning of the interval is contested. Barnes reads in Christ as unto or with respect to the Messiah and the 430 years probably from Abraham's call at seventy-five through Isaac's birth, Jacob's birth and descent into Egypt, and a sojourn of 215 years by the Greek reckoning, a common computation taken without pausing on strict accuracy since the argument holds at 200 years too. Ellicott notes that in Christ is omitted in the group of oldest manuscripts and should in his judgment be struck out, or else rendered with a view to Christ, and sets out two chronological systems: 430 years covering the sojourns in Canaan and Egypt together, supported by the Greek and Samaritan additions to the Exodus reckoning, or 430 years for the Egyptian sojourn alone. Henry's concise exposition of 3:15-18 contrasts promises of law made to every man's person with gospel promises made first to Christ. Starting point, sojourn length, exactness of the 430, and the words in Christ are the contested points. \"And this I say, that the covenant, that was confirmed before of God in Christ, the law, which was four hundred and thirty years after, cannot disannul, that it should make the promise of none effect.\" \"For if the inheritance be of the law, it is no more of promise: but God gave it to Abraham by promise.\"",
+      "evidence": "Galatians 3:17-18 in the King James wording, with Barnes's and Ellicott's notes on the verses and Henry's concise exposition of 3:15-18.",
+      "id": "clm-galatians-02-014"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The law is said to have been added because of transgressions until the seed should come, ordained by angels in the hand of a mediator, with a mediator not of one but God one; the mediator's identity is contested. Barnes reads added as an appended arrangement showing sin, deterring, declaring penalty, convincing, and restraining until Messiah, angels as a Jewish opinion that the law was arranged by their instrumentality, hand as under control, and the mediator as Christ the great Mediator rather than Moses, whose name Barnes says is never applied to Moses in this way, against the common sentiment for Moses. Ellicott reads the law as a temporary measure dealing with transgressions, whether checking them or also provoking and enhancing them, given indirectly through the double mediation of angels and Moses and conditional where the promise is unconditional; Ellicott names Deuteronomy 33:2, Acts 7:53, and Hebrews 2:2 as passages where angels share in the law's giving, identifies the mediator as Moses, a term commonly applied to Moses in rabbinical writings, and reads God is one as God standing alone as giver of the promise, so that the promise is no contract and rests on God alone. Henry's concise exposition of 3:19-22 reads the law as leading Israelites to see their need of the promise and pointing to Christ, the promise given by God himself and the law by the ministry of angels and the hand of a mediator, even Moses, a friend between two parties. Moses or Christ as mediator, and the force of God is one, are the rival readings. \"Wherefore then serveth the law? It was added because of transgressions, till the seed should come to whom the promise was made; and it was ordained by angels in the hand of a mediator.\" \"Now a mediator is not a mediator of one, but God is one.\"",
+      "evidence": "Galatians 3:19-20 in the King James wording, with Barnes's and Ellicott's notes on the verses and Henry's concise exposition of 3:19-22.",
+      "id": "clm-galatians-02-015"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The verse probably denies rivalry between law and promise: the law is not against God's promises, and a law able to give life would have made righteousness come by law. Barnes reads the law as good as law can be, an auxiliary preparing the way for the promise, with the fault lying not in the law but in its nature as unable to give life and in none yielding perfect compliance. Ellicott reads the law as unable to justify or place people in a state of righteousness, instead placing all in a state of sin and so preparing the way for the promise to be fulfilled in those who put faith in Christ. Henry's concise exposition of 3:19-22 calls the holy, just, and good law not contrary to the gospel but tending to promote it, with the design that the promise by faith be given to believers. \"Is the law then against the promises of God? God forbid: for if there had been a law given which could have given life, verily righteousness should have been by the law.\"",
+      "evidence": "Galatians 3:21 in the King James wording, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:19-22.",
+      "id": "clm-galatians-02-016"
+    },
+    {
+      "assessment": "probable",
+      "claim": "These verses probably present custody under the law as serving disclosure: scripture concluded all under sin so that the promise by faith might be given to believers, and before faith came the readers were kept under the law, shut up unto the faith afterwards revealed. Barnes reads concluded as shut up under condemnation, the law declaring all sinners and hedging them toward their need of righteousness, faith as the Christian system, and kept as guarded like prisoners under rigid scrutiny with no escape. Ellicott reads concluded as shut up or hemmed in, all as all mankind, the promise as originating in and deriving fulfilment from faith in Christ, and kept as kept in ward in a prison-house under a stern guardian, with before faith came meaning before faith awoke into exercise or Christ was preached as its object. Henry's concise exposition of 3:19-22 says the law shows sinfulness and points to Christ, with hearers shut up as in a dark dungeon until faith came. \"But the scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe.\" \"But before faith came, we were kept under the law, shut up unto the faith which should afterwards be revealed.\"",
+      "evidence": "Galatians 3:22-23 in the King James wording, with Barnes's and Ellicott's notes on the verses and Henry's concise exposition of 3:19-22 for 3:22 and of 3:23-25 for 3:23.",
+      "id": "clm-galatians-02-017"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The law is probably pictured in the role of the ancient attendant who conducted a child to instruction, rather than as the teacher itself: it was a schoolmaster to bring the readers to Christ so that they might be justified by faith, and after faith has come they are no longer under a schoolmaster. Barnes describes a slave or freedman conducting boys to school, watching and restraining rather than instructing, with Christ himself as teacher, the law restraining, its sacrifices shadowing Messiah, and freedom from burdensome rites and condemnation following faith. Ellicott describes the attendant as a slave placed in charge of a child to conduct him to school, concerned with moral rather than intellectual discipline, and cautions that the metaphor should not be pressed into making Christ the schoolmaster proper; for Ellicott, Christ's is a higher guardianship succeeding the law's, under which the Christian is justified by faith. Henry's concise exposition of 3:23-25 makes the law a servant leading children to school to be taught true justification by Christ, its rites and sacrifices pointing to him, with the dungeon left behind in the gospel state. \"Wherefore the law was our schoolmaster to bring us unto Christ, that we might be justified by faith.\" \"But after that faith is come, we are no longer under a schoolmaster.\"",
+      "evidence": "Galatians 3:24-25 in the King James wording, with Barnes's and Ellicott's notes on the verses and Henry's concise exposition of 3:23-25.",
+      "id": "clm-galatians-02-018"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The verse probably states sonship in place of custody: all are children of God by faith in Christ Jesus. Barnes reads Jewish and Gentile converts alike as no longer under tutors, arrived at age, admitted to the privileges of sons and heirship, and free from restraints. Ellicott reads children as grown-up sons rather than minors, released from pupilage into the privileges of an adult son in his father's house. Henry's concise exposition of 3:26-29 describes real Christians as accounted sons rather than servants, relying on Christ alone for justification and salvation, with no outward form securing the blessing. \"For ye are all the children of God by faith in Christ Jesus.\"",
+      "evidence": "Galatians 3:26 in the King James wording, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:26-29.",
+      "id": "clm-galatians-02-019"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The verse probably joins baptism and clothing: as many as were baptized into Christ have put on Christ. Barnes reads baptized with reference to Christ as Saviour and put on as taking his sentiments and characteristic traits, as a person clothes himself, whether Jews or Gentiles by nature. Ellicott reads baptized into Christ as contracting a close and intimate relation, more than baptism in Christ's name, and put on Christ as adopting or taking Christ to oneself toward full union with him, rather than a metaphor drawn from white baptismal robes. Henry's concise exposition of 3:26-29 reads baptism as professing discipleship and putting on Christ as new birth and entire change rather than outward imitation. \"For as many of you as have been baptized into Christ have put on Christ.\"",
+      "evidence": "Galatians 3:27 in the King James wording, with Barnes's and Ellicott's notes on the verse and Henry's concise exposition of 3:26-29.",
+      "id": "clm-galatians-02-020"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Neither Jew nor Greek, neither bond nor free, neither male nor female, with all one in Christ Jesus, sets the three pairs side by side, and the scope of that oneness is contested. Barnes reads all as on a level in religion, with the same salvation and privileges and no favour by birth, rank, wealth, or sex, expressly not civil distinctions disregarded or offices, talents, and comforts levelled, slavery not here abolished though brotherhood would lead toward emancipation, and the sexes not in all respects equal. Ellicott reads the verse as showing no exceptions and no inequalities among Christians, all of whatever race, status, or sex standing on the same footing of sonship before God in a unity of one person, with the old barriers of race, status, and sex done away. The Wikipedia article \"Epistle to the Galatians\" reports modern discussion divided between spiritual standing before God without implicating social distinctions and gender roles, and present relations and treatment of one another, with further division over whether male and female eliminates difference, hierarchy, or only discrimination in salvation. Standing, conduct, or both, and how far each pair reaches, are the rival readings. \"There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.\"",
+      "evidence": "Galatians 3:28 in the King James wording, with Barnes's and Ellicott's notes on the verse and the Wikipedia article \"Epistle to the Galatians\" on modern discussion of its scope. Henry's concise exposition of 3:26-29 does not expound the pairs separately and is not cited for this verse.",
+      "id": "clm-galatians-02-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "As presented, if ye be Christ's, then are ye Abraham's seed, and heirs according to the promise. \"And if ye be Christ's, then are ye Abraham's seed, and heirs according to the promise.\"",
+      "evidence": "Galatians 3:29 in the King James wording.",
+      "id": "clm-galatians-02-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 15,
+      "endVerse": 6,
+      "id": "conn-galatians-02-001",
+      "note": "Genesis 15:6 reads \"And he believed in the LORD; and he counted it to him for righteousness.\". Believing and counting for righteousness in Genesis answer to Abraham believed and accounted in Galatians 3:6, with the wording close in both places. What the Genesis saying meant in its own setting is a separate question from its use in Galatians.",
+      "startChapter": 15,
+      "startVerse": 6,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 12,
+      "endVerse": 3,
+      "id": "conn-galatians-02-002",
+      "note": "Genesis 12:3 reads \"And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.\". All families blessed in Abraham in Genesis answers to all nations blessed in him in Galatians 3:8. Whether families becoming nations reflects combination with another saying is contested.",
+      "startChapter": 12,
+      "startVerse": 3,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 18,
+      "id": "conn-galatians-02-003",
+      "note": "Genesis 18:18 reads \"Seeing that Abraham shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him?\". All nations blessed in Abraham in Genesis answers to all nations blessed in thee in Galatians 3:8. Whether Galatians 3:8 combines this saying with Genesis 12:3 is contested.",
+      "startChapter": 18,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 27,
+      "endVerse": 26,
+      "id": "conn-galatians-02-004",
+      "note": "Deuteronomy 27:26 reads \"Cursed be he that confirmeth not all the words of this law to do them. And all the people shall say, Amen.\". Confirming all the words in Deuteronomy answers to continuing in all things in Galatians 3:10. The widened wording in Galatians and its force are contested.",
+      "startChapter": 27,
+      "startVerse": 26,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Habakkuk",
+      "bookId": "habakkuk",
+      "confidence": "debated",
+      "endChapter": 2,
+      "endVerse": 4,
+      "id": "conn-galatians-02-005",
+      "note": "Habakkuk 2:4 reads \"Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.\". The just living by his faith in Habakkuk answers to the just living by faith in Galatians 3:11, where his is dropped. Faith as trust, fidelity, or belief in Habakkuk's own setting is contested.",
+      "startChapter": 2,
+      "startVerse": 4,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Leviticus",
+      "bookId": "leviticus",
+      "confidence": "debated",
+      "endChapter": 18,
+      "endVerse": 5,
+      "id": "conn-galatians-02-006",
+      "note": "Leviticus 18:5 reads \"Ye shall therefore keep my statutes, and my judgments: which if a man do, he shall live in them: I am the LORD.\". Doing the statutes and living in them in Leviticus answers to the man that doeth them shall live in them in Galatians 3:12. Life as earthly preservation or as an enlarged promise is contested.",
+      "startChapter": 18,
+      "startVerse": 5,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "debated",
+      "endChapter": 21,
+      "endVerse": 23,
+      "id": "conn-galatians-02-007",
+      "note": "Deuteronomy 21:23 reads \"His body shall not remain all night upon the tree, but thou shalt in any wise bury him that day; (for he that is hanged is accursed of God;) that thy land be not defiled, which the LORD thy God giveth thee for an inheritance.\". The hanged one accursed of God and buried that day in Deuteronomy answers to cursed is every one that hangeth on a tree in Galatians 3:13, where of God is dropped. How exposure of a body after death relates to crucifixion is contested.",
+      "startChapter": 21,
+      "startVerse": 23,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Genesis",
+      "bookId": "genesis",
+      "confidence": "debated",
+      "endChapter": 22,
+      "endVerse": 18,
+      "id": "conn-galatians-02-008",
+      "note": "Genesis 22:18 reads \"And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.\". All nations blessed in Abraham's seed in Genesis answers to the singular seed, which is Christ, in Galatians 3:16. Seed as posterity, narrowed line, or one person is contested.",
+      "startChapter": 22,
+      "startVerse": 18,
+      "type": "prophetic-reference"
+    },
+    {
+      "book": "Romans",
+      "bookId": "romans",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 3,
+      "id": "conn-galatians-02-009",
+      "note": "Romans 4:3 reads \"For what saith the scripture? Abraham believed God, and it was counted unto him for righteousness.\". Abraham believed and counted in Romans answers in wording to Abraham believed and accounted in Galatians 3:6. The shared wording is the link recorded here; each letter's Abraham argument has its own setting, and no wider continuity between the letters is asserted.",
+      "startChapter": 4,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Acts",
+      "bookId": "acts",
+      "confidence": "debated",
+      "endChapter": 15,
+      "endVerse": 10,
+      "id": "conn-galatians-02-010",
+      "note": "Acts 15:10 reads \"Now therefore why tempt ye God, to put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?\". A yoke neither fathers nor we could bear in Acts answers in theme to being kept under the law and under a schoolmaster in Galatians 3:23-24. Whether Galatians was written before or after that council is contested.",
+      "startChapter": 15,
+      "startVerse": 10,
+      "type": "background"
+    },
+    {
+      "book": "Exodus",
+      "bookId": "exodus",
+      "confidence": "debated",
+      "endChapter": 20,
+      "endVerse": 2,
+      "id": "conn-galatians-02-011",
+      "note": "Exodus 20:2 reads \"I am the LORD thy God, which have brought thee out of the land of Egypt, out of the house of bondage.\". The verse itself speaks of deliverance from bondage and does not mention the law being given, the law being added, or custody under it, none of which Galatians 3:19-24 names Exodus for either. Any background link between this deliverance wording and the law added and custody of Galatians 3:19-24 is therefore contested.",
+      "startChapter": 20,
+      "startVerse": 2,
+      "type": "background"
+    }
+  ],
+  "date": {
+    "label": "Undated Galatians 3:1–3:29",
+    "note": "The letter names Paul as sender as presented; the north or south Galatian audience, the early or mid-50s dating and the Jerusalem-visit sequence, and the opponents are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "galatians",
+  "fullRange": {
+    "book": "Galatians",
+    "bookId": "galatians",
+    "endChapter": 3,
+    "endVerse": 29,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-galatians-o-foolish-galatians",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Galatians",
+    "bookId": "galatians",
+    "endChapter": 3,
+    "endVerse": 29,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-25",
+    "notes": "Galatians category 02 (narrativeOrder 399) built from the approved research after source registration. 22 claims ({'debated': 11, 'probable': 10, 'established': 1}), 11 connection objects from 11 connection rows (exact-target), coverage Galatians 3:1–3:29. Sources list 5 appendix-cited verified registry entries at exact scope; other-book King James appendix sites (17) stripped with prose naming the books descriptively. Licensed sources paraphrase-only. No editorial override.",
+    "reviewer": "Author-side preflight only; independent QA pending"
+  },
+  "sources": [
+    "source-barnes-notes-galatians",
+    "source-ellicott-commentary-galatians",
+    "source-henry-commentary-galatians",
+    "source-king-james-version-galatians",
+    "source-wikipedia-epistle-to-the-galatians"
+  ],
+  "status": "published",
+  "title": "O Foolish Galatians",
+  "topics": []
+}

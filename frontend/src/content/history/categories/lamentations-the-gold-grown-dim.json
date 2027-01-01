@@ -1,0 +1,315 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "established",
+      "claim": "The poem opens \"How is the gold become dim! how is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street.\"",
+      "evidence": "Stored KJV 4:1 read in full; Henry chapter outline paraphrases injuries to those once respected at 4:1-2.",
+      "id": "clm-lamentations-04-001"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Whether the dimmed gold and poured-out sanctuary stones chiefly picture literal temple gold and stones amid ruins, or the people themselves as hallowed stones, is debated in sources read. Henry hears temple waste, with princes and priests trampled among the ruins; Barnes hears hallowed stones as the people themselves, too widely scattered in every street for literal temple stones alone.",
+      "evidence": "Henry ch.4 and Barnes ch.4 notes on 4:1 paraphrased both sides; stored wording certain, referent debated [D].",
+      "id": "clm-lamentations-04-002"
+    },
+    {
+      "assessment": "established",
+      "claim": "Precious sons of Zion, comparable to fine gold, are esteemed as earthen pitchers, the work of the potter's hands.",
+      "evidence": "Stored text; Barnes paraphrases weighed with solid gold contrasted with hollow easily broken pitcher; Henry paraphrases princes and priests trampled, broken and despised.",
+      "id": "clm-lamentations-04-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "Famine reverses nurture and rank: sea monsters give suck while the daughter of my people is cruel like ostriches; sucking child tongue cleaves for thirst and young children ask bread with none to break it; those fed delicately are desolate in streets and those brought up in scarlet embrace dunghills.",
+      "evidence": "Stored text read in full; Barnes paraphrases sea monsters rather as jackals and scarlet children on dirt-heaps; Henry paraphrases nursing mothers without milk, starved children, and rank reduced to poverty. Rendering of sea monsters retained as stored wording.",
+      "id": "clm-lamentations-04-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Punishment of the iniquity of the daughter of my people is said to be greater than punishment of the sin of Sodom, overthrown as in a moment with no hands stayed on her.",
+      "evidence": "Stored text; Barnes paraphrases an alternative rendering stressing iniquity itself greater and Sodom suffering brief without starving children; Henry paraphrases lingering siege death against Sodom overthrown in a moment. Stored comparison established, alternative rendering noted not substituted.",
+      "id": "clm-lamentations-04-005"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Her Nazarites were purer than snow, whiter than milk, more ruddy than rubies, polishing of sapphire; now visage is blacker than a coal, unrecognised in streets, skin cleaving to bones, withered like a stick. Whether Nazarites means honourable young men or those separated by a Nazarite vow is debated: Henry reports both, favouring vow-separated devout people, while Barnes paraphrases temperance, health, beauty and religious veneration without settling the category.",
+      "evidence": "Stored text; Henry and Barnes on 4:7-8 paraphrased. Contrast established, identity debated [D].",
+      "id": "clm-lamentations-04-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "Those slain with the sword are said to be better than those slain with hunger, who pine away stricken through for want of fruits of the field.",
+      "evidence": "Stored text; Henry paraphrases tedious famine deaths against sword deaths soon out of pain.",
+      "id": "clm-lamentations-04-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "The text says hands of pitiful women have sodden their own children and they were their meat in the destruction of the daughter of my people. This is claimed only as what the stored text says, carefully paraphrased, without supplying frequency, occasion detail, or corroboration beyond sources read.",
+      "evidence": "Stored text; Barnes paraphrases pitiful as tender-hearted and compassionate and notes a later siege occurrence under Titus as his comparison, not as proof for this verse; Henry paraphrases the horror as famine extremity and cites earlier threats in his reading. Text-says established, historical extent not overclaimed.",
+      "id": "clm-lamentations-04-008"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD has accomplished his fury, poured out fierce anger, kindled fire in Zion devouring foundations; kings of earth and inhabitants of world would not have believed adversary and enemy should enter gates of Jerusalem.",
+      "evidence": "Stored text; Barnes paraphrases fortified city and capture by Nebuchadnezzar after long siege in his reading; Henry paraphrases complete and amazing destruction. Enemy is not named in these verses, and that silence is not filled as text.",
+      "id": "clm-lamentations-04-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "Destruction is charged to sins of her prophets and iniquities of her priests, who shed blood of the just in the midst of her.",
+      "evidence": "Stored text; Barnes paraphrases priests and prophets as prime movers against Jeremiah in his cross-reference; Henry paraphrases leaders chiefly at fault though people not innocent. Cross-reference is commentary reading, not wording of 4:13.",
+      "id": "clm-lamentations-04-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "They wander as blind men in streets, polluted with blood so garments cannot be touched; cry goes out depart, unclean, touch not, and among the heathen they shall no more sojourn; anger of the LORD has divided them, priests not respected and elders not favoured.",
+      "evidence": "Stored text; Barnes paraphrases unclean cry, priests fleeing and abhorred abroad, and possible real occurrence in siege or last years of Zedekiah in his judgment; Henry paraphrases neighbours upbraiding pretended purity. Possible occurrence is Barnes judgment, not established event detail.",
+      "id": "clm-lamentations-04-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "Eyes fail for vain help, watching for a nation that could not save; steps are hunted so streets cannot be walked, end is near and days fulfilled; persecutors are swifter than eagles, pursuing on mountains and laying wait in wilderness. The hoped-for nation and persecutors are not named in these verses.",
+      "evidence": "Stored text read in full, absences parsed; Barnes paraphrases rapid sketch of last siege days and capture of king, watchtower alternative, and Jerusalem-to-Jericho route; Henry paraphrases disappointing allies and Chaldean pursuit in his reading. Names from commentary are not presented as stored text.",
+      "id": "clm-lamentations-04-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "The breath of our nostrils, the anointed of the LORD, was taken in their pits, of whom we said, \"Under his shadow we shall live among the heathen.\" The king is not named in this verse.",
+      "evidence": "Stored text; absence of name parsed exactly.",
+      "id": "clm-lamentations-04-013"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The anointed king taken in pits is probably Zedekiah, argued rather than assumed: Barnes reads the verse of Zedekiah hunted like a wild animal into a pitfall and as rallying point for fugitives; Henry reports some apply it to Josiah killed by Egypt king, but judges it rather Zedekiah, last Davidic king pursued and seized in plains of Jericho in his cross-reference. Josiah alternative is retained, so identification is probable not established.",
+      "evidence": "Barnes and Henry on 4:20 paraphrased both identifications with Henry preference; stored text names no king. Silence in verse never treated as naming.",
+      "id": "clm-lamentations-04-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "Daughter of Edom dwelling in land of Uz is told rejoice and be glad, for cup shall pass through to her, she shall be drunken and make herself naked.",
+      "evidence": "Stored text; Barnes paraphrases ironic rejoicing and Edom rejoicing at Jerusalem capture with punishment to follow; Henry paraphrases ironic address and cup of trembling passing round. Edom conduct beyond this address is commentary inference, not wording here.",
+      "id": "clm-lamentations-04-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "Punishment of Zion iniquity is accomplished, he will no more carry her into captivity; he will visit Edom iniquity and discover her sins.",
+      "evidence": "Stored text; Barnes paraphrases iniquity ended for present guilt expiated, not immunity under all future conduct; Henry paraphrases not fullness deserved but determined measure, and possible reading of captivity turned. Scope limits retained.",
+      "id": "clm-lamentations-04-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "Chapter 4 is a 22-verse alphabetic acrostic in Hebrew, one verse per letter, with pe before ayin in chapters 2-4 against standard order in chapter 1 in the Masoretic Text as reported; the acrostic is invisible in stored KJV wording and is claimed only from sources read.",
+      "evidence": "Wikipedia structure and acrostic ordering sections and Henry introduction and ch.4 outline paraphrased; Henry calls chapter another single alphabet and notes pe before ain in chapters 2-4. Stored verse count 22 verified in extract.",
+      "id": "clm-lamentations-04-017"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Function of the acrostic and of pe-ayin order is debated or unknown in sources read: Wikipedia reports some claim purpose unknown and frequent completeness reading from first to last letter, with pe-ayin supporting a not-postexilic dating argument; Henry paraphrases memory help and valued elegance, and reports Lightfoot conjecture linking displaced letter to seventy years. No function is settled.",
+      "evidence": "Wikipedia acrostic and composition sections and Henry introduction paraphrased all sides.",
+      "id": "clm-lamentations-04-018"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship, unity and dating are debated and category date is unknown. Stored text names no author and has no superscription in 4:1-22. Traditional reading: Henry introduction paraphrases Jeremiah as penman, book as appendix to prophecy, occasion destruction by Chaldeans, penned in sight of calamities not Josiah lament. Reported modern reading: Wikipedia paraphrases traditional Jeremiah ascription, mid-19th-century doubt becoming prevailing consensus, anonymous author or authors, division over single versus multiple authors, language fitting exilic date, poems probably from Judeans remaining in land, compilation between fall and end of 6th century, exact time place and reason unknown, not necessarily eyewitness. Greek introductory line naming Jeremias weeping is a textual-witness and reception fact reported by Wikipedia, not stored-text authorship.",
+      "evidence": "Stored text absence parsed; Henry introduction and Wikipedia summary, composition and manuscripts sections paraphrased both sides. No date assigned [D].",
+      "id": "clm-lamentations-04-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reception is established as attributed reception only (inception dates for the liturgical practices are not in sources read and are not supplied; commentator dates are publication dates): Wikipedia reports annual Jewish recitation on Tisha B'Av mourning First and Second Temple destructions, Christian Holy Week readings, Western Tenebrae use, and Church of England Holy Week readings; Henry (1706) reads Edom and Zion ending as foretold comfort and cup passing, and Barnes (19th c.) reads ending as Messianic hope with Edom representing foes in his reading. Reception does not settle authorship, date or original meaning.",
+      "evidence": "Wikipedia liturgy section and Henry ch.4 verses 21-22 and Barnes ch.4 verses 21-22 paraphrased; dates as source publication or practice attribution, not poem date.",
+      "id": "clm-lamentations-04-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "Presented voice shifts across the poem as the text presents it: an unnamed narrator describes gold, famine, leaders and ruin in the third person, then at 4:17 the voice says as for us, our eyes failed for vain help, and at 4:20 speaks as we who had hoped under the anointed king's shadow, before addressing daughter of Edom at 4:21. Who the narrator or the we are is not claimed here; identity remains unclaimed, not settled by the presented voice.",
+      "evidence": "Stored text read in full; voice forms at 4:17 and 4:20 parsed exactly, no speaker named in the chapter. Text-says established for presented voice only.",
+      "id": "clm-lamentations-04-021"
+    },
+    {
+      "assessment": "established",
+      "claim": "Fury and blame stand in tension as presented, unharmonised: the LORD has accomplished his fury and kindled fire in Zion at 4:11, yet destruction is charged at 4:13 to sins of prophets and iniquities of priests who shed blood of the just, while famine victims who bear the suffering include children asking bread and pitiful women at 4:4 and 4:10, and punishment is compared with Sodom at 4:6. No single blame account is asserted here.",
+      "evidence": "Stored text read in full; Henry paraphrases leaders chiefly at fault though people not innocent, Barnes paraphrases priests and prophets as prime movers in his reading. Text-says established for the presented tension only.",
+      "id": "clm-lamentations-04-022"
+    }
+  ],
+  "connections": [
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 5,
+      "id": "conn-lamentations-04-001",
+      "note": "Targets 2 Kings 25:5, 2 Kings 25:6, 2 Kings 25:7 (\"And the army of the Chaldees pursued after the king, and overtook him in the plains of Jericho: and all his army were scattered from him.\"; \"So they took the king, and brought him up to the king of Babylon to Riblah; and they gave judgment upon him.\"; \"And they slew the sons of Zedekiah before his eyes, and put out the eyes of Zedekiah, and bound him with fetters of brass, and carried him to Babylon.\"). Pursued and taken king beside anointed taken in pits Lamentations 4:20. Limits: wording differs, Lamentations names no king, identification probable not assumed; thematic not direct-account.",
+      "startChapter": 25,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 6,
+      "id": "conn-lamentations-04-002",
+      "note": "Targets 2 Kings 25:5, 2 Kings 25:6, 2 Kings 25:7 (\"And the army of the Chaldees pursued after the king, and overtook him in the plains of Jericho: and all his army were scattered from him.\"; \"So they took the king, and brought him up to the king of Babylon to Riblah; and they gave judgment upon him.\"; \"And they slew the sons of Zedekiah before his eyes, and put out the eyes of Zedekiah, and bound him with fetters of brass, and carried him to Babylon.\"). Pursued and taken king beside anointed taken in pits Lamentations 4:20. Limits: wording differs, Lamentations names no king, identification probable not assumed; thematic not direct-account.",
+      "startChapter": 25,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "2 Kings",
+      "bookId": "2-kings",
+      "confidence": "probable",
+      "endChapter": 25,
+      "endVerse": 7,
+      "id": "conn-lamentations-04-003",
+      "note": "Targets 2 Kings 25:5, 2 Kings 25:6, 2 Kings 25:7 (\"And the army of the Chaldees pursued after the king, and overtook him in the plains of Jericho: and all his army were scattered from him.\"; \"So they took the king, and brought him up to the king of Babylon to Riblah; and they gave judgment upon him.\"; \"And they slew the sons of Zedekiah before his eyes, and put out the eyes of Zedekiah, and bound him with fetters of brass, and carried him to Babylon.\"). Pursued and taken king beside anointed taken in pits Lamentations 4:20. Limits: wording differs, Lamentations names no king, identification probable not assumed; thematic not direct-account.",
+      "startChapter": 25,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Obadiah",
+      "bookId": "obadiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 10,
+      "id": "conn-lamentations-04-004",
+      "note": "Targets Obadiah 1:10, Obadiah 1:11 (\"For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever.\"; \"In the day that thou stoodest on the other side, in the day that the strangers carried away captive his forces, and foreigners entered into his gates, and cast lots upon Jerusalem, even thou wast as one of them.\"). Edom violence and standing aside beside daughter of Edom cup Lamentations 4:21-22. Limits: shared Edom judgment theme; occasions and dependence not merged.",
+      "startChapter": 1,
+      "startVerse": 10,
+      "type": "thematic"
+    },
+    {
+      "book": "Obadiah",
+      "bookId": "obadiah",
+      "confidence": "probable",
+      "endChapter": 1,
+      "endVerse": 11,
+      "id": "conn-lamentations-04-005",
+      "note": "Targets Obadiah 1:10, Obadiah 1:11 (\"For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever.\"; \"In the day that thou stoodest on the other side, in the day that the strangers carried away captive his forces, and foreigners entered into his gates, and cast lots upon Jerusalem, even thou wast as one of them.\"). Edom violence and standing aside beside daughter of Edom cup Lamentations 4:21-22. Limits: shared Edom judgment theme; occasions and dependence not merged.",
+      "startChapter": 1,
+      "startVerse": 11,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 137,
+      "endVerse": 7,
+      "id": "conn-lamentations-04-006",
+      "note": "Targets Psalms 137:7 (\"Remember, O LORD, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.\"). Children of Edom in day of Jerusalem beside Edom rejoicing address Lamentations 4:21. Limits: image and memory parallel; Edom speech here is not quoted in Lamentations.",
+      "startChapter": 137,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 49,
+      "endVerse": 12,
+      "id": "conn-lamentations-04-007",
+      "note": "Targets Jeremiah 49:12 (\"For thus saith the LORD; Behold, they whose judgment was not to drink of the cup have assuredly drunken; and art thou he that shall altogether go unpunished? thou shalt not go unpunished, but thou shalt surely drink of it.\"). Edom shall surely drink the cup and not go unpunished beside the cup passing to daughter of Edom and her iniquity visited Lamentations 4:21-22. Limits: exact target is this single verse within the Edom oracle, not the whole Jeremiah 49:7-22 range; thematic link, dating and dependence unsettled.",
+      "startChapter": 49,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 16,
+      "id": "conn-lamentations-04-008",
+      "note": "Targets Ezekiel 4:16, Ezekiel 4:17 (\"Moreover he said unto me, Son of man, behold, I will break the staff of bread in Jerusalem: and they shall eat bread by weight, and with care; and they shall drink water by measure, and with astonishment:\"; \"That they may want bread and water, and be astonied one with another, and consume away for their iniquity.\"). Broken staff of bread and want beside children asking bread and hunger deaths Lamentations 4:4, 4:9. Limits: siege famine theme; sign-act setting differs.",
+      "startChapter": 4,
+      "startVerse": 16,
+      "type": "thematic"
+    },
+    {
+      "book": "Ezekiel",
+      "bookId": "ezekiel",
+      "confidence": "probable",
+      "endChapter": 4,
+      "endVerse": 17,
+      "id": "conn-lamentations-04-009",
+      "note": "Targets Ezekiel 4:16, Ezekiel 4:17 (\"Moreover he said unto me, Son of man, behold, I will break the staff of bread in Jerusalem: and they shall eat bread by weight, and with care; and they shall drink water by measure, and with astonishment:\"; \"That they may want bread and water, and be astonied one with another, and consume away for their iniquity.\"). Broken staff of bread and want beside children asking bread and hunger deaths Lamentations 4:4, 4:9. Limits: siege famine theme; sign-act setting differs.",
+      "startChapter": 4,
+      "startVerse": 17,
+      "type": "thematic"
+    },
+    {
+      "book": "Deuteronomy",
+      "bookId": "deuteronomy",
+      "confidence": "probable",
+      "endChapter": 28,
+      "endVerse": 53,
+      "id": "conn-lamentations-04-010",
+      "note": "Targets Deuteronomy 28:53 (\"And thou shalt eat the fruit of thine own body, the flesh of thy sons and of thy daughters, which the LORD thy God hath given thee, in the siege, and in the straitness, wherewith thine enemies shall distress thee:\"). Siege eating of sons and daughters beside pitiful women text Lamentations 4:10. Limits: curse-threat beside lament text-says; fulfilment claim and historical extent not settled by parallel.",
+      "startChapter": 28,
+      "startVerse": 53,
+      "type": "thematic"
+    },
+    {
+      "book": "Isaiah",
+      "bookId": "isaiah",
+      "confidence": "probable",
+      "endChapter": 51,
+      "endVerse": 17,
+      "id": "conn-lamentations-04-011",
+      "note": "Targets Isaiah 51:17 (\"Awake, awake, stand up, O Jerusalem, which hast drunk at the hand of the LORD the cup of his fury; thou hast drunken the dregs of the cup of trembling, and wrung them out.\"). Jerusalem cup of fury beside cup passing to Edom Lamentations 4:21. Limits: cup image parallel; direction of cup differs and chronology not settled.",
+      "startChapter": 51,
+      "startVerse": 17,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Lamentations 4:1–4:22",
+    "note": "The stored chapter names no author, king, or date; authorship, the Jeremiah attribution, the taken king's identity, and dating are debated or probable only. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "lamentations",
+  "fullRange": {
+    "book": "Lamentations",
+    "bookId": "lamentations",
+    "endChapter": 4,
+    "endVerse": 22,
+    "startChapter": 4,
+    "startVerse": 1
+  },
+  "id": "category-lamentations-the-gold-grown-dim",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Lamentations",
+    "bookId": "lamentations",
+    "endChapter": 4,
+    "endVerse": 22,
+    "startChapter": 4,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-21",
+    "notes": "Category LM04 (narrativeOrder 237) built from dossier 04_the-gold-grown-dim.md. 22 claims (17 established / 1 probable / 4 debated), 11 connection objects from 7 §11 rows under exact-target splitting, coverage Lamentations 4:1–4:22 (22 verses). primaryScripture and fullRange coincide at Lamentations 4:1–4:22. Sources[] 4, appendix-cited only, in first-citation order; Henry introduction and chapter 4 exposition are separate registered scopes under one entry. Stored range text cited as the registered Mechon Mamre Lamentations entry; other-book KJV keys stripped in the MD with descriptive passage attribution and no registry citation. Needs-checking rows excluded from sources[]; authorship, Jeremiah attribution, dating, and acrostic function preserved debated, taken-king identification probable only, never settled. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-lamentations-masoretic-text",
+    "source-barnes-notes-lamentations",
+    "source-henry-commentary-lamentations",
+    "source-wikipedia-book-of-lamentations"
+  ],
+  "status": "published",
+  "title": "The Gold Grown Dim",
+  "topics": []
+}

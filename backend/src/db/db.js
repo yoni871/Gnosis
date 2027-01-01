@@ -1,5 +1,6 @@
 const { Pool } = require("pg");
 const { logPoolError } = require("../utils/authErrors");
+const { tlsOptionsFor, secureConnectionConfig, tlsOptionsForHost } = require("./tlsOptions");
 require("../config/env").loadEnvironment();
 
 if (process.env.GNOSIS_LOCAL_DEV === '1') {
@@ -35,31 +36,14 @@ function assertSplitConfiguration(env) {
     }
 }
 
-const LOOPBACK_HOSTS = new Set(["127.0.0.1", "::1", "localhost"]);
-
-// Remote databases must use verified TLS, whatever the connection string
-// says. The pool previously relied on the URL carrying sslmode=require,
-// which encrypts but never verifies the server certificate — and a URL
-// with no sslmode falls back to pg's `prefer`. The OL importer already
-// enforces verified TLS for non-loopback hosts
-// (tools/bible-import/src/cli.js); the app pools now do the same.
-// Loopback stays plain: local development and tests use a
-// certificate-less local database. sslmode=disable fails the boot.
-function tlsOptionsFor(url) {
-    let parsed;
-    try {
-        parsed = new URL(url);
-    } catch {
-        throw new Error("Invalid database connection URL.");
-    }
-    const host = parsed.hostname.replace(/^\[|\]$/g, "");
-    if (LOOPBACK_HOSTS.has(host)) return {};
-    if (parsed.searchParams.get("sslmode") === "disable") {
-        throw new Error("Refusing a database connection with sslmode=disable.");
-    }
-    return { ssl: { rejectUnauthorized: true } };
-}
-
+// Remote databases must use verified TLS, whatever the connection
+// string says: secureConnectionConfig (./tlsOptions) validates the
+// URL (allowlisted parameters only, no duplicates, no weakening
+// sslmode) and returns explicit fields with rejectUnauthorized for
+// non-loopback hosts; the original string never reaches pg, whose
+// parser would otherwise let it override explicit options.
+// createPools runs at require time, so a bad configuration fails
+// the boot, not a query.
 function createPools(env = process.env) {
     assertSplitConfiguration(env);
     const appUrl = env.GNOSIS_APP_DATABASE_URL || env.DATABASE_URL || null;
@@ -67,22 +51,30 @@ function createPools(env = process.env) {
     const commentaryUrl = env.GNOSIS_COMMENTARY_DATABASE_URL || appUrl;
     // Production uses one connection URL.
     // Local development keeps using the existing DB_* settings.
+    // DB_* fallback (no URL anywhere): explicit fields with the same
+    // TLS policy as URLs — a remote DB_HOST gets verified TLS, never
+    // a plaintext pool; loopback stays plain. ssl is always explicit
+    // so PGSSLMODE-style environment fallback cannot change it.
     const localConfig = appUrl ? null : {
         user: env.DB_USER,
-        host: env.DB_HOST,
+        host: env.DB_HOST || "localhost",
         database: env.DB_NAME,
         password: env.DB_PASSWORD,
-        port: env.DB_PORT
+        port: env.DB_PORT ? Number(env.DB_PORT) : 5432,
+        ...tlsOptionsForHost(env.DB_HOST || "localhost")
     };
     const byKey = new Map();
     const poolFor = (url) => {
         const key = url || 'local';
         if (!byKey.has(key)) {
-            const config = url ? { connectionString: url } : localConfig;
+            // Explicit fields from the validated URL, never the
+            // original connection string: pg lets connection-string
+            // parameters override explicit options, so the string
+            // itself was the bypass (duplicate sslmode, ?host=, ...).
+            const config = url ? secureConnectionConfig(url) : localConfig;
             // Each backend instance maintains a small pool of reusable connections.
             const created = new Pool({
                 ...config,
-                ...(url ? tlsOptionsFor(url) : {}),
                 max: 5,
                 idleTimeoutMillis: 10000,
                 connectionTimeoutMillis: 10000,
@@ -120,3 +112,5 @@ module.exports.appPool = pools.app;
 module.exports.biblePool = pools.bible;
 module.exports.commentaryPool = pools.commentary;
 module.exports.createPools = createPools;
+module.exports.tlsOptionsFor = tlsOptionsFor;
+module.exports.secureConnectionConfig = secureConnectionConfig;

@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "bookNote": "Daniel 1–2 examines The Captives and the King's Dream as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-daniel-the-captives-and-the-kings-dream",
+      "kind": "category",
+      "narrativeOrder": 254
+    },
+    {
+      "bookNote": "Daniel 3–4 examines The Furnace and the Tree as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-daniel-the-furnace-and-the-tree",
+      "kind": "category",
+      "narrativeOrder": 255
+    },
+    {
+      "bookNote": "Daniel 5–6 examines The Writing on the Wall and the Lions' Den as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-daniel-the-writing-on-the-wall-and-the-lions-den",
+      "kind": "category",
+      "narrativeOrder": 256
+    },
+    {
+      "bookNote": "Daniel 7–8 examines The Four Beasts and the Ram and Goat as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-daniel-the-four-beasts-and-the-ram-and-goat",
+      "kind": "category",
+      "narrativeOrder": 257
+    },
+    {
+      "bookNote": "Daniel 9–10 examines The Seventy Weeks and the Man Clothed in Linen as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-daniel-the-seventy-weeks-and-the-man-clothed-in-linen",
+      "kind": "category",
+      "narrativeOrder": 258
+    },
+    {
+      "bookNote": "Daniel 11–12 examines The Kings of the North and South and the Resurrection as a biblical literary and historical-context study, without assigning an independently verified date.",
+      "categoryId": "category-daniel-the-kings-of-the-north-and-south-and-the-resurrection",
+      "kind": "category",
+      "narrativeOrder": 259
+    }
+  ],
+  "id": "daniel",
+  "introduction": "Daniel moves from court narratives in Babylon and Persia — the captives and the king's dream, the furnace and the tree, the writing on the wall and the lions' den — to first-person visions: the four beasts and the ram and goat, the seventy weeks and the man clothed in linen, and the kings of the north and south and the resurrection. These six studies follow the book's own movements; they do not claim six independently dated historical events. The book presents a sixth-century exile, while its final form is widely argued to be later; authorship, dating, the identification of the kingdoms and kings, and the reckoning of its numbers are carried as debated where the evidence is contested, and biblical testimony is distinguished from later interpretation.",
+  "testament": "OT",
+  "title": "Daniel"
+}

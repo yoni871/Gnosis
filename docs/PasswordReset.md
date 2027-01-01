@@ -26,7 +26,13 @@ password had no self-service path back into their account.
 5. Submitting sets the new password and consumes the token. From then
    on, login works with the new password and the old password stops
    working. A reset does **not** log the user in — they sign in
-   normally with the new password.
+   normally with the new password. A successful reset also sends the
+   account owner a best-effort completion notification ("Your Gnosis
+   password was reset", no token or password in it; see
+   `docs/AccountNotifications.md`), dispatched after the response so
+   it can neither delay nor fail the reset. A failed reset (invalid,
+   expired, or used token) sends no notification and keeps the same
+   generic response.
 6. Unverified accounts receive no reset email: they cannot log in
    until they verify, so a reset link would be useless to them. The
    login page's resend flow is their path, and the forgot-password

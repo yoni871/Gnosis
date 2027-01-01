@@ -1,0 +1,334 @@
+{
+  "category": "category",
+  "claims": [
+    {
+      "assessment": "debated",
+      "claim": "[D] Who speaks as \"I AM the man that hath seen affliction by the rod of his wrath\" is debated and never settled here. Jeremiah himself: Henry's introduction names Jeremiah as penman and his chapter note reports some make it spoken by the prophet imprisoned and persecuted, while Barnes repeatedly calls the speaker the prophet and reads 3:52-55 as personal sorrows. The community or church personified: Henry says it seems rather spoken in the person of the church in captivity, and Barnes at 3:22 calls the speaker representative of all sufferers. Application/reception, not an identity side: Henry says the complaints are accommodated to particular persons as well as the public, and Barnes reads the yoke sayings as general lessons for a man; that application does not argue who originally speaks. Wikipedia notes the first-person witness is masculine in chapter 3 against feminine narration in chapters 1-2. The identity debate is Jeremiah versus community/representative; no identity is asserted.",
+      "evidence": "Stored KJV 3:1 quoted only; Henry introduction and chapter 3 introduction, Barnes notes on 3:22 and 3:52, and Wikipedia composition section paraphrased at stated scope. All sides from arguing material read [D].",
+      "id": "clm-lamentations-03-001"
+    },
+    {
+      "assessment": "established",
+      "claim": "Chapter 3 is a triple alphabetic acrostic: 66 verses, each of the 22 Hebrew letters beginning three successive lines, and in chapters 2-4 the letter pe comes before ayin, reversing the standard order used in chapter 1 in the Masoretic Text. The acrostic is invisible in the stored KJV wording and is claimed only on the paraphrased sources.",
+      "evidence": "Wikipedia structure and acrostic-ordering sections and Henry introduction composition section paraphrased; stored verse count 66 read in full. Paraphrase only.",
+      "id": "clm-lamentations-03-002"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] The purpose or function of the acrostic form is debated: Wikipedia reports some claim it is unknown, while it is frequently thought complete alphabetical order expresses completeness from first to last letter; Henry instead stresses help to memory and elegance valued in writing, with a reported conjecture about pe before ayin and the seventy years. No function is settled.",
+      "evidence": "Wikipedia acrostic section and Henry introduction paraphrased both/all sides at stated scope [D].",
+      "id": "clm-lamentations-03-003"
+    },
+    {
+      "assessment": "established",
+      "claim": "The man has seen affliction by the rod of wrath, is led into darkness not light, and God's hand is turned against him all the day.",
+      "evidence": "Stored text read in full; Barnes paraphrases seen as experienced and hand turned again and again.",
+      "id": "clm-lamentations-03-004"
+    },
+    {
+      "assessment": "established",
+      "claim": "Flesh and skin made old, bones broken, siege-like building against him compassed with gall and travail, dark places as dead of old, hedged with heavy chain, prayer shut out when he cries, ways enclosed with hewn stone and paths made crooked.",
+      "evidence": "Stored text; Barnes siege, wasted, Sheol-darkness, fettered and shut-in paraphrases only.",
+      "id": "clm-lamentations-03-005"
+    },
+    {
+      "assessment": "established",
+      "claim": "God is as bear lying in wait and lion in secret places, turns aside his ways and pulls him in pieces, bends the bow and sets him as mark, arrows entering his reins.",
+      "evidence": "Stored text; Barnes hunter and torn-in-pieces paraphrases only.",
+      "id": "clm-lamentations-03-006"
+    },
+    {
+      "assessment": "established",
+      "claim": "He is derision and song to all his people, filled with bitterness, drunken with wormwood, teeth broken with gravel stones, covered with ashes, soul removed far from peace, prosperity forgotten, and he says his strength and hope is perished from the LORD.",
+      "evidence": "Stored text read in full; Barnes verge-of-despair paraphrase only.",
+      "id": "clm-lamentations-03-007"
+    },
+    {
+      "assessment": "established",
+      "claim": "Remembering affliction, misery, wormwood and gall, his soul still remembers and is humbled, yet \"This I recall to my mind, therefore have I hope.\" The turn arises inside remembrance, not by forgetting the frame.",
+      "evidence": "Stored text; Barnes bring-back-to-heart paraphrase; Henry recall-to-mind paraphrase.",
+      "id": "clm-lamentations-03-008"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] \"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\" Stored wording is certain; scope is debated in paraphrase only, and how the wording is best rendered is unknown from sources read, no argued rendering debate having been read at stated scope: Barnes reads the we as representative of all sufferers and verses 22-42 as the centre before woe resumes, while Henry reads not consumed of the church and people and faithfulness as covenant continuing though Jerusalem is in ruins. Whether the mercies address the individual, the community, or both is not settled, and no licensed rendering is quoted.",
+      "evidence": "Stored KJV quoted only; Barnes note on 3:22 and Henry on 3:21-36 paraphrased. Crux paraphrase-only, scope debated [D]; rendering debate not read/unknown.",
+      "id": "clm-lamentations-03-009"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"The LORD is my portion, saith my soul; therefore will I hope in him\"; the LORD is good to them that wait and seek, and it is good both to hope and quietly wait for his salvation.",
+      "evidence": "Stored text; Barnes portion, good-triplet and silence paraphrases; Henry portion and waiting paraphrases.",
+      "id": "clm-lamentations-03-010"
+    },
+    {
+      "assessment": "established",
+      "claim": "It is good to bear the yoke in youth, sit alone and keep silence, put mouth in dust if so be there may be hope, give cheek to the smiter and be filled with reproach.",
+      "evidence": "Stored text; Barnes resignation, reverential silence and meekness paraphrases; Henry sedate, humble and meek paraphrases.",
+      "id": "clm-lamentations-03-011"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD will not cast off for ever; though he cause grief he will have compassion according to multitude of mercies, for he does not afflict willingly nor grieve the children of men.",
+      "evidence": "Stored text; Henry not cast off for ever and not from the heart paraphrases only.",
+      "id": "clm-lamentations-03-012"
+    },
+    {
+      "assessment": "established",
+      "claim": "To crush prisoners, turn aside a man's right before the Most High, or subvert a man in his cause, the LORD approves not.",
+      "evidence": "Stored text; Barnes prisoners, unjust sentence and perverted justice paraphrase.",
+      "id": "clm-lamentations-03-013"
+    },
+    {
+      "assessment": "established",
+      "claim": "Who can say and it come to pass when the Lord commands it not; evil and good proceed from the mouth of the Most High; wherefore should a living man complain for punishment of his sins.",
+      "evidence": "Stored text; Barnes and Henry sovereignty and complaint-check paraphrases, neither used to erase the surrounding protest.",
+      "id": "clm-lamentations-03-014"
+    },
+    {
+      "assessment": "established",
+      "claim": "\"Let us search and try our ways, and turn again to the LORD\" and lift heart with hands to God in heavens, confessing \"We have transgressed and have rebelled\" in the same breath as protest, \"thou hast not pardoned.\" Confession and protest stand together unharmonised.",
+      "evidence": "Stored text read in full; Barnes search-out-faults and Henry search, turn and lift-heart paraphrases.",
+      "id": "clm-lamentations-03-015"
+    },
+    {
+      "assessment": "established",
+      "claim": "God has covered with anger, persecuted and slain without pity, covered himself with cloud so prayer should not pass through, made them offscouring and refuse, enemies open mouths, fear, snare, desolation and destruction come.",
+      "evidence": "Stored text; Barnes far-from-pardoning paraphrase; Henry cloud and offscouring paraphrases.",
+      "id": "clm-lamentations-03-016"
+    },
+    {
+      "assessment": "established",
+      "claim": "His eye runs down with rivers of water for destruction of the daughter of his people, trickles without intermission till the LORD look down from heaven, and affects his heart because of daughters of his city.",
+      "evidence": "Stored text; Barnes deep-sympathy and Henry rivers-of-tears paraphrases.",
+      "id": "clm-lamentations-03-017"
+    },
+    {
+      "assessment": "established",
+      "claim": "Enemies chase him like a bird without cause, cut off his life in the dungeon and cast a stone on him, waters flow over his head and he says he is cut off.",
+      "evidence": "Stored text; Barnes pit or cistern paraphrase; Henry dungeon, stone and waters paraphrases. Literal dungeon versus image is not settled beyond the wording.",
+      "id": "clm-lamentations-03-018"
+    },
+    {
+      "assessment": "established",
+      "claim": "Out of the low dungeon he calls on the LORD's name, is heard, God draws near saying Fear not, pleads causes of his soul and redeems his life.",
+      "evidence": "Stored text; Barnes prayer-for-deliverance and next-of-kin pleading paraphrases; Henry heard, fear-not and redeemed paraphrases.",
+      "id": "clm-lamentations-03-019"
+    },
+    {
+      "assessment": "established",
+      "claim": "The LORD has seen his wrong, enemies' vengeance, imaginations and reproach, lips and device all the day, their sitting and rising; he is their music, and asks God to judge his cause.",
+      "evidence": "Stored text read in full.",
+      "id": "clm-lamentations-03-020"
+    },
+    {
+      "assessment": "established",
+      "claim": "The poem ends in imprecation preserved as written: \"Render unto them a recompence, O LORD, according to the work of their hands. Give them sorrow of heart, thy curse unto them. Persecute and destroy them in anger from under the heavens of the LORD.\" It is not softened or severed from the hope earlier in the poem.",
+      "evidence": "Stored text; Barnes versions-render-futures paraphrase noted without adopting it; Henry appeal-to-justice paraphrase.",
+      "id": "clm-lamentations-03-021"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Authorship and unity are debated. Henry's introduction names Jeremiah the prophet as penman, fitly adjoined to his prophecy. Wikipedia reports traditional ascription to Jeremiah, German scholars doubting it by the mid-19th century, prevailing scholarly consensus that Jeremiah did not write it and author or authors remain anonymous, and scholars divided between single author and multiple authors, with changing gender and situation of the first-person witness argued for multiple and style, vocabulary, outlook and setting argued for single. The stored text names no author.",
+      "evidence": "Stored text has no superscription or named author; Henry introduction and Wikipedia lead and composition sections paraphrased all sides [D].",
+      "id": "clm-lamentations-03-022"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Dating is debated and category date is unknown. Henry places the occasion after destruction of Judah and Jerusalem by the Chaldean army, in sight not foresight of calamities, rejecting a Josiah-death occasion and a Baruch-roll addition theory for chapters 3 and 5. Wikipedia reports most scholars agree composition shortly after Jerusalem's fall in 586 BCE, language fitting an exilic date 586-520 BCE, poems probably from Judeans remaining in the land, pe-ayin order supporting not postexilic, sequence non-chronological, not necessarily eyewitnesses, compilation between 586 BCE and end of 6th century, and exact time, place and reason unknown.",
+      "evidence": "Henry introduction and Wikipedia composition paraphrased; no date assigned [D].",
+      "id": "clm-lamentations-03-023"
+    },
+    {
+      "assessment": "established",
+      "claim": "Reception and textual witness: the Greek Septuagint form added an introductory line before the first stanza presenting Jeremias weeping over desolate Jerusalem, and Christian placement after Jeremiah follows traditional understanding of Jeremiah as author. That the tradition exists is established as attributed reception, with inception dates for the introductory line and for the placement after Jeremiah not in sources read and not supplied; that it correctly identifies author or speaker is debated in the speaker-identity and authorship claims in this register.",
+      "evidence": "Wikipedia lead and surviving-manuscripts sections paraphrased only; Greek wording not quoted. Reception fact established, authorship debated elsewhere.",
+      "id": "clm-lamentations-03-024"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Scope of the hope turn is debated: communal hope in Barnes's representative sufferers, Henry's church and people, and Wikipedia's summary of hope for the people of God, against Wikipedia's themes caution that hope arises from recollection with no guarantee God will act and repentance will not persuade grace. Individual comfort in Barnes's prophet-confidence and Henry's particular-persons accommodation is application/reception, not an original-scope side. No eschatological-scope limb was argued in sources read, so none is presented. Hope stays inside the affliction frame on both sides.",
+      "evidence": "Barnes notes on 3:21-27, Henry chapter introduction and 3:21-36, Wikipedia summary and themes paraphrased [D].",
+      "id": "clm-lamentations-03-025"
+    },
+    {
+      "assessment": "debated",
+      "claim": "[D] Confession versus protest is preserved unsettled. Wikipedia reports the author makes clear city and author sinned justifying wrath and presents God as righteous and sometimes merciful, yet also that God is accountable and held to have had choice, with no resolution in this chapter; the may-finally-have-rejected limb in that summary is book-level context turning on 5:22, labelled as such here and not a chapter 3 claim. Henry reads complaint checked at 3:39 then complaint renewed at 3:42-54, sense and faith struggling. Neither side harmonises the other away.",
+      "evidence": "Wikipedia lead and themes and Henry chapter introduction and sections paraphrased [D]; stored confession and protest at 3:40-47.",
+      "id": "clm-lamentations-03-026"
+    },
+    {
+      "assessment": "established",
+      "claim": "Hymnody reception is established as dated and attributed: Thomas O. Chisholm's text and William M. Runyan's music for the hymn whose chorus is based on Lamentations 3:22-23 date to 1923, first songbook appearance in Runyan's Songs of Salvation and Service in 1923, wider use through Moody Bible Institute, and introduction to Great Britain services in 1954 by George Beverly Shea with the Billy Graham team. Reception does not settle the poem's scope.",
+      "evidence": "Hymnology Archive full page read and paraphrased; only stored KJV wording of 3:22-23 quoted in the mercies claim above, hymn lyrics not quoted.",
+      "id": "clm-lamentations-03-027"
+    },
+    {
+      "assessment": "established",
+      "claim": "Liturgical reception is established as attributed report: Lamentations is recited annually on Tisha B'Av, Christian readings belong to Holy Week and Tenebrae in Western tradition, and the Coptic Orthodox Church chants chapter 3 at the 12th hour of Good Friday commemorating Jesus' burial, as Wikipedia reports; inception dates for these practices are not in sources read and are not supplied. Reception is not the poem's own voice.",
+      "evidence": "Wikipedia in-liturgy section paraphrased at stated scope.",
+      "id": "clm-lamentations-03-028"
+    },
+    {
+      "assessment": "probable",
+      "claim": "The first four chapters probably carry a qinah rhythm of three stresses followed by two, a feature few English translations attempt, as Wikipedia reports; metre is not visible in stored KJV and no scansion is claimed verse by verse here.",
+      "evidence": "Wikipedia structure and qinah sections paraphrased; graded probable on summary source.",
+      "id": "clm-lamentations-03-029"
+    }
+  ],
+  "connections": [
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 12,
+      "id": "conn-lamentations-03-001",
+      "note": "Targets Job 16:12, Job 16:13 (\"I was at ease, but he hath broken me asunder: he hath also taken me by my neck, and shaken me to pieces, and set me up for his mark.\"; \"His archers compass me round about, he cleaveth my reins asunder, and doth not spare; he poureth out my gall upon the ground.\"). Set up for mark, archers and reins beside Lamentations 3:12-13. Limits: shared archer image only; dependence and speaker identity unsettled.",
+      "startChapter": 16,
+      "startVerse": 12,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 16,
+      "endVerse": 13,
+      "id": "conn-lamentations-03-002",
+      "note": "Targets Job 16:12, Job 16:13 (\"I was at ease, but he hath broken me asunder: he hath also taken me by my neck, and shaken me to pieces, and set me up for his mark.\"; \"His archers compass me round about, he cleaveth my reins asunder, and doth not spare; he poureth out my gall upon the ground.\"). Set up for mark, archers and reins beside Lamentations 3:12-13. Limits: shared archer image only; dependence and speaker identity unsettled.",
+      "startChapter": 16,
+      "startVerse": 13,
+      "type": "thematic"
+    },
+    {
+      "book": "Job",
+      "bookId": "job",
+      "confidence": "probable",
+      "endChapter": 3,
+      "endVerse": 3,
+      "id": "conn-lamentations-03-003",
+      "note": "Targets Job 3:3 (\"Let the day perish wherein I was born, and the night in which it was said, There is a man child conceived.\"). Cursed day beside man of affliction and hope perished Lamentations 3:1, 3:18. Limits: affliction speech parallel; occasions differ and are not merged.",
+      "startChapter": 3,
+      "startVerse": 3,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 88,
+      "endVerse": 6,
+      "id": "conn-lamentations-03-004",
+      "note": "Targets Psalms 88:6 (\"Thou hast laid me in the lowest pit, in darkness, in the deeps.\"). Lowest pit and darkness beside dark places and low dungeon Lamentations 3:6, 3:55. Limits: image parallel only.",
+      "startChapter": 88,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Jeremiah",
+      "bookId": "jeremiah",
+      "confidence": "probable",
+      "endChapter": 20,
+      "endVerse": 7,
+      "id": "conn-lamentations-03-005",
+      "note": "Targets Jeremiah 20:7 (\"O LORD, thou hast deceived me, and I was deceived: thou art stronger than I, and hast prevailed: I am in derision daily, every one mocketh me.\"). Derision daily beside derision and song Lamentations 3:14, 3:63. Limits: confession parallel; it does not settle that Jeremiah speaks in Lamentations 3.",
+      "startChapter": 20,
+      "startVerse": 7,
+      "type": "thematic"
+    },
+    {
+      "book": "Micah",
+      "bookId": "micah",
+      "confidence": "probable",
+      "endChapter": 7,
+      "endVerse": 18,
+      "id": "conn-lamentations-03-006",
+      "note": "Targets Micah 7:18 (\"Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy.\"). Not retaining anger and delight in mercy beside mercies and not cast off for ever Lamentations 3:22, 3:31-32. Limits: mercy parallel; pardon scope in Lamentations 3:42 remains protested.",
+      "startChapter": 7,
+      "startVerse": 18,
+      "type": "thematic"
+    },
+    {
+      "book": "Psalms",
+      "bookId": "psalms",
+      "confidence": "probable",
+      "endChapter": 130,
+      "endVerse": 5,
+      "id": "conn-lamentations-03-007",
+      "note": "Targets Psalms 130:5 (\"I wait for the LORD, my soul doth wait, and in his word do I hope.\"). Waiting and hoping beside good to them that wait and quietly wait Lamentations 3:25-26. Limits: waiting parallel only.",
+      "startChapter": 130,
+      "startVerse": 5,
+      "type": "thematic"
+    },
+    {
+      "book": "Jonah",
+      "bookId": "jonah",
+      "confidence": "probable",
+      "endChapter": 2,
+      "endVerse": 6,
+      "id": "conn-lamentations-03-008",
+      "note": "Targets Jonah 2:6 (\"I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hast thou brought up my life from corruption, O LORD my God.\"). Bars, depths and life brought up beside dungeon, waters over head and redeemed life Lamentations 3:53-58. Limits: pit parallel; deliverance outcomes are not equated.",
+      "startChapter": 2,
+      "startVerse": 6,
+      "type": "thematic"
+    },
+    {
+      "book": "Matthew",
+      "bookId": "matthew",
+      "confidence": "probable",
+      "endChapter": 27,
+      "endVerse": 34,
+      "id": "conn-lamentations-03-009",
+      "note": "Targets Matthew 27:34 (\"They gave him vinegar to drink mingled with gall: and when he had tasted thereof, he would not drink.\"). Gall beside compassed with gall and wormwood and gall Lamentations 3:5, 3:19. Limits: later reception echo only; it does not settle Lamentations meaning or speaker.",
+      "startChapter": 27,
+      "startVerse": 34,
+      "type": "thematic"
+    }
+  ],
+  "date": {
+    "label": "Undated Lamentations 3:1–3:66",
+    "note": "The stored chapter names no author or date; authorship, speaker identity, and dating are debated. No invented date is given.",
+    "type": "unknown",
+    "yearEnd": null,
+    "yearStart": null
+  },
+  "era": "lamentations",
+  "fullRange": {
+    "book": "Lamentations",
+    "bookId": "lamentations",
+    "endChapter": 3,
+    "endVerse": 66,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "id": "category-lamentations-affliction-and-great-faithfulness",
+  "locations": [],
+  "orphan": true,
+  "primaryScripture": {
+    "book": "Lamentations",
+    "bookId": "lamentations",
+    "endChapter": 3,
+    "endVerse": 66,
+    "startChapter": 3,
+    "startVerse": 1
+  },
+  "relatedEvents": [],
+  "review": {
+    "author": "Gnosis Biblical History",
+    "checklistVersion": "1.0",
+    "lastReviewed": "2026-12-21",
+    "notes": "Category LM03 (narrativeOrder 236) built from dossier 03_affliction-and-great-faithfulness.md. 29 claims (21 established / 1 probable / 7 debated), 9 connection objects from 8 §11 rows under exact-target splitting, coverage Lamentations 3:1–3:66 (66 verses). primaryScripture and fullRange coincide at Lamentations 3:1–3:66. Sources[] 5, appendix-cited only, in first-citation order; Henry introduction and chapter 3 exposition are separate registered scopes under one entry. Stored range text cited as the registered Mechon Mamre Lamentations entry. Needs-checking rows excluded from sources[]; authorship, speaker identity, dating, acrostic function, and hope scope preserved debated, never settled; individual comfort carried as application/reception, not an identity side. No editorialOverride.",
+    "reviewer": "Author-side preflight only; independent Muse QA pending"
+  },
+  "sources": [
+    "source-mechon-mamre-lamentations-masoretic-text",
+    "source-wikipedia-book-of-lamentations",
+    "source-barnes-notes-lamentations",
+    "source-henry-commentary-lamentations",
+    "source-hymnology-archive-great-is-thy-faithfulness"
+  ],
+  "status": "published",
+  "title": "Affliction and Great Faithfulness",
+  "topics": []
+}
