@@ -46,15 +46,16 @@ describe("TraceTheDoctrinePage", () => {
         expect(within(screen.getByRole("main")).getAllByRole("heading", { level: 2 }).map((h) => h.textContent)).toEqual(["The Path of Doctrine", "Explore Doctrines"]);
     });
 
-    it("lists all twenty-seven doctrines, the four without a study marked Coming Soon", () => {
+    it("shows only the featured Trinity and Salvation by default, with no status or numeral decoration", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
-        const titles = ["The Trinity", "The Incarnation", "Salvation", "The Holy Spirit", "The Church", "The Resurrection", "Christology", "The Church (Ecclesiology)", "The Holy Spirit (Pneumatology)", "The Last Things (Eschatology)", "Scripture (Bibliology)", "Angels (Angelology)", "Prayer and Worship", "God and His Attributes", "Imago Dei: The Image of God", "Law and Covenants", "Sin (Hamartiology)", "Creation", "Atonement: The Death of Christ", "Mission: Sent to the Nations", "Humanity: Dust and Breath", "Providence: God Governs All Things", "Kingdom: God Reigns, Christ Announces", "Ethics: Love God, Love Neighbour", "Resurrection: Raised to Life", "Sabbath: God's Rest and the Seventh Day", "Marriage and Family: One Flesh, One Household"];
+        const titles = ["The Trinity", "Salvation"];
         expect(within(directory).getAllByRole("heading", { level: 3 }).map((h) => h.textContent)).toEqual(titles);
-        expect(screen.queryByText("Preview")).toBeNull();
-        const planned = screen.getAllByText("Coming Soon").map((pill) => within(pill.closest("li")).getByRole("heading").textContent);
-        expect(planned).toEqual(["The Incarnation", "The Holy Spirit", "The Church", "The Resurrection"]);
-        expect(screen.getByText("27 doctrines, 23 with a study to explore now.")).toBeInTheDocument();
+        expect(within(directory).queryByText(/Preview|Coming Soon/)).toBeNull();
+        expect(directory.querySelector(".doctrine-card-numeral, .doctrine-pill")).toBeNull();
+        const featured = directory.querySelector(".doctrine-featured");
+        expect(within(featured).getAllByRole("heading", { level: 3 }).map((h) => h.textContent)).toEqual(["The Trinity", "Salvation"]);
+        expect(screen.getByText("23 doctrines to explore now.")).toBeInTheDocument();
     });
 
     it("makes the whole Trinity card a keyboard-reachable link to the Trinity study", async () => {
@@ -94,15 +95,17 @@ describe("TraceTheDoctrinePage", () => {
         expect(within(menu).getByRole("link", { name: /Biblical History/ })).toBeInTheDocument();
     });
 
-    it("links all twenty-three available studies and never a planned one", () => {
+    it("links only the featured studies by default and never a planned one", () => {
         renderPage();
         const directory = document.getElementById("doctrines");
-        const ids = ["trinity", "salvation", "christology", "ecclesiology", "pneumatology", "eschatology", "scripture", "angels", "prayer-worship", "god", "imago-dei", "law-covenants", "sin", "creation", "atonement", "mission", "humanity", "providence", "kingdom", "ethics", "resurrection", "sabbath", "marriage-family"];
+        const ids = ["trinity", "salvation"];
         const cardLinks = within(directory).getAllByRole("link");
         expect(cardLinks.map((link) => link.getAttribute("href"))).toEqual(ids.map((id) => `/trace-the-doctrine/${id}`));
         for (const link of cardLinks) expect(within(link).queryByText("Coming Soon")).toBeNull();
-        // The links match the studies the app can actually open.
-        expect(ids).toEqual(STUDY_DOCTRINE_IDS);
+        // The featured links are among the studies the app can open;
+        // the remaining published studies appear only through search.
+        for (const id of ids) expect(STUDY_DOCTRINE_IDS).toContain(id);
+        expect(STUDY_DOCTRINE_IDS).toHaveLength(23);
     });
 
     it("filters the directory by search and restores it on clear, with an honest empty state", async () => {
@@ -115,22 +118,22 @@ describe("TraceTheDoctrinePage", () => {
         expect(search).toHaveAttribute("placeholder", "Search doctrines…");
 
         await user.type(search, "pentecost");
-        expect(screen.getByText("Showing 2 of 27 doctrines.")).toHaveAttribute("aria-live", "polite");
-        expect(titles()).toEqual(["The Holy Spirit", "The Holy Spirit (Pneumatology)"]);
+        expect(screen.getByText("Showing 1 of 23 doctrines.")).toHaveAttribute("aria-live", "polite");
+        expect(titles()).toEqual(["The Holy Spirit (Pneumatology)"]);
 
         await user.click(screen.getByRole("button", { name: "Clear search" }));
         expect(search).toHaveValue("");
         expect(search).toHaveFocus();
-        expect(titles()).toHaveLength(27);
+        expect(titles()).toEqual(["The Trinity", "Salvation"]);
         expect(screen.queryByRole("button", { name: "Clear search" })).toBeNull();
 
         await user.type(search, "zzz-no-such-doctrine");
         expect(screen.getByText("No doctrines match “zzz-no-such-doctrine”.")).toHaveAttribute("aria-live", "polite");
         expect(titles()).toEqual([]);
-        await user.click(screen.getByRole("button", { name: "Show all doctrines" }));
-        expect(titles()).toHaveLength(27);
+        await user.click(screen.getByRole("button", { name: "Show featured doctrines" }));
+        expect(titles()).toEqual(["The Trinity", "Salvation"]);
         expect(search).toHaveFocus();
-        expect(screen.getByText("27 doctrines, 23 with a study to explore now.")).toBeInTheDocument();
+        expect(screen.getByText("23 doctrines to explore now.")).toBeInTheDocument();
     });
 
     it("matches a search against descriptions and keywords, not only titles", async () => {
@@ -140,6 +143,7 @@ describe("TraceTheDoctrinePage", () => {
         const directory = document.getElementById("doctrines");
         expect(within(directory).getByRole("heading", { name: "Salvation" })).toBeInTheDocument();
         expect(within(directory).queryByRole("heading", { name: "The Church" })).toBeNull();
+        expect(within(directory).getAllByRole("link").every((link) => link.getAttribute("href").startsWith("/trace-the-doctrine/"))).toBe(true);
     });
 
     it("finds the newest doctrines by title and by keyword, linked to their studies", async () => {

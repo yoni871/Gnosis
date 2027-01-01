@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { startFixture } from './fixture';
+import { DOCTRINE_DIRECTORY } from '../src/data/doctrineSearch.js';
+import { STUDY_DOCTRINE_IDS } from '../src/data/doctrines.js';
 
 let fixture;
 test.beforeAll(async () => { fixture = await startFixture(); });
@@ -70,8 +72,15 @@ test('the reader header stays on one line without overlap from tablet to desktop
 
 test('every available doctrine study opens from its card', async ({ page }) => {
     await page.goto(`${fixture.origin}/trace-the-doctrine`);
-    await expect(page.locator('a.doctrine-card')).toHaveCount(23);
-    const cards = await page.locator('a.doctrine-card').evaluateAll(links => links.map(link => ({ href: link.getAttribute('href'), title: link.querySelector('h3').textContent })));
+    // By default only the featured studies show; the rest appear through search.
+    await expect(page.locator('a.doctrine-card')).toHaveCount(2);
+    const featured = await page.locator('a.doctrine-card').evaluateAll(links => links.map(link => link.getAttribute('href')));
+    expect(featured).toEqual(['/trace-the-doctrine/trinity', '/trace-the-doctrine/salvation']);
+    const published = new Set(STUDY_DOCTRINE_IDS);
+    const cards = DOCTRINE_DIRECTORY
+        .filter(doctrine => published.has(doctrine.id))
+        .map(doctrine => ({ href: `/trace-the-doctrine/${doctrine.id}`, title: doctrine.title }));
+    expect(cards).toHaveLength(23);
     expect(cards.at(-1)).toEqual({ href: '/trace-the-doctrine/marriage-family', title: 'Marriage and Family: One Flesh, One Household' });
     for (const { href, title } of cards) {
         await page.goto(fixture.origin + href);
@@ -86,8 +95,8 @@ test('Doctrine search filters by keyboard, and results open their study', async 
     for (const width of [320, 1440]) {
         await page.setViewportSize({ width, height: 900 });
         await page.goto(`${fixture.origin}/trace-the-doctrine`);
-        await expect(page.locator('.doctrine-card')).toHaveCount(27);
-        await expect(page.locator('a.doctrine-card')).toHaveCount(23);
+        await expect(page.locator('.doctrine-card')).toHaveCount(2);
+        await expect(page.locator('a.doctrine-card')).toHaveCount(2);
         const search = page.getByRole('searchbox', { name: 'Search doctrines' });
         await search.focus();
         await page.keyboard.type('ethics');
@@ -117,7 +126,7 @@ async function expectDirectoryVisible(page, width, theme) {
     // A fresh load each time: the reveal happens once per visit.
     await page.goto(`${fixture.origin}/trace-the-doctrine`);
     await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
-    await expect(page.locator('.doctrine-card')).toHaveCount(27);
+    await expect(page.locator('.doctrine-card')).toHaveCount(2);
     // Scroll like a reader, so the reveal has to work by itself.
     await page.evaluate(() => scrollTo(0, document.querySelector('#doctrines').offsetTop - 200));
     await expect.poll(() => opacityOf(page.getByRole('searchbox', { name: 'Search doctrines' })), { message: `search at ${at}` }).toBe(1);
@@ -148,7 +157,7 @@ test('the Doctrine directory is visible when the browser cannot observe scrollin
     await page.addInitScript(() => { delete window.IntersectionObserver; });
     await page.setViewportSize({ width: 390, height: 800 });
     await page.goto(`${fixture.origin}/trace-the-doctrine`);
-    await expect(page.locator('.doctrine-card')).toHaveCount(27);
+    await expect(page.locator('.doctrine-card')).toHaveCount(2);
     expect(await opacityOf(page.getByRole('searchbox', { name: 'Search doctrines' }))).toBe(1);
     expect(await opacityOf(page.locator('.doctrine-card').last())).toBe(1);
 });
